@@ -477,7 +477,7 @@
     "description": ""
   },
   "tin-tuc/di-con-dao-qua-tran-de-xe-noi-tuyen-tau-va-thoi-gian-nghi": {
-    "title": "Đi Côn Đảo qua Trần Đề: xe nối tuyến, tàu và thời gian nghỉ",
+    "title": "Vé tàu Trần Đề – Côn Đảo: xe nối tuyến, khớp vé tàu và chỗ nghỉ",
     "description": ""
   },
   "tin-tuc/di-con-dao-tu-bien-hoa-dong-nai-va-tp-hcm-chon-diem-don": {
@@ -641,7 +641,7 @@
     "description": "Tràng An là lựa chọn cho khách muốn đi thuyền giữa núi đá vôi và các hang xuyên thủy."
   },
   "tin-tuc/family-day-ngay-hoi-gia-dinh-danh-cho-doanh-nghiep": {
-    "title": "Tổ chức Family Day cho công ty, doanh nghiệp – Kịch bản & báo giá",
+    "title": "Tổ chức Family Day cho công ty: sự kiện ngày hội gia đình doanh nghiệp",
     "description": ""
   },
   "tin-tuc/gala-dinner-bao-loc-nam-cat-tien-len-tiec-va-chuong-trinh": {
@@ -1413,7 +1413,7 @@
     "description": ""
   },
   "tin-tuc/thue-xe-di-buon-ma-thuot-dak-lak": {
-    "title": "Thuê xe đi Buôn Ma Thuột – Đắk Lắk từ Biên Hòa, Đồng Nai, TP.HCM",
+    "title": "Thuê xe du lịch Buôn Ma Thuột – Đắk Lắk từ Đồng Nai, TP.HCM",
     "description": ""
   },
   "tin-tuc/thue-xe-di-ca-mau": {
@@ -2785,7 +2785,7 @@
     "description": "VinWonders nên được xem như một hoạt động chính của ngày, thay vì điểm ghé ngắn. Khách cần biết vé bao gồm gì và thời gian dành cho trải nghiệm nào."
   },
   "tin-tuc/vinwonders-va-vinpearl-harbour-khac-nhau-the-nao-khi-chon-tour": {
-    "title": "VinWonders và Vinpearl Harbour: khác nhau thế nào khi chọn tour?",
+    "title": "VinWonders và Vinpearl Harbour Nha Trang khác nhau thế nào?",
     "description": ""
   },
   "tin-tuc/vung-tau-3-ngay-2-dem-khi-nao-nen-danh-them-mot-ngay": {
@@ -3299,5 +3299,25 @@
   "tour-tet-2027": {
     "title": "Tour Tết 2027 từ Biên Hòa, Đồng Nai, TP.HCM – Đà Lạt, Phan Thiết, Châu Đốc, Bảo Lộc",
     "description": "Tour Tết 2027 từ Biên Hòa, Đồng Nai, TP.HCM khởi hành mùng 2: Đà Lạt, Phan Thiết – Mũi Né, Châu Đốc, 10 cảnh chùa Bảo Lộc. Tết Dương 01–03/01. Zalo 0902 898 726."
+  },
+  "tin-tuc/that-lac-hanh-ly-san-bay-tan-son-nhat": {
+    "title": "Hành lý thất lạc ở sân bay Tân Sơn Nhất: quầy báo mất, PIR và khiếu nại",
+    "description": ""
+  },
+  "tin-tuc/sai-ten-tren-ve-may-bay-cach-xu-ly": {
+    "title": "Đặt vé máy bay bị sai tên: có sửa được không, xử lý thế nào?",
+    "description": ""
+  },
+  "tin-tuc/xuat-hoa-don-vat-ve-may-bay-doanh-nghiep": {
+    "title": "Mua vé máy bay có xuất hóa đơn VAT được không? Cách làm cho doanh nghiệp",
+    "description": ""
+  },
+  "tin-tuc/lich-tau-snt-nha-trang": {
+    "title": "Tàu SNT1, SNT2 là tàu gì? Lịch giờ Biên Hòa – Nha Trang",
+    "description": ""
+  },
+  "tin-tuc/lich-tau-spt-phan-thiet": {
+    "title": "Tàu SPT1, SPT2: lịch giờ Biên Hòa – Phan Thiết và cách tra",
+    "description": ""
   }
 }
