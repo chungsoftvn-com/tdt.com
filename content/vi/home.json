@@ -90,6 +90,11 @@
       "enabled": true
     },
     {
+      "id": "custom-danh-gia-google",
+      "type": "custom",
+      "enabled": true
+    },
+    {
       "id": "blk-partners",
       "type": "partners",
       "enabled": true
@@ -222,5 +227,6 @@
       "image": "news/together-we-win-03-18-1.jpg",
       "alt": "Hoạt động gắn kết tập thể cùng TodayTourist"
     }
-  ]
+  ],
+  "home_custom_custom-danh-gia-google": "<h2 style=\"text-align:center\"><strong><span style=\"color:#1b5e20\">Khách hàng nói gì về TodayTourist</span></strong></h2><p style=\"text-align:center\"><strong>4,9/5 ★</strong> từ hơn 50 đánh giá thật của khách hàng trên Google Maps</p><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Các hoạt động diễn ra theo đúng lịch trình, thủ tục check in nhận phòng nhanh chóng, hướng dẫn viên nhiệt tình chu đáo, MC sự kiện chuyên nghiệp.”</p><p style=\"margin:0\"><strong>Hang Tran</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Tổ chức rất chuyên nghiệp, chu đáo. Đặc biệt cảm ơn bạn Hướng dẫn viên luôn vui vẻ, nhiệt tình hỗ trợ mọi người trong suốt chuyến đi.”</p><p style=\"margin:0\"><strong>Chu San</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Lịch trình rõ ràng và hợp lý. Xe đưa đón đúng giờ, hướng dẫn viên thân thiện và am hiểu địa phương. Các bữa ăn được chuẩn bị chu đáo với hải sản tươi ngon.”</p><p style=\"margin:0\"><strong>trinh nguyễn</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Mình thích cách công ty chăm sóc khách hàng, đặc biệt là gia đình có trẻ em. Nhân viên nhiệt tình, lịch sự và xử lý các vấn đề phát sinh khá nhanh.”</p><p style=\"margin:0\"><strong>CT Life</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Dịch vụ rất tốt, nhân viên nhiệt tình, lịch trình rõ ràng và tổ chức chuyên nghiệp. Hướng dẫn viên vui vẻ, hỗ trợ tận tình.”</p><p style=\"margin:0\"><strong>Thao Nguyen</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Một trải nghiệm tuyệt vời mà công ty Today mang lại cho công ty trong chuyến Phan Thiết. Cám ơn đội ngũ Today.”</p><p style=\"margin:0\"><strong>Giải Trí</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><p style=\"text-align:center\"><a href=\"https://maps.google.com/?cid=6810984257940566331\" target=\"_blank\" rel=\"noopener\">Xem tất cả đánh giá trên Google Maps →</a></p>"
 }
