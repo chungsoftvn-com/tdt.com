@@ -1,9 +1,9 @@
 {
   "slug": "ve-tau-nam-du",
-  "title": "Tàu Rạch Giá–Nam Du, Hòn Sơn: kiểm tra vé và chuyến nối",
+  "title": "Vé tàu Rạch Giá – Nam Du: giờ tàu, giá vé, bến đi và chuyến nối Hòn Sơn",
   "category": "Tour Nam Du – Hòn Sơn – Tư vấn đoàn",
   "image": "ve-tau-nam-du-v2.jpg",
-  "summary": "Tàu Rạch Giá–Nam Du, Hòn Sơn: kiểm tra vé và chuyến nối. TodayTourist tư vấn chương trình phù hợp cho khách đoàn.",
+  "summary": "Tàu cao tốc Rạch Giá – Nam Du khoảng 2 giờ 30 phút, giá tham khảo từ 360.000đ/chiều, mỗi chiều 1 chuyến/ngày. Bến đi, bến đến và lưu ý giữ vé cho đoàn.",
   "body": "",
   "published_at": "2026-10-19",
   "content": [
@@ -22,6 +22,30 @@
     {
       "type": "html",
       "html": "<figure><img src=\"/content/vi/images/pasted-1792462162912-0.jpg\" alt=\"Nam Du – Hòn Sơn – TodayTourist\"></figure>"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Tàu cao tốc Rạch Giá – Nam Du: hãng tàu, thời gian, giá vé tham khảo</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Tuyến Rạch Giá – Nam Du dài khoảng 100 km đường biển, tàu cao tốc chạy khoảng 2 giờ 30–35 phút. Hãng đang khai thác tuyến là Superdong, giá vé tham khảo từ 360.000đ/người/chiều (số liệu đối chiếu ngày 11/11/2026; giá thực tế theo hãng tại ngày đi).</span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Tại thời điểm đối chiếu, mỗi chiều chỉ có 1 chuyến/ngày: sáng sớm từ Rạch Giá ra đảo, gần trưa từ Nam Du về. Vì chỉ có một chuyến nên vé cuối tuần, lễ, Tết hết rất nhanh – đoàn nên giữ chỗ sớm và chừa thời gian dự phòng khi biển động, tàu có thể trễ hoặc hủy chuyến.</span>"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Bến tàu đi và bến đến</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Ở đất liền, tàu xuất phát từ bến tàu Rạch Giá trên đường Nguyễn Công Trứ, phường Rạch Giá, tỉnh An Giang – cũng là bến đi Phú Quốc, Hòn Sơn, Hòn Tre. Ở Nam Du, tàu cập Hòn Lớn (còn gọi Củ Tron), đảo lớn nhất, nơi tập trung phần lớn homestay.</span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Khách từ Biên Hòa, Đồng Nai, TP.HCM thường đi xe đêm để kịp chuyến tàu sáng. TodayTourist bố trí xe đưa đón khớp giờ tàu cho đoàn – xem <a href=\"/vi/tin-tuc/xe-di-nam-du/\" target=\"_blank\" rel=\"noopener nofollow\">xe đi Nam Du</a> và <a href=\"/vi/tours/tour-nam-du-2n2d/\" target=\"_blank\" rel=\"noopener nofollow\">tour Nam Du 2 ngày 2 đêm</a> đã gồm vé tàu khứ hồi theo chương trình.</span>"
     },
     {
       "type": "h2",
@@ -44,12 +68,36 @@
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
     },
     {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">### Tàu đi Nam Du ghé Hòn Sơn có nghĩa được tham quan cả hai?</span>"
+      "type": "h3",
+      "text": "<strong>Tàu đi Nam Du ghé Hòn Sơn có nghĩa được tham quan cả hai?</strong>"
     },
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Không. Việc đi ngang hoặc dừng một chặng không tự tạo chương trình tham quan. Cần vé, thời gian và dịch vụ nối được xác nhận.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong>Tàu Rạch Giá đi Nam Du mất bao lâu?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Khoảng 2 giờ 30–35 phút cho khoảng 100 km đường biển, tùy thời tiết và lịch vận hành của hãng.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong>Giá vé tàu Rạch Giá – Nam Du bao nhiêu?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Tham khảo từ 360.000đ/người/chiều (đối chiếu ngày 11/11/2026). Giá và giờ chạy thực tế theo hãng tại ngày đi – gửi ngày và số khách để TodayTourist kiểm tra.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong>Mỗi ngày có mấy chuyến tàu Rạch Giá – Nam Du?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Thời điểm đối chiếu chỉ có 1 chuyến mỗi chiều: sáng sớm từ Rạch Giá, gần trưa từ Nam Du. Lịch có thể thay đổi theo mùa và thời tiết.</span>"
     },
     {
       "type": "h2",
@@ -81,15 +129,15 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/nam-du-mua-nao-dep/\"><strong><u><span style=\"color:#00695c\">Nam Du–Hòn Sơn mùa nào đẹp: chọn ngày đi và dự phòng đổi lịch</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/nam-du-mua-nao-dep/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Nam Du–Hòn Sơn mùa nào đẹp: chọn ngày đi và dự phòng đổi lịch</span></u></strong></a></span>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-nam-du-gia-dinh/\"><strong><u><span style=\"color:#00695c\">Nam Du–Hòn Sơn cho gia đình và người lớn tuổi: chọn nhịp nhẹ</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-nam-du-gia-dinh/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Nam Du–Hòn Sơn cho gia đình và người lớn tuổi: chọn nhịp nhẹ</span></u></strong></a></span>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-nam-du/\"><strong><u><span style=\"color:#00695c\">Tour Nam Du: chọn hành trình biển đảo theo nhu cầu của đoàn</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-nam-du/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Tour Nam Du: chọn hành trình biển đảo theo nhu cầu của đoàn</span></u></strong></a></span>"
     },
     {
       "type": "h2",
@@ -101,15 +149,23 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-nam-du-2n2d/\"><strong><u><span style=\"color:#00695c\">Tour Nam Du 2 ngày 2 đêm — TodayTourist</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-nam-du-2n2d/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Tour Nam Du 2 ngày 2 đêm — TodayTourist</span></u></strong></a></span>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-hon-son-2n2d/\"><strong><u><span style=\"color:#00695c\">Tour Hòn Sơn 2 ngày 2 đêm — TodayTourist</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-hon-son-2n2d/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Tour Hòn Sơn 2 ngày 2 đêm — TodayTourist</span></u></strong></a></span>"
     },
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">📍 <strong>Công ty TNHH Du lịch Ngày Hôm Nay (Today Tourist)</strong><br>🏠 Số 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong>Nguồn đối chiếu và cập nhật</strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Cập nhật 01/12/2026. Thời gian, hãng tàu, giá vé tham khảo: vietnamtourism.com (Rạch Giá – Nam Du, giá cập nhật 11/11/2026); vị trí bến tàu Rạch Giá: VinWonders – kinh nghiệm vé tàu đi Phú Quốc. Giờ chạy và giá vé chính thức theo hãng Superdong tại ngày khởi hành.</span>"
     }
   ],
   "hidden": false
