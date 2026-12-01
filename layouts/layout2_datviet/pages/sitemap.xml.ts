@@ -35,6 +35,15 @@ export const prerender = true;
  */
 const INCLUDE_ROOT_MIRRORS = false;
 
+/**
+ * URL loại khỏi sitemap dù trang vẫn được build (duyệt 01/12/2026 – CL-GG-07):
+ *  - '/vi/tim-tour/': trang tìm kiếm, cố ý noindex,follow → không đưa vào sitemap.
+ *  - '/dich-vu-cho-thue-xe-gia-tot-tai-dong-nai-tp-hcm/': trang chuyển tiếp URL cũ,
+ *    canonical về '/vi/cho-thue-xe/' → không đưa vào sitemap.
+ * Trang, noindex, canonical và chuyển tiếp giữ nguyên; chỉ bỏ khỏi sitemap.
+ */
+const SITEMAP_EXCLUDE = new Set(['/vi/tim-tour/', '/dich-vu-cho-thue-xe-gia-tot-tai-dong-nai-tp-hcm/']);
+
 function escapeXml(value: string): string {
   return value
     .replace(/&/g, '&amp;')
@@ -83,7 +92,7 @@ function collectPaths() {
     }
   }
 
-  return [...paths].sort();
+  return [...paths].filter((p) => !SITEMAP_EXCLUDE.has(p as string)).sort();
 }
 
 function contentFileFor(path: string): string | null {
