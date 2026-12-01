@@ -44,6 +44,58 @@
     "title": "Tìm tour du lịch theo điểm đến · TodayTourist",
     "description": "Tìm tour TodayTourist theo điểm đến, vùng miền và thời gian: tour biển, Đà Lạt, miền Tây, miền Trung, miền Bắc và tour quốc tế."
   },
+  "tours/khu-vuc/bien-dao": {
+    "title": "Tour biển đảo từ Đồng Nai, TP.HCM – Côn Đảo, Phú Quý, Bình Ba · TodayTourist",
+    "description": "Tour biển đảo khởi hành từ Biên Hòa, Đồng Nai, TP.HCM: Côn Đảo, Phú Quốc, Phú Quý, Bình Ba, Bình Hưng, Nam Du, Hòn Sơn. Đi đoàn hoặc ghép, tư vấn 0902 898 726."
+  },
+  "tours/khu-vuc/dong-nam-bo": {
+    "title": "Tour gần Đồng Nai, TP.HCM 1–2 ngày – Vũng Tàu, Hồ Tràm, Nam Cát Tiên · TodayTourist",
+    "description": "Tour ngắn ngày từ Biên Hòa, TP.HCM: Vũng Tàu, Long Hải, Hồ Cốc – Hồ Tràm, Cần Giờ, Núi Bà Đen, Nam Cát Tiên, câu cá hồ Trị An. Phù hợp đoàn công ty, gia đình."
+  },
+  "tours/khu-vuc/lien-tuyen": {
+    "title": "Tour liên tuyến Đà Lạt – Nha Trang từ Đồng Nai, TP.HCM · TodayTourist",
+    "description": "Tour liên tuyến Đà Lạt – Nha Trang 3N3Đ, 4N3Đ khởi hành từ Biên Hòa, Đồng Nai, TP.HCM: núi và biển trong một chuyến. Nhận lịch trình, báo giá đoàn 0902 898 726."
+  },
+  "tours/khu-vuc/mien-bac": {
+    "title": "Tour miền Bắc từ Đồng Nai, TP.HCM – Hà Nội, Hạ Long, Sapa · TodayTourist",
+    "description": "Tour miền Bắc khởi hành từ Biên Hòa, TP.HCM: Hà Nội – Hạ Long – Ninh Bình, Sapa, Hà Giang, Cao Bằng, Mộc Châu, Tây Bắc. Đi đoàn hoặc ghép, tư vấn 0902 898 726."
+  },
+  "tours/khu-vuc/mien-tay": {
+    "title": "Tour miền Tây từ Đồng Nai, TP.HCM – Cồn Phụng, Cần Thơ, Châu Đốc · TodayTourist",
+    "description": "Tour miền Tây khởi hành từ Biên Hòa, TP.HCM: Cồn Phụng – Bến Tre 1 ngày, Cần Thơ 2N1Đ, Châu Đốc – Trà Sư, Hà Tiên, 10 cảnh chùa. Tour đoàn công ty, gia đình."
+  },
+  "tours/khu-vuc/mien-trung": {
+    "title": "Tour miền Trung từ Đồng Nai, TP.HCM – Đà Nẵng, Hội An, Huế · TodayTourist",
+    "description": "Tour miền Trung khởi hành từ Biên Hòa, TP.HCM: Đà Nẵng – Hội An – Huế, Phong Nha, Quảng Trị, Lý Sơn, Cù Lao Chàm; đi máy bay hoặc tàu hỏa. Tư vấn 0902 898 726."
+  },
+  "tours/khu-vuc/nam-trung-bo": {
+    "title": "Tour Phan Thiết, Nha Trang, Quy Nhơn từ Đồng Nai, TP.HCM · TodayTourist",
+    "description": "Tour Nam Trung Bộ từ Biên Hòa, TP.HCM: Phan Thiết – Mũi Né, Cổ Thạch, Lagi, Ninh Chữ – Vĩnh Hy, Nha Trang, Phú Yên, Quy Nhơn. Tour đoàn, team building, gala."
+  },
+  "tours/khu-vuc/tay-nguyen": {
+    "title": "Tour Đà Lạt, Tây Nguyên từ Đồng Nai, TP.HCM · TodayTourist",
+    "description": "Tour Đà Lạt 2N2Đ đến 4N3Đ và Tây Nguyên 3N3Đ, 4N4Đ khởi hành từ Biên Hòa, Đồng Nai, TP.HCM. Tour đoàn công ty, gia đình, cặp đôi; tư vấn 0902 898 726."
+  },
+  "tours/khu-vuc/chau-a": {
+    "title": "Tour châu Á từ TP.HCM – Thái Lan, Hàn Quốc, Nhật Bản · TodayTourist",
+    "description": "Tour châu Á khởi hành TP.HCM, đón khách Đồng Nai: Thái Lan, Hàn Quốc, Nhật Bản, Trung Quốc, Singapore – Malaysia, Đài Loan. Tư vấn lịch trình, visa 0902 898 726."
+  },
+  "tours/khu-vuc/chau-au": {
+    "title": "Tour châu Âu từ TP.HCM – Pháp, Thụy Sĩ, Ý · TodayTourist",
+    "description": "Tour châu Âu khởi hành TP.HCM, đón khách Đồng Nai: Pháp – Thụy Sĩ – Ý – Vatican, Trung Âu 5 nước. Tư vấn lịch trình, visa 0902 898 726."
+  },
+  "tours/khu-vuc/chau-my": {
+    "title": "Tour Mỹ từ TP.HCM – Bờ Tây, Bờ Đông · TodayTourist",
+    "description": "Tour Mỹ khởi hành TP.HCM, đón khách Đồng Nai: Bờ Tây, Bờ Đông – Bờ Tây, Los Angeles – Las Vegas – San Francisco. Tư vấn lịch trình, visa 0902 898 726."
+  },
+  "tours/khu-vuc/chau-phi": {
+    "title": "Tour châu Phi từ TP.HCM – Nam Phi, Ai Cập · TodayTourist",
+    "description": "Tour Nam Phi, Ai Cập khởi hành TP.HCM, đón khách Đồng Nai. Tư vấn lịch trình, visa, vé máy bay 0902 898 726."
+  },
+  "tours/khu-vuc/chau-uc": {
+    "title": "Tour Úc, New Zealand từ TP.HCM · TodayTourist",
+    "description": "Tour Úc (Sydney, Melbourne, 4 thành phố) và New Zealand khởi hành TP.HCM, đón khách Đồng Nai. Tư vấn lịch trình, visa 0902 898 726."
+  },
   "tin-tuc": {
     "title": "Cẩm nang du lịch, thuê xe & tin đoàn · TodayTourist",
     "description": "Kinh nghiệm chọn tour, thuê xe, teambuilding và hành trình đoàn thực tế. TodayTourist tư vấn du lịch từ Biên Hòa, Đồng Nai và TP.HCM."
@@ -2185,8 +2237,8 @@
     "description": ""
   },
   "tin-tuc/tour-mien-tay-cho-cong-ty": {
-    "title": "Tour Miền Tây cho công ty, doanh nghiệp 2026 – Báo giá đoàn",
-    "description": "Báo giá tour Miền Tây cho công ty, công đoàn: lịch 1 ngày và 2N1Đ, Cồn Phụng, Cần Thơ, xe đón Biên Hòa, TP.HCM. Gọi 0902 898 726."
+    "title": "Tour Miền Tây doanh nghiệp, công ty từ Đồng Nai, TP.HCM – Báo giá đoàn",
+    "description": "Tour Miền Tây cho đoàn công ty: Cồn Phụng 1 ngày hoặc Cần Thơ 2N1Đ, kèm team building, gala. Đón Biên Hòa, Đồng Nai, TP.HCM. Báo giá đoàn: Zalo 0902 898 726."
   },
   "tin-tuc/tour-mien-tay-cho-nguoi-lon-tuoi": {
     "title": "Tour Miền Tây cho người lớn tuổi: chọn lịch ít chặng và dễ nghỉ",
