@@ -45,11 +45,11 @@
     "description": "Tìm tour TodayTourist theo điểm đến, vùng miền và thời gian: tour biển, Đà Lạt, miền Tây, miền Trung, miền Bắc và tour quốc tế."
   },
   "tours/khu-vuc/bien-dao": {
-    "title": "Tour biển đảo từ Đồng Nai, TP.HCM – Côn Đảo, Phú Quý, Bình Ba · TodayTourist",
+    "title": "Tour biển đảo từ Đồng Nai, TP.HCM – Côn Đảo, Phú Quý, Bình Ba",
     "description": "Tour biển đảo khởi hành từ Biên Hòa, Đồng Nai, TP.HCM: Côn Đảo, Phú Quốc, Phú Quý, Bình Ba, Bình Hưng, Nam Du, Hòn Sơn. Đi đoàn hoặc ghép, tư vấn 0902 898 726."
   },
   "tours/khu-vuc/dong-nam-bo": {
-    "title": "Tour gần Đồng Nai, TP.HCM 1–2 ngày – Vũng Tàu, Hồ Tràm, Nam Cát Tiên · TodayTourist",
+    "title": "Tour gần Đồng Nai, TP.HCM 1–2 ngày – Vũng Tàu, Hồ Tràm, Nam Cát Tiên",
     "description": "Tour ngắn ngày từ Biên Hòa, TP.HCM: Vũng Tàu, Long Hải, Hồ Cốc – Hồ Tràm, Cần Giờ, Núi Bà Đen, Nam Cát Tiên, câu cá hồ Trị An. Phù hợp đoàn công ty, gia đình."
   },
   "tours/khu-vuc/lien-tuyen": {
@@ -57,19 +57,19 @@
     "description": "Tour liên tuyến Đà Lạt – Nha Trang 3N3Đ, 4N3Đ khởi hành từ Biên Hòa, Đồng Nai, TP.HCM: núi và biển trong một chuyến. Nhận lịch trình, báo giá đoàn 0902 898 726."
   },
   "tours/khu-vuc/mien-bac": {
-    "title": "Tour miền Bắc từ Đồng Nai, TP.HCM – Hà Nội, Hạ Long, Sapa · TodayTourist",
+    "title": "Tour miền Bắc từ Đồng Nai, TP.HCM – Hà Nội, Hạ Long, Sapa",
     "description": "Tour miền Bắc khởi hành từ Biên Hòa, TP.HCM: Hà Nội – Hạ Long – Ninh Bình, Sapa, Hà Giang, Cao Bằng, Mộc Châu, Tây Bắc. Đi đoàn hoặc ghép, tư vấn 0902 898 726."
   },
   "tours/khu-vuc/mien-tay": {
-    "title": "Tour miền Tây từ Đồng Nai, TP.HCM – Cồn Phụng, Cần Thơ, Châu Đốc · TodayTourist",
+    "title": "Tour miền Tây từ Đồng Nai, TP.HCM – Cồn Phụng, Cần Thơ, Châu Đốc",
     "description": "Tour miền Tây khởi hành từ Biên Hòa, TP.HCM: Cồn Phụng – Bến Tre 1 ngày, Cần Thơ 2N1Đ, Châu Đốc – Trà Sư, Hà Tiên, 10 cảnh chùa. Tour đoàn công ty, gia đình."
   },
   "tours/khu-vuc/mien-trung": {
-    "title": "Tour miền Trung từ Đồng Nai, TP.HCM – Đà Nẵng, Hội An, Huế · TodayTourist",
+    "title": "Tour miền Trung từ Đồng Nai, TP.HCM – Đà Nẵng, Hội An, Huế",
     "description": "Tour miền Trung khởi hành từ Biên Hòa, TP.HCM: Đà Nẵng – Hội An – Huế, Phong Nha, Quảng Trị, Lý Sơn, Cù Lao Chàm; đi máy bay hoặc tàu hỏa. Tư vấn 0902 898 726."
   },
   "tours/khu-vuc/nam-trung-bo": {
-    "title": "Tour Phan Thiết, Nha Trang, Quy Nhơn từ Đồng Nai, TP.HCM · TodayTourist",
+    "title": "Tour Phan Thiết, Nha Trang, Quy Nhơn từ Đồng Nai, TP.HCM",
     "description": "Tour Nam Trung Bộ từ Biên Hòa, TP.HCM: Phan Thiết – Mũi Né, Cổ Thạch, Lagi, Ninh Chữ – Vĩnh Hy, Nha Trang, Phú Yên, Quy Nhơn. Tour đoàn, team building, gala."
   },
   "tours/khu-vuc/tay-nguyen": {
@@ -154,11 +154,11 @@
   },
   "tin-tuc/bai-nho-phu-quy": {
     "title": "Bãi Nhỏ–Gành Hang Phú Quý: chọn tham quan và chụp ảnh phù hợp",
-    "description": ""
+    "description": "Bãi Nhỏ–Gành Hang được nhiều khách tìm vì cảnh biển và các góc ảnh tự nhiên. Những tên gọi như hồ vô cực hoặc khe sung sướng dễ gợi hình dung một nơi tắm…"
   },
   "tin-tuc/bai-sao-hay-bai-truong-chon-bien-trong-lich-phu-quoc": {
     "title": "Bãi Sao hay Bãi Trường: chọn biển trong lịch Phú Quốc · TodayTourist",
-    "description": ""
+    "description": "Khách chọn bãi biển cần xem điều kiện ngày đi và dịch vụ tại nơi muốn sử dụng. Ảnh biển đẹp không chứng minh lúc nào cũng thích hợp tắm hoặc tổ chức hoạt…"
   },
   "tin-tuc/ban-cat-cat": {
     "title": "Bản Cát Cát: chuẩn bị đi bộ và trải nghiệm văn hóa · TodayTourist",
@@ -174,7 +174,7 @@
   },
   "tin-tuc/bao-loc-nam-cat-tien-an-gi-dat-thuc-don-hop-khach-doan": {
     "title": "Bảo Lộc, Nam Cát Tiên ăn gì: đặt thực đơn hợp khách đoàn",
-    "description": ""
+    "description": "Với khách đoàn, ăn ngon còn cần đúng giờ, đủ phần và hợp nhiều người. Khi đi Bảo Lộc hoặc Nam Cát Tiên, thực đơn nên được chọn theo lịch tham quan và nhu…"
   },
   "tin-tuc/bao-tang-dinh-chua-dao-va-cau-tau-914-hanh-trinh-tim-hieu-lich-su": {
     "title": "Bảo tàng, Dinh Chúa Đảo và Cầu tàu 914: hành trình tìm hiểu lịch sử",
@@ -190,7 +190,7 @@
   },
   "tin-tuc/bbq-nam-du": {
     "title": "BBQ và lửa trại Nam Du–Hòn Sơn: phân biệt bữa ăn và giao lưu",
-    "description": ""
+    "description": "BBQ hải sản và lửa trại là hai nhu cầu khác nhau khi đi biển đảo. Đoàn cần biết đang đặt một bữa ăn, một buổi giao lưu hay cả hai."
   },
   "tin-tuc/bbq-phu-quy": {
     "title": "BBQ và lửa trại Phú Quý: hỏi rõ trước khi đưa vào tour · TodayTourist",
@@ -214,7 +214,7 @@
   },
   "tin-tuc/bien-ho-pleiku": {
     "title": "Biển Hồ và Biển Hồ Chè Pleiku: chọn hai trải nghiệm khác nhau",
-    "description": ""
+    "description": "Biển Hồ và Biển Hồ Chè có tên gần nhau nên khách dễ nghĩ là một điểm. Khi chọn tour Pleiku, hãy kiểm tra tên địa điểm và trải nghiệm cụ thể: ngắm mặt nước…"
   },
   "tin-tuc/bien-my-khe": {
     "title": "Biển Mỹ Khê: dành thời gian nghỉ biển trong tour Đà Nẵng",
@@ -230,7 +230,7 @@
   },
   "tin-tuc/cap-treo-hon-thom-kiem-tra-loai-ve-va-lich-trong-tour-phu-quoc": {
     "title": "Cáp treo Hòn Thơm: kiểm tra loại vé và lịch trong tour Phú Quốc",
-    "description": ""
+    "description": "Hòn Thơm có thể là phần vui chơi chính trong lịch Nam đảo. Khách nên xem loại vé và thời gian vận hành của ngày đi, không chỉ quan tâm chuyến cáp treo."
   },
   "tin-tuc/cau-ca-cau-muc-phu-quoc-chon-trai-nghiem-va-hieu-phan-bao-gom": {
     "title": "Câu cá, câu mực Phú Quốc: chọn trải nghiệm và hiểu phần bao gồm",
@@ -238,7 +238,7 @@
   },
   "tin-tuc/cau-rong-da-nang": {
     "title": "Cầu Rồng và sông Hàn: chọn hoạt động buổi tối ở Đà Nẵng · TodayTourist",
-    "description": ""
+    "description": "Khách thường muốn ngắm Cầu Rồng, dạo bên sông Hàn hoặc đi thuyền vào buổi tối. Mỗi hoạt động cần kiểm tra thời gian và phần dịch vụ."
   },
   "tin-tuc/chau-doc-cha-diep-me-nam-hai-chon-tuyen-nhieu-diem": {
     "title": "Châu Đốc – Cha Diệp – Mẹ Nam Hải: chọn tuyến nhiều điểm · TodayTourist",
@@ -282,11 +282,11 @@
   },
   "tin-tuc/chon-khach-san-vung-tau-cho-doan-vi-tri-phong-va-bua-an": {
     "title": "Chọn khách sạn Vũng Tàu cho đoàn: vị trí, phòng và bữa ăn",
-    "description": ""
+    "description": "Khách sạn phù hợp đoàn không chỉ cần đủ phòng. Vị trí, cơ cấu giường, bữa sáng và thời gian phục vụ quyết định đoàn có nghỉ thuận tiện hay phải chờ và di…"
   },
   "tin-tuc/chon-resort-long-hai-ho-tram-so-tien-ich-theo-muc-tieu-doan": {
     "title": "Chọn resort Long Hải – Hồ Tràm: so tiện ích theo mục tiêu đoàn",
-    "description": ""
+    "description": "Resort phù hợp là nơi đoàn sử dụng được những tiện ích mình cần. Một danh sách dài tiện ích không có nhiều ý nghĩa nếu gói đặt phòng không bao gồm hoặc…"
   },
   "tin-tuc/chon-resort-phan-thiet-mui-ne-cho-doan-cong-ty-nhu-the-nao": {
     "title": "Chọn resort Phan Thiết – Mũi Né cho đoàn công ty như thế nào?",
@@ -306,7 +306,7 @@
   },
   "tin-tuc/chua-ho-quoc-dinh-cau-va-dinh-ba-chon-phan-tham-quan-van-hoa": {
     "title": "Chùa Hộ Quốc, Dinh Cậu và Dinh Bà: chọn phần tham quan văn hóa",
-    "description": ""
+    "description": "Các điểm tín ngưỡng có thể tạo phần tham quan văn hóa cho chuyến Phú Quốc. Lịch nên tôn trọng sinh hoạt tại chỗ và nhu cầu của đoàn, không sử dụng lời hứa…"
   },
   "tin-tuc/chua-minh-thanh-pleiku": {
     "title": "Chùa Minh Thành Pleiku: chọn phần tham quan và chiêm bái trong tour",
@@ -434,7 +434,7 @@
   },
   "tin-tuc/dat-tour-phu-quoc-kiem-tra-ve-phong-dat-coc-va-doi-huy": {
     "title": "Đặt tour Phú Quốc: kiểm tra vé, phòng, đặt cọc và đổi hủy",
-    "description": ""
+    "description": "Đặt tour Phú Quốc liên quan nhiều dịch vụ có điều kiện khác nhau. Trước khi cọc, cần biết những gì đã được giữ và các phần còn dự kiến."
   },
   "tin-tuc/dat-tour-phu-quy": {
     "title": "Đặt tour Phú Quý: danh sách cần chốt trước khi thanh toán",
@@ -534,11 +534,11 @@
   },
   "tin-tuc/di-phu-quoc-bang-may-bay-hay-xe-va-tau-so-theo-thoi-gian-ngan-sach": {
     "title": "Đi Phú Quốc bằng máy bay hay xe và tàu: so theo thời gian, ngân sách",
-    "description": ""
+    "description": "Không có một phương tiện phù hợp với mọi đoàn. Muốn chọn giữa máy bay và xe–tàu, hãy so thời gian từ điểm đón đến nơi nghỉ cùng toàn bộ chi phí và mức…"
   },
   "tin-tuc/di-phu-quoc-mua-nao-chon-ngay-va-phuong-an-khi-thoi-tiet-thay-doi": {
     "title": "Đi Phú Quốc mùa nào: chọn ngày và phương án khi thời tiết thay đổi",
-    "description": ""
+    "description": "Khách thường hỏi mùa nào đẹp để chọn ngày nghỉ. Nhưng quyết định tour còn phụ thuộc vé, phòng, mục tiêu và điều kiện thực tế của hoạt động biển."
   },
   "tin-tuc/di-quy-nhon-phu-yen-bang-xe-giuong-nam-hay-xe-45-cho": {
     "title": "Đi Quy Nhơn – Phú Yên bằng xe giường nằm hay xe 45 chỗ? · TodayTourist",
@@ -562,7 +562,7 @@
   },
   "tin-tuc/di-tour-bien-tu-bien-hoa-dong-nai-va-tp-hcm-bo-tri-diem-don-xe": {
     "title": "Đi tour biển từ Biên Hòa, Đồng Nai và TP.HCM: bố trí điểm đón, xe",
-    "description": ""
+    "description": "Điểm đón hợp lý giúp đoàn tiết kiệm thời gian ngay từ đầu chuyến đi. Với tour biển từ Biên Hòa, Đồng Nai hoặc TP.HCM, cần xác nhận địa chỉ, chỗ xe dừng và…"
   },
   "tin-tuc/di-tour-da-lat-tu-bien-hoa-dong-nai-phuong-an-don-doan": {
     "title": "Đi tour Đà Lạt từ Biên Hòa, Đồng Nai: phương án đón đoàn",
@@ -618,7 +618,7 @@
   },
   "tin-tuc/du-lich-ha-noi-di-dau": {
     "title": "Hà Nội đi đâu trong tour: Văn Miếu, Hồ Gươm và phố cổ · TodayTourist",
-    "description": ""
+    "description": "Khi Hà Nội là một phần của tour liên tuyến, thời gian tại thủ đô có thể chỉ là một buổi hoặc một đêm."
   },
   "tin-tuc/du-lich-mien-bac-mua-nao-dep": {
     "title": "Đi Hà Nội–Hạ Long–Ninh Bình mùa nào: chọn lịch và phương án thời tiết",
@@ -634,11 +634,11 @@
   },
   "tin-tuc/du-lich-tra-bao-loc-chon-diem-doi-che-va-trai-nghiem-cho-doan": {
     "title": "Du lịch trà Bảo Lộc: chọn điểm đồi chè và trải nghiệm cho đoàn",
-    "description": ""
+    "description": "Trải nghiệm trà có thể làm hành trình Bảo Lộc thêm khác biệt. Để chuyến đi có giá trị hơn một lần chụp ảnh, hãy xác định đoàn muốn ngắm cảnh, thưởng thức…"
   },
   "tin-tuc/du-lich-trang-an": {
     "title": "Đi Tràng An: chọn tuyến thuyền và ghép lịch Ninh Bình hợp lý",
-    "description": ""
+    "description": "Tràng An là lựa chọn cho khách muốn đi thuyền giữa núi đá vôi và các hang xuyên thủy."
   },
   "tin-tuc/family-day-ngay-hoi-gia-dinh-danh-cho-doanh-nghiep": {
     "title": "Tổ chức Family Day cho công ty, doanh nghiệp – Kịch bản & báo giá",
@@ -654,7 +654,7 @@
   },
   "tin-tuc/gala-dinner-da-nang": {
     "title": "Gala Dinner Đà Nẵng–Hội An: chốt bữa tiệc và chương trình",
-    "description": ""
+    "description": "Gala Dinner trong chuyến Đà Nẵng cần phân biệt bữa ăn với chương trình sự kiện. Ngoài thực đơn, đoàn phải chốt không gian, thiết bị và phần giao lưu."
   },
   "tin-tuc/gala-dinner-ha-giang": {
     "title": "Gala Dinner, lửa trại Đông Bắc: chốt chương trình và địa điểm",
@@ -662,7 +662,7 @@
   },
   "tin-tuc/gala-dinner-ha-long": {
     "title": "Gala Dinner Hạ Long, Hà Nội: chọn bữa tiệc cho đoàn công ty",
-    "description": ""
+    "description": "Gala Dinner có thể là điểm nhấn của chuyến tour công ty: giao lưu, vinh danh và cùng nhìn lại hành trình."
   },
   "tin-tuc/gala-dinner-mien-tay": {
     "title": "Gala Dinner Miền Tây: chọn tiệc riêng hay bữa tối trên du thuyền",
@@ -670,7 +670,7 @@
   },
   "tin-tuc/gala-dinner-nam-du": {
     "title": "Gala Dinner Nam Du–Hòn Sơn: chốt không gian và phần sự kiện",
-    "description": ""
+    "description": "Đoàn muốn Gala Dinner trên đảo cần phân biệt bữa tối với chương trình sự kiện. Ngoài thực đơn, phải chốt nơi phục vụ, phần giao lưu, thiết bị và thời lượng."
   },
   "tin-tuc/gala-dinner-nha-trang-kich-ban-dia-diem-va-chi-phi": {
     "title": "Gala Dinner Nha Trang: kịch bản, địa điểm và chi phí · TodayTourist",
@@ -690,7 +690,7 @@
   },
   "tin-tuc/gala-dinner-phu-quy": {
     "title": "Gala Dinner Phú Quý: chuẩn bị bữa tiệc cho khách đoàn · TodayTourist",
-    "description": ""
+    "description": "Gala Dinner Phú Quý không chỉ là đặt một bữa tối cho nhiều người. Đoàn cần chốt không gian, thực đơn, phần giao lưu và thiết bị để người đại diện biết…"
   },
   "tin-tuc/gala-dinner-quy-nhon-phu-yen-dia-diem-kich-ban-va-du-toan": {
     "title": "Gala Dinner Quy Nhơn – Phú Yên: địa điểm, kịch bản và dự toán",
@@ -706,7 +706,7 @@
   },
   "tin-tuc/gala-dinner-vung-tau-ho-tram-can-chot-nhung-hang-muc-nao": {
     "title": "Gala Dinner Vũng Tàu – Hồ Tràm: cần chốt những hạng mục nào?",
-    "description": ""
+    "description": "Một bữa tối có giao lưu không tự động là gói Gala Dinner đầy đủ. Để người đại diện công ty kiểm soát chi phí và chất lượng, từng hạng mục của chương trình…"
   },
   "tin-tuc/gala-va-tiec-giao-luu-dong-nai-trong-ngay-chon-khung-gio-va-dia-diem": {
     "title": "Gala và tiệc giao lưu Đồng Nai trong ngày: chọn khung giờ và địa điểm",
@@ -742,7 +742,7 @@
   },
   "tin-tuc/gia-tour-da-nang": {
     "title": "Giá tour Đà Nẵng–Hội An–Huế: tính đủ vé bay và dịch vụ · TodayTourist",
-    "description": ""
+    "description": "Giá tour Đà Nẵng cần được đọc cùng vé máy bay, phòng và phần tham quan. Cùng một số ngày, giá có thể khác vì điểm đón, hạng dịch vụ và hoạt động bổ sung."
   },
   "tin-tuc/gia-tour-dong-nai-1-ngay-tinh-dung-xe-an-va-hoat-dong": {
     "title": "Giá tour Đồng Nai 1 ngày: tính đúng xe, ăn và hoạt động · TodayTourist",
@@ -766,7 +766,7 @@
   },
   "tin-tuc/gia-tour-hon-son": {
     "title": "Giá tour Hòn Sơn: tính ngân sách cho công ty và gia đình",
-    "description": ""
+    "description": "Khi hỏi giá tour Hòn Sơn, khách nên gửi nhu cầu cụ thể thay vì chỉ hỏi giá thấp nhất. Ngân sách phụ thuộc chặng xe, phòng, bữa ăn và hoạt động muốn thêm."
   },
   "tin-tuc/gia-tour-mien-tay": {
     "title": "Giá tour Miền Tây: tính đủ chi phí trước khi chọn chương trình",
@@ -790,11 +790,11 @@
   },
   "tin-tuc/gia-tour-phu-quoc-cach-tinh-tong-chi-phi-truoc-khi-dat": {
     "title": "Giá tour Phú Quốc: cách tính tổng chi phí trước khi đặt · TodayTourist",
-    "description": ""
+    "description": "Một tour có giá mở đầu thấp chưa chắc có tổng chi phí thấp. Khi so tour Phú Quốc, cần cộng những dịch vụ khách thực sự sử dụng và kiểm tra điều kiện của…"
   },
   "tin-tuc/gia-tour-phu-quy": {
     "title": "Giá tour Phú Quý: tính đủ chi phí trước khi đặt cho đoàn",
-    "description": ""
+    "description": "Giá tour Phú Quý chỉ có ý nghĩa khi đặt cạnh phần dịch vụ cụ thể. Cùng ba ngày nhưng điểm đón, hạng vé tàu, cách chia phòng và hoạt động biển có thể khác nhau."
   },
   "tin-tuc/gia-tour-quy-nhon-phu-yen-tinh-ngan-sach-khach-doan": {
     "title": "Giá tour Quy Nhơn – Phú Yên: tính ngân sách khách đoàn · TodayTourist",
@@ -806,7 +806,7 @@
   },
   "tin-tuc/gia-tour-tay-nguyen": {
     "title": "Giá tour Tây Nguyên: so chi phí xe, phòng và chương trình cho đoàn",
-    "description": ""
+    "description": "Khi so giá tour Tây Nguyên, bạn cần so cùng lịch đi và phần dịch vụ. Hai báo giá gần nhau vẫn có thể khác đêm phòng, phương tiện, bữa ăn hoặc chương trình…"
   },
   "tin-tuc/gia-tour-vung-tau-so-bao-gia-theo-phong-bua-an-va-hoat-dong": {
     "title": "Giá tour Vũng Tàu: so báo giá theo phòng, bữa ăn và hoạt động",
@@ -822,11 +822,11 @@
   },
   "tin-tuc/giay-to-va-hanh-ly-di-phu-quoc-kiem-tra-theo-hang-va-thanh-vien": {
     "title": "Giấy tờ và hành lý đi Phú Quốc: kiểm tra theo hãng và thành viên",
-    "description": ""
+    "description": "Giấy tờ và hành lý cần được chuẩn bị theo phương tiện, hãng và thông tin của từng khách. Không nên dùng một danh sách truyền miệng cho mọi trường hợp."
   },
   "tin-tuc/grand-world-phu-quoc-dao-choi-xem-show-va-chi-phi-tu-chon": {
     "title": "Grand World Phú Quốc: dạo chơi, xem show và chi phí tự chọn",
-    "description": ""
+    "description": "Khách thường muốn ghé Grand World để dạo và trải nghiệm buổi tối. Cần phân biệt không gian tham quan với từng hoạt động, show hoặc dịch vụ có vé."
   },
   "tin-tuc/ha-giang-an-gi": {
     "title": "Đông Bắc ăn gì: chọn thực đơn Hà Giang, Cao Bằng, Ba Bể · TodayTourist",
@@ -850,7 +850,7 @@
   },
   "tin-tuc/hang-rai": {
     "title": "Hang Rái trong tour Vĩnh Hy: chọn thời gian và điểm chụp phù hợp",
-    "description": ""
+    "description": "Hang Rái là điểm cảnh quan có thể kết hợp trong tuyến ven biển Vĩnh Hy. Nhưng góc ảnh, mặt đá và sóng thay đổi theo thời điểm."
   },
   "tin-tuc/hanh-trinh-ve-nguon-con-dao-cho-co-quan-truong-hoc-va-doan-the": {
     "title": "Hành trình về nguồn Côn Đảo cho cơ quan, trường học và đoàn thể",
@@ -858,7 +858,7 @@
   },
   "tin-tuc/ho-may-vung-tau-khi-nao-nen-dua-vao-lich-tour": {
     "title": "Hồ Mây Vũng Tàu: khi nào nên đưa vào lịch tour? · TodayTourist",
-    "description": ""
+    "description": "Hồ Mây là một lựa chọn vui chơi tại Vũng Tàu. Nếu đưa vào tour, cần dành thời gian đủ cho hoạt động chính thay vì ghép như một điểm dừng ngắn giữa nhiều…"
   },
   "tin-tuc/ho-tram-3-ngay-2-dem-danh-thoi-gian-cho-nghi-duong-va-hoi-nghi": {
     "title": "Hồ Tràm 3 ngày 2 đêm: dành thời gian cho nghỉ dưỡng và hội nghị",
@@ -866,7 +866,7 @@
   },
   "tin-tuc/ho-tram-ho-coc-1-ngay-can-dat-nhung-dich-vu-nao": {
     "title": "Hồ Tràm – Hồ Cốc 1 ngày: cần đặt những dịch vụ nào? · TodayTourist",
-    "description": ""
+    "description": "Không ngủ lại không có nghĩa là không cần đặt dịch vụ tại điểm đến. Tour Hồ Tràm–Hồ Cốc một ngày vẫn cần nơi nghỉ, nhà hàng và điều kiện sử dụng khu biển…"
   },
   "tin-tuc/ho-tram-ho-coc-2-ngay-1-dem-nghi-resort-va-to-chuc-doan": {
     "title": "Hồ Tràm – Hồ Cốc 2 ngày 1 đêm: nghỉ resort và tổ chức đoàn",
@@ -894,7 +894,7 @@
   },
   "tin-tuc/hon-mau-nam-du": {
     "title": "Hòn Mấu và Hai Bờ Đập: hỏi rõ tàu tham quan Nam Du · TodayTourist",
-    "description": ""
+    "description": "Hòn Mấu và Hai Bờ Đập thường xuất hiện trong nhu cầu đi tàu tham quan Nam Du. Trước khi đặt, hãy kiểm tra tuyến thực tế, thời lượng, khu vực dừng và phần…"
   },
   "tin-tuc/hon-son-an-gi": {
     "title": "Hòn Sơn ăn gì: chọn bữa hải sản cho nhóm và công ty · TodayTourist",
@@ -906,7 +906,7 @@
   },
   "tin-tuc/hon-tranh-phu-quy": {
     "title": "Hòn Tranh Phú Quý: hỏi rõ ca nô và trải nghiệm san hô · TodayTourist",
-    "description": ""
+    "description": "Hòn Tranh là nhu cầu thường xuất hiện khi khách tìm trải nghiệm biển ở Phú Quý. Trước khi đăng ký, cần biết chương trình gồm vận chuyển, tắm biển hay hoạt…"
   },
   "tin-tuc/hop-dong-xe-dua-don-hoc-sinh-hang-ngay": {
     "title": "Hợp đồng xe đưa đón học sinh hằng ngày · TodayTourist",
@@ -942,7 +942,7 @@
   },
   "tin-tuc/khach-san-trong-tour-ha-noi-ha-long": {
     "title": "Tour miền Bắc ở đâu: chọn khách sạn theo nơi ngủ từng đêm",
-    "description": ""
+    "description": "Trong tour liên tuyến, vị trí khách sạn có thể quan trọng ngang tiêu chuẩn sao. Đoàn cần biết nơi ngủ từng đêm, số người mỗi phòng và khoảng di chuyển tới…"
   },
   "tin-tuc/kham-pha-gia-tri-lich-su-tai-dinh-tan-lan-d480-r1": {
     "title": "KHÁM PHÁ GIÁ TRỊ LỊCH SỬ TẠI ĐÌNH TÂN LÂN · TodayTourist",
@@ -994,7 +994,7 @@
   },
   "tin-tuc/long-son-trong-tour-vung-tau-ket-hop-nha-lon-va-bua-hai-san": {
     "title": "Long Sơn trong tour Vũng Tàu: kết hợp Nhà Lớn và bữa hải sản",
-    "description": ""
+    "description": "Long Sơn có thể là một phần trải nghiệm riêng trong chuyến đi Vũng Tàu. Nếu đoàn muốn tìm hiểu Nhà Lớn hoặc ăn hải sản tại khu này, cần dành thời gian thực…"
   },
   "tin-tuc/lua-trai-bbq-nam-cat-tien-bao-loc-chon-noi-va-lich-toi": {
     "title": "Lửa trại, BBQ Nam Cát Tiên – Bảo Lộc: chọn nơi và lịch tối",
@@ -1006,7 +1006,7 @@
   },
   "tin-tuc/lua-trai-tay-nguyen": {
     "title": "Lửa trại và BBQ Tây Nguyên: chọn địa điểm và nội dung giao lưu",
-    "description": ""
+    "description": "BBQ và lửa trại có thể cùng nằm trong một buổi tối, nhưng là hai phần khác nhau. BBQ tập trung vào bữa ăn; lửa trại là hoạt động giao lưu cần địa điểm cho phép."
   },
   "tin-tuc/ma-thien-lanh-hon-son": {
     "title": "Ma Thiên Lãnh hay Đỉnh Ông Rồng: chọn đi bộ khám phá Hòn Sơn",
@@ -1050,7 +1050,7 @@
   },
   "tin-tuc/nam-du-o-dau": {
     "title": "Nam Du–Hòn Sơn ở đâu: chọn nhà nghỉ và homestay cho đoàn",
-    "description": ""
+    "description": "Đoàn chọn nơi ở Nam Du hoặc Hòn Sơn cần kiểm tra số phòng thực có cho ngày đi. Một cơ sở có ảnh đẹp chưa chắc giữ đủ phòng cho cả công ty."
   },
   "tin-tuc/nen-chon-xe-16-29-hay-45-cho-cho-doan": {
     "title": "Nên chọn xe 16, 29 hay 45 chỗ? Thuê xe đoàn tại Biên Hòa, Đồng Nai, TP.HCM",
@@ -1058,7 +1058,7 @@
   },
   "tin-tuc/ngu-hanh-son": {
     "title": "Ngũ Hành Sơn: chọn tuyến tham quan phù hợp khách đoàn · TodayTourist",
-    "description": ""
+    "description": "Ngũ Hành Sơn giúp chuyến Đà Nẵng có thêm cảnh quan và không gian văn hóa. Đoàn nên hỏi rõ tuyến đi, các đoạn bậc và điểm tham quan, để chọn phần phù hợp…"
   },
   "tin-tuc/nha-hang-da-lat-cho-doan-suc-chua-thuc-don-va-ngan-sach": {
     "title": "Nhà hàng Đà Lạt cho đoàn: sức chứa, thực đơn và ngân sách",
@@ -1098,7 +1098,7 @@
   },
   "tin-tuc/o-duong-dong-bac-dao-hay-nam-dao-chon-khu-luu-tru-phu-quoc": {
     "title": "Ở Dương Đông, Bắc đảo hay Nam đảo: chọn khu lưu trú Phú Quốc",
-    "description": ""
+    "description": "Vị trí nơi ở ảnh hưởng thời gian xe mỗi ngày. Không có khu lưu trú tốt nhất cho mọi khách; hãy chọn theo hoạt động chính và nhu cầu ăn uống, nghỉ hoặc vui chơi."
   },
   "tin-tuc/phan-thiet-mui-ne-co-gi-choi-goi-y-diem-tham-quan-theo-lich-trinh": {
     "title": "Phan Thiết – Mũi Né có gì chơi? Gợi ý điểm tham quan theo lịch trình",
@@ -1122,19 +1122,19 @@
   },
   "tin-tuc/phu-quoc-an-gi-chon-dac-san-va-thuc-don-hai-san-cho-doan": {
     "title": "Phú Quốc ăn gì: chọn đặc sản và thực đơn hải sản cho đoàn",
-    "description": ""
+    "description": "Tìm món ăn ở Phú Quốc, khách có thể thích hải sản và trải nghiệm địa phương. Với đoàn công ty, bữa ăn còn cần đủ lượng, đúng giờ và đáp ứng người có nhu…"
   },
   "tin-tuc/phu-quoc-cho-nguoi-lon-tuoi-chon-chuong-trinh-it-chuyen-diem": {
     "title": "Phú Quốc cho người lớn tuổi: chọn chương trình ít chuyển điểm",
-    "description": ""
+    "description": "Đoàn có người lớn tuổi thường cần giảm thời gian chờ và chuyển phương tiện. Một chương trình nhẹ nên làm rõ mức đi bộ, nơi nghỉ và lựa chọn không tham gia…"
   },
   "tin-tuc/phu-quoc-di-dau-chia-bac-dao-nam-dao-va-thoi-gian-nghi": {
     "title": "Phú Quốc đi đâu: chia Bắc đảo, Nam đảo và thời gian nghỉ",
-    "description": ""
+    "description": "Muốn sắp lịch Phú Quốc dễ theo dõi, hãy chia theo khu vực và mục tiêu. Một bản đồ nhu cầu hữu ích hơn danh sách dài điểm nổi tiếng mà không tính chặng xe."
   },
   "tin-tuc/phu-quoc-mua-gi-chon-qua-va-kiem-tra-dieu-kien-mang-ve": {
     "title": "Phú Quốc mua gì: chọn quà và kiểm tra điều kiện mang về · TodayTourist",
-    "description": ""
+    "description": "Nước mắm, tiêu và các sản phẩm địa phương thường được khách cân nhắc làm quà. Trước khi mua, hãy xem nguồn gốc, giá và cách vận chuyển để tránh phát sinh…"
   },
   "tin-tuc/phu-quy-an-gi": {
     "title": "Phú Quý ăn gì: chọn hải sản và thực đơn phù hợp khách đoàn",
@@ -1142,7 +1142,7 @@
   },
   "tin-tuc/phu-quy-mua-nao-dep": {
     "title": "Phú Quý mùa nào đẹp: chọn ngày đi và phương án khi tàu đổi lịch",
-    "description": ""
+    "description": "Muốn đi Phú Quý, khách thường hỏi tháng nào biển đẹp và dễ bố trí trải nghiệm. Thông tin theo mùa chỉ giúp chọn khoảng thời gian tham khảo."
   },
   "tin-tuc/phu-quy-o-dau": {
     "title": "Ở đâu tại Phú Quý: chọn khách sạn và homestay cho đoàn · TodayTourist",
@@ -1190,11 +1190,11 @@
   },
   "tin-tuc/song-vinh-va-doi-cuu-suoi-nghe-chon-diem-ghe-tren-duong-di-bien": {
     "title": "Song Vĩnh và đồi cừu Suối Nghệ: chọn điểm ghé trên đường đi biển",
-    "description": ""
+    "description": "Một điểm ghé trên đường có thể làm chuyến đi biển phong phú hơn. Song Vĩnh và đồi cừu Suối Nghệ phục vụ những nhu cầu khác nhau; không cần đưa cả hai vào…"
   },
   "tin-tuc/sunset-town-cau-hon-va-show-phu-quoc-chon-buoi-toi-phu-hop": {
     "title": "Sunset Town, Cầu Hôn và show Phú Quốc: chọn buổi tối phù hợp",
-    "description": ""
+    "description": "Sunset Town có thể kết hợp dạo, chụp ảnh và xem show. Nhưng vé Cầu Hôn, show và các gói kết hợp cần được kiểm tra riêng; không nên dùng tên khu để đại diện…"
   },
   "tin-tuc/ta-pao-nui-cui-chon-tuyen-hanh-huong-ket-hop": {
     "title": "Tà Pao – Núi Cúi: chọn tuyến hành hương kết hợp · TodayTourist",
@@ -1250,7 +1250,7 @@
   },
   "tin-tuc/team-building-da-nang": {
     "title": "Team Building Đà Nẵng: chọn bãi biển và kịch bản cho nhân viên",
-    "description": ""
+    "description": "Team Building Đà Nẵng cần bắt đầu từ mục tiêu gắn kết và địa điểm có thể tổ chức. Một bãi biển đẹp chưa đủ để bố trí đoàn đông, thiết bị và trò chơi."
   },
   "tin-tuc/team-building-doan-dong-chia-doi-va-dieu-phoi-nhieu-bo-phan": {
     "title": "Team Building đoàn đông: chia đội và điều phối nhiều bộ phận",
@@ -1278,7 +1278,7 @@
   },
   "tin-tuc/team-building-ho-tram-ho-coc-kiem-tra-mat-bang-truoc-khi-dat": {
     "title": "Team Building Hồ Tràm – Hồ Cốc: kiểm tra mặt bằng trước khi đặt",
-    "description": ""
+    "description": "Đoàn chọn Hồ Tràm–Hồ Cốc thường muốn kết hợp trò chơi với nghỉ dưỡng. Để chương trình chạy thuận lợi, cần kiểm tra quyền sử dụng mặt bằng và thời gian phục…"
   },
   "tin-tuc/team-building-hoc-sinh-thiet-ke-tro-choi-theo-tuoi-va-muc-tieu": {
     "title": "Team Building học sinh: thiết kế trò chơi theo tuổi và mục tiêu",
@@ -1334,7 +1334,7 @@
   },
   "tin-tuc/team-building-tay-nguyen": {
     "title": "Team Building Tây Nguyên: chọn sân, hoạt động và phương án mưa",
-    "description": ""
+    "description": "Team Building tại Tây Nguyên cần chọn theo mặt bằng và mục tiêu của đoàn. Ảnh cảnh đẹp không cho biết sân có phẳng, đủ rộng hay được phép dựng thiết bị."
   },
   "tin-tuc/team-building-trong-nha-chon-hoat-dong-phu-hop-hoi-truong": {
     "title": "Team Building trong nhà: chọn hoạt động phù hợp hội trường",
@@ -1350,11 +1350,11 @@
   },
   "tin-tuc/thac-pa-sy": {
     "title": "Thác Pa Sỹ và hồ Đăk Ke Măng Đen: chọn nhịp tham quan · TodayTourist",
-    "description": ""
+    "description": "Thác Pa Sỹ và hồ Đăk Ke là những tên điểm khách thường cân nhắc khi đến Măng Đen. Một điểm thác và một điểm hồ có phần đi bộ, thời gian dừng khác nhau."
   },
   "tin-tuc/tham-quan-vinh-ha-long": {
     "title": "Tham quan Vịnh Hạ Long: chọn tuyến hang, đảo và thời gian trên tàu",
-    "description": ""
+    "description": "Các tuyến tàu Vịnh Hạ Long có điểm tham quan khác nhau. Khách muốn ghé hang hoặc lên đảo nên chọn theo tuyến được xác nhận, không gom mọi địa danh nổi…"
   },
   "tin-tuc/thap-po-klong-garai": {
     "title": "Tháp Pô Klông Garai: chọn phần văn hóa Chăm trong tour Phan Rang",
@@ -1630,7 +1630,7 @@
   },
   "tin-tuc/to-chuc-doan-dong-di-phu-quoc-chia-chuyen-phong-va-dau-moi": {
     "title": "Tổ chức đoàn đông đi Phú Quốc: chia chuyến, phòng và đầu mối",
-    "description": ""
+    "description": "Đoàn đông cần quản lý cả chuỗi vận chuyển, lưu trú và sự kiện. Số lượng phòng hoặc ghế vận chuyển chỉ là một phần; điều quan trọng là các nhóm nối với nhau…"
   },
   "tin-tuc/to-chuc-gala-dinner-chon-tiec-va-noi-dung-cho-doanh-nghiep": {
     "title": "Tổ chức Gala Dinner: chọn tiệc và nội dung cho doanh nghiệp",
@@ -1682,11 +1682,11 @@
   },
   "tin-tuc/tour-ba-na-hills": {
     "title": "Bà Nà Hills và Cầu Vàng: hỏi rõ vé, buffet và thời gian tham quan",
-    "description": ""
+    "description": "Bà Nà Hills và Cầu Vàng là nhu cầu nổi bật khi khách chọn tour Đà Nẵng. Trước khi đặt, cần hiểu gói vé, bữa ăn và hoạt động thu thêm, đồng thời dành đủ…"
   },
   "tin-tuc/tour-bac-dao-phu-quoc-sap-vinwonders-safari-va-grand-world": {
     "title": "Tour Bắc đảo Phú Quốc: sắp VinWonders, Safari và Grand World",
-    "description": ""
+    "description": "Bắc đảo thường được khách cân nhắc cho vui chơi và tham quan. VinWonders, Safari và Grand World phục vụ nhu cầu khác nhau, nên cần chọn theo sở thích, vé…"
   },
   "tin-tuc/tour-bac-lieu": {
     "title": "Tour Bạc Liêu: chọn văn hóa, Mẹ Nam Hải và tuyến kết hợp",
@@ -1698,7 +1698,7 @@
   },
   "tin-tuc/tour-bao-loc-hay-nam-cat-tien-chon-hanh-trinh-cho-doan": {
     "title": "Tour Bảo Lộc hay Nam Cát Tiên: chọn hành trình cho đoàn · TodayTourist",
-    "description": ""
+    "description": "Muốn đổi không khí cho đoàn nhưng chưa biết chọn Bảo Lộc hay Nam Cát Tiên? Hai điểm đến mang lại trải nghiệm khác nhau."
   },
   "tin-tuc/tour-bao-loc-nam-cat-tien-3-ngay-2-dem-ghep-tuyen-hop-ly": {
     "title": "Tour Bảo Lộc – Nam Cát Tiên 3 ngày 2 đêm: ghép tuyến hợp lý",
@@ -1754,7 +1754,7 @@
   },
   "tin-tuc/tour-buon-ma-thuot": {
     "title": "Tour Buôn Ma Thuột: chọn cà phê, buôn làng, hồ hay thác · TodayTourist",
-    "description": ""
+    "description": "Tìm tour Buôn Ma Thuột, bạn có thể gặp cách gọi Buôn Mê Thuột hoặc Ban Mê. Điều cần chọn là trải nghiệm chính: cà phê trong phố, tìm hiểu buôn làng, ngắm…"
   },
   "tin-tuc/tour-buu-long-1-ngay-tham-quan-vui-choi-va-sinh-hoat-doan": {
     "title": "Tour Bửu Long 1 ngày: tham quan, vui chơi và sinh hoạt đoàn",
@@ -1774,7 +1774,7 @@
   },
   "tin-tuc/tour-cano-3-dao-4-dao-phu-quoc-so-bang-dich-vu-thuc-te": {
     "title": "Tour canô 3 đảo, 4 đảo Phú Quốc: so bằng dịch vụ thực tế",
-    "description": ""
+    "description": "Tour ba đảo và bốn đảo không nên được so chỉ bằng số địa danh. Khách cần biết đảo nào thực sự ghé, thời gian ở mỗi điểm và dịch vụ biển được tổ chức ra sao."
   },
   "tin-tuc/tour-cao-bang-4-ngay-3-dem": {
     "title": "Cao Bằng–Bản Giốc–Ba Bể 4N3Đ: xem chặng đi và nơi ngủ · TodayTourist",
@@ -1874,7 +1874,7 @@
   },
   "tin-tuc/tour-da-nang-3-ngay-2-dem": {
     "title": "Đà Nẵng 3N2Đ hay 4N3Đ: chọn lịch nghỉ biển hoặc liên tuyến",
-    "description": ""
+    "description": "Ba hay bốn ngày ở Đà Nẵng nên được chọn theo trải nghiệm ưu tiên và giờ bay. Đoàn muốn thêm Huế cần tính chặng đường, thời gian di sản và nơi nghỉ; không…"
   },
   "tin-tuc/tour-da-nang-4-ngay-3-dem": {
     "title": "Tour Đà Nẵng–Hội An–Huế 4 ngày 3 đêm: lịch trình tham khảo",
@@ -1914,7 +1914,7 @@
   },
   "tin-tuc/tour-doanh-nghiep-ho-tram-chon-resort-dap-ung-ca-nghi-va-su-kien": {
     "title": "Tour doanh nghiệp Hồ Tràm: chọn resort đáp ứng cả nghỉ và sự kiện",
-    "description": ""
+    "description": "Resort đẹp chưa chắc phù hợp với đoàn công ty. Khi tổ chức tour Hồ Tràm, cần kiểm tra phòng, bữa ăn và địa điểm sự kiện như một hệ thống phục vụ chung."
   },
   "tin-tuc/tour-dong-nai-1-ngay-chon-diem-theo-nhu-cau-cua-doan": {
     "title": "Tour Đồng Nai 1 ngày: chọn điểm theo nhu cầu của đoàn · TodayTourist",
@@ -1962,7 +1962,7 @@
   },
   "tin-tuc/tour-ghep-hay-doan-rieng-phu-quoc-chon-theo-quy-mo-va-nhu-cau": {
     "title": "Tour ghép hay đoàn riêng Phú Quốc: chọn theo quy mô và nhu cầu",
-    "description": ""
+    "description": "Khách lẻ và đoàn công ty thường cần cách tổ chức khác nhau. Tour ghép phù hợp người chấp nhận lịch chung; đoàn riêng thuận tiện khi cần ngày đi, điểm đón…"
   },
   "tin-tuc/tour-ghep-hay-doan-rieng-quy-nhon-phu-yen": {
     "title": "Tour ghép hay đoàn riêng Quy Nhơn – Phú Yên? · TodayTourist",
@@ -2006,7 +2006,7 @@
   },
   "tin-tuc/tour-ha-long-du-thuyen-3-ngay-2-dem": {
     "title": "Tour Hạ Long du thuyền 3N2Đ: hiểu đúng hai đêm lưu trú · TodayTourist",
-    "description": ""
+    "description": "Tour Hạ Long du thuyền ba ngày hai đêm dành cho khách muốn trải nghiệm lưu trú trên vịnh và kết hợp Hà Nội."
   },
   "tin-tuc/tour-ha-noi-bao-gom-ve-may-bay": {
     "title": "Vé máy bay trong tour miền Bắc: hỏi rõ hành lý và giờ bay",
@@ -2014,7 +2014,7 @@
   },
   "tin-tuc/tour-ha-noi-ha-long-ninh-binh-4-ngay-3-dem": {
     "title": "Hà Nội–Hạ Long–Ninh Bình 4N3Đ: đọc lịch trình trước khi đặt",
-    "description": ""
+    "description": "Bốn ngày ba đêm có thể kết nối Hạ Long, Ninh Bình và Hà Nội, nhưng trải nghiệm phụ thuộc giờ bay và cách chia các chặng."
   },
   "tin-tuc/tour-ha-noi-ha-long-ninh-binh-yen-tu": {
     "title": "Hà Nội–Hạ Long–Ninh Bình–Yên Tử 4N3Đ: cân đối lịch liên tuyến",
@@ -2022,7 +2022,7 @@
   },
   "tin-tuc/tour-ha-noi-ha-long-ninh-binh": {
     "title": "Tour Hà Nội–Hạ Long–Ninh Bình: chọn hành trình miền Bắc cho đoàn",
-    "description": ""
+    "description": "Một chuyến đi miền Bắc có thể kết hợp phố cổ Hà Nội, cảnh quan Vịnh Hạ Long và non nước Ninh Bình."
   },
   "tin-tuc/tour-ha-noi-sapa-4-ngay-3-dem": {
     "title": "Hà Nội–Sapa 4 ngày 3 đêm: đọc lịch trước khi đặt tour · TodayTourist",
@@ -2150,7 +2150,7 @@
   },
   "tin-tuc/tour-hoc-sinh-va-ve-nguon-phu-quoc-xay-noi-dung-theo-do-tuoi": {
     "title": "Tour học sinh và về nguồn Phú Quốc: xây nội dung theo độ tuổi",
-    "description": ""
+    "description": "Chuyến Phú Quốc cho học sinh hoặc đoàn về nguồn cần mục tiêu học tập rõ ràng. Tham quan di tích, tìm hiểu nghề địa phương và sinh hoạt nhóm nên được thiết…"
   },
   "tin-tuc/tour-hoi-an": {
     "title": "Phố cổ Hội An đi thế nào: chọn dạo phố, tham quan và giờ về",
@@ -2178,11 +2178,11 @@
   },
   "tin-tuc/tour-lang-gom-bau-truc": {
     "title": "Bàu Trúc và Mỹ Nghiệp: chọn trải nghiệm làng nghề Chăm · TodayTourist",
-    "description": ""
+    "description": "Bàu Trúc và Mỹ Nghiệp là hai hướng tìm hiểu nghề gốm và dệt của cộng đồng Chăm. Ghé xem sản phẩm khác với đặt hoạt động làm nghề."
   },
   "tin-tuc/tour-long-hai-phuoc-hai-chon-bien-nghi-duong-va-tham-quan": {
     "title": "Tour Long Hải – Phước Hải: chọn biển, nghỉ dưỡng và tham quan",
-    "description": ""
+    "description": "Long Hải và Phước Hải thường được cân nhắc cho chuyến nghỉ biển ngắn ngày. Hai tên gọi không nên bị dùng thay thế cho nhau trong báo giá: nơi lưu trú, bãi…"
   },
   "tin-tuc/tour-lung-cu": {
     "title": "Lũng Cú–Lô Lô Chải: chọn điểm tham quan và thời lượng · TodayTourist",
@@ -2202,11 +2202,11 @@
   },
   "tin-tuc/tour-mien-bac-3-ngay-2-dem": {
     "title": "Tour miền Bắc 3N2Đ hay 4N3Đ: chọn tuyến theo ngày nghỉ · TodayTourist",
-    "description": ""
+    "description": "Ba ngày nghỉ không nhất thiết phải đi đủ Hà Nội, Hạ Long, Ninh Bình và Yên Tử. Chọn một trải nghiệm chính thường giúp đoàn có thời gian tại điểm đến rõ…"
   },
   "tin-tuc/tour-mien-bac-cho-cong-ty": {
     "title": "Tour miền Bắc cho công ty: xây phương án cho cơ quan và xí nghiệp",
-    "description": ""
+    "description": "Một tour công ty thành công cần đáp ứng mục tiêu của người tổ chức và trải nghiệm của nhân viên."
   },
   "tin-tuc/tour-mien-bac-cho-gia-dinh": {
     "title": "Tour miền Bắc cho gia đình, người lớn tuổi: chọn nhịp tham quan",
@@ -2278,7 +2278,7 @@
   },
   "tin-tuc/tour-nam-dao-phu-quoc-chon-bien-di-tich-va-trai-nghiem": {
     "title": "Tour Nam đảo Phú Quốc: chọn biển, di tích và trải nghiệm",
-    "description": ""
+    "description": "Nam đảo có nhiều kiểu trải nghiệm, từ tham quan đến vui chơi và hoạt động biển. Một lịch phù hợp cần chọn trọng tâm thay vì ghép mọi lựa chọn vào cùng ngày."
   },
   "tin-tuc/tour-nam-du-2-ngay-1-dem": {
     "title": "Nam Du, Hòn Sơn 2N1Đ hay 3N2Đ: chọn số ngày và đêm phòng",
@@ -2354,11 +2354,11 @@
   },
   "tin-tuc/tour-ninh-binh-3-ngay-2-dem": {
     "title": "Tour Ninh Bình 3N2Đ: Tràng An, Hoa Lư, Hang Múa và lịch về",
-    "description": ""
+    "description": "Khách muốn tập trung khám phá Ninh Bình có thể chọn ba ngày hai đêm thay vì ghép nhiều vùng."
   },
   "tin-tuc/tour-ninh-chu-cho-cong-ty": {
     "title": "Tour Ninh Chữ–Vĩnh Hy cho công ty: chuẩn bị yêu cầu báo giá",
-    "description": ""
+    "description": "Tour biển cho công ty cần đáp ứng lịch nghỉ, ngân sách và mục tiêu của đơn vị. Ninh Chữ có thể làm điểm nghỉ chung, còn Vĩnh Hy và Bình Hưng tạo trải…"
   },
   "tin-tuc/tour-ninh-chu-gia-dinh": {
     "title": "Ninh Chữ hay Bình Hưng cho gia đình và người lớn tuổi: chọn nhịp đi",
@@ -2414,11 +2414,11 @@
   },
   "tin-tuc/tour-phu-quoc-3-ngay-2-dem-bang-may-bay-chon-gio-bay-va-lich": {
     "title": "Tour Phú Quốc 3 ngày 2 đêm bằng máy bay: chọn giờ bay và lịch",
-    "description": ""
+    "description": "Ba ngày hai đêm bằng máy bay thuận tiện khi khách muốn giảm chặng đường bộ. Tuy nhiên thời gian trải nghiệm trên đảo phụ thuộc giờ bay đi và về, không chỉ…"
   },
   "tin-tuc/tour-phu-quoc-3-ngay-3-dem-o-to-tau-hieu-dung-cac-chang": {
     "title": "Tour Phú Quốc 3 ngày 3 đêm ô tô – tàu: hiểu đúng các chặng",
-    "description": ""
+    "description": "Tour ô tô–tàu giúp khách cân nhắc một phương án khác với máy bay. Với chương trình 3N3Đ, cần đọc rõ đêm nào đi đường, đêm nào ngủ khách sạn và thời gian…"
   },
   "tin-tuc/tour-phu-quoc-cho-cong-ty-chuan-bi-yeu-cau-de-nhan-bao-gia-dung": {
     "title": "Tour Phú Quốc cho công ty: chuẩn bị yêu cầu để nhận báo giá đúng",
@@ -2426,7 +2426,7 @@
   },
   "tin-tuc/tour-phu-quoc-cho-gia-dinh-co-tre-nho-chon-lich-va-tien-ich": {
     "title": "Tour Phú Quốc cho gia đình có trẻ nhỏ: chọn lịch và tiện ích",
-    "description": ""
+    "description": "Gia đình có trẻ nhỏ cần thời gian ăn, ngủ và di chuyển dễ chịu. Chọn tour nên bắt đầu từ độ tuổi của trẻ và nhu cầu của cả nhà, thay vì cố đưa nhiều khu…"
   },
   "tin-tuc/tour-phu-quoc-chon-chuong-trinh-theo-muc-dich-va-phuong-tien": {
     "title": "Tour Phú Quốc: chọn chương trình theo mục đích và phương tiện",
@@ -2438,7 +2438,7 @@
   },
   "tin-tuc/tour-phu-quoc-le-tet-he-va-cuoi-tuan-dat-dich-vu-theo-dung-ngay": {
     "title": "Tour Phú Quốc lễ Tết, hè và cuối tuần: đặt dịch vụ theo đúng ngày",
-    "description": ""
+    "description": "Ngày nghỉ thuận tiện thường đi cùng nhu cầu đặt vé, phòng và hoạt động cao hơn. Muốn dự toán chính xác, cần báo giá theo ngày cụ thể thay vì dùng một giá…"
   },
   "tin-tuc/tour-phu-quoc-tu-bien-hoa-dong-nai-va-tp-hcm-lam-ro-diem-don": {
     "title": "Tour Phú Quốc từ Biên Hòa, Đồng Nai và TP.HCM: làm rõ điểm đón",
@@ -2458,7 +2458,7 @@
   },
   "tin-tuc/tour-phu-quy-ghep-doan": {
     "title": "Tour Phú Quý ghép đoàn hay đoàn riêng: chọn theo nhu cầu",
-    "description": ""
+    "description": "Tour Phú Quý ghép đoàn và đoàn riêng phù hợp những tình huống khác nhau. Khách nên cân nhắc mức linh hoạt, lịch khởi hành và cách tổ chức trên đảo."
   },
   "tin-tuc/tour-phu-quy-gia-dinh": {
     "title": "Phú Quý cho gia đình và người lớn tuổi: chọn nhịp tour nhẹ",
@@ -2614,7 +2614,7 @@
   },
   "tin-tuc/tour-tay-nguyen-tu-dong-nai": {
     "title": "Tour Tây Nguyên từ Biên Hòa, Đồng Nai và TP.HCM: chốt điểm đón",
-    "description": ""
+    "description": "Với đoàn công ty, điểm đón thuận tiện giúp chuyến Tây Nguyên bắt đầu gọn hơn. Đón tại nhà máy, tập kết ở Biên Hòa hay nhập đoàn tại TP.HCM là những phương…"
   },
   "tin-tuc/tour-tay-nguyen": {
     "title": "Tour Tây Nguyên: chọn Buôn Ma Thuột, Pleiku–Kon Tum hay Măng Đen",
@@ -2626,7 +2626,7 @@
   },
   "tin-tuc/tour-thac-dray-nur": {
     "title": "Thác Dray Nur–Dray Sap: chọn chặng tham quan phù hợp trong tour",
-    "description": ""
+    "description": "Dray Nur và Dray Sap là những tên thác thường xuất hiện khi khách tìm du lịch Ban Mê. Hai tên cùng được nhắc không có nghĩa mọi tour đều thăm cả hai."
   },
   "tin-tuc/tour-thao-cam-vien-cho-hoc-sinh-chon-tham-quan-hay-chuyen-de-trai-nghiem": {
     "title": "Tour Thảo Cầm Viên cho học sinh: chọn tham quan hay chuyên đề trải nghiệm",
@@ -2670,7 +2670,7 @@
   },
   "tin-tuc/tour-vung-tau-1-ngay-lich-gon-de-vua-tham-quan-vua-nghi-bien": {
     "title": "Tour Vũng Tàu 1 ngày: lịch gọn để vừa tham quan vừa nghỉ biển",
-    "description": ""
+    "description": "Tour Vũng Tàu 1 ngày phù hợp với đoàn có quỹ thời gian ngắn. Muốn chuyến đi dễ chịu, hãy chọn một hoạt động chính và một điểm tham quan bổ trợ, thay vì…"
   },
   "tin-tuc/tour-vung-tau-2-ngay-1-dem-sap-lich-nghi-bien-va-sinh-hoat-doan": {
     "title": "Tour Vũng Tàu 2 ngày 1 đêm: sắp lịch nghỉ biển và sinh hoạt đoàn",
@@ -2682,7 +2682,7 @@
   },
   "tin-tuc/tour-vung-tau-tron-goi-chon-lich-trinh-truoc-khi-dat": {
     "title": "Tour Vũng Tàu trọn gói: chọn lịch trình trước khi đặt · TodayTourist",
-    "description": ""
+    "description": "Tìm tour Vũng Tàu, khách thường muốn biết đi đâu, ở đâu và tổng chi phí ra sao. Với đoàn công ty, câu hỏi còn là chương trình có đủ thời gian gắn kết tập…"
   },
   "tin-tuc/tour-vuon-trai-cay-long-khanh-chon-mua-va-trai-nghiem": {
     "title": "Tour vườn trái cây Long Khánh: chọn mùa và trải nghiệm · TodayTourist",
@@ -2694,15 +2694,15 @@
   },
   "tin-tuc/tour-yen-tu": {
     "title": "Tour Yên Tử: hỏi rõ cáp treo, Hoa Yên và đoạn lên Chùa Đồng",
-    "description": ""
+    "description": "Khách tìm tour Yên Tử thường quan tâm cáp treo và Chùa Đồng. Cần hiểu cáp treo hỗ trợ các phần của hành trình, còn tuyến tham quan vẫn có đi bộ; điểm đến…"
   },
   "tin-tuc/trang-an-hay-tam-coc": {
     "title": "Tràng An hay Tam Cốc: chọn một điểm hoặc dành đủ ngày cho cả hai",
-    "description": ""
+    "description": "Tràng An và Tam Cốc đều thường xuất hiện khi khách tìm du lịch Ninh Bình. Muốn chọn đúng, hãy xem trải nghiệm mong muốn và thời gian có tại địa phương; đi…"
   },
   "tin-tuc/trekking-bau-sau-nam-cat-tien-biet-phan-di-bo-truoc-khi-dat": {
     "title": "Trekking Bàu Sấu Nam Cát Tiên: biết phần đi bộ trước khi đặt",
-    "description": ""
+    "description": "Bàu Sấu hấp dẫn người thích trải nghiệm rừng, nhưng không phải một điểm xe du lịch có thể đưa khách tới tận nơi."
   },
   "tin-tuc/tro-choi-cung-vuot-song": {
     "title": "Cùng vượt sông: trò chơi phối hợp nhóm với đạo cụ đơn giản",
@@ -2746,7 +2746,7 @@
   },
   "tin-tuc/trung-son-co-tu": {
     "title": "Trùng Sơn Cổ Tự trong tour Ninh Chữ: tham quan và chiêm bái",
-    "description": ""
+    "description": "Trùng Sơn Cổ Tự có thể là điểm văn hóa và chiêm bái trong chuyến Ninh Chữ. Khi đi đoàn, cần dành thời gian cho lối lên và phần nghỉ, không chỉ một lượt…"
   },
   "tin-tuc/tuy-hoa-bai-xep-nghinh-phong-chon-diem-trong-tour-phu-yen": {
     "title": "Tuy Hòa – Bãi Xép – Nghinh Phong: chọn điểm trong tour Phú Yên",
@@ -2778,11 +2778,11 @@
   },
   "tin-tuc/vinpearl-safari-phu-quoc-chuan-bi-lich-tham-quan-cho-gia-dinh-doan": {
     "title": "Vinpearl Safari Phú Quốc: chuẩn bị lịch tham quan cho gia đình, đoàn",
-    "description": ""
+    "description": "Safari phù hợp khách muốn tìm hiểu và quan sát động vật. Đoàn cần chuẩn bị thời gian, mức đi bộ và dịch vụ sử dụng để trải nghiệm thuận tiện."
   },
   "tin-tuc/vinwonders-phu-quoc-trong-tour-chon-ve-va-danh-du-thoi-gian": {
     "title": "VinWonders Phú Quốc trong tour: chọn vé và dành đủ thời gian",
-    "description": ""
+    "description": "VinWonders nên được xem như một hoạt động chính của ngày, thay vì điểm ghé ngắn. Khách cần biết vé bao gồm gì và thời gian dành cho trải nghiệm nào."
   },
   "tin-tuc/vinwonders-va-vinpearl-harbour-khac-nhau-the-nao-khi-chon-tour": {
     "title": "VinWonders và Vinpearl Harbour: khác nhau thế nào khi chọn tour?",
@@ -2790,15 +2790,15 @@
   },
   "tin-tuc/vung-tau-3-ngay-2-dem-khi-nao-nen-danh-them-mot-ngay": {
     "title": "Vũng Tàu 3 ngày 2 đêm: khi nào nên dành thêm một ngày? · TodayTourist",
-    "description": ""
+    "description": "Ba ngày hai đêm không nhất thiết phải có nhiều điểm tham quan hơn. Đối với đoàn cần nghỉ dưỡng, hội nghị hoặc tổ chức sự kiện, ngày tăng thêm có giá trị…"
   },
   "tin-tuc/vung-tau-an-gi-dat-bua-hai-san-cho-doan-cong-ty-va-gia-dinh": {
     "title": "Vũng Tàu ăn gì: đặt bữa hải sản cho đoàn công ty và gia đình",
-    "description": ""
+    "description": "Với đoàn đông, bữa ăn cần ngon, đủ và phục vụ đúng giờ. Tìm món nổi tiếng chỉ là bước đầu; thực đơn, lượng phục vụ và nhu cầu riêng của khách nên được…"
   },
   "tin-tuc/vung-tau-di-dau-chon-bai-sau-tam-thang-va-cac-diem-tham-quan": {
     "title": "Vũng Tàu đi đâu: chọn Bãi Sau, Tam Thắng và các điểm tham quan",
-    "description": ""
+    "description": "Một danh sách điểm check-in dài chưa chắc tạo nên lịch tour tốt. Với Vũng Tàu, hãy chọn điểm theo thời gian, sức khỏe và mục tiêu của đoàn."
   },
   "tin-tuc/vung-tau-long-hai-hay-ho-tram-chon-tour-bien-gan-cho-doan": {
     "title": "Vũng Tàu, Long Hải hay Hồ Tràm: chọn tour biển gần cho đoàn",
@@ -2806,7 +2806,7 @@
   },
   "tin-tuc/vuon-nho-thai-an": {
     "title": "Vườn nho Thái An và Phan Rang: chọn trải nghiệm theo mùa",
-    "description": ""
+    "description": "Vườn nho tạo một phần trải nghiệm nông nghiệp trong tuyến Ninh Chữ–Vĩnh Hy. Tuy nhiên, mỗi vườn và thời điểm có tình trạng cây khác nhau."
   },
   "tin-tuc/xe-di-mien-tay": {
     "title": "Xe đi tour Miền Tây: chọn 45 chỗ, giường nằm, 29 hoặc 16 chỗ",
@@ -2814,7 +2814,7 @@
   },
   "tin-tuc/xe-di-nam-du": {
     "title": "Xe đi Nam Du–Hòn Sơn: chọn xe đêm và phương tiện tại đảo",
-    "description": ""
+    "description": "Chọn xe đi Nam Du hoặc Hòn Sơn cần xem chặng đất liền riêng với vận chuyển tại đảo. Xe đưa đoàn tới Rạch Giá không mặc định tiếp tục theo đoàn ra đảo."
   },
   "tin-tuc/xe-di-ninh-chu": {
     "title": "Xe đi Ninh Chữ–Bình Hưng: chọn 45 chỗ, giường nằm, 29 và 16 chỗ",
@@ -2822,11 +2822,11 @@
   },
   "tin-tuc/xe-di-phu-quy": {
     "title": "Xe đi Phú Quý: tách chặng đất liền và phương tiện trên đảo",
-    "description": ""
+    "description": "Đi Phú Quý cần phối hợp xe đất liền, tàu và phương tiện trên đảo. Không nên hiểu xe đưa đoàn từ Đồng Nai hoặc TP.HCM sẽ tiếp tục phục vụ toàn bộ hành trình…"
   },
   "tin-tuc/xe-di-tay-nguyen": {
     "title": "Xe đi Tây Nguyên: chọn 45 chỗ, giường nằm, 29 và 16 chỗ · TodayTourist",
-    "description": ""
+    "description": "Chọn xe cho tour Tây Nguyên cần xét thời gian di chuyển, số người và hành lý. TodayTourist ưu tiên thế mạnh xe 45 chỗ và xe giường nằm; đoàn nhỏ có thể…"
   },
   "tin-tuc/xe-ghe-ngoi-hay-giuong-nam-di-duong-dai-nen-chon": {
     "title": "Xe ghế ngồi hay giường nằm đi đường dài? Thuê xe tại Đồng Nai, TP.HCM",
