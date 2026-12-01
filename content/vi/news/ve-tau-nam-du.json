@@ -1,9 +1,9 @@
 {
   "slug": "ve-tau-nam-du",
-  "title": "Vé tàu Rạch Giá – Nam Du: giờ tàu, giá vé, bến đi và chuyến nối Hòn Sơn",
+  "title": "Vé tàu Rạch Giá – Nam Du: giờ tàu, bến đi, cách giữ vé và chuyến nối Hòn Sơn",
   "category": "Tour Nam Du – Hòn Sơn – Tư vấn đoàn",
   "image": "ve-tau-nam-du-v2.jpg",
-  "summary": "Tàu cao tốc Rạch Giá – Nam Du khoảng 2 giờ 30 phút, giá tham khảo từ 360.000đ/chiều, mỗi chiều 1 chuyến/ngày. Bến đi, bến đến và lưu ý giữ vé cho đoàn.",
+  "summary": "Tàu cao tốc Rạch Giá – Nam Du khoảng 2 giờ 30 phút, Superdong chạy 2 chuyến mỗi chiều (07:30, 08:30 từ Rạch Giá). Bến đi, bến đến và lưu ý giữ vé cho đoàn.",
   "body": "",
   "published_at": "2026-10-19",
   "content": [
@@ -25,15 +25,15 @@
     },
     {
       "type": "h2",
-      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Tàu cao tốc Rạch Giá – Nam Du: hãng tàu, thời gian, giá vé tham khảo</span></strong>"
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Tàu cao tốc Rạch Giá – Nam Du: hãng tàu, giờ chạy, giá vé</span></strong>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Tuyến Rạch Giá – Nam Du dài khoảng 100 km đường biển, tàu cao tốc chạy khoảng 2 giờ 30–35 phút. Hãng đang khai thác tuyến là Superdong, giá vé tham khảo từ 360.000đ/người/chiều (số liệu đối chiếu ngày 11/11/2026; giá thực tế theo hãng tại ngày đi).</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Tuyến Rạch Giá – Nam Du dài khoảng 100 km đường biển, tàu cao tốc chạy khoảng 2 giờ 30 phút. Hãng Superdong công bố 2 chuyến mỗi chiều: từ Rạch Giá lúc 07:30 và 08:30, từ Nam Du về lúc 11:00 và 11:50 (lịch xem ngày 01/12/2026; hãng lưu ý giờ có thể thay đổi theo thủy triều và thời tiết).</span>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Tại thời điểm đối chiếu, mỗi chiều chỉ có 1 chuyến/ngày: sáng sớm từ Rạch Giá ra đảo, gần trưa từ Nam Du về. Vì chỉ có một chuyến nên vé cuối tuần, lễ, Tết hết rất nhanh – đoàn nên giữ chỗ sớm và chừa thời gian dự phòng khi biển động, tàu có thể trễ hoặc hủy chuyến.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá vé khác nhau theo hãng, loại vé (người lớn, người cao tuổi, trẻ em) và kênh bán, nên TodayTourist không ghi một mức cố định. Cuối tuần, lễ, Tết vé hết nhanh – đoàn nên giữ chỗ sớm và chừa thời gian dự phòng khi biển động, tàu có thể trễ hoặc hủy chuyến.</span>"
     },
     {
       "type": "h2",
@@ -81,7 +81,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Khoảng 2 giờ 30–35 phút cho khoảng 100 km đường biển, tùy thời tiết và lịch vận hành của hãng.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Khoảng 2 giờ 30 phút cho khoảng 100 km đường biển, tùy thời tiết và lịch vận hành của hãng.</span>"
     },
     {
       "type": "h3",
@@ -89,7 +89,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Tham khảo từ 360.000đ/người/chiều (đối chiếu ngày 11/11/2026). Giá và giờ chạy thực tế theo hãng tại ngày đi – gửi ngày và số khách để TodayTourist kiểm tra.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá vé thay đổi theo hãng, loại vé và kênh bán. Gửi ngày đi và số khách để TodayTourist kiểm tra giá chính xác; tour Nam Du 2N2Đ của TodayTourist đã gồm vé tàu khứ hồi.</span>"
     },
     {
       "type": "h3",
@@ -97,7 +97,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Thời điểm đối chiếu chỉ có 1 chuyến mỗi chiều: sáng sớm từ Rạch Giá, gần trưa từ Nam Du. Lịch có thể thay đổi theo mùa và thời tiết.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Theo lịch Superdong (xem ngày 01/12/2026): 2 chuyến mỗi chiều – Rạch Giá đi 07:30 và 08:30, Nam Du về 11:00 và 11:50. Giờ có thể thay đổi theo thủy triều và thời tiết.</span>"
     },
     {
       "type": "h2",
@@ -165,7 +165,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Cập nhật 01/12/2026. Thời gian, hãng tàu, giá vé tham khảo: vietnamtourism.com (Rạch Giá – Nam Du, giá cập nhật 11/11/2026); vị trí bến tàu Rạch Giá: VinWonders – kinh nghiệm vé tàu đi Phú Quốc. Giờ chạy và giá vé chính thức theo hãng Superdong tại ngày khởi hành.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Cập nhật 01/12/2026. Lịch chạy: trang lịch tàu chính thức của Superdong (xem ngày 01/12/2026). Quãng đường và thời gian: vietnamtourism.com (Rạch Giá – Nam Du); vị trí bến tàu Rạch Giá: VinWonders. Giá vé chính thức theo hãng tại ngày khởi hành.</span>"
     }
   ],
   "hidden": false
