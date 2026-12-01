@@ -1041,7 +1041,7 @@
     "description": ""
   },
   "tin-tuc/nam-du-hay-hon-son": {
-    "title": "Nam Du hay Hòn Sơn: chọn đảo nào cho chuyến du lịch của đoàn",
+    "title": "Nên đi Hòn Sơn hay Nam Du? So sánh hai đảo cho chuyến đi đoàn",
     "description": ""
   },
   "tin-tuc/nam-du-mua-nao-dep": {
@@ -1229,7 +1229,7 @@
     "description": ""
   },
   "tin-tuc/team-building-bai-bien-chon-khong-gian-va-lich-cho-doanh-nghiep": {
-    "title": "Team Building bãi biển: chọn không gian và lịch cho doanh nghiệp",
+    "title": "Team building bãi biển cho công ty: chọn bãi, không gian và lịch tổ chức",
     "description": ""
   },
   "tin-tuc/team-building-bao-loc-nam-cat-tien-chon-san-va-tro-choi": {
@@ -1433,7 +1433,7 @@
     "description": ""
   },
   "tin-tuc/thue-xe-di-da-lat": {
-    "title": "Thuê xe đi Đà Lạt 16–45 chỗ, giường nằm từ Biên Hòa, TP.HCM",
+    "title": "Thuê xe đi Đà Lạt từ Biên Hòa (khoảng 300 km): xe 16–45 chỗ, giường nằm",
     "description": ""
   },
   "tin-tuc/thue-xe-di-da-nang-hoi-an": {
@@ -1489,7 +1489,7 @@
     "description": ""
   },
   "tin-tuc/thue-xe-di-long-hai": {
-    "title": "Thuê xe đi Long Hải từ Biên Hòa, Đồng Nai, TP.HCM · TodayTourist",
+    "title": "Thuê xe đi Long Hải từ Biên Hòa, TP.HCM: quãng đường, chọn xe và lịch",
     "description": ""
   },
   "tin-tuc/thue-xe-di-me-nam-hai-bac-lieu": {
@@ -1525,7 +1525,7 @@
     "description": ""
   },
   "tin-tuc/thue-xe-di-phan-thiet-mui-ne": {
-    "title": "Thuê xe đi Phan Thiết – Mũi Né từ Biên Hòa, Đồng Nai, TP.HCM",
+    "title": "Thuê xe Biên Hòa đi Phan Thiết – Mũi Né (khoảng 170 km) từ Đồng Nai, TP.HCM",
     "description": "Thuê xe đi Phan Thiết – Mũi Né cho đoàn: xe 45 chỗ, giường nằm, đón Biên Hòa và TP.HCM, báo giá theo lịch trình. Gọi/Zalo 0902 898 726."
   },
   "tin-tuc/thue-xe-di-pleiku-gia-lai": {
@@ -1549,7 +1549,7 @@
     "description": ""
   },
   "tin-tuc/thue-xe-di-tay-ninh-nui-ba-den-toa-thanh-va-lich-trinh-rieng": {
-    "title": "Thuê xe đi Tây Ninh: Núi Bà Đen, Tòa Thánh và lịch trình riêng từ Đồng Nai, TP.HCM",
+    "title": "Thuê xe đi núi Bà Đen, Tòa Thánh Tây Ninh từ Đồng Nai, TP.HCM",
     "description": ""
   },
   "tin-tuc/thue-xe-di-tien-giang-ben-tre-trong-mot-hanh-trinh": {
@@ -1569,7 +1569,7 @@
     "description": ""
   },
   "tin-tuc/thue-xe-di-vung-tau": {
-    "title": "Thuê xe đi Vũng Tàu từ Biên Hòa, TP.HCM: xe 45, 29, 16 chỗ",
+    "title": "Thuê xe đi Vũng Tàu trong ngày từ Biên Hòa (khoảng 100 km): xe 16–45 chỗ",
     "description": "Thuê xe đi Vũng Tàu 1 ngày hoặc 2 ngày cho đoàn, đón Biên Hòa và TP.HCM; ưu tiên xe 45 chỗ, có xe 29 và 16 chỗ. Gọi/Zalo 0902 898 726."
   },
   "tin-tuc/thue-xe-di-xuyen-viet-theo-lich-trinh-rieng": {
@@ -2901,7 +2901,7 @@
     "description": ""
   },
   "tours/tour-co-thach-dinh-thay-thim-2n1d": {
-    "title": "Tour Cổ Thạch – Dinh Thầy Thím 2 ngày 1 đêm từ Biên Hòa, Đồng Nai",
+    "title": "Cổ Thạch – Dinh Thầy Thím: tour 2 ngày 1 đêm từ Biên Hòa, Đồng Nai, TP.HCM",
     "description": ""
   },
   "tours/tour-co-thach-phan-thiet-dinh-thay-thim-3n2d": {
@@ -3318,6 +3318,10 @@
   },
   "tin-tuc/lich-tau-spt-phan-thiet": {
     "title": "Tàu SPT1, SPT2: lịch giờ Biên Hòa – Phan Thiết và cách tra",
+    "description": ""
+  },
+  "tin-tuc/gui-xe-san-bay-tan-son-nhat": {
+    "title": "Gửi xe máy ở sân bay Tân Sơn Nhất: khách Biên Hòa nên biết gì?",
     "description": ""
   }
 }
