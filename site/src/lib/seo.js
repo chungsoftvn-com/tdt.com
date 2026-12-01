@@ -131,7 +131,9 @@ export function xDefaultPath(pathname) {
  * `?__sync=1` được xử lý riêng trong BaseLayout (là query param, không phải path).
  */
 export function isNoindexPath(pathname) {
-  return /\/home\/generated\/?$/.test(String(pathname || '/'));
+  const p = String(pathname || '/');
+  // /tim-tour/ là trang lọc trùng danh sách /vi/tours/ → noindex, follow (1/12/2026).
+  return /\/home\/generated\/?$/.test(p) || /^\/(?:vi|en)\/tim-tour\/?$/.test(p);
 }
 
 /* ------------------------------------------------------------------ *
