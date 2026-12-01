@@ -40,6 +40,10 @@
       "text": "<span style=\"font-size:16px;color:#374151\">Suất chay cần được thống kê trước theo bữa. Không mặc định được dùng cơm hoặc tham gia sinh hoạt tại bất kỳ chùa nào; phần đó phải xác nhận với nơi đến. Nếu kết hợp Long Hải hoặc viếng Dinh Cô, lịch cần ghi đây là phần tín ngưỡng, tham quan riêng chứ không tính như một ngôi chùa. TodayTourist trao đổi chương trình theo nhu cầu đoàn, phương tiện và khoảng thời gian thực tế.</span>"
     },
     {
+      "type": "p",
+      "text": "Muốn đi theo lịch trình có sẵn? Xem <a href=\"/vi/tours/tour-vung-tau-1-ngay/\" target=\"_blank\" rel=\"noopener nofollow\">tour Vũng Tàu 1 ngày từ Đồng Nai, TP.HCM</a> hoặc <a href=\"/vi/tours/tour-vung-tau-2n1d/\" target=\"_blank\" rel=\"noopener nofollow\">tour Vũng Tàu 2 ngày 1 đêm</a>."
+    },
+    {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
     },
@@ -77,15 +81,15 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-hanh-huong-phat-giao-chon-tuyen-vieng-chua-cho-doan/\"><strong><u><span style=\"color:#00695c\">Tour hành hương Phật giáo: chọn tuyến viếng chùa cho đoàn</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-hanh-huong-phat-giao-chon-tuyen-vieng-chua-cho-doan/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Tour hành hương Phật giáo: chọn tuyến viếng chùa cho đoàn</span></u></strong></a></span>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/vieng-chua-huong-quoc-lo-51-chon-lich-gan-dong-nai/\"><strong><u><span style=\"color:#00695c\">Viếng chùa hướng Quốc lộ 51: chọn lịch gần Đồng Nai</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/vieng-chua-huong-quoc-lo-51-chon-lich-gan-dong-nai/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Viếng chùa hướng Quốc lộ 51: chọn lịch gần Đồng Nai</span></u></strong></a></span>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/dinh-thay-thim-ta-cu-chon-hanh-trinh-tam-linh-ket-hop/\"><strong><u><span style=\"color:#00695c\">Dinh Thầy Thím – Tà Cú: chọn hành trình tâm linh kết hợp</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/dinh-thay-thim-ta-cu-chon-hanh-trinh-tam-linh-ket-hop/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Dinh Thầy Thím – Tà Cú: chọn hành trình tâm linh kết hợp</span></u></strong></a></span>"
     },
     {
       "type": "p",
@@ -97,11 +101,11 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/\"><strong><u><span style=\"color:#00695c\">Tìm hiểu TodayTourist và dịch vụ thiết kế tour theo yêu cầu</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Tìm hiểu TodayTourist và dịch vụ thiết kế tour theo yêu cầu</span></u></strong></a></span>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/contact/\"><strong><u><span style=\"color:#00695c\">Gửi yêu cầu tư vấn tour hành hương</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/contact/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Gửi yêu cầu tư vấn tour hành hương</span></u></strong></a></span>"
     },
     {
       "type": "p",
@@ -109,7 +113,7 @@
     },
     {
       "type": "p",
-      "text": "Nếu đoàn muốn tham khảo thêm tuyến hành hương Tây Ninh, xem <a href=\"/vi/tours/tour-nui-ba-den-tay-ninh-1-ngay/\"><strong><u>tour Núi Bà Đen – Tây Ninh</u></strong></a>. Lịch đi, điểm đón và dịch vụ được xác nhận theo chương trình đã chọn."
+      "text": "Nếu đoàn muốn tham khảo thêm tuyến hành hương Tây Ninh, xem <a href=\"/vi/tours/tour-nui-ba-den-tay-ninh-1-ngay/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u>tour Núi Bà Đen – Tây Ninh</u></strong></a>. Lịch đi, điểm đón và dịch vụ được xác nhận theo chương trình đã chọn."
     }
   ],
   "hidden": false
