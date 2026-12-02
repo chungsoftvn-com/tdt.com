@@ -1,0 +1,331 @@
+---
+/**
+ * LeadForm — biểu mẫu nhận báo giá dùng chung cho mọi landing dịch vụ
+ * (thuê xe, tour đoàn, Team Building, Gala Dinner…).
+ *
+ * Gửi về backend booking hiện có (Worker → Supabase, xem /admin/bookings),
+ * KHÔNG cần sửa Worker: thông tin riêng của dịch vụ được ánh xạ vào các trường
+ * booking sẵn có, mã yêu cầu + nguồn quảng cáo ghi vào "yeu_cau_khac".
+ *
+ * Bảo đảm:
+ *  - lead_id duy nhất cho mỗi yêu cầu; gửi lại sau lỗi dùng LẠI lead_id cũ.
+ *  - Chống gửi trùng phía trình duyệt: khoá nút khi đang gửi, nhớ yêu cầu đã
+ *    gửi thành công 30 phút (cùng SĐT + dịch vụ + lựa chọn + ngày đi).
+ *  - generate_lead CHỈ phát khi backend trả HTTP 2xx + { ok: true }, đúng 1 lần
+ *    cho mỗi lead_id. Không gửi tên / SĐT / email / ghi chú lên GA4.
+ *  - Lưu nguồn: gclid, gbraid, wbraid, utm_* (lần chạm đầu, 90 ngày), trang đích.
+ */
+interface Option {
+  id: string;
+  name: string;
+}
+interface Props {
+  /** Mã dịch vụ ổn định, dùng cho GA4 và CRM (vd 'thue-xe'). */
+  service: string;
+  /** Tên dịch vụ hiển thị trong CRM (vd 'Thuê xe'). */
+  serviceName: string;
+  title?: string;
+  intro?: string;
+  optionLabel?: string;
+  options?: Option[];
+  routeLabel?: string;
+  routePlaceholder?: string;
+  pickupLabel?: string;
+  pickupPlaceholder?: string;
+  peopleLabel?: string;
+  submitLabel?: string;
+  privacyText?: string;
+  privacyUrl?: string;
+  successText?: string;
+  hotline?: string;
+  zaloUrl?: string;
+}
+const {
+  service,
+  serviceName,
+  title = 'Nhận báo giá',
+  intro = '',
+  optionLabel = 'Lựa chọn',
+  options = [],
+  routeLabel = 'Tuyến đi / điểm đến',
+  routePlaceholder = 'VD: Biên Hòa – Vũng Tàu, đi về trong ngày',
+  pickupLabel = 'Điểm đón',
+  pickupPlaceholder = 'VD: KCN Amata, Biên Hòa',
+  peopleLabel = 'Số khách',
+  submitLabel = 'Gửi yêu cầu báo giá',
+  privacyText = 'TodayTourist sử dụng thông tin này để liên hệ và tư vấn theo yêu cầu của anh/chị.',
+  privacyUrl = '',
+  successText = 'Đã nhận yêu cầu. TodayTourist sẽ liên hệ lại theo số điện thoại anh/chị để lại.',
+  hotline = '',
+  zaloUrl = '',
+} = Astro.props;
+const field = 'w-full rounded-xl border border-ink/15 bg-white px-3 py-3 text-base text-ink outline-none focus:border-sea focus:ring-2 focus:ring-sea/20';
+const lab = 'mb-1 block text-sm font-medium text-ink';
+const tel = hotline.replace(/[^\d+]/g, '');
+---
+
+<div class="lead-form-wrap rounded-2xl bg-paper p-5 shadow-[var(--shadow-lift-1)] sm:p-8">
+  <h2 class="font-display text-2xl leading-tight text-ink sm:text-3xl">{title}</h2>
+  {intro && <p class="mt-2 text-sm leading-relaxed text-ink-soft sm:text-base">{intro}</p>}
+
+  <form
+    class="lead-form mt-5 grid gap-4 sm:grid-cols-2"
+    novalidate
+    data-service={service}
+    data-service-name={serviceName}
+    data-success={successText}
+  >
+    <div class="sm:col-span-2">
+      <label class={lab} for={`lf-name-${service}`}>Họ tên người liên hệ <span class="text-red-600">*</span></label>
+      <input id={`lf-name-${service}`} name="name" type="text" autocomplete="name" required maxlength="80" class={field} />
+    </div>
+    <div class="sm:col-span-2">
+      <label class={lab} for={`lf-phone-${service}`}>Số điện thoại / Zalo <span class="text-red-600">*</span></label>
+      <input id={`lf-phone-${service}`} name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="VD: 09xx xxx xxx" class={field} />
+    </div>
+    {options.length > 0 && (
+      <div class="sm:col-span-2">
+        <label class={lab} for={`lf-option-${service}`}>{optionLabel}</label>
+        <select id={`lf-option-${service}`} name="option" class={field}>
+          {options.map((o) => <option value={o.id}>{o.name}</option>)}
+        </select>
+      </div>
+    )}
+    <div>
+      <label class={lab} for={`lf-pickup-${service}`}>{pickupLabel}</label>
+      <input id={`lf-pickup-${service}`} name="pickup" type="text" maxlength="160" placeholder={pickupPlaceholder} class={field} />
+    </div>
+    <div>
+      <label class={lab} for={`lf-route-${service}`}>{routeLabel}</label>
+      <input id={`lf-route-${service}`} name="route" type="text" maxlength="200" placeholder={routePlaceholder} class={field} />
+    </div>
+    <div>
+      <label class={lab} for={`lf-from-${service}`}>Ngày đi</label>
+      <input id={`lf-from-${service}`} name="date_from" type="date" class={field} />
+    </div>
+    <div>
+      <label class={lab} for={`lf-to-${service}`}>Ngày về</label>
+      <input id={`lf-to-${service}`} name="date_to" type="date" class={field} />
+    </div>
+    <div class="sm:col-span-2">
+      <label class={lab} for={`lf-people-${service}`}>{peopleLabel}</label>
+      <input id={`lf-people-${service}`} name="people" type="number" inputmode="numeric" min="1" max="2000" class={field} />
+    </div>
+    <div class="sm:col-span-2">
+      <label class={lab} for={`lf-note-${service}`}>Ghi chú (không bắt buộc)</label>
+      <textarea id={`lf-note-${service}`} name="note" rows="3" maxlength="1000" placeholder="Giờ đón, hành lý, số ngày dùng xe, cần xuất hóa đơn…" class={`${field} resize-y`}></textarea>
+    </div>
+    {/* Bẫy bot: người thật không thấy ô này. */}
+    <div class="hidden" aria-hidden="true">
+      <label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+    </div>
+
+    <p class="text-xs leading-relaxed text-ink-soft sm:col-span-2">
+      {privacyText}
+      {privacyUrl ? <> <a class="underline" href={privacyUrl}>Chính sách bảo mật</a>.</> : null}
+    </p>
+
+    <div class="sm:col-span-2">
+      <button type="submit" class="lead-submit inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full bg-accent px-7 py-3 text-base font-bold uppercase tracking-wide text-white shadow-lg transition hover:brightness-110 disabled:cursor-wait disabled:opacity-70">
+        {submitLabel}
+      </button>
+    </div>
+    <p class="lead-msg hidden rounded-xl px-4 py-3 text-sm sm:col-span-2" role="status" aria-live="polite"></p>
+  </form>
+
+  {(tel || zaloUrl) && (
+    <div class="mt-4 grid grid-cols-2 gap-3 text-sm">
+      {tel && <a href={`tel:${tel}`} class="inline-flex min-h-12 items-center justify-center rounded-full border-2 border-sea px-4 font-semibold text-sea-deep">Gọi {hotline}</a>}
+      {zaloUrl && <a href={zaloUrl} target="_blank" rel="noopener" class="inline-flex min-h-12 items-center justify-center rounded-full border-2 border-sea px-4 font-semibold text-sea-deep">Chat Zalo</a>}
+    </div>
+  )}
+</div>
+
+<script>
+  // ---- Cấu hình backend ----------------------------------------------------
+  // PUBLIC_LEAD_ENDPOINT: đặt khi build môi trường thử (test sink). Mặc định là
+  // Worker booking đang chạy production.
+  const ENDPOINT: string =
+    (import.meta.env.PUBLIC_LEAD_ENDPOINT as string) ||
+    (import.meta.env.DEV
+      ? 'http://localhost:8787/todaytourist/api/bookings'
+      : 'https://site-admin-worker.nvtuan1689.workers.dev/todaytourist/api/bookings');
+  // Gửi thêm trường mới (lead_id, service, attribution) ở cấp gốc payload.
+  // Để false tới khi Worker xác nhận nhận/lưu được các trường này.
+  const SEND_EXTRA_FIELDS = import.meta.env.PUBLIC_LEAD_EXTRA_FIELDS === '1';
+  const ATTR_KEY = 'tt_attr_v1';
+  const ATTR_TTL = 90 * 24 * 3600 * 1000;
+  const DONE_TTL = 30 * 60 * 1000;
+  const CLICK_IDS = ['gclid', 'gbraid', 'wbraid'];
+  const UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+
+  const store = {
+    get(k: string, s: Storage) { try { return JSON.parse(s.getItem(k) || 'null'); } catch { return null; } },
+    set(k: string, v: unknown, s: Storage) { try { s.setItem(k, JSON.stringify(v)); } catch { /* chế độ riêng tư */ } },
+  };
+
+  // ---- Nguồn truy cập (lần chạm đầu có click ID/UTM thì giữ 90 ngày) -------
+  function captureAttribution() {
+    const q = new URLSearchParams(location.search);
+    const fresh: Record<string, string> = {};
+    [...CLICK_IDS, ...UTM].forEach((k) => { const v = q.get(k); if (v) fresh[k] = v.slice(0, 200); });
+    const old = store.get(ATTR_KEY, localStorage);
+    const valid = old && Date.now() - old.ts < ATTR_TTL ? old : null;
+    if (Object.keys(fresh).length && !(valid && CLICK_IDS.some((k) => valid[k]) && !CLICK_IDS.some((k) => fresh[k]))) {
+      store.set(ATTR_KEY, { ...fresh, landing: location.pathname, referrer: document.referrer.slice(0, 200), ts: Date.now() }, localStorage);
+    } else if (!valid) {
+      store.set(ATTR_KEY, { landing: location.pathname, referrer: document.referrer.slice(0, 200), ts: Date.now() }, localStorage);
+    }
+  }
+  function attribution(): Record<string, string> {
+    const a = store.get(ATTR_KEY, localStorage) || {};
+    const out: Record<string, string> = {};
+    [...CLICK_IDS, ...UTM, 'landing', 'referrer'].forEach((k) => { if (a[k]) out[k] = String(a[k]); });
+    return out;
+  }
+
+  // ---- Mã yêu cầu ---------------------------------------------------------
+  function newLeadId() {
+    const d = new Date();
+    const ymd = `${String(d.getFullYear()).slice(2)}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+    const rnd = (crypto.getRandomValues(new Uint32Array(1))[0] % 0xffffff).toString(36).toUpperCase().padStart(5, '0');
+    return `TT-${ymd}-${rnd}`;
+  }
+  async function fingerprint(parts: string[]) {
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(parts.join('|')));
+    return Array.from(new Uint8Array(buf)).slice(0, 8).map((b) => b.toString(16).padStart(2, '0')).join('');
+  }
+  const normPhone = (s: string) => s.replace(/[^\d]/g, '').replace(/^84/, '0');
+
+  function pushLeadEvent(leadId: string, params: Record<string, string>) {
+    const sentKey = `tt_lead_evt_${leadId}`;
+    if (store.get(sentKey, sessionStorage)) return false; // đúng 1 lần / lead_id
+    store.set(sentKey, 1, sessionStorage);
+    const w = window as unknown as { gtag?: (...a: unknown[]) => void; dataLayer?: unknown[] };
+    // CHỈ tham số không định danh cá nhân.
+    const payload = { form_id: 'lead-form', method: 'lead_form', lead_id: leadId, page_path: location.pathname, ...params };
+    if (typeof w.gtag === 'function') w.gtag('event', 'generate_lead', payload);
+    else (w.dataLayer = w.dataLayer || []).push({ event: 'generate_lead', ...payload });
+    return true;
+  }
+
+  captureAttribution();
+
+  document.querySelectorAll<HTMLFormElement>('form.lead-form').forEach((form) => {
+    const btn = form.querySelector<HTMLButtonElement>('.lead-submit')!;
+    const msg = form.querySelector<HTMLElement>('.lead-msg')!;
+    const btnText = btn.textContent;
+    let inFlight = false;
+
+    const show = (text: string, ok: boolean) => {
+      msg.textContent = text;
+      msg.classList.remove('hidden', 'bg-red-50', 'text-red-700', 'bg-emerald-50', 'text-emerald-800');
+      msg.classList.add(...(ok ? ['bg-emerald-50', 'text-emerald-800'] : ['bg-red-50', 'text-red-700']));
+    };
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (inFlight) return; // double-click / Enter lặp
+      const f = new FormData(form);
+      const v = (k: string) => String(f.get(k) || '').trim();
+      if (v('website')) return; // bot
+
+      const name = v('name');
+      const phone = v('phone');
+      const phoneDigits = normPhone(phone);
+      form.querySelectorAll('[aria-invalid]').forEach((el) => el.removeAttribute('aria-invalid'));
+      if (!name) { form.querySelector('[name="name"]')?.setAttribute('aria-invalid', 'true'); show('Vui lòng nhập họ tên người liên hệ.', false); (form.querySelector('[name="name"]') as HTMLElement)?.focus(); return; }
+      if (phoneDigits.length < 9 || phoneDigits.length > 12) { form.querySelector('[name="phone"]')?.setAttribute('aria-invalid', 'true'); show('Vui lòng nhập số điện thoại / Zalo hợp lệ.', false); (form.querySelector('[name="phone"]') as HTMLElement)?.focus(); return; }
+      const df = v('date_from'), dt = v('date_to');
+      if (df && dt && dt < df) { show('Ngày về không được trước ngày đi.', false); return; }
+
+      const service = form.dataset.service || 'lead';
+      const serviceName = form.dataset.serviceName || service;
+      const optionEl = form.querySelector<HTMLSelectElement>('[name="option"]');
+      const optionId = optionEl?.value || '';
+      const optionName = optionEl?.selectedOptions[0]?.text || '';
+      const fp = await fingerprint([service, phoneDigits, optionId, df]);
+      const doneKey = `tt_lead_done_${fp}`;
+      const pendKey = `tt_lead_pend_${fp}`;
+
+      // Đã gửi thành công cùng nội dung trong 30 phút → không gửi lại.
+      const done = store.get(doneKey, localStorage);
+      if (done && Date.now() - done.ts < DONE_TTL) {
+        show(`Yêu cầu này đã được gửi (mã ${done.id}). TodayTourist sẽ liên hệ lại, anh/chị không cần gửi thêm.`, true);
+        return;
+      }
+      // Lần thử trước bị lỗi → dùng lại mã cũ để backend có thể gộp trùng.
+      const leadId: string = store.get(pendKey, sessionStorage) || newLeadId();
+      store.set(pendKey, leadId, sessionStorage);
+
+      const attr = attribution();
+      const attrText = Object.entries(attr).filter(([k]) => k !== 'referrer').map(([k, val]) => `${k}=${val}`).join(' · ');
+      const note = [
+        v('note'),
+        `— Mã yêu cầu: ${leadId}`,
+        `Dịch vụ: ${serviceName}${optionName ? ' – ' + optionName : ''}`,
+        `Trang gửi: ${location.pathname}`,
+        attrText ? `Nguồn: ${attrText}` : '',
+      ].filter(Boolean).join('\n');
+
+      // Ánh xạ vào schema booking hiện có (Worker → Supabase → /admin/bookings).
+      const body: Record<string, unknown> = {
+        name, phone, email: '',
+        dia_chi: v('pickup'),
+        tour_slug: `dich-vu-${service}`,
+        tour_name: `${serviceName}${optionName ? ' – ' + optionName : ''}`,
+        noi_khoi_hanh: v('pickup'),
+        loai_diem_den: '', khu_vuc: '',
+        noi_den: v('route'), noi_den_khac: '',
+        loai_tour: serviceName,
+        ngay_khoi_hanh: df, ngay_ve: dt,
+        nguoi_lon: v('people'), tre_em: '', em_be: '',
+        yeu_cau_khac: note,
+      };
+      if (SEND_EXTRA_FIELDS) Object.assign(body, { lead_id: leadId, service, option: optionId, attribution: attr });
+
+      inFlight = true;
+      btn.disabled = true;
+      btn.textContent = 'Đang gửi…';
+      msg.classList.add('hidden');
+      try {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 15000);
+        const res = await fetch(ENDPOINT, {
+          method: 'POST',
+          credentials: 'include',
+          // Chỉ Content-Type (giống /vi/dat-tour/) để không phát sinh yêu cầu CORS mới với Worker.
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(body),
+          signal: ctrl.signal,
+        });
+        clearTimeout(timer);
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data && data.ok) {
+          store.set(doneKey, { id: leadId, ts: Date.now() }, localStorage);
+          sessionStorage.removeItem(pendKey);
+          pushLeadEvent(leadId, { service, option: optionId || 'chua-chon' });
+          show(`${form.dataset.success} Mã yêu cầu: ${leadId}.`, true);
+          form.reset();
+        } else {
+          show('Chưa gửi được yêu cầu. Anh/chị vui lòng bấm gửi lại hoặc gọi / nhắn Zalo cho TodayTourist.', false);
+        }
+      } catch {
+        show('Mất kết nối khi gửi. Thông tin vẫn còn trong biểu mẫu — anh/chị bấm gửi lại, hoặc gọi / nhắn Zalo.', false);
+      } finally {
+        inFlight = false;
+        btn.disabled = false;
+        btn.textContent = btnText;
+      }
+    });
+  });
+
+  // Nút "Báo giá xe …" ở các khối: chọn sẵn lựa chọn trong form rồi cuộn tới form.
+  document.querySelectorAll<HTMLElement>('[data-lead-option]').forEach((a) => {
+    a.addEventListener('click', () => {
+      const sel = document.querySelector<HTMLSelectElement>('form.lead-form [name="option"]');
+      const val = a.dataset.leadOption || '';
+      if (sel && val && Array.from(sel.options).some((o) => o.value === val)) sel.value = val;
+    });
+  });
+</script>
