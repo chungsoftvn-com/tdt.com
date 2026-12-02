@@ -25,8 +25,8 @@
     "description": "Cho thuê xe 45 chỗ và xe giường nằm đón tại Biên Hòa, TP.HCM đi các tỉnh; có thêm xe 29, 16 chỗ. Tài xế kinh nghiệm, hợp đồng rõ ràng. Gọi 0902 898 726."
   },
   "cho-thue-xe": {
-    "title": "Thuê xe du lịch 45 chỗ, giường nằm Đồng Nai – TP.HCM · TodayTourist",
-    "description": "Thuê xe du lịch 45 chỗ, xe giường nằm, thêm xe 29 và 16 chỗ, đón khách Biên Hòa, TP.HCM đi các tỉnh. Tài xế kinh nghiệm, hợp đồng rõ ràng. Hotline/Zalo 0902 898 726."
+    "title": "Thuê xe 16, 29, 45 chỗ và xe giường nằm | TodayTourist",
+    "description": "Thuê xe 16, 29, 45 chỗ, xe giường nằm có tài xế tại Biên Hòa, Đồng Nai và TP.HCM. Gửi tuyến đường, ngày đi và số khách để nhận báo giá."
   },
   "y-kien-khach-hang": {
     "title": "Khách hàng TodayTourist – Hình ảnh đoàn thực tế",
@@ -3331,5 +3331,9 @@
   "tours/tour-doan-can-tho-phan-thiet-2n1d": {
     "title": "Tour đoàn Cần Thơ đi Phan Thiết 2N1Đ – Team Building, Gala",
     "description": "Tour đoàn Cần Thơ – Phan Thiết – Mũi Né 2N1Đ cho công ty, trường học: Team Building bãi biển, Gala Dinner, Bàu Trắng. Từ 2.490.000đ. Hotline 0902 898 726."
+  },
+  "chinh-sach-bao-mat": {
+    "title": "Chính sách bảo mật thông tin khách hàng | TodayTourist",
+    "description": "Cách TodayTourist thu thập, sử dụng, chia sẻ và bảo vệ thông tin cá nhân khi khách truy cập website và gửi yêu cầu đặt tour, thuê xe."
   }
 }

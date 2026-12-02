@@ -14,6 +14,7 @@ import BookTourPage from '@/components/BookTourPage.astro';
 import FindTourPage from '@/components/FindTourPage.astro';
 import RecruitPage from '@/components/RecruitPage.astro';
 import DirectionsPage from '@/components/DirectionsPage.astro';
+import ServiceLanding from '@/components/landing/ServiceLanding.astro';
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) =>
@@ -37,6 +38,8 @@ const override =
   !isSync && t && typeof t.html_override === 'string' && t.html_override.trim()
     ? t.html_override
     : '';
+// Trang dịch vụ có khối `landing.enabled` trong content → dùng khung trang bán hàng.
+const Rich = t && t.landing && t.landing.enabled === true ? ServiceLanding : RichPage;
 ---
 
 {override ? (
@@ -48,17 +51,18 @@ const override =
     {page === 'about' && <AboutPage lang={lang} />}
     {page === 'tours' && <ToursPage lang={lang} />}
     {page === 'contact' && <ContactPage lang={lang} />}
-    {page === 've-may-bay' && <RichPage lang={lang} page="ve-may-bay" />}
-    {page === 'cho-thue-xe' && <RichPage lang={lang} page="cho-thue-xe" />}
+    {page === 've-may-bay' && <Rich lang={lang} page="ve-may-bay" />}
+    {page === 'cho-thue-xe' && <Rich lang={lang} page="cho-thue-xe" />}
     {page === 'y-kien-khach-hang' && <TestimonialsPage lang={lang} />}
     {page === 'doi-tac' && <PartnersPage lang={lang} />}
     {page === 'dat-tour' && <BookTourPage lang={lang} />}
     {page === 'tim-tour' && <FindTourPage lang={lang} />}
     {page === 'tuyen-dung' && <RecruitPage lang={lang} />}
     {page === 'chi-duong' && <DirectionsPage lang={lang} />}
-    {page === 'to-chuc-team-building' && <RichPage lang={lang} page="to-chuc-team-building" />}
-    {page === 'to-chuc-gala-dinner' && <RichPage lang={lang} page="to-chuc-gala-dinner" />}
-    {page === 'tour-hoc-sinh' && <RichPage lang={lang} page="tour-hoc-sinh" />}
-    {page === 'tour-tet-2027' && <RichPage lang={lang} page="tour-tet-2027" />}
+    {page === 'to-chuc-team-building' && <Rich lang={lang} page="to-chuc-team-building" />}
+    {page === 'to-chuc-gala-dinner' && <Rich lang={lang} page="to-chuc-gala-dinner" />}
+    {page === 'tour-hoc-sinh' && <Rich lang={lang} page="tour-hoc-sinh" />}
+    {page === 'tour-tet-2027' && <Rich lang={lang} page="tour-tet-2027" />}
+    {page === 'chinh-sach-bao-mat' && <Rich lang={lang} page="chinh-sach-bao-mat" />}
   </>
 )}

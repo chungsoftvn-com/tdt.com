@@ -35,6 +35,7 @@ export const PAGE_SLUGS = [
   'to-chuc-gala-dinner',
   'tour-hoc-sinh',
   'tour-tet-2027',
+  'chinh-sach-bao-mat',
 ];
 
 /**
