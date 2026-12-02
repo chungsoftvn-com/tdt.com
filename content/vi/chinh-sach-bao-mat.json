@@ -1,0 +1,99 @@
+{
+  "title": "Chính sách bảo mật thông tin khách hàng",
+  "hero_kicker": "Chính sách",
+  "hero_title": "Chính sách bảo mật thông tin khách hàng",
+  "hero_text": "Cách TodayTourist thu thập, sử dụng và bảo vệ thông tin cá nhân khi anh/chị truy cập website todaytourist.com và gửi yêu cầu tư vấn, đặt tour, thuê xe.",
+  "content": [
+    {
+      "type": "p",
+      "text": "<strong>Đơn vị chịu trách nhiệm:</strong> CÔNG TY TNHH DU LỊCH NGÀY HÔM NAY (TodayTourist), Số 80 Đặng Nguyên, Khu phố 29, Phường Long Bình, TP. Đồng Nai. Email: lesangtravel@gmail.com. Điện thoại: 0913 787 647. Zalo TodayTourist: 0902 898 726."
+    },
+    {
+      "type": "p",
+      "text": "Chính sách này áp dụng cho website todaytourist.com, được xây dựng theo Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và các quy định pháp luật liên quan. Ngày áp dụng: 02/12/2026."
+    },
+    {
+      "type": "h2",
+      "text": "1. Thông tin chúng tôi thu thập"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Thông tin anh/chị tự cung cấp</strong> khi gửi biểu mẫu đặt tour, nhận báo giá thuê xe hoặc dịch vụ: họ tên, số điện thoại/Zalo, email (nếu có), địa chỉ hoặc điểm đón, nhu cầu chuyến đi (tuyến, ngày đi, ngày về, số khách, ghi chú).",
+        "<strong>Thông tin truy cập</strong> do công cụ đo lường Google Analytics ghi nhận: trang đã xem, thiết bị, trình duyệt, khu vực ước tính, nguồn truy cập. Chúng tôi không gửi họ tên, số điện thoại hay email của anh/chị sang Google Analytics.",
+        "<strong>Thông tin nguồn quảng cáo</strong> khi anh/chị đến từ quảng cáo hoặc liên kết có gắn mã theo dõi (ví dụ mã nhấp chuột Google Ads, tham số utm). Thông tin này được lưu tạm trên trình duyệt của anh/chị tối đa 90 ngày và gửi kèm yêu cầu để chúng tôi biết kênh nào đưa khách đến."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "2. Mục đích sử dụng"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Liên hệ lại, tư vấn, báo giá và thực hiện dịch vụ theo đúng yêu cầu anh/chị đã gửi.",
+        "Xác nhận dịch vụ, lập hợp đồng, xuất hóa đơn khi anh/chị sử dụng dịch vụ.",
+        "Đo lường hiệu quả website và quảng cáo ở dạng tổng hợp để cải thiện dịch vụ.",
+        "Chúng tôi <strong>không mua bán</strong> dữ liệu cá nhân và không dùng thông tin của anh/chị cho mục đích khác khi chưa được đồng ý."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3. Chia sẻ thông tin"
+    },
+    {
+      "type": "p",
+      "text": "Thông tin chỉ được chia sẻ trong phạm vi cần thiết để phục vụ chuyến đi của anh/chị:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nhân viên kinh doanh, điều hành của TodayTourist phụ trách yêu cầu.",
+        "Đối tác cung cấp dịch vụ trong chuyến đi (nhà xe, khách sạn, nhà hàng, điểm tham quan, hãng vận chuyển) – chỉ các thông tin cần cho việc đặt dịch vụ.",
+        "Nhà cung cấp hạ tầng kỹ thuật lưu trữ và vận hành website, biểu mẫu và công cụ đo lường (dịch vụ lưu trữ đám mây, Google). Máy chủ của các nhà cung cấp này có thể đặt ngoài Việt Nam.",
+        "Cơ quan nhà nước có thẩm quyền khi có yêu cầu theo quy định pháp luật."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4. Lưu trữ và bảo vệ"
+    },
+    {
+      "type": "p",
+      "text": "Thông tin được lưu trên hệ thống có kiểm soát đăng nhập, chỉ người có nhiệm vụ mới được truy cập. Chúng tôi lưu thông tin trong thời gian cần thiết để tư vấn, thực hiện dịch vụ và theo thời hạn pháp luật yêu cầu (ví dụ hồ sơ hợp đồng, hóa đơn); sau đó xóa hoặc ẩn danh."
+    },
+    {
+      "type": "h2",
+      "text": "5. Quyền của anh/chị"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Được biết về việc xử lý dữ liệu cá nhân của mình.",
+        "Đồng ý hoặc rút lại sự đồng ý.",
+        "Xem, yêu cầu chỉnh sửa, yêu cầu xóa, hạn chế hoặc phản đối việc xử lý dữ liệu.",
+        "Khiếu nại, tố cáo theo quy định pháp luật."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Để thực hiện các quyền trên, anh/chị liên hệ email <a href=\"mailto:lesangtravel@gmail.com\">lesangtravel@gmail.com</a> hoặc gọi <a href=\"tel:0913787647\">0913 787 647</a>. Chúng tôi sẽ xác minh người yêu cầu trước khi xử lý."
+    },
+    {
+      "type": "h2",
+      "text": "6. Cookie và lưu trữ trên trình duyệt"
+    },
+    {
+      "type": "p",
+      "text": "Website dùng cookie của Google Analytics để thống kê lượt truy cập và bộ nhớ trình duyệt (localStorage, sessionStorage) để ghi nhớ nguồn truy cập và tránh gửi trùng biểu mẫu. Anh/chị có thể xóa hoặc chặn cookie trong cài đặt trình duyệt; website vẫn dùng được bình thường."
+    },
+    {
+      "type": "h2",
+      "text": "7. Thay đổi chính sách"
+    },
+    {
+      "type": "p",
+      "text": "TodayTourist có thể cập nhật chính sách này khi quy định pháp luật hoặc dịch vụ thay đổi. Phiên bản mới có hiệu lực từ ngày đăng trên trang này."
+    }
+  ]
+}

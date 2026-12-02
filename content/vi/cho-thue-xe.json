@@ -2,7 +2,193 @@
   "title": "Thuê xe 45 chỗ, giường nằm Biên Hòa – Đồng Nai, TP.HCM: thêm xe 29, 16 chỗ",
   "hero_kicker": "Cho thuê xe",
   "hero_title": "Thuê xe 45 chỗ, giường nằm Biên Hòa – Đồng Nai, TP.HCM",
-  "hero_text": "Xe 45 chỗ và xe giường nằm đón tại Biên Hòa, TP.HCM đi Vũng Tàu, Phan Thiết, Đà Lạt, Nha Trang, miền Tây; có thêm xe 29 và 16 chỗ. Tư vấn lịch trình, báo giá nhanh qua 0902 898 726.",
+  "hero_text": "Xe 45 chỗ và xe giường nằm đón tại Biên Hòa, TP.HCM đi Vũng Tàu, Phan Thiết, Đà Lạt, Nha Trang, miền Tây; có thêm xe 29 và 16 chỗ. Tư vấn lịch trình, báo giá nhanh: gọi 0913 787 647 hoặc Zalo 0902 898 726.",
+  "landing": {
+    "enabled": true,
+    "show_placeholders": false,
+    "service": "thue-xe",
+    "service_name": "Thuê xe",
+    "kicker": "Cho thuê xe có tài xế",
+    "h1": "Thuê xe du lịch 16, 29, 45 chỗ & xe giường nằm",
+    "area": "Biên Hòa – Đồng Nai – TP.HCM",
+    "lead": "Đi tour, đưa đón đoàn, công tác hoặc hành trình riêng? Gửi ngày đi, tuyến đường và số khách để TodayTourist tư vấn loại xe và báo giá phù hợp.",
+    "trust": [
+      "Xe riêng theo đoàn, không ghép khách",
+      "Có hợp đồng, báo giá rõ khoản gồm / chưa gồm",
+      "Đón tại Biên Hòa, TP. Đồng Nai và TP.HCM"
+    ],
+    "hero_image": "/content/vi/images/thue-xe-doi-xe-todaytourist.webp",
+    "hero_alt": "Đội xe du lịch TodayTourist xếp hàng đón đoàn khách doanh nghiệp",
+    "cta_label": "Nhận báo giá thuê xe",
+    "hotline": "0913 787 647",
+    "zalo_url": "https://zalo.me/0902898726",
+    "options_title": "Chọn loại xe phù hợp đoàn",
+    "options_intro": "Chưa chắc chọn xe nào? Gửi số khách và hành lý, TodayTourist tư vấn loại xe phù hợp.",
+    "options": [
+      {
+        "id": "16-cho",
+        "anchor": "xe-16-cho",
+        "name": "Xe 16 chỗ",
+        "fit": "Nhóm nhỏ, gia đình, công tác",
+        "desc": "Gọn cho gia đình nhiều thế hệ, nhóm bạn, đoàn công tác hoặc đưa đón sân bay.",
+        "cta": "Báo giá xe 16 chỗ",
+        "photos": [
+          {
+            "src": "/content/vi/images/xe-16-cho-todaytourist-1.webp",
+            "alt": "Xe 16 chỗ Hyundai Solati của TodayTourist",
+            "caption": "Xe 16 chỗ – Hyundai Solati"
+          },
+          {
+            "src": "/content/vi/images/xe-16-cho-ford-transit-todaytourist.webp",
+            "alt": "Xe 16 chỗ Ford Transit đời mới của TodayTourist",
+            "caption": "Xe 16 chỗ – Ford Transit"
+          },
+          {
+            "src": "/content/vi/images/xe-16-cho-noi-that-todaytourist-1.webp",
+            "alt": "Nội thất ghế bọc da xe 16 chỗ",
+            "caption": "Xe 16 chỗ – nội thất"
+          },
+          {
+            "src": "/content/vi/images/xe-16-cho-noi-that-todaytourist-2.webp",
+            "alt": "Nội thất xe 16 chỗ có đèn trần LED",
+            "caption": "Xe 16 chỗ – nội thất đèn LED"
+          }
+        ]
+      },
+      {
+        "id": "29-cho",
+        "anchor": "xe-29-cho",
+        "name": "Xe 29 chỗ",
+        "fit": "Đoàn vừa",
+        "desc": "Cho đoàn công ty, hội nhóm, gia đình đông người đi tham quan trong ngày hoặc nhiều ngày.",
+        "cta": "Báo giá xe 29 chỗ",
+        "photos": [
+          {
+            "src": "/content/vi/images/xe-29-cho-todaytourist-1.webp",
+            "alt": "Xe 29 chỗ TodayTourist – ngoại thất",
+            "caption": "Xe 29 chỗ"
+          }
+        ]
+      },
+      {
+        "id": "45-cho",
+        "anchor": "xe-45-cho",
+        "name": "Xe 45 chỗ",
+        "fit": "Đoàn đông, doanh nghiệp, trường học",
+        "desc": "Cho doanh nghiệp, trường học, hội đoàn đi tham quan, team building, hội nghị.",
+        "cta": "Báo giá xe 45 chỗ",
+        "photos": [
+          {
+            "src": "/content/vi/images/xe-45-cho-todaytourist-2.webp",
+            "alt": "Xe 45 chỗ đón đoàn khách TodayTourist",
+            "caption": "Xe 45 chỗ"
+          },
+          {
+            "src": "/content/vi/images/xe-45-cho-todaytourist-3.webp",
+            "alt": "Xe 45 chỗ của TodayTourist trong chuyến tham quan",
+            "caption": "Xe 45 chỗ"
+          },
+          {
+            "src": "/content/vi/images/xe-45-cho-noi-that-todaytourist-1.webp",
+            "alt": "Nội thất ghế ngồi xe 45 chỗ",
+            "caption": "Xe 45 chỗ – nội thất"
+          },
+          {
+            "src": "/content/vi/images/xe-45-cho-noi-that-todaytourist-2.webp",
+            "alt": "Ghế hướng dẫn viên và trưởng đoàn trên xe 45 chỗ",
+            "caption": "Xe 45 chỗ – ghế HDV, trưởng đoàn"
+          }
+        ]
+      },
+      {
+        "id": "giuong-nam",
+        "anchor": "xe-giuong-nam",
+        "name": "Xe giường nằm",
+        "fit": "Hành trình đường dài",
+        "desc": "Cho chặng liên tỉnh dài, đi đêm hoặc đoàn cần nghỉ ngơi trên xe.",
+        "cta": "Báo giá xe giường nằm",
+        "photos": [
+          {
+            "src": "/content/vi/images/xe-giuong-nam-todaytourist-1.webp",
+            "alt": "Xe giường nằm VIP Limousine đón đoàn TodayTourist",
+            "caption": "Xe giường nằm VIP Limousine"
+          },
+          {
+            "src": "/content/vi/images/xe-giuong-nam-todaytourist-2.webp",
+            "alt": "Xe giường nằm VIP Limousine chuẩn bị xuất phát ban đêm",
+            "caption": "Xe giường nằm – khởi hành đêm"
+          }
+        ]
+      }
+    ],
+    "option_unknown": "Chưa biết – nhờ tư vấn",
+    "option_label": "Loại xe",
+    "gallery_title": "Hình ảnh xe thực tế",
+    "gallery_intro": "Ngoại thất và nội thất từng loại xe phục vụ đoàn.",
+    "videos": [
+      {
+        "src": "/content/vi/videos/xe-45-cho-noi-that-todaytourist.mp4",
+        "poster": "/content/vi/images/xe-45-cho-video-poster.webp",
+        "title": "Video thực tế nội thất xe 45 chỗ TodayTourist"
+      }
+    ],
+    "pricing_sections": [
+      "Bảng giá thuê xe",
+      "Giá thuê xe bao gồm"
+    ],
+    "mid_cta_text": "Bảng giá chỉ để tham khảo. Mỗi chuyến có giá riêng theo tuyến, ngày đi, số ngày và loại xe.",
+    "proof_title": "Đoàn khách TodayTourist đã phục vụ",
+    "proof_photos": [
+      {
+        "src": "/content/vi/images/doan-khach-thue-xe-todaytourist-7.webp",
+        "alt": "Đoàn khách doanh nghiệp kỷ niệm 25 năm bên đội xe TodayTourist"
+      },
+      {
+        "src": "/content/vi/images/doi-xe-45-cho-todaytourist.webp",
+        "alt": "Đội xe 45 chỗ TodayTourist xếp hàng đón đoàn"
+      },
+      {
+        "src": "/content/vi/images/doan-khach-thue-xe-todaytourist-1.webp",
+        "alt": "Đoàn khách doanh nghiệp đi xe TodayTourist"
+      },
+      {
+        "src": "/content/vi/images/doan-khach-thue-xe-todaytourist-2.webp",
+        "alt": "Đoàn khách doanh nghiệp đi xe TodayTourist"
+      },
+      {
+        "src": "/content/vi/images/doan-khach-thue-xe-todaytourist-3.webp",
+        "alt": "Đoàn khách doanh nghiệp đi xe TodayTourist"
+      },
+      {
+        "src": "/content/vi/images/doan-khach-thue-xe-todaytourist-4.webp",
+        "alt": "Đoàn khách doanh nghiệp đi xe TodayTourist"
+      },
+      {
+        "src": "/content/vi/images/doan-khach-thue-xe-todaytourist-5.webp",
+        "alt": "Đoàn khách doanh nghiệp đi xe TodayTourist"
+      },
+      {
+        "src": "/content/vi/images/doan-khach-thue-xe-todaytourist-6.webp",
+        "alt": "Đoàn khách doanh nghiệp đi xe TodayTourist"
+      }
+    ],
+    "reviews_title": "Khách hàng nói gì",
+    "reviews": [],
+    "faq_heading": "Câu hỏi thường gặp",
+    "form_title": "Nhận báo giá thuê xe",
+    "form_intro": "Chỉ bắt buộc họ tên và số điện thoại / Zalo. Thông tin khác giúp báo giá sát hơn – chưa biết thì để trống.",
+    "pickup_label": "Điểm đón",
+    "pickup_placeholder": "VD: Phường Long Bình, Biên Hòa",
+    "route_label": "Tuyến đi / điểm đến",
+    "route_placeholder": "VD: Biên Hòa – Vũng Tàu, đi về trong ngày",
+    "people_label": "Số khách",
+    "submit_label": "Gửi yêu cầu báo giá",
+    "privacy_text": "TodayTourist chỉ dùng thông tin này để liên hệ, tư vấn và báo giá theo yêu cầu của anh/chị.",
+    "privacy_url": "/vi/chinh-sach-bao-mat/",
+    "success_text": "Đã nhận yêu cầu. TodayTourist sẽ liên hệ lại theo số điện thoại anh/chị để lại.",
+    "end_cta_title": "Nhận báo giá riêng cho đoàn",
+    "zalo_phone": "TodayTourist 0902 898 726"
+  },
   "content": [
     {
       "type": "h2",
@@ -70,7 +256,7 @@
     },
     {
       "type": "p",
-      "text": "Báo giá cần ghi rõ xe chỉ đưa đón hay theo đoàn tham quan, số đêm lưu xe, phần ăn nghỉ tài xế, bến bãi và VAT. Tham khảo <a href=\"/vi/tin-tuc/thue-nguyen-xe-giuong-nam-cho-khach-doan/\">cách thuê nguyên xe giường nằm cho khách đoàn</a> hoặc <a href=\"https://zalo.me/0902898726\">gửi lịch trình cho Mr Anh Văn</a> để xác nhận phương án."
+      "text": "Báo giá cần ghi rõ xe chỉ đưa đón hay theo đoàn tham quan, số đêm lưu xe, phần ăn nghỉ tài xế, bến bãi và VAT. Tham khảo <a href=\"/vi/tin-tuc/thue-nguyen-xe-giuong-nam-cho-khach-doan/\">cách thuê nguyên xe giường nằm cho khách đoàn</a> hoặc <a href=\"https://zalo.me/0902898726\">gửi lịch trình qua Zalo TodayTourist</a> để xác nhận phương án."
     },
     {
       "type": "h2",
@@ -312,15 +498,15 @@
     },
     {
       "type": "p",
-      "text": "<strong>Liên hệ báo giá theo lịch trình:</strong> <a href=\"tel:0902898726\"><strong>0902 898 726 – Mr Anh Văn, Phòng Kinh doanh</strong></a>."
+      "text": "<strong>Liên hệ báo giá theo lịch trình:</strong> gọi <a href=\"tel:0913787647\"><strong>0913 787 647</strong></a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener\"><strong>Zalo TodayTourist 0902 898 726</strong></a>."
     },
     {
       "type": "list",
       "items": [
         "<strong>Đơn vị:</strong> Công ty TNHH Du lịch Ngày Hôm Nay (TodayTourist).",
         "<strong>Địa chỉ:</strong> 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.",
-        "<strong>Tư vấn:</strong> <a href=\"tel:0902898726\">0902 898 726 – Mr Anh Văn, Phòng Kinh doanh</a>.",
-        "<strong>Hotline:</strong> <a href=\"tel:0913787647\">0913 78 76 47 – Lê Sang</a>.",
+        "<strong>Zalo TodayTourist:</strong> <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener\">0902 898 726</a>.",
+        "<strong>Gọi tư vấn:</strong> <a href=\"tel:0913787647\">0913 787 647</a>.",
         "<strong>Email:</strong> <a href=\"mailto:lesangtravel@gmail.com\">lesangtravel@gmail.com</a>.",
         "<strong>Website:</strong> <a href=\"https://todaytourist.com/vi/\">todaytourist.com</a>."
       ]
