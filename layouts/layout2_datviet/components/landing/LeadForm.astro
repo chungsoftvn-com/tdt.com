@@ -155,17 +155,23 @@ const tel = hotline.replace(/[^\d+]/g, '');
   }
 
   const attempts = new Map<string, Attempt>();
+  type StorageArea = 'localStorage' | 'sessionStorage';
+  const attemptStorage: StorageArea[] = bookingV2 ? ['localStorage', 'sessionStorage'] : ['localStorage'];
   const storage = {
-    read<T>(key: string): T | null {
-      try { return JSON.parse(window.localStorage.getItem(key) || 'null') as T | null; }
+    read<T>(key: string, area: StorageArea = 'localStorage'): T | null {
+      try { return JSON.parse(window[area].getItem(key) || 'null') as T | null; }
       catch { return null; }
     },
-    write(key: string, value: unknown) {
-      try { window.localStorage.setItem(key, JSON.stringify(value)); }
-      catch { /* Form and retries remain usable in this document. */ }
+    write(key: string, value: unknown, area: StorageArea = 'localStorage') {
+      try {
+        const store = window[area];
+        const record = JSON.stringify(value);
+        store.setItem(key, record);
+        return store.getItem(key) === record;
+      } catch { return false; }
     },
-    remove(key: string) {
-      try { window.localStorage.removeItem(key); }
+    remove(key: string, area: StorageArea = 'localStorage') {
+      try { window[area].removeItem(key); }
       catch { /* Storage may be disabled. */ }
     },
   };
@@ -215,8 +221,8 @@ const tel = hotline.replace(/[^\d+]/g, '');
     return { id, displayId: `TT-${date}-${id.replace(/-/g, '').slice(0, 5).toUpperCase()}` };
   }
 
-  async function fingerprint(payload: Record<string, string>) {
-    const values = fingerprintFields.map((field) => {
+  async function fingerprint(payload: Record<string, string>, service: string, option: string, note: string) {
+    const values = bookingV2 ? [payload, service, option, note] : fingerprintFields.map((field) => {
       const value = payload[field]?.trim();
       if (!value) return null;
       if (['nguoi_lon', 'tre_em', 'em_be', 'guests'].includes(field)) return String(Number(value));
@@ -228,16 +234,15 @@ const tel = hotline.replace(/[^\d+]/g, '');
 
   function remember(key: string, attempt: Attempt) {
     attempts.set(key, attempt);
-    storage.write(key, attempt);
+    // Write both when possible so a reload can recover if localStorage becomes unavailable.
+    return attemptStorage.map(area => storage.write(key, attempt, area)).some(Boolean);
   }
 
   function currentAttempt(key: string) {
-    const prior = storage.read<Attempt>(key) || attempts.get(key);
+    const prior = attemptStorage.map(area => storage.read<Attempt>(key, area)).find(Boolean) || attempts.get(key);
     if (prior && /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(prior.id)
       && (!prior.doneAt || Date.now() - prior.doneAt < DONE_TTL)) return prior;
-    const next = newAttempt();
-    remember(key, next);
-    return next;
+    return newAttempt();
   }
 
   const attribution = firstTouch();
@@ -271,7 +276,11 @@ const tel = hotline.replace(/[^\d+]/g, '');
 
     startNew.addEventListener('click', () => {
       if (submitting || !previousKey) return;
-      storage.remove(previousKey);
+      for (const area of attemptStorage) storage.remove(previousKey, area);
+      if (bookingV2 && attemptStorage.some(area => storage.read(previousKey!, area))) {
+        show('Trình duyệt chưa thể xóa mã yêu cầu cũ. Anh/chị vui lòng bật lưu trữ hoặc liên hệ TodayTourist.');
+        return;
+      }
       attempts.delete(previousKey);
       previousKey = undefined;
       startNew.hidden = true;
@@ -304,7 +313,9 @@ const tel = hotline.replace(/[^\d+]/g, '');
       const service = form.dataset.service || 'lead';
       const serviceName = form.dataset.serviceName || service;
       const option = form.querySelector<HTMLSelectElement>('[name="option"]');
+      const optionId = option?.value || '';
       const product = clean(option?.selectedOptions[0]?.text || '');
+      const note = value('note');
       const pickup = value('pickup');
       const material = {
         name, phone, email: '', phone_digits: phoneDigits, dia_chi: pickup, tour_slug: `dich-vu-${service}`,
@@ -324,7 +335,7 @@ const tel = hotline.replace(/[^\d+]/g, '');
       };
       try {
         if (!endpoint) return fail('backend_unavailable', `Dịch vụ gửi yêu cầu đang tạm gián đoạn. ${retryText}`);
-        const hash = await fingerprint(material);
+        const hash = await fingerprint(material, service, optionId, note);
         const key = `tt_quote_${bookingV2 ? 'v2' : 'v1'}_${hash}`;
         previousKey = key;
         const submit = async () => {
@@ -339,14 +350,17 @@ const tel = hotline.replace(/[^\d+]/g, '');
             startNew.hidden = false;
             return;
           }
+          if (!remember(key, attempt) && bookingV2) {
+            return fail('storage_unavailable', 'Trình duyệt chưa thể lưu mã yêu cầu để gửi lại an toàn. Anh/chị vui lòng bật lưu trữ hoặc liên hệ TodayTourist.');
+          }
           const attr = Object.entries(attribution).map(([k, val]) => `${k}=${val}`).join(' · ');
           const { phone_digits: _phoneDigits, ...fields } = material;
           const body = {
             ...fields,
-            yeu_cau_khac: [value('note'), `— Mã yêu cầu: ${attempt.displayId}`,
+            yeu_cau_khac: [note, `— Mã yêu cầu: ${attempt.displayId}`,
               `Dịch vụ: ${material.tour_name}`, `Trang gửi: ${location.pathname}`,
               attr ? `Nguồn: ${attr}` : ''].filter(Boolean).join('\n'),
-            ...(bookingV2 ? { request_id: attempt.id, ga_client_id: gaClientId() } :
+            ...(bookingV2 ? { request_id: attempt.id, service, ga_client_id: gaClientId() } :
               import.meta.env.PUBLIC_LEAD_EXTRA_FIELDS === '1'
                 ? { lead_id: attempt.displayId, service, option: option?.value, attribution } : {}),
           };
@@ -356,6 +370,7 @@ const tel = hotline.replace(/[^\d+]/g, '');
             const response = await fetch(endpoint, {
               method: 'POST',
               credentials: bookingV2 ? 'omit' : 'include',
+              ...(bookingV2 ? { redirect: 'error' as const } : {}),
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify(body),
               signal: ctrl.signal,
