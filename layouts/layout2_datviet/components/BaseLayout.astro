@@ -116,6 +116,12 @@ const crumbs = isHidden ? [] : breadcrumbs(lang, pathname, title || '');
 const graph = [travelAgencyLd(lang), websiteLd(lang), breadcrumbLd(crumbs), ...jsonLd].filter(
   Boolean,
 );
+// An isolated Booking staging build never falls back to the production property.
+const bookingStaging = import.meta.env.PUBLIC_LEAD_PROTOCOL === 'v2';
+const stagingMeasurementId = String(import.meta.env.PUBLIC_STAGING_GA4_ID || '').trim();
+const gaMeasurementId = bookingStaging
+  ? (/^G-[A-Z0-9]+$/.test(stagingMeasurementId) && stagingMeasurementId !== 'G-RE7QFZYFN2' ? stagingMeasurementId : '')
+  : 'G-RE7QFZYFN2';
 ---
 
 <!doctype html>
@@ -202,9 +208,9 @@ const graph = [travelAgencyLd(lang), websiteLd(lang), breadcrumbLd(crumbs), ...j
       set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}
     />
     {
-      !pathname.startsWith('/admin') && (
+      !pathname.startsWith('/admin') && gaMeasurementId && (
         <>
-          <script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RE7QFZYFN2');var _gl=0;function _lg(){if(_gl)return;_gl=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-RE7QFZYFN2';document.head.appendChild(s);}window.addEventListener('load',function(){setTimeout(_lg,1500);});['scroll','pointerdown','keydown','touchstart'].forEach(function(ev){window.addEventListener(ev,_lg,{once:true,passive:true});});document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';var t=h.indexOf('tel:')===0?'call_click':(h.indexOf('zalo.me')>-1||h.indexOf('zalo')>-1&&h.indexOf('http')===0)?'zalo_click':h.indexOf('mailto:')===0?'email_click':'';if(t)gtag('event',t,{link_url:h,page_path:location.pathname});});`} />
+          <script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaMeasurementId}');var _gl=0;function _lg(){if(_gl)return;_gl=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}';document.head.appendChild(s);}window.addEventListener('load',function(){setTimeout(_lg,1500);});['scroll','pointerdown','keydown','touchstart'].forEach(function(ev){window.addEventListener(ev,_lg,{once:true,passive:true});});document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';var t=h.indexOf('tel:')===0?'call_click':(h.indexOf('zalo.me')>-1||h.indexOf('zalo')>-1&&h.indexOf('http')===0)?'zalo_click':h.indexOf('mailto:')===0?'email_click':'';if(t)gtag('event',t,{link_url:h,page_path:location.pathname});});`} />
         </>
       )
     }
