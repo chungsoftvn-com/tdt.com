@@ -5,10 +5,15 @@ ALTER TABLE todaytourist_booking_p0.conversions
   ADD COLUMN ga_client_id text CHECK (ga_client_id ~ '^[0-9]{1,20}\.[0-9]{1,20}$'),
   ADD COLUMN service text CHECK (service ~ '^[a-z0-9][a-z0-9_-]{0,59}$'),
   ADD COLUMN updated_at timestamptz;
-UPDATE todaytourist_booking_p0.conversions SET updated_at = created_at;
+-- Rows created before the client ID column cannot be recovered by the dispatcher.
+UPDATE todaytourist_booking_p0.conversions
+   SET updated_at = created_at,
+       status = CASE WHEN status = 'pending' THEN 'skipped' ELSE status END;
 ALTER TABLE todaytourist_booking_p0.conversions
   ALTER COLUMN updated_at SET DEFAULT pg_catalog.clock_timestamp(),
-  ALTER COLUMN updated_at SET NOT NULL;
+  ALTER COLUMN updated_at SET NOT NULL,
+  ADD CONSTRAINT pending_conversion_requires_client_id
+    CHECK (status <> 'pending' OR ga_client_id IS NOT NULL);
 
 CREATE INDEX conversions_recovery_idx
   ON todaytourist_booking_p0.conversions (site_id, status, updated_at)
@@ -111,13 +116,16 @@ BEGIN
 
   client_id := CASE WHEN p_conversion_status = 'pending'
                        AND p_ga_client_id ~ '^[0-9]{1,20}\.[0-9]{1,20}$' THEN p_ga_client_id END;
-  service_name := CASE WHEN p_service ~ '^[a-z0-9][a-z0-9_-]{0,59}$' THEN p_service ELSE 'chua-ro' END;
+  -- The unchanged v4a-final forwards tour_slug in p_booking but omits p_service.
+  service_name := substring(fields->>'tour_slug' FROM '^dich-vu-([a-z0-9][a-z0-9_-]{0,59})$');
+  IF service_name IS NULL AND p_service ~ '^[a-z0-9][a-z0-9_-]{0,59}$' THEN
+    service_name := p_service;
+  END IF;
   INSERT INTO todaytourist_booking_p0.conversions
     (site_id, request_id, event_name, status, ga_client_id, service)
     VALUES (p_site_id, p_request_id, 'generate_lead',
-            CASE WHEN p_conversion_status = 'pending'
-                       AND (p_ga_client_id IS NULL OR client_id IS NOT NULL)
-                THEN 'pending' ELSE 'skipped' END, client_id, service_name);
+            CASE WHEN client_id IS NOT NULL THEN 'pending' ELSE 'skipped' END,
+            client_id, service_name);
 
   RETURN QUERY SELECT 'created'::text, existing_ref;
 END;
