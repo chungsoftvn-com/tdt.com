@@ -7,7 +7,7 @@
   "duration": "2 ngày 1 đêm",
   "price": "1.950.000đ/khách",
   "image": "tour-tet-2027-mien-tay-my-tho-ben-tre-can-tho-2n1d-cover.webp",
-  "desc": "Tour Tết Đinh Mùi 2027 Miền Tây: Mỹ Tho – Bến Tre – Cần Thơ 2N1Đ khởi hành từ TP. Đồng Nai, Biên Hòa: Sáng mùng 2, 3, 4 Tết (07/02 – 09/02/2027). Giá từ 1.950.000đ/khách, cọc 30%. Zalo 0902 898 726.",
+  "desc": "Tour Tết Miền Tây 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4 Tết. Giá từ 1.950.000đ, cọc 30%. Zalo 0902 898 726.",
   "highlights": [
     "Chùa Vĩnh Tràng",
     "Sông Tiền, cù lao Long Lân Quy Phụng",
@@ -192,9 +192,21 @@
       ]
     },
     {
+      "type": "h3",
+      "text": "🔗 XEM THÊM"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"https://todaytourist.com/vi/tour-tet-2027/\"><strong>Tất cả 10 tour Tết Âm lịch 2027 khởi hành từ Đồng Nai</strong></a>",
+        "Đi ngày thường (ngoài Tết): <a href=\"https://todaytourist.com/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/\"><strong>Tour Tiền Giang – Cần Thơ 2 ngày 1 đêm từ Đồng Nai</strong></a>"
+      ]
+    },
+    {
       "type": "p",
       "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 78 76 47</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Tết Miền Tây 2027 từ Đồng Nai – giá từ 1.950.000đ"
 }

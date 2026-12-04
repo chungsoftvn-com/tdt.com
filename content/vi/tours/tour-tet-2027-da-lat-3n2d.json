@@ -7,7 +7,7 @@
   "duration": "3 ngày 2 đêm",
   "price": "3.290.000đ/khách",
   "image": "tour-tet-2027-da-lat-3n2d-cover.webp",
-  "desc": "Tour Tết Đinh Mùi 2027 Đà Lạt 3N2Đ khởi hành từ TP. Đồng Nai, Biên Hòa: Sáng mùng 2, 3, 4 Tết (07/02 – 09/02/2027). Giá từ 3.290.000đ/khách, cọc 30%. Zalo 0902 898 726.",
+  "desc": "Tour Tết Đà Lạt 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4 Tết. Giá từ 3.290.000đ, cọc 30%. Zalo 0902 898 726.",
   "highlights": [
     "Thiền Trang Trúc Lâm Đông Tuệ",
     "Thác Pongour",
@@ -199,9 +199,21 @@
       ]
     },
     {
+      "type": "h3",
+      "text": "🔗 XEM THÊM"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"https://todaytourist.com/vi/tour-tet-2027/\"><strong>Tất cả 10 tour Tết Âm lịch 2027 khởi hành từ Đồng Nai</strong></a>",
+        "Đi ngày thường (ngoài Tết): <a href=\"https://todaytourist.com/vi/tours/tour-da-lat-3n2d/\"><strong>Tour Đà Lạt 3 ngày 2 đêm từ Đồng Nai</strong></a>"
+      ]
+    },
+    {
       "type": "p",
       "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 78 76 47</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Tết Đà Lạt 2027 từ Đồng Nai – giá từ 3.290.000đ"
 }

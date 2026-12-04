@@ -7,7 +7,7 @@
   "duration": "3 ngày 3 đêm",
   "price": "3.290.000đ/khách",
   "image": "tour-tet-2027-quy-nhon-phu-yen-3n3d-cover.webp",
-  "desc": "Tour Tết Đinh Mùi 2027 Quy Nhơn – Phú Yên 3N3Đ khởi hành từ TP. Đồng Nai, Biên Hòa: Tối mùng 1, 2, 3, 4, 6 Tết (06/02, 07/02, 08/02, 09/02, 11/02/2027). Giá từ 3.290.000đ/khách, cọc 30%. Zalo 0902 898 726.",
+  "desc": "Tour Tết Quy Nhơn – Phú Yên 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4, 6 Tết. Giá từ 3.290.000đ, cọc 30%. Zalo 0902 898 726.",
   "highlights": [
     "Mũi Điện",
     "Tháp Nghinh Phong",
@@ -214,9 +214,21 @@
       ]
     },
     {
+      "type": "h3",
+      "text": "🔗 XEM THÊM"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"https://todaytourist.com/vi/tour-tet-2027/\"><strong>Tất cả 10 tour Tết Âm lịch 2027 khởi hành từ Đồng Nai</strong></a>",
+        "Đi ngày thường (ngoài Tết): <a href=\"https://todaytourist.com/vi/tours/tour-quy-nhon-3n3d/\"><strong>Tour Quy Nhơn 3 ngày 3 đêm từ Đồng Nai</strong></a>"
+      ]
+    },
+    {
       "type": "p",
       "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 78 76 47</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Tết Quy Nhơn – Phú Yên 2027 từ Đồng Nai – giá từ 3.290.000đ"
 }
