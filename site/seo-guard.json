@@ -1,5 +1,5 @@
 {
-  "_comment": "Trang bán hàng chủ lực của TodayTourist (Thuê xe + 7 cụm tour). 'must' = tiêu đề phải chứa ít nhất 1 cụm; 'all' = phải chứa mọi cụm. 'title' = mốc tiêu đề đã duyệt; muốn đổi tiêu đề phải được Anh Văn duyệt rồi chạy 'node scripts/seo-guard.mjs --update'.",
+  "_comment": "Trang bán hàng chủ lực của TodayTourist (Thuê xe + 7 cụm tour). 'must' = tiêu đề phải chứa ít nhất 1 cụm; 'all' = phải chứa mọi cụm. 'title' = mốc tiêu đề đã duyệt; muốn đổi tiêu đề phải được Anh Văn duyệt, build lại, rồi chạy 'node scripts/seo-guard.mjs --approve-title <URL>' cho từng URL đã duyệt (chỉ ghi title; không ghi canonical/robots/sitemap).",
   "pages": [
     {
       "group": "Thuê xe",
