@@ -7,7 +7,7 @@
   "duration": "3 ngày 3 đêm",
   "price": "2.690.000đ/khách",
   "image": "tour-tet-2027-nha-trang-3n3d-cover.webp",
-  "desc": "Tour Tết Đinh Mùi 2027 Nha Trang 3N3Đ khởi hành từ TP. Đồng Nai, Biên Hòa: Tối mùng 1, 2, 3, 4 Tết (06/02 – 09/02/2027) và tối mùng 6 Tết (11/02/2027). Giá từ 2.690.000đ/khách, cọc 30%. Zalo 0902 898 726.",
+  "desc": "Tour Tết Nha Trang 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết, mùng 6 Tết. Giá từ 2.690.000đ, cọc 30%. Zalo 0902 898 726.",
   "highlights": [
     "Chùa Long Sơn",
     "Nhà thờ Núi",
@@ -219,9 +219,21 @@
       ]
     },
     {
+      "type": "h3",
+      "text": "🔗 XEM THÊM"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"https://todaytourist.com/vi/tour-tet-2027/\"><strong>Tất cả 10 tour Tết Âm lịch 2027 khởi hành từ Đồng Nai</strong></a>",
+        "Đi ngày thường (ngoài Tết): <a href=\"https://todaytourist.com/vi/tours/tour-hanh-trinh-bien-xanh-nha-trang-3n2d/\"><strong>Tour Nha Trang 3 ngày 2 đêm từ Đồng Nai</strong></a>"
+      ]
+    },
+    {
       "type": "p",
       "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 78 76 47</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Tết Nha Trang 2027 từ Đồng Nai – giá từ 2.690.000đ"
 }

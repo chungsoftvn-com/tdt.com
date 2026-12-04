@@ -7,7 +7,7 @@
   "duration": "2 ngày 1 đêm",
   "price": "2.150.000đ/khách",
   "image": "tour-tet-2027-phan-thiet-mui-ne-2n1d-cover.webp",
-  "desc": "Tour Tết Đinh Mùi 2027 Phan Thiết – Mũi Né 2N1Đ khởi hành từ TP. Đồng Nai, Biên Hòa: Sáng mùng 2, 3, 4, 5, 6 Tết (07/02 – 11/02/2027). Giá từ 2.150.000đ/khách, cọc 30%. Zalo 0902 898 726.",
+  "desc": "Tour Tết Phan Thiết Mũi Né 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4, 5, 6 Tết. Giá từ 2.150.000đ, cọc 30%. Zalo 0902 898 726.",
   "highlights": [
     "Bikini Beach",
     "NovaWorld Phan Thiết",
@@ -200,9 +200,21 @@
       ]
     },
     {
+      "type": "h3",
+      "text": "🔗 XEM THÊM"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"https://todaytourist.com/vi/tour-tet-2027/\"><strong>Tất cả 10 tour Tết Âm lịch 2027 khởi hành từ Đồng Nai</strong></a>",
+        "Đi ngày thường (ngoài Tết): <a href=\"https://todaytourist.com/vi/tours/tour-phan-thiet-2n1d/\"><strong>Tour Phan Thiết 2 ngày 1 đêm từ Đồng Nai</strong></a>"
+      ]
+    },
+    {
       "type": "p",
       "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 78 76 47</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Tết Phan Thiết Mũi Né 2027 từ Đồng Nai – giá từ 2.150.000đ"
 }
