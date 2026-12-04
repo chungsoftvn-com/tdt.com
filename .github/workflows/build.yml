@@ -79,10 +79,10 @@ jobs:
         working-directory: site
         run: node scripts/optimize-responsive-images.mjs
 
-      # Chốt chặn SEO 16 trang chủ lực (Tour + Thuê xe), hiệu lực đến 15/01/2027.
+      # Chốt chặn SEO 16 trang chủ lực (Tour + Thuê xe). Không có hạn; 15/01/2027 chỉ là mốc đánh giá lại.
       # CHẶN deploy: title đổi khi chưa duyệt, mất từ khóa, noindex, sai canonical, rơi khỏi sitemap → build thất bại,
       # bước Upload/Deploy phía sau không chạy, site giữ bản cũ. Đổi title đã được Anh Văn duyệt:
-      # chạy `node scripts/seo-guard.mjs --update` trên bản build mới và commit lại site/seo-guard.json.
+      # chạy `node scripts/seo-guard.mjs --approve-title <URL>` trên bản build mới và commit lại site/seo-guard.json.
       - name: SEO guard (trang chủ lực)
         working-directory: site
         run: node scripts/seo-guard.mjs
