@@ -9,14 +9,16 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "npm run build:astro && node scripts/copy-vi-to-root.mjs && node scripts/build-legacy-redirects.mjs && node scripts/build-en-redirects.mjs && node scripts/copy-extra-assets.mjs && node scripts/optimize-responsive-images.mjs",
+    "build": "npm run build:astro && node scripts/copy-vi-to-root.mjs && node scripts/build-legacy-redirects.mjs && node scripts/build-en-redirects.mjs && node scripts/copy-extra-assets.mjs && node scripts/optimize-responsive-images.mjs && node scripts/seo-guard.mjs",
     "build:astro": "astro build",
     "preview": "npm run build && wrangler dev",
     "optimize:images": "python scripts/optimize-images.py",
     "brand:assets": "python scripts/make-brand-assets.py",
     "check": "astro check",
     "deploy": "npm run build && wrangler deploy",
-    "cf-typegen": "wrangler types"
+    "cf-typegen": "wrangler types",
+    "seo:guard": "node scripts/seo-guard.mjs",
+    "test:seo-guard": "node --test tests/seo-guard.test.mjs"
   },
   "dependencies": {
     "@astrojs/cloudflare": "12",
