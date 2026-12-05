@@ -26,51 +26,6 @@
     "options_intro": "Chưa chắc chọn xe nào? Gửi số khách và hành lý, TodayTourist tư vấn loại xe phù hợp.",
     "options": [
       {
-        "id": "16-cho",
-        "anchor": "xe-16-cho",
-        "name": "Xe 16 chỗ",
-        "fit": "Nhóm nhỏ, gia đình, công tác",
-        "desc": "Gọn cho gia đình nhiều thế hệ, nhóm bạn, đoàn công tác hoặc đưa đón sân bay.",
-        "cta": "Báo giá xe 16 chỗ",
-        "photos": [
-          {
-            "src": "/content/vi/images/xe-16-cho-todaytourist-1.webp",
-            "alt": "Xe 16 chỗ Hyundai Solati của TodayTourist",
-            "caption": "Xe 16 chỗ – Hyundai Solati"
-          },
-          {
-            "src": "/content/vi/images/xe-16-cho-ford-transit-todaytourist.webp",
-            "alt": "Xe 16 chỗ Ford Transit đời mới của TodayTourist",
-            "caption": "Xe 16 chỗ – Ford Transit"
-          },
-          {
-            "src": "/content/vi/images/xe-16-cho-noi-that-todaytourist-1.webp",
-            "alt": "Nội thất ghế bọc da xe 16 chỗ",
-            "caption": "Xe 16 chỗ – nội thất"
-          },
-          {
-            "src": "/content/vi/images/xe-16-cho-noi-that-todaytourist-2.webp",
-            "alt": "Nội thất xe 16 chỗ có đèn trần LED",
-            "caption": "Xe 16 chỗ – nội thất đèn LED"
-          }
-        ]
-      },
-      {
-        "id": "29-cho",
-        "anchor": "xe-29-cho",
-        "name": "Xe 29 chỗ",
-        "fit": "Đoàn vừa",
-        "desc": "Cho đoàn công ty, hội nhóm, gia đình đông người đi tham quan trong ngày hoặc nhiều ngày.",
-        "cta": "Báo giá xe 29 chỗ",
-        "photos": [
-          {
-            "src": "/content/vi/images/xe-29-cho-todaytourist-1.webp",
-            "alt": "Xe 29 chỗ TodayTourist – ngoại thất",
-            "caption": "Xe 29 chỗ"
-          }
-        ]
-      },
-      {
         "id": "45-cho",
         "anchor": "xe-45-cho",
         "name": "Xe 45 chỗ",
@@ -117,6 +72,51 @@
             "src": "/content/vi/images/xe-giuong-nam-todaytourist-2.webp",
             "alt": "Xe giường nằm VIP Limousine chuẩn bị xuất phát ban đêm",
             "caption": "Xe giường nằm – khởi hành đêm"
+          }
+        ]
+      },
+      {
+        "id": "29-cho",
+        "anchor": "xe-29-cho",
+        "name": "Xe 29 chỗ",
+        "fit": "Đoàn vừa",
+        "desc": "Cho đoàn công ty, hội nhóm, gia đình đông người đi tham quan trong ngày hoặc nhiều ngày.",
+        "cta": "Báo giá xe 29 chỗ",
+        "photos": [
+          {
+            "src": "/content/vi/images/xe-29-cho-todaytourist-1.webp",
+            "alt": "Xe 29 chỗ TodayTourist – ngoại thất",
+            "caption": "Xe 29 chỗ"
+          }
+        ]
+      },
+      {
+        "id": "16-cho",
+        "anchor": "xe-16-cho",
+        "name": "Xe 16 chỗ",
+        "fit": "Nhóm nhỏ, gia đình, công tác",
+        "desc": "Gọn cho gia đình nhiều thế hệ, nhóm bạn, đoàn công tác hoặc đưa đón sân bay.",
+        "cta": "Báo giá xe 16 chỗ",
+        "photos": [
+          {
+            "src": "/content/vi/images/xe-16-cho-todaytourist-1.webp",
+            "alt": "Xe 16 chỗ Hyundai Solati của TodayTourist",
+            "caption": "Xe 16 chỗ – Hyundai Solati"
+          },
+          {
+            "src": "/content/vi/images/xe-16-cho-ford-transit-todaytourist.webp",
+            "alt": "Xe 16 chỗ Ford Transit đời mới của TodayTourist",
+            "caption": "Xe 16 chỗ – Ford Transit"
+          },
+          {
+            "src": "/content/vi/images/xe-16-cho-noi-that-todaytourist-1.webp",
+            "alt": "Nội thất ghế bọc da xe 16 chỗ",
+            "caption": "Xe 16 chỗ – nội thất"
+          },
+          {
+            "src": "/content/vi/images/xe-16-cho-noi-that-todaytourist-2.webp",
+            "alt": "Nội thất xe 16 chỗ có đèn trần LED",
+            "caption": "Xe 16 chỗ – nội thất đèn LED"
           }
         ]
       }

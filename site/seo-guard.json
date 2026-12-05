@@ -1,0 +1,185 @@
+{
+  "_comment": "Trang bán hàng chủ lực của TodayTourist (Thuê xe + 7 cụm tour). 'must' = tiêu đề phải chứa ít nhất 1 cụm; 'all' = phải chứa mọi cụm. 'title' = mốc tiêu đề đã duyệt; muốn đổi tiêu đề phải được Anh Văn duyệt, build lại, rồi chạy 'node scripts/seo-guard.mjs --approve-title <URL>' cho từng URL đã duyệt (chỉ ghi title; không ghi canonical/robots/sitemap).",
+  "pages": [
+    {
+      "group": "Thuê xe",
+      "path": "/vi/cho-thue-xe/",
+      "must": [
+        "thuê xe"
+      ],
+      "all": [
+        "45 chỗ",
+        "giường nằm"
+      ],
+      "title": "Thuê xe 16, 29, 45 chỗ và xe giường nằm | TodayTourist",
+      "canonical": "https://todaytourist.com/vi/cho-thue-xe/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Phan Thiết – Mũi Né",
+      "path": "/vi/tours/tour-phan-thiet-2n1d/",
+      "must": [
+        "tour phan thiết 2 ngày 1 đêm"
+      ],
+      "title": "Tour Phan Thiết 2 ngày 1 đêm từ Biên Hòa, Đồng Nai, TP.HCM – 1.990.000đ",
+      "canonical": "https://todaytourist.com/vi/tours/tour-phan-thiet-2n1d/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Phan Thiết – Mũi Né",
+      "path": "/vi/tours/tour-phan-thiet-1-ngay/",
+      "must": [
+        "phan thiết 1 ngày"
+      ],
+      "title": "Tour Phan Thiết 1 ngày từ TP.HCM, Đồng Nai – Mũi Né, Hòn Rơm",
+      "canonical": "https://todaytourist.com/vi/tours/tour-phan-thiet-1-ngay/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Phan Thiết – Mũi Né",
+      "path": "/vi/tours/tour-phan-thiet-3n2d/",
+      "must": [
+        "phan thiết 3 ngày 2 đêm"
+      ],
+      "title": "Tour Phan Thiết 3 ngày 2 đêm – Mũi Né, Bàu Trắng, Lâu Đài Rượu Vang",
+      "canonical": "https://todaytourist.com/vi/tours/tour-phan-thiet-3n2d/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Phan Thiết – Mũi Né",
+      "path": "/vi/tours/tour-co-thach-dinh-thay-thim-2n1d/",
+      "must": [
+        "2 ngày 1 đêm"
+      ],
+      "title": "Cổ Thạch – Dinh Thầy Thím: tour 2 ngày 1 đêm từ Biên Hòa, Đồng Nai, TP.HCM",
+      "canonical": "https://todaytourist.com/vi/tours/tour-co-thach-dinh-thay-thim-2n1d/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Nha Trang",
+      "path": "/vi/tours/tour-hanh-trinh-bien-xanh-nha-trang-3n2d/",
+      "must": [
+        "nha trang 3 ngày 2 đêm"
+      ],
+      "title": "Tour Nha Trang 3 ngày 2 đêm – VinWonders, Du Ngoạn Biển Đảo từ Đồng Nai",
+      "canonical": "https://todaytourist.com/vi/tours/tour-hanh-trinh-bien-xanh-nha-trang-3n2d/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Đà Lạt",
+      "path": "/vi/tours/tour-da-lat-3n2d/",
+      "must": [
+        "đà lạt 3 ngày 2 đêm"
+      ],
+      "title": "Tour Đà Lạt 3 ngày 2 đêm từ Đồng Nai, TP.HCM – giá từ 2.990.000đ",
+      "canonical": "https://todaytourist.com/vi/tours/tour-da-lat-3n2d/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Vũng Tàu – Long Hải – Hồ Tràm",
+      "path": "/vi/tours/tour-vung-tau-1-ngay/",
+      "must": [
+        "vũng tàu 1 ngày"
+      ],
+      "title": "Tour Vũng Tàu 1 ngày từ TP.HCM, Đồng Nai – giá từ 650.000đ",
+      "canonical": "https://todaytourist.com/vi/tours/tour-vung-tau-1-ngay/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Vũng Tàu – Long Hải – Hồ Tràm",
+      "path": "/vi/tours/tour-long-hai-phuoc-hai-2-ngay-1-dem/",
+      "must": [
+        "2 ngày 1 đêm"
+      ],
+      "title": "Tour Long Hải – Phước Hải 2 ngày 1 đêm từ TP.HCM, Đồng Nai",
+      "canonical": "https://todaytourist.com/vi/tours/tour-long-hai-phuoc-hai-2-ngay-1-dem/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Miền Tây",
+      "path": "/vi/tours/tour-con-phung-ben-tre-1-ngay/",
+      "must": [
+        "1 ngày"
+      ],
+      "title": "Tour Cồn Phụng – Bến Tre 1 Ngày – Cù Lao Thới Sơn, Chùa Vĩnh Tràng",
+      "canonical": "https://todaytourist.com/vi/tours/tour-con-phung-ben-tre-1-ngay/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Miền Tây",
+      "path": "/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/",
+      "must": [
+        "2 ngày 1 đêm"
+      ],
+      "title": "Tour Tiền Giang – Cần Thơ 2 ngày 1 đêm – Chợ Nổi Cái Răng từ Đồng Nai",
+      "canonical": "https://todaytourist.com/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Quy Nhơn – Phú Yên",
+      "path": "/vi/tours/tour-quy-nhon-3n3d/",
+      "must": [
+        "quy nhơn"
+      ],
+      "title": "Tour Quy Nhơn 3 ngày 3 đêm từ TP. Đồng Nai, Biên Hòa, TP.HCM",
+      "canonical": "https://todaytourist.com/vi/tours/tour-quy-nhon-3n3d/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Biển đảo",
+      "path": "/vi/tours/tour-con-dao-2n2d/",
+      "must": [
+        "côn đảo"
+      ],
+      "title": "Tour Côn Đảo 2 ngày 2 đêm – Tàu Cao Tốc, Viếng Mộ Cô Sáu từ Đồng Nai",
+      "canonical": "https://todaytourist.com/vi/tours/tour-con-dao-2n2d/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Biển đảo",
+      "path": "/vi/tours/tour-dao-phu-quy-3n2d/",
+      "must": [
+        "phú quý"
+      ],
+      "title": "Tour Đảo Phú Quý 3 ngày 2 đêm – Tàu Cao Tốc, Phong Điện từ Đồng Nai",
+      "canonical": "https://todaytourist.com/vi/tours/tour-dao-phu-quy-3n2d/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Biển đảo",
+      "path": "/vi/tours/tour-ninh-chu-vinh-hy-3n2d/",
+      "must": [
+        "ninh chữ"
+      ],
+      "title": "Tour Ninh Chữ – Vĩnh Hy 3 ngày 2 đêm từ Biên Hòa, TP.HCM – giá từ 3.570.000đ",
+      "canonical": "https://todaytourist.com/vi/tours/tour-ninh-chu-vinh-hy-3n2d/",
+      "robots": "index, follow",
+      "sitemap": true
+    },
+    {
+      "group": "Biển đảo",
+      "path": "/vi/tours/tour-phu-quoc-3n2d-may-bay/",
+      "must": [
+        "phú quốc"
+      ],
+      "title": "Tour Phú Quốc 3 ngày 2 đêm bay từ TP. Đồng Nai, Biên Hòa, TP.HCM",
+      "canonical": "https://todaytourist.com/vi/tours/tour-phu-quoc-3n2d-may-bay/",
+      "robots": "index, follow",
+      "sitemap": true
+    }
+  ]
+}
