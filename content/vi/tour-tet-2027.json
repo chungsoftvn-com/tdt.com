@@ -1,8 +1,65 @@
 {
   "title": "Tour Tết 2027 từ Biên Hòa, Đồng Nai, TP.HCM – TodayTourist",
+  "menu_label": "Tour Tết 2027",
   "hero_kicker": "Tour Tết 2027",
   "hero_title": "Tour Tết 2027 từ Biên Hòa, Đồng Nai, TP.HCM",
-  "hero_text": "Tết Âm Đinh Mùi 2027: 10 tour Đà Lạt, Phan Thiết, Nha Trang, Quy Nhơn – Phú Yên, Tây Nguyên, Phú Quốc, Miền Tây, Châu Đốc, Tây Ninh, Vũng Tàu – đón khách tại Đồng Nai. Zalo 0902 898 726.",
+  "hero_text": "Tết Âm Đinh Mùi 2027: 12 tour Đà Lạt, Phan Thiết, Nha Trang, Quy Nhơn – Phú Yên, Côn Đảo, Phú Quốc, Tây Nguyên, Bảo Lộc, Miền Tây, Châu Đốc, Tây Ninh, Vũng Tàu – đón khách tại Đồng Nai. Zalo 0902 898 726.",
+  "intro": [
+    {
+      "type": "p",
+      "text": "Mùng 1 Tết Đinh Mùi rơi vào thứ Bảy 06/02/2027. Các tour Tết của TodayTourist đi xe, đón khách tại Biên Hòa (TP. Đồng Nai) và dọc tuyến, có hướng dẫn viên đi cùng đoàn. Chọn nhanh theo kiểu chuyến đi bên dưới: đi biển, lên cao nguyên, du xuân Miền Tây hay đi về trong ngày."
+    }
+  ],
+  "groups": [
+    {
+      "id": "tet-di-bien",
+      "heading": "Tour Tết đi biển, biển đảo",
+      "text": "Phan Thiết – Mũi Né, Nha Trang, Quy Nhơn – Phú Yên, Côn Đảo và Phú Quốc.",
+      "tour_slugs": [
+        "tour-tet-2027-phan-thiet-mui-ne-2n1d",
+        "tour-tet-2027-nha-trang-3n3d",
+        "tour-tet-2027-quy-nhon-phu-yen-3n3d",
+        "tour-tet-2027-con-dao-2n2d",
+        "tour-tet-2027-phu-quoc-3n3d"
+      ]
+    },
+    {
+      "id": "tet-cao-nguyen",
+      "heading": "Tour Tết Đà Lạt, Tây Nguyên",
+      "text": "Đà Lạt và cung Măng Đen – Pleiku – Buôn Ma Thuột.",
+      "tour_slugs": [
+        "tour-tet-2027-da-lat-3n2d",
+        "tour-tet-2027-mang-den-pleiku-buon-ma-thuot-3n3d"
+      ]
+    },
+    {
+      "id": "tet-mien-tay",
+      "heading": "Tour Tết Miền Tây, hành hương lễ chùa",
+      "text": "Mỹ Tho – Bến Tre – Cần Thơ, Châu Đốc viếng Bà và 10 cảnh chùa Bảo Lộc.",
+      "tour_slugs": [
+        "tour-tet-2027-mien-tay-my-tho-ben-tre-can-tho-2n1d",
+        "tour-tet-2027-chau-doc-vieng-ba-1n1d",
+        "tour-tet-2027-hanh-huong-10-canh-chua-bao-loc-1n1d"
+      ]
+    },
+    {
+      "id": "tet-1-ngay",
+      "heading": "Tour Tết đi về trong ngày",
+      "text": "Tây Ninh – Núi Bà Đen và Vũng Tàu, phù hợp gia đình có người lớn tuổi, trẻ nhỏ.",
+      "tour_slugs": [
+        "tour-tet-2027-tay-ninh-nui-ba-den-1-ngay",
+        "tour-tet-2027-vung-tau-cong-vien-nuoc-sun-world-1-ngay"
+      ]
+    }
+  ],
+  "news_match": [
+    "tet-2027",
+    "dip-le-tet",
+    "le-tet"
+  ],
+  "news_limit": 12,
+  "news_heading": "Cẩm nang đi chơi Tết",
+  "cta_label": "Giữ chỗ tour Tết 2027",
   "content": [
     {
       "type": "h2",
@@ -14,7 +71,7 @@
     },
     {
       "type": "h2",
-      "text": "Tour Tết Âm lịch Đinh Mùi 2027 – 10 hành trình khởi hành từ Đồng Nai"
+      "text": "Tour Tết Âm lịch Đinh Mùi 2027 – 12 hành trình khởi hành từ Đồng Nai"
     },
     {
       "type": "p",
@@ -189,6 +246,40 @@
     {
       "type": "p",
       "text": "👉 <a href=\"https://todaytourist.com/vi/tours/tour-tet-2027-vung-tau-cong-vien-nuoc-sun-world-1-ngay/\"><strong>Xem chi tiết tour Tết Vũng Tàu – Công viên nước Sun World 1 ngày</strong></a>"
+    },
+    {
+      "type": "h3",
+      "text": "Côn Đảo 2 ngày 2 đêm – từ 3.090.000đ/khách"
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/con-dao-2n2d-todaytourist.webp",
+      "alt": "Tour Tết 2027 Côn Đảo 2 ngày 2 đêm – TodayTourist"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khởi hành:</strong> Tối mùng 2, 3, 4 Tết (07/02 – 09/02/2027). Xe giường nằm – tàu cao tốc Trần Đề – Nghĩa trang Hàng Dương – Miếu Bà Phi Yến – Bãi Đầm Trầu – Nhà tù Côn Đảo."
+    },
+    {
+      "type": "p",
+      "text": "👉 <a href=\"https://todaytourist.com/vi/tours/tour-tet-2027-con-dao-2n2d/\"><strong>Xem chi tiết tour Tết Côn Đảo 2 ngày 2 đêm</strong></a>"
+    },
+    {
+      "type": "h3",
+      "text": "Hành hương 10 cảnh chùa Bảo Lộc 1 ngày 1 đêm – 1.090.000đ/khách"
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/tour-hanh-huong-10-canh-chua-bao-loc-1n1d-cover.jpg",
+      "alt": "Tour Tết 2027 hành hương 10 cảnh chùa Bảo Lộc – TodayTourist"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4 Tết (06/02 – 09/02/2027). Linh Quy Pháp Ấn – Chùa Di Đà – Tu viện Bát Nhã – Chùa Trà – Chùa Phổ Hiền."
+    },
+    {
+      "type": "p",
+      "text": "👉 <a href=\"https://todaytourist.com/vi/tours/tour-tet-2027-hanh-huong-10-canh-chua-bao-loc-1n1d/\"><strong>Xem chi tiết tour Tết hành hương Bảo Lộc</strong></a>"
     },
     {
       "type": "h3",
