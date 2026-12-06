@@ -1,5 +1,5 @@
 ---
-import { getContent, getNews, getNewsItem, href } from '@/lib/content.js';
+import { getContent, getDestinationForNews, getNews, getNewsItem, href } from '@/lib/content.js';
 import { newsLd } from '@/lib/seo.js';
 import { relatedItems } from '@/features/discovery/article-tools.js';
 import BaseLayout from './BaseLayout.astro';
@@ -19,6 +19,8 @@ if (!item) {
 }
 const listUrl = href(lang, 'tin-tuc');
 const others = relatedItems(item, getNews(lang));
+// Công thức phân cấp (V201/V209): bài cẩm nang luôn trỏ link về trang điểm đến (C3).
+const dest = getDestinationForNews(lang, slug);
 
 // Markdown-lite + escape (an toàn XSS) cho body do admin nhập.
 function esc(s: string): string {
@@ -83,6 +85,19 @@ function renderBody(body: string): string {
       ) : (
         <div class="news-body" set:html={renderBody(item.body)} />
       )}
+      {
+        dest && (
+          <aside class="mt-10 rounded-2xl border border-sea/30 bg-paper p-6 text-center">
+            <p class="text-ink">{c.cta_view_all} {dest.name} đang mở bán – so sánh số ngày, cách đi và giá ở một trang.</p>
+            <a
+              href={href(lang, dest.slug)}
+              class="mt-4 inline-flex min-h-12 items-center rounded-full bg-accent px-7 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97]"
+            >
+              {c.cta_view_all} {dest.name}
+            </a>
+          </aside>
+        )
+      }
       <a
         href={listUrl}
         class="mt-10 inline-flex items-center gap-2 rounded-full border border-ink/15 px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-sea hover:bg-sea hover:text-white"
