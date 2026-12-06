@@ -1,0 +1,127 @@
+{
+  "title": "Tour Nha Trang từ Biên Hòa, Đồng Nai, TP.HCM",
+  "menu_label": "Tour Nha Trang",
+  "hero_kicker": "Tour Nha Trang",
+  "hero_title": "Tour Nha Trang từ Biên Hòa, Đồng Nai, TP.HCM",
+  "hero_text": "Tổng hợp tour Nha Trang của TodayTourist: 3 ngày 2 đêm đi xe hoặc bay, tour tàu hỏa từ ga Biên Hòa, tour kết hợp Bình Ba, Đà Lạt, Quy Nhơn – Phú Yên. Đón khách tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+  "region": "nam-trung-bo",
+  "groups": [
+    {
+      "id": "di-xe",
+      "heading": "Tour Nha Trang đi xe từ Biên Hòa, TP.HCM",
+      "text": "Tour ghép hằng tuần, đón tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+      "tour_slugs": [
+        "tour-nha-trang-diep-son-doc-let-3n2d",
+        "tour-nha-trang-tam-bun-hon-tam-3n2d",
+        "tour-nha-trang-bai-dai-cam-ranh-3n2d",
+        "tour-hanh-trinh-bien-xanh-nha-trang-3n2d"
+      ]
+    },
+    {
+      "id": "bay-tau-hoa",
+      "heading": "Tour Nha Trang đi máy bay hoặc tàu hỏa",
+      "text": "Giá tour chưa gồm vé máy bay / vé tàu.",
+      "tour_slugs": [
+        "tour-nha-trang-bien-dao-3n2d",
+        "tour-nha-trang-tau-hoa-4n3d-p2"
+      ]
+    },
+    {
+      "id": "lien-tuyen",
+      "heading": "Tour kết hợp Nha Trang với Bình Ba, Đà Lạt, Quy Nhơn",
+      "text": "",
+      "tour_slugs": [
+        "tour-binh-ba-nha-trang-3n3d",
+        "tour-da-lat-nha-trang-3n3d",
+        "tour-da-lat-nha-trang-4n3d",
+        "tour-quy-nhon-phu-yen-nha-trang-4n4d"
+      ]
+    },
+    {
+      "id": "tet-2027",
+      "heading": "Tour Tết 2027 Nha Trang",
+      "text": "",
+      "tour_slugs": [
+        "tour-tet-2027-nha-trang-3n3d"
+      ]
+    }
+  ],
+  "news_match": [
+    "nha-trang"
+  ],
+  "news_limit": 30,
+  "news_heading": "Cẩm nang du lịch Nha Trang",
+  "cta_label": "Gửi yêu cầu đặt tour Nha Trang",
+  "intro": [
+    {
+      "type": "h2",
+      "text": "Tour Nha Trang khởi hành từ Biên Hòa, TP. Đồng Nai và TP.HCM"
+    },
+    {
+      "type": "p",
+      "text": "Nha Trang hợp cho chuyến biển đảo 3–4 ngày với nhiều lựa chọn: tham quan vịnh, tắm bùn khoáng, VinWonders hay bãi biển hoang sơ Bãi Dài – Cam Ranh. Trang này gom toàn bộ tour Nha Trang của TodayTourist để anh chị so sánh cách đi, lịch trình và mức giá."
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Đi xe 3 ngày 2 đêm:</strong> <a href=\"/vi/tours/tour-nha-trang-diep-son-doc-let-3n2d/\">Điệp Sơn – Dốc Lết</a>, <a href=\"/vi/tours/tour-nha-trang-tam-bun-hon-tam-3n2d/\">Hòn Tằm – tắm bùn khoáng</a>, <a href=\"/vi/tours/tour-nha-trang-bai-dai-cam-ranh-3n2d/\">Bãi Dài – Cam Ranh</a>, <a href=\"/vi/tours/tour-hanh-trinh-bien-xanh-nha-trang-3n2d/\">VinWonders</a>; giá từ 3.390.000đ/khách.",
+        "<strong>Bay từ TP.HCM:</strong> <a href=\"/vi/tours/tour-nha-trang-bien-dao-3n2d/\">tour Nha Trang 3 ngày 2 đêm</a> – bay Cam Ranh, giá tour chưa gồm vé bay.",
+        "<strong>Đi tàu hỏa từ ga Biên Hòa:</strong> <a href=\"/vi/tours/tour-nha-trang-tau-hoa-4n3d-p2/\">tour Nha Trang tàu hỏa 3 ngày 3 đêm</a>, giá tour chưa gồm vé tàu."
+      ]
+    }
+  ],
+  "content": [
+    {
+      "type": "h2",
+      "text": "Điểm đón khách tour Nha Trang"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực Biên Hòa – TP. Đồng Nai:</strong> trụ sở TodayTourist (80 Đặng Nguyên, KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata và đón tận nơi trong nội ô khu vực Biên Hòa."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực TP.HCM:</strong> Ngã tư Hàng Xanh và khu vực Suối Tiên (Xa lộ Hà Nội)."
+    },
+    {
+      "type": "p",
+      "text": "Tour tàu hỏa đón và trả khách tại ga Biên Hòa."
+    },
+    {
+      "type": "h2",
+      "text": "Tour Nha Trang cho đoàn công ty, trường học"
+    },
+    {
+      "type": "p",
+      "text": "Ngoài tour ghép, TodayTourist tổ chức tour Nha Trang riêng cho doanh nghiệp, cơ quan, trường học và đoàn thể: chọn ngày đi, khách sạn, thực đơn và thêm <a href=\"/vi/to-chuc-team-building/\">Team Building</a>, <a href=\"/vi/to-chuc-gala-dinner/\">Gala Dinner</a> hoặc lửa trại theo yêu cầu. Đoàn cần xe riêng có thể xem dịch vụ <a href=\"/vi/cho-thue-xe/\">thuê xe 16, 29, 45 chỗ và xe giường nằm</a>."
+    },
+    {
+      "type": "h2",
+      "text": "Câu hỏi thường gặp về tour Nha Trang"
+    },
+    {
+      "type": "h3",
+      "text": "Đi Nha Trang nên đi xe, tàu hỏa hay máy bay?"
+    },
+    {
+      "type": "p",
+      "text": "Đi xe tiện cho đoàn đón tận nơi ở Biên Hòa và giá trọn gói. Tàu hỏa từ ga Biên Hòa đi đêm, tiết kiệm thời gian ban ngày. Máy bay nhanh nhất nhưng giá tour chưa gồm vé bay. Anh chị xem từng tour để chọn cách đi phù hợp."
+    },
+    {
+      "type": "h3",
+      "text": "Tour Nha Trang có ghép khách lẻ không?"
+    },
+    {
+      "type": "p",
+      "text": "Có. Các tour ghép khởi hành hằng tuần khi đủ từ 20 khách. Nhóm dưới 20 khách (khoảng 10–15 người) được tư vấn đi xe 16 hoặc 18 chỗ tổ chức riêng."
+    },
+    {
+      "type": "h3",
+      "text": "Làm sao để đặt tour Nha Trang?"
+    },
+    {
+      "type": "p",
+      "text": "Anh chị gửi yêu cầu qua <a href=\"/vi/dat-tour/\">form đặt tour</a>, gọi hotline 0913 787 647 hoặc nhắn Zalo TodayTourist 0902 898 726 kèm ngày đi, số khách và điểm đón mong muốn."
+    }
+  ]
+}

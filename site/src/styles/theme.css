@@ -141,6 +141,12 @@
 .dv-nav-item:focus-within .dv-mega {
   display: block;
 }
+/* Mega menu nhiều nhóm (Vùng + Điểm đến nổi bật — V201) → các cột cạnh nhau. */
+.dv-nav-item:hover .dv-mega:has(> div + div),
+.dv-nav-item:focus-within .dv-mega:has(> div + div) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(13rem, 1fr));
+}
 .dv-mega a {
   display: flex;
   justify-content: space-between;

@@ -1,0 +1,123 @@
+{
+  "title": "Tour Vũng Tàu – Long Hải – Hồ Tràm từ Biên Hòa, Đồng Nai",
+  "menu_label": "Tour Vũng Tàu",
+  "hero_kicker": "Tour Vũng Tàu",
+  "hero_title": "Tour Vũng Tàu – Long Hải – Hồ Tràm từ Biên Hòa, Đồng Nai",
+  "hero_text": "Tổng hợp tour biển gần Đồng Nai của TodayTourist: Vũng Tàu, Long Hải – Phước Hải, Hồ Cốc – Hồ Tràm, Hồ Mây – Long Sơn; đi 1 ngày hoặc 2 ngày 1 đêm. Đón khách tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+  "region": "dong-nam-bo",
+  "groups": [
+    {
+      "id": "vung-tau",
+      "heading": "Tour Vũng Tàu",
+      "text": "",
+      "tour_slugs": [
+        "tour-vung-tau-1-ngay",
+        "tour-vung-tau-2n1d",
+        "tour-vung-tau-ho-may-dao-long-son-1-ngay"
+      ]
+    },
+    {
+      "id": "long-hai-phuoc-hai",
+      "heading": "Tour Long Hải – Phước Hải",
+      "text": "",
+      "tour_slugs": [
+        "tour-long-hai-phuoc-hai-1-ngay",
+        "tour-long-hai-phuoc-hai-2-ngay-1-dem"
+      ]
+    },
+    {
+      "id": "ho-coc-ho-tram",
+      "heading": "Tour Hồ Cốc – Hồ Tràm",
+      "text": "",
+      "tour_slugs": [
+        "tour-ho-coc-ho-tram-1-ngay",
+        "tour-ho-coc-ho-tram-2n1d"
+      ]
+    },
+    {
+      "id": "tet-2027",
+      "heading": "Tour Tết 2027 Vũng Tàu",
+      "text": "",
+      "tour_slugs": [
+        "tour-tet-2027-vung-tau-cong-vien-nuoc-sun-world-1-ngay"
+      ]
+    }
+  ],
+  "news_match": [
+    "vung-tau",
+    "long-hai",
+    "ho-tram",
+    "ho-coc"
+  ],
+  "news_limit": 30,
+  "news_heading": "Cẩm nang du lịch Vũng Tàu – Long Hải – Hồ Tràm",
+  "cta_label": "Gửi yêu cầu đặt tour Vũng Tàu",
+  "intro": [
+    {
+      "type": "h2",
+      "text": "Tour Vũng Tàu, Long Hải, Hồ Tràm khởi hành từ Biên Hòa, TP. Đồng Nai"
+    },
+    {
+      "type": "p",
+      "text": "Vũng Tàu và dải biển Long Hải – Phước Hải – Hồ Tràm là lựa chọn gần nhất cho khách Đồng Nai, TP.HCM muốn đi biển trong ngày hoặc cuối tuần. Trang này gom các tour biển gần của TodayTourist để anh chị so sánh điểm đến, số ngày và mức giá."
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Vũng Tàu:</strong> <a href=\"/vi/tours/tour-vung-tau-1-ngay/\">1 ngày</a> – Bãi Sau, Thích Ca Phật Đài, giá từ 650.000đ/khách; <a href=\"/vi/tours/tour-vung-tau-2n1d/\">2 ngày 1 đêm</a>; <a href=\"/vi/tours/tour-vung-tau-ho-may-dao-long-son-1-ngay/\">Hồ Mây – đảo Long Sơn 1 ngày</a>.",
+        "<strong>Long Hải – Phước Hải:</strong> <a href=\"/vi/tours/tour-long-hai-phuoc-hai-1-ngay/\">1 ngày</a> hoặc <a href=\"/vi/tours/tour-long-hai-phuoc-hai-2-ngay-1-dem/\">2 ngày 1 đêm</a> – Dinh Cô, núi Minh Đạm.",
+        "<strong>Hồ Cốc – Hồ Tràm:</strong> <a href=\"/vi/tours/tour-ho-coc-ho-tram-1-ngay/\">1 ngày</a> hoặc <a href=\"/vi/tours/tour-ho-coc-ho-tram-2n1d/\">2 ngày 1 đêm</a> – đồi cừu, biển hoang sơ."
+      ]
+    }
+  ],
+  "content": [
+    {
+      "type": "h2",
+      "text": "Điểm đón khách tour Vũng Tàu"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực Biên Hòa – TP. Đồng Nai:</strong> trụ sở TodayTourist (80 Đặng Nguyên, KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata và đón tận nơi trong nội ô khu vực Biên Hòa."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực TP.HCM:</strong> Ngã tư Hàng Xanh và khu vực Suối Tiên (Xa lộ Hà Nội)."
+    },
+    {
+      "type": "h2",
+      "text": "Tour Vũng Tàu cho đoàn công ty, trường học"
+    },
+    {
+      "type": "p",
+      "text": "Ngoài tour ghép, TodayTourist tổ chức tour Vũng Tàu riêng cho doanh nghiệp, cơ quan, trường học và đoàn thể: chọn ngày đi, khách sạn, thực đơn và thêm <a href=\"/vi/to-chuc-team-building/\">Team Building</a>, <a href=\"/vi/to-chuc-gala-dinner/\">Gala Dinner</a> hoặc lửa trại theo yêu cầu. Đoàn cần xe riêng có thể xem dịch vụ <a href=\"/vi/cho-thue-xe/\">thuê xe 16, 29, 45 chỗ và xe giường nằm</a>."
+    },
+    {
+      "type": "h2",
+      "text": "Câu hỏi thường gặp về tour Vũng Tàu"
+    },
+    {
+      "type": "h3",
+      "text": "Nên đi Vũng Tàu, Long Hải hay Hồ Tràm?"
+    },
+    {
+      "type": "p",
+      "text": "Vũng Tàu có nhiều điểm tham quan và hàng quán, hợp đi trong ngày. Long Hải – Phước Hải gần hơn, biển êm, có Dinh Cô. Hồ Cốc – Hồ Tràm yên tĩnh, biển hoang sơ, hợp nghỉ dưỡng cuối tuần. Đoàn công ty thường chọn 2 ngày 1 đêm để kết hợp Team Building bãi biển."
+    },
+    {
+      "type": "h3",
+      "text": "Tour Vũng Tàu có ghép khách lẻ không?"
+    },
+    {
+      "type": "p",
+      "text": "Có. Các tour ghép khởi hành hằng tuần khi đủ từ 20 khách. Nhóm dưới 20 khách (khoảng 10–15 người) được tư vấn đi xe 16 hoặc 18 chỗ tổ chức riêng."
+    },
+    {
+      "type": "h3",
+      "text": "Làm sao để đặt tour Vũng Tàu?"
+    },
+    {
+      "type": "p",
+      "text": "Anh chị gửi yêu cầu qua <a href=\"/vi/dat-tour/\">form đặt tour</a>, gọi hotline 0913 787 647 hoặc nhắn Zalo TodayTourist 0902 898 726 kèm ngày đi, số khách và điểm đón mong muốn."
+    }
+  ]
+}

@@ -12,7 +12,8 @@
  *   - trang khu vực      → "tour <vùng>"
  *   - bài Tin tức        → câu hỏi thông tin, trỏ link về trang này
  *
- * Dữ liệu: getDestination() trong lib/content.js (schema ở chú thích DEST_PAGES).
+ * Dữ liệu: getDestination() trong lib/content.js (schema + CÔNG THỨC PHÂN CẤP ở chú thích DEST_PAGES).
+ * Có `groups` (biến thể cấp C4) → mỗi nhóm là 1 mục có neo #id, kèm thanh nhảy nhanh.
  */
 import { getContent, getDestination, href } from '@/lib/content.js';
 import { absUrl } from '@/lib/seo.js';
@@ -54,7 +55,7 @@ const itemListLd = d.tours.length
 
 <BaseLayout
   lang={lang}
-  title={d.hero_kicker || d.hero_title}
+  title={d.name}
   description={d.hero_text}
   jsonLd={itemListLd ? [itemListLd] : []}
 >
@@ -72,10 +73,40 @@ const itemListLd = d.tours.length
 
   <section id="danh-sach-tour" class="px-5 py-14 sm:py-16">
     <div class="mx-auto max-w-6xl">
-      <SectionHeading title={d.tours_heading || d.hero_title} text={d.tours_text || ''} />
-      <div class="mt-8">
-        <ToursGrid lang={lang} tours={d.tours} />
-      </div>
+      {
+        d.groups.length > 1 && (
+          <nav class="mb-10 flex flex-wrap justify-center gap-2" aria-label={d.name}>
+            {d.groups.map((g) => (
+              <a
+                href={`#${g.id}`}
+                class="inline-flex min-h-10 items-center rounded-full border border-ink/15 bg-paper px-4 py-2 text-sm font-medium text-ink transition-colors hover:border-sea hover:text-sea"
+              >
+                {g.heading}
+                <span class="ml-1.5 rounded-full bg-ink/10 px-2 py-0.5 text-xs tabular-nums">{g.tours.length}</span>
+              </a>
+            ))}
+          </nav>
+        )
+      }
+      {
+        d.groups.length ? (
+          d.groups.map((g, i) => (
+            <div id={g.id} class={`scroll-mt-28 ${i ? 'mt-14' : ''}`}>
+              <SectionHeading title={g.heading} text={g.text || ''} />
+              <div class="mt-8">
+                <ToursGrid lang={lang} tours={g.tours} />
+              </div>
+            </div>
+          ))
+        ) : (
+          <>
+            <SectionHeading title={d.tours_heading || d.hero_title} text={d.tours_text || ''} />
+            <div class="mt-8">
+              <ToursGrid lang={lang} tours={d.tours} />
+            </div>
+          </>
+        )
+      }
     </div>
   </section>
 

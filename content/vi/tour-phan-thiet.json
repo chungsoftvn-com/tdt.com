@@ -1,20 +1,48 @@
 {
   "title": "Tour Phan Thiết – Mũi Né từ Biên Hòa, Đồng Nai, TP.HCM",
+  "menu_label": "Tour Phan Thiết",
   "hero_kicker": "Tour Phan Thiết",
   "hero_title": "Tour Phan Thiết – Mũi Né từ Biên Hòa, Đồng Nai, TP.HCM",
   "hero_text": "Tổng hợp tour Phan Thiết – Mũi Né của TodayTourist: 1 ngày, 2 ngày 1 đêm, 3 ngày 2 đêm, đi tàu hỏa từ ga Biên Hòa và tour đoàn riêng. Đón khách tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
-  "tour_slugs": [
-    "tour-phan-thiet-2n1d",
-    "tour-phan-thiet-1-ngay",
-    "tour-phan-thiet-3n2d",
-    "tour-phan-thiet-tau-hoa-2n1d-p1",
-    "tour-phan-thiet-tau-hoa-2n1d-p2",
-    "tour-co-thach-phan-thiet-dinh-thay-thim-3n2d",
-    "tour-tet-2027-phan-thiet-mui-ne-2n1d",
-    "tour-doan-can-tho-phan-thiet-2n1d"
+  "region": "nam-trung-bo",
+  "groups": [
+    {
+      "id": "di-xe",
+      "heading": "Tour Phan Thiết đi xe từ Biên Hòa, TP.HCM",
+      "text": "Tour ghép hằng tuần, đón tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+      "tour_slugs": [
+        "tour-phan-thiet-1-ngay",
+        "tour-phan-thiet-2n1d",
+        "tour-phan-thiet-3n2d",
+        "tour-co-thach-phan-thiet-dinh-thay-thim-3n2d"
+      ]
+    },
+    {
+      "id": "tau-hoa",
+      "heading": "Tour Phan Thiết đi tàu hỏa từ ga Biên Hòa",
+      "text": "Đón và trả khách tại ga Biên Hòa; giá tour chưa gồm vé tàu.",
+      "tour_slugs": [
+        "tour-phan-thiet-tau-hoa-2n1d-p1",
+        "tour-phan-thiet-tau-hoa-2n1d-p2"
+      ]
+    },
+    {
+      "id": "tet-2027",
+      "heading": "Tour Tết 2027 Phan Thiết – Mũi Né",
+      "text": "",
+      "tour_slugs": [
+        "tour-tet-2027-phan-thiet-mui-ne-2n1d"
+      ]
+    },
+    {
+      "id": "tu-can-tho",
+      "heading": "Tour đoàn Phan Thiết khởi hành từ Cần Thơ",
+      "text": "Chương trình đoàn có Team Building, Gala Dinner, đón khách tại Cần Thơ.",
+      "tour_slugs": [
+        "tour-doan-can-tho-phan-thiet-2n1d"
+      ]
+    }
   ],
-  "tours_heading": "Các tour Phan Thiết – Mũi Né đang mở bán",
-  "tours_text": "Giá trên mỗi tour là giá tham khảo theo chương trình đang đăng; giá đoàn riêng báo theo số khách, ngày đi và dịch vụ chọn.",
   "news_match": [
     "phan-thiet",
     "mui-ne"
@@ -53,7 +81,11 @@
     },
     {
       "type": "p",
-      "text": "<strong>Khu vực TP.HCM:</strong> Ngã tư Hàng Xanh và khu vực Suối Tiên (Xa lộ Hà Nội). Tour tàu hỏa đón và trả khách tại ga Biên Hòa."
+      "text": "<strong>Khu vực TP.HCM:</strong> Ngã tư Hàng Xanh và khu vực Suối Tiên (Xa lộ Hà Nội)."
+    },
+    {
+      "type": "p",
+      "text": "Tour tàu hỏa đón và trả khách tại ga Biên Hòa."
     },
     {
       "type": "h2",
@@ -61,7 +93,7 @@
     },
     {
       "type": "p",
-      "text": "Ngoài tour ghép, TodayTourist tổ chức tour Phan Thiết – Mũi Né riêng cho doanh nghiệp, cơ quan, trường học và đoàn thể: chọn ngày đi, khách sạn, thực đơn và thêm <a href=\"/vi/to-chuc-team-building/\">Team Building bãi biển</a>, <a href=\"/vi/to-chuc-gala-dinner/\">Gala Dinner</a> hoặc lửa trại theo yêu cầu. Đoàn cần xe riêng có thể xem thêm dịch vụ <a href=\"/vi/cho-thue-xe/\">thuê xe 16, 29, 45 chỗ và xe giường nằm</a>."
+      "text": "Ngoài tour ghép, TodayTourist tổ chức tour Phan Thiết riêng cho doanh nghiệp, cơ quan, trường học và đoàn thể: chọn ngày đi, khách sạn, thực đơn và thêm <a href=\"/vi/to-chuc-team-building/\">Team Building</a>, <a href=\"/vi/to-chuc-gala-dinner/\">Gala Dinner</a> hoặc lửa trại theo yêu cầu. Đoàn cần xe riêng có thể xem dịch vụ <a href=\"/vi/cho-thue-xe/\">thuê xe 16, 29, 45 chỗ và xe giường nằm</a>."
     },
     {
       "type": "h2",
@@ -77,19 +109,19 @@
     },
     {
       "type": "h3",
-      "text": "Tour Phan Thiết có ghép khách lẻ không?"
-    },
-    {
-      "type": "p",
-      "text": "Có. Các tour ghép khởi hành hằng tuần khi đủ từ 20 khách. Nhóm dưới 20 khách (khoảng 10–15 người) được tư vấn đi xe 16 hoặc 18 chỗ tổ chức riêng."
-    },
-    {
-      "type": "h3",
       "text": "Giá tour Phan Thiết đã gồm vé tàu chưa?"
     },
     {
       "type": "p",
       "text": "Tour đi xe đã gồm xe đưa đón theo chương trình. Hai tour đi tàu hỏa từ ga Biên Hòa có giá tour <strong>chưa gồm vé tàu</strong>; vé tàu tính theo giá thực tế của ngày đi."
+    },
+    {
+      "type": "h3",
+      "text": "Tour Phan Thiết có ghép khách lẻ không?"
+    },
+    {
+      "type": "p",
+      "text": "Có. Các tour ghép khởi hành hằng tuần khi đủ từ 20 khách. Nhóm dưới 20 khách (khoảng 10–15 người) được tư vấn đi xe 16 hoặc 18 chỗ tổ chức riêng."
     },
     {
       "type": "h3",
