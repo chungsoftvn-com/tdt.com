@@ -26,9 +26,11 @@ if (!tour) {
 const dest = getDestinationForTour(lang, slug);
 const destTours = dest ? getDestination(lang, dest.slug)?.tours ?? [] : [];
 const sameDest = relatedItems(tour, destTours);
+// So theo slug (getTours() tạo object mới mỗi lần gọi nên không so tham chiếu được).
+const sameSlugs = new Set(sameDest.map((x) => x.slug));
 const others = [
   ...sameDest,
-  ...relatedItems(tour, getTours(lang).filter((x) => !sameDest.includes(x)), 3),
+  ...relatedItems(tour, getTours(lang).filter((x) => !sameSlugs.has(x.slug)), 3),
 ].slice(0, 3);
 const destHref = dest ? href(lang, dest.slug) : '';
 const phoneHref = `tel:${c.hotline.replace(/[^0-9]/g, '')}`;
