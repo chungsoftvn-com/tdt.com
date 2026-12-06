@@ -38,6 +38,13 @@ const SRC = path.join(DIST, 'vi');
 /** Mục ở cấp gốc của /vi/ KHÔNG được copy lên root. */
 const SKIP = new Set(['index.html', 'home']);
 
+/** Để bước build-legacy-redirects sinh trang chuyển tiếp cho đúng ba tour V204. */
+const LEGACY_TOUR_PATHS = new Set([
+  'tours/tour-long-hai-phuoc-hai-2-ngay-1-dem',
+  'tours/tour-ninh-chu-vinh-hy-3n2d',
+  'tours/tour-vung-tau-1-ngay',
+]);
+
 if (!fs.existsSync(DIST)) {
   console.error('[vi-root] Không thấy .astro-dist — chạy `astro build` trước.');
   process.exit(1);
@@ -51,6 +58,9 @@ let copiedDirs = 0;
 let copiedFiles = 0;
 
 function copyTree(from, to) {
+  const relativePath = path.relative(SRC, from).split(path.sep).join('/');
+  if (LEGACY_TOUR_PATHS.has(relativePath)) return;
+
   fs.mkdirSync(to, { recursive: true });
   for (const entry of fs.readdirSync(from, { withFileTypes: true })) {
     const src = path.join(from, entry.name);
