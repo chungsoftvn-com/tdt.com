@@ -72,6 +72,7 @@ export const PAGE_SLUGS = [
  *   news_match[]   — chuỗi con của slug bài Tin tức để gom bài cẩm nang liên quan,
  *   news_limit     — số bài cẩm nang tối đa (mặc định 12),
  *   intro[]        — khối RichContent đặt TRÊN danh sách tour,
+ *   guide[]        — (tuỳ chọn) khối cẩm nang 300–500 chữ, đặt ngay DƯỚI danh sách tour (V207),
  *   content[]      — khối RichContent đặt DƯỚI danh sách (FAQ, đi đoàn…).
  * Thêm điểm đến mới = thêm slug vào đây + PAGE_SLUGS + 1 file content.
  */
