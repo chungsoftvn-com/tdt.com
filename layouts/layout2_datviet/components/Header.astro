@@ -6,7 +6,7 @@
  * Menu 1 hàng: item nào tràn thì tự gom vào nút "•••" (giống layout1).
  * Hotline chỉ xuất hiện 1 lần (thanh trên cùng) — không lặp lại ở tầng logo.
  */
-import { getContent, getTours, href, slugifyVi } from '@/lib/content.js';
+import { getContent, getDestinations, getTours, href, slugifyVi } from '@/lib/content.js';
 import Icon from './Icon.astro';
 
 interface Props {
@@ -32,6 +32,8 @@ const regionsOf = (type: string) => {
 };
 
 const domestic = regionsOf('domestic');
+// Trang điểm đến (cấp C3) — cột riêng trong mega menu Tour trong nước (link toàn site).
+const destinations = getDestinations(lang);
 const intl = regionsOf('international');
 const railwayCount = tours.filter((x) => x.slug.includes('-tau-hoa-')).length;
 
@@ -56,6 +58,19 @@ const navItems: NavItem[] = [
           count: r.count,
         }))],
       },
+      ...(destinations.length
+        ? [
+            {
+              title: t.nav_destinations || 'Điểm đến nổi bật',
+              all: href(lang, 'tours'),
+              items: destinations.map((d) => ({
+                name: d.name,
+                url: href(lang, d.slug),
+                count: d.tourSlugs.length,
+              })),
+            },
+          ]
+        : []),
     ],
   },
   {
@@ -288,7 +303,7 @@ const searchPlaceholder = t.header_search_placeholder;
               </a>
               {item.mega && (
                 <ul class="ml-3 border-l border-white/25 pl-2">
-                  {item.mega[0].items.map((sub) => (
+                  {item.mega.flatMap((g) => g.items).map((sub) => (
                     <li>
                       <a href={sub.url} class="block py-1.5 text-xs text-white/90">
                         {sub.name} {sub.count > 0 ? `(${sub.count})` : ''}

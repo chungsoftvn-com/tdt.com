@@ -1,7 +1,7 @@
 ---
 // /vi/about, /vi/tours, /vi/contact ... and the same for /en.
 // Page slugs come from the shared PAGE_SLUGS registry in src/lib/content.js.
-import { LANGS, PAGE_SLUGS, getContent } from '@/lib/content.js';
+import { DEST_PAGES, LANGS, PAGE_SLUGS, getContent } from '@/lib/content.js';
 import { normalizeInternalLinks } from '@/lib/rich.js';
 import BaseLayout from '@/components/BaseLayout.astro';
 import AboutPage from '@/components/AboutPage.astro';
@@ -15,6 +15,7 @@ import FindTourPage from '@/components/FindTourPage.astro';
 import RecruitPage from '@/components/RecruitPage.astro';
 import DirectionsPage from '@/components/DirectionsPage.astro';
 import ServiceLanding from '@/components/landing/ServiceLanding.astro';
+import DestinationPage from '@/components/DestinationPage.astro';
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) =>
@@ -64,5 +65,6 @@ const Rich = t && t.landing && t.landing.enabled === true ? ServiceLanding : Ric
     {page === 'tour-hoc-sinh' && <Rich lang={lang} page="tour-hoc-sinh" />}
     {page === 'tour-tet-2027' && <Rich lang={lang} page="tour-tet-2027" />}
     {page === 'chinh-sach-bao-mat' && <Rich lang={lang} page="chinh-sach-bao-mat" />}
+    {DEST_PAGES.includes(page) && <DestinationPage lang={lang} page={page} />}
   </>
 )}

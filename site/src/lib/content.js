@@ -42,6 +42,8 @@ export const PAGE_SLUGS = [
   'tour-da-lat',
   'tour-nha-trang',
   'tour-vung-tau',
+  'tour-quy-nhon',
+  'tour-ninh-chu',
 ];
 
 /**
@@ -73,7 +75,14 @@ export const PAGE_SLUGS = [
  *   content[]      — khối RichContent đặt DƯỚI danh sách (FAQ, đi đoàn…).
  * Thêm điểm đến mới = thêm slug vào đây + PAGE_SLUGS + 1 file content.
  */
-export const DEST_PAGES = ['tour-phan-thiet', 'tour-da-lat', 'tour-nha-trang', 'tour-vung-tau'];
+export const DEST_PAGES = [
+  'tour-phan-thiet',
+  'tour-da-lat',
+  'tour-nha-trang',
+  'tour-vung-tau',
+  'tour-quy-nhon',
+  'tour-ninh-chu',
+];
 
 /**
  * Trang CHỈ có bản VI và nằm ở CẤP GỐC: '/<slug>/' (KHÔNG có tiền tố ngôn ngữ,
