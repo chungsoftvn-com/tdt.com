@@ -74,6 +74,33 @@ const itemListLd = d.tours.length
   <section id="danh-sach-tour" class="px-5 py-14 sm:py-16">
     <div class="mx-auto max-w-6xl">
       {
+        lang === 'vi' && page === 'tour-phan-thiet' && (
+          <div class="mb-10 grid gap-4 sm:grid-cols-2">
+            <div class="flex flex-col items-start gap-3 rounded-2xl border border-ink/15 bg-paper p-5 sm:p-6">
+              <h2 class="text-lg font-semibold text-ink">Khách lẻ hoặc nhóm nhỏ</h2>
+              <a
+                href="#di-xe"
+                class="inline-flex min-h-12 items-center rounded-full border border-ink/15 px-5 py-3 text-sm font-semibold text-ink hover:border-sea hover:text-sea"
+              >
+                Xem các chương trình đi xe
+              </a>
+            </div>
+            <div class="flex flex-col items-start gap-3 rounded-2xl border border-ink/15 bg-paper p-5 sm:p-6">
+              <h2 class="text-lg font-semibold text-ink">Công ty hoặc đoàn riêng</h2>
+              <p class="text-sm text-ink">
+                Ghi rõ Phan Thiết – Mũi Né, ngày đi, số khách, điểm đón và nhu cầu Team Building hoặc Gala Dinner nếu có.
+              </p>
+              <a
+                href={href(lang, 'dat-tour')}
+                class="inline-flex min-h-12 items-center rounded-full bg-accent px-5 py-3 text-sm font-semibold text-white hover:opacity-90"
+              >
+                Gửi yêu cầu tư vấn
+              </a>
+            </div>
+          </div>
+        )
+      }
+      {
         d.groups.length > 1 && (
           <nav class="mb-10 flex flex-wrap justify-center gap-2" aria-label={d.name}>
             {d.groups.map((g) => (
