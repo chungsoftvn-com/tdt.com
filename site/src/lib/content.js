@@ -36,7 +36,23 @@ export const PAGE_SLUGS = [
   'tour-hoc-sinh',
   'tour-tet-2027',
   'chinh-sach-bao-mat',
+  // Trang ĐIỂM ĐẾN (V201, 12/2026): gom mọi tour của 1 điểm đến để nhắm từ khoá
+  // rộng ('tour phan thiết'…). Danh sách nằm ở DEST_PAGES bên dưới.
+  'tour-phan-thiet',
 ];
+
+/**
+ * Trang điểm đến — '/vi/tour-<điểm-đến>/'.
+ * Mỗi slug có 1 file content/<lang>/<slug>.json với schema:
+ *   title, hero_kicker, hero_title, hero_text,
+ *   tour_slugs[]   — tour hiển thị, theo thứ tự (tour ẩn/không tồn tại tự bỏ qua),
+ *   news_match[]   — chuỗi con của slug bài Tin tức để gom bài cẩm nang liên quan,
+ *   news_limit     — số bài cẩm nang tối đa (mặc định 12),
+ *   intro[]        — khối RichContent đặt TRÊN danh sách tour,
+ *   content[]      — khối RichContent đặt DƯỚI danh sách (FAQ, đi đoàn…).
+ * Thêm điểm đến mới = thêm slug vào đây + PAGE_SLUGS + 1 file content.
+ */
+export const DEST_PAGES = ['tour-phan-thiet'];
 
 /**
  * Trang CHỈ có bản VI và nằm ở CẤP GỐC: '/<slug>/' (KHÔNG có tiền tố ngôn ngữ,
@@ -295,6 +311,49 @@ export function getTour(lang, slug) {
   return article && isVisible(article)
     ? normalizeTour(article, slug)
     : getTours(lang).find((x) => x.slug === slug) ?? null;
+}
+
+/**
+ * Dữ liệu 1 trang điểm đến: nội dung + tour (đúng thứ tự tour_slugs) + bài cẩm nang.
+ * Trả null nếu slug không phải trang điểm đến.
+ */
+export function getDestination(lang, page) {
+  if (!DEST_PAGES.includes(page)) return null;
+  const t = getContent(lang, page);
+  const all = getTours(lang);
+  const slugs = Array.isArray(t.tour_slugs) ? t.tour_slugs : [];
+  const tours = slugs.map((s) => all.find((x) => x.slug === s)).filter(Boolean);
+  const match = (Array.isArray(t.news_match) ? t.news_match : []).filter(Boolean);
+  const limit = Number(t.news_limit) || 12;
+  const news = match.length
+    ? getNews(lang)
+        .filter((n) => match.some((m) => String(n.slug || '').includes(m)))
+        .slice(0, limit)
+    : [];
+  return {
+    slug: page,
+    ...t,
+    intro: Array.isArray(t.intro) ? t.intro : [],
+    content: Array.isArray(t.content) ? t.content : [],
+    tours,
+    news,
+  };
+}
+
+/** Trang điểm đến chứa tour này (để tour trỏ link ngược về trang gom) — hoặc null. */
+export function getDestinationForTour(lang, tourSlug) {
+  for (const page of DEST_PAGES) {
+    let t = null;
+    try {
+      t = getContent(lang, page);
+    } catch {
+      t = null;
+    }
+    if (t && Array.isArray(t.tour_slugs) && t.tour_slugs.includes(tourSlug)) {
+      return { slug: page, name: t.hero_kicker || t.hero_title || page };
+    }
+  }
+  return null;
 }
 
 /** All news for a language (mới nhất trước). */

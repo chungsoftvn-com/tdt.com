@@ -1,0 +1,132 @@
+---
+/**
+ * DestinationPage — trang ĐIỂM ĐẾN '/vi/tour-<điểm-đến>/' (V201, 12/2026).
+ *
+ * Mục tiêu SEO: một trang duy nhất trả lời từ khoá rộng kiểu "tour phan thiết":
+ * gom MỌI tour của điểm đến (1 ngày, 2N1Đ, 3N2Đ, tàu hoả, đoàn…), đoạn giới thiệu
+ * riêng, FAQ, và liên kết tới toàn bộ bài cẩm nang cùng điểm đến.
+ *
+ * Phân vai từ khoá (tránh tự cạnh tranh):
+ *   - trang này          → "tour <điểm đến>" (rộng, chưa chọn số ngày)
+ *   - trang từng tour    → "tour <điểm đến> 2 ngày 1 đêm"… (cụ thể)
+ *   - trang khu vực      → "tour <vùng>"
+ *   - bài Tin tức        → câu hỏi thông tin, trỏ link về trang này
+ *
+ * Dữ liệu: getDestination() trong lib/content.js (schema ở chú thích DEST_PAGES).
+ */
+import { getContent, getDestination, href } from '@/lib/content.js';
+import { absUrl } from '@/lib/seo.js';
+import BaseLayout from './BaseLayout.astro';
+import PageHero from './PageHero.astro';
+import RichContent from './RichContent.astro';
+import SectionHeading from './SectionHeading.astro';
+import ToursGrid from './ToursGrid.astro';
+
+interface Props {
+  lang: string;
+  page: string;
+}
+
+const { lang, page } = Astro.props;
+const d = getDestination(lang, page);
+if (!d) {
+  throw new Error(`[destination] unknown destination page "${page}"`);
+}
+const c = getContent(lang, 'common');
+const pageUrl = href(lang, page);
+
+// Danh sách tour dạng schema.org ItemList — giúp Google hiểu đây là trang gom sản phẩm.
+const itemListLd = d.tours.length
+  ? {
+      '@type': 'ItemList',
+      '@id': `${absUrl(pageUrl)}#tours`,
+      name: d.hero_title,
+      numberOfItems: d.tours.length,
+      itemListElement: d.tours.map((tour, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        url: absUrl(href(lang, `tours/${tour.slug}`)),
+        name: tour.name,
+      })),
+    }
+  : null;
+---
+
+<BaseLayout
+  lang={lang}
+  title={d.hero_kicker || d.hero_title}
+  description={d.hero_text}
+  jsonLd={itemListLd ? [itemListLd] : []}
+>
+  <PageHero kicker={d.hero_kicker} title={d.hero_title} text={d.hero_text} />
+
+  {
+    d.intro.length > 0 && (
+      <section class="px-5 pt-14 sm:pt-16">
+        <div data-reveal class="mx-auto max-w-3xl">
+          <RichContent content={d.intro} />
+        </div>
+      </section>
+    )
+  }
+
+  <section id="danh-sach-tour" class="px-5 py-14 sm:py-16">
+    <div class="mx-auto max-w-6xl">
+      <SectionHeading title={d.tours_heading || d.hero_title} text={d.tours_text || ''} />
+      <div class="mt-8">
+        <ToursGrid lang={lang} tours={d.tours} />
+      </div>
+    </div>
+  </section>
+
+  {
+    d.content.length > 0 && (
+      <section class="bg-sand-deep px-5 py-14 sm:py-16">
+        <div data-reveal class="mx-auto max-w-3xl">
+          <RichContent content={d.content} />
+        </div>
+      </section>
+    )
+  }
+
+  {
+    d.news.length > 0 && (
+      <section class="px-5 py-14 sm:py-16">
+        <div class="mx-auto max-w-4xl">
+          <SectionHeading title={d.news_heading || c.nav_news} />
+          <ul class="mt-8 grid gap-x-8 gap-y-3 sm:grid-cols-2">
+            {d.news.map((n) => (
+              <li>
+                <a
+                  href={href(lang, `tin-tuc/${n.slug}`)}
+                  class="text-ink underline decoration-ink/20 underline-offset-4 transition-colors hover:text-sea hover:decoration-sea"
+                >
+                  {n.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="bg-sand-deep px-5 py-14">
+    <div class="mx-auto max-w-4xl text-center">
+      <p class="flex flex-wrap justify-center gap-3">
+        <a
+          href={href(lang, 'dat-tour')}
+          class="inline-flex min-h-12 items-center rounded-full bg-accent px-7 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97]"
+        >
+          {d.cta_label || c.nav_book}
+        </a>
+        <a
+          href={href(lang, 'tours')}
+          class="inline-flex min-h-12 items-center rounded-full border border-ink/15 bg-paper px-7 py-3 text-sm font-semibold text-ink transition-colors hover:border-sea hover:text-sea"
+        >
+          {c.cta_view_all}
+        </a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>

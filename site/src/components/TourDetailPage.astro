@@ -1,5 +1,5 @@
 ---
-import { getContent, getTour, getTours, href } from '@/lib/content.js';
+import { getContent, getDestination, getDestinationForTour, getTour, getTours, href } from '@/lib/content.js';
 import { richDoc } from '@/lib/rich.js';
 import { tourLd } from '@/lib/seo.js';
 import BaseLayout from './BaseLayout.astro';
@@ -19,7 +19,16 @@ const tour = getTour(lang, slug);
 if (!tour) {
   throw new Error(`[tour] unknown slug "${slug}" for lang "${lang}"`);
 }
-const others = getTours(lang).filter((x) => x.slug !== slug).slice(0, 3);
+// Tour thuộc 1 trang điểm đến (V201) → trỏ link ngược về trang gom và ưu tiên
+// gợi ý tour CÙNG điểm đến (trước đây là 3 tour đầu danh sách, không liên quan).
+const dest = getDestinationForTour(lang, slug);
+const destTours = dest ? getDestination(lang, dest.slug)?.tours ?? [] : [];
+const sameDest = destTours.filter((x) => x.slug !== slug);
+const others = (sameDest.length
+  ? [...sameDest, ...getTours(lang).filter((x) => x.slug !== slug && !sameDest.includes(x))]
+  : getTours(lang).filter((x) => x.slug !== slug)
+).slice(0, 3);
+const destHref = dest ? href(lang, dest.slug) : '';
 const phoneHref = `tel:${c.hotline.replace(/[^0-9]/g, '')}`;
 const zaloHref = `https://zalo.me/${c.zalo.replace(/[^0-9]/g, '')}`;
 const bookLink = href(lang, 'dat-tour');
@@ -50,7 +59,7 @@ const bookLink = href(lang, 'dat-tour');
     <div class="relative mx-auto max-w-4xl text-center">
       <p data-reveal class="inline-flex items-center gap-2 rounded-full bg-sand/15 px-3 py-1 text-sm font-medium backdrop-blur-sm">
         <Icon name="map-pin" class="h-4 w-4 text-accent-pale" />
-        {tour.regionName}
+        {dest ? <a href={destHref} class="underline decoration-sand/40 underline-offset-4 hover:decoration-sand">{dest.name}</a> : tour.regionName}
       </p>
       <h1 data-reveal style="--reveal-delay:0.06s" class="mt-4 font-display text-3xl leading-tight text-white sm:text-5xl">
         {tour.name}
@@ -188,10 +197,22 @@ const bookLink = href(lang, 'dat-tour');
   <!-- Related tours -->
   <section class="bg-sand-deep px-5 py-14 sm:py-16">
     <div class="mx-auto max-w-6xl">
-      <SectionHeading title={c.cta_view_all} />
+      <SectionHeading title={dest ? dest.name : c.cta_view_all} />
       <div class="mt-8">
         <ToursGrid lang={lang} tours={others} />
       </div>
+      {
+        dest && (
+          <p class="mt-8 text-center">
+            <a
+              href={destHref}
+              class="inline-flex min-h-12 items-center rounded-full bg-accent px-7 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97]"
+            >
+              {c.cta_view_all} {dest.name}
+            </a>
+          </p>
+        )
+      }
     </div>
   </section>
 </BaseLayout>
