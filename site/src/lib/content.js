@@ -383,6 +383,7 @@ export function getDestination(lang, page) {
 /**
  * Trang điểm đến (C3) mà bài Tin tức này thuộc về — theo news_match của từng trang,
  * xét theo thứ tự DEST_PAGES. Dùng để bài cẩm nang luôn trỏ link về C3.
+ * Bài nhắc nhiều điểm đến (vd 'ket-hop-da-lat-voi-nha-trang…') về trang đứng TRƯỚC trong DEST_PAGES.
  */
 export function getDestinationForNews(lang, newsSlug) {
   const s = String(newsSlug || '');
