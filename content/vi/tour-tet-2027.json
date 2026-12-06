@@ -1,8 +1,63 @@
 {
   "title": "Tour Tết 2027 từ Biên Hòa, Đồng Nai, TP.HCM – TodayTourist",
+  "menu_label": "Tour Tết 2027",
   "hero_kicker": "Tour Tết 2027",
   "hero_title": "Tour Tết 2027 từ Biên Hòa, Đồng Nai, TP.HCM",
   "hero_text": "Tết Âm Đinh Mùi 2027: 10 tour Đà Lạt, Phan Thiết, Nha Trang, Quy Nhơn – Phú Yên, Tây Nguyên, Phú Quốc, Miền Tây, Châu Đốc, Tây Ninh, Vũng Tàu – đón khách tại Đồng Nai. Zalo 0902 898 726.",
+  "intro": [
+    {
+      "type": "p",
+      "text": "Mùng 1 Tết Đinh Mùi rơi vào thứ Bảy 06/02/2027. Các tour Tết của TodayTourist đi xe, đón khách tại Biên Hòa (TP. Đồng Nai) và dọc tuyến, có hướng dẫn viên đi cùng đoàn. Chọn nhanh theo kiểu chuyến đi bên dưới: đi biển, lên cao nguyên, du xuân Miền Tây hay đi về trong ngày."
+    }
+  ],
+  "groups": [
+    {
+      "id": "tet-di-bien",
+      "heading": "Tour Tết đi biển",
+      "text": "Phan Thiết – Mũi Né, Nha Trang, Quy Nhơn – Phú Yên và Phú Quốc.",
+      "tour_slugs": [
+        "tour-tet-2027-phan-thiet-mui-ne-2n1d",
+        "tour-tet-2027-nha-trang-3n3d",
+        "tour-tet-2027-quy-nhon-phu-yen-3n3d",
+        "tour-tet-2027-phu-quoc-3n3d"
+      ]
+    },
+    {
+      "id": "tet-cao-nguyen",
+      "heading": "Tour Tết Đà Lạt, Tây Nguyên",
+      "text": "Đà Lạt và cung Măng Đen – Pleiku – Buôn Ma Thuột.",
+      "tour_slugs": [
+        "tour-tet-2027-da-lat-3n2d",
+        "tour-tet-2027-mang-den-pleiku-buon-ma-thuot-3n3d"
+      ]
+    },
+    {
+      "id": "tet-mien-tay",
+      "heading": "Tour Tết Miền Tây, du xuân lễ chùa",
+      "text": "Mỹ Tho – Bến Tre – Cần Thơ và Châu Đốc viếng Bà.",
+      "tour_slugs": [
+        "tour-tet-2027-mien-tay-my-tho-ben-tre-can-tho-2n1d",
+        "tour-tet-2027-chau-doc-vieng-ba-1n1d"
+      ]
+    },
+    {
+      "id": "tet-1-ngay",
+      "heading": "Tour Tết đi về trong ngày",
+      "text": "Tây Ninh – Núi Bà Đen và Vũng Tàu, phù hợp gia đình có người lớn tuổi, trẻ nhỏ.",
+      "tour_slugs": [
+        "tour-tet-2027-tay-ninh-nui-ba-den-1-ngay",
+        "tour-tet-2027-vung-tau-cong-vien-nuoc-sun-world-1-ngay"
+      ]
+    }
+  ],
+  "news_match": [
+    "tet-2027",
+    "dip-le-tet",
+    "le-tet"
+  ],
+  "news_limit": 12,
+  "news_heading": "Cẩm nang đi chơi Tết",
+  "cta_label": "Giữ chỗ tour Tết 2027",
   "content": [
     {
       "type": "h2",

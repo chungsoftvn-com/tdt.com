@@ -33,7 +33,8 @@ const regionsOf = (type: string) => {
 
 const domestic = regionsOf('domestic');
 // Trang điểm đến (cấp C3) — cột riêng trong mega menu Tour trong nước (link toàn site).
-const destinations = getDestinations(lang);
+// Trang mùa vụ (Tour Tết) đứng ĐẦU cột Điểm đến nổi bật trong mega Tour trong nước.
+const destinations = getDestinations(lang).sort((a, b) => Number(b.slug === 'tour-tet-2027') - Number(a.slug === 'tour-tet-2027'));
 const intl = regionsOf('international');
 const railwayCount = tours.filter((x) => x.slug.includes('-tau-hoa-')).length;
 
