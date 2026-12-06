@@ -381,6 +381,28 @@ export function getDestination(lang, page) {
   };
 }
 
+/**
+ * Trang điểm đến (C3) mà bài Tin tức này thuộc về — theo news_match của từng trang,
+ * xét theo thứ tự DEST_PAGES. Dùng để bài cẩm nang luôn trỏ link về C3.
+ * Bài nhắc nhiều điểm đến (vd 'ket-hop-da-lat-voi-nha-trang…') về trang đứng TRƯỚC trong DEST_PAGES.
+ */
+export function getDestinationForNews(lang, newsSlug) {
+  const s = String(newsSlug || '');
+  for (const page of DEST_PAGES) {
+    let t = null;
+    try {
+      t = getContent(lang, page);
+    } catch {
+      t = null;
+    }
+    const match = Array.isArray(t?.news_match) ? t.news_match.filter(Boolean) : [];
+    if (match.some((m) => s.includes(m))) {
+      return { slug: page, name: t.menu_label || t.hero_kicker || page };
+    }
+  }
+  return null;
+}
+
 /** Mọi trang điểm đến (menu, trang vùng): [{ slug, name, tourSlugs }]. */
 export function getDestinations(lang) {
   return DEST_PAGES.map((page) => getDestination(lang, page))
