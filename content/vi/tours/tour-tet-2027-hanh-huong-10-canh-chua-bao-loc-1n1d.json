@@ -5,9 +5,9 @@
   "region_name": "Tây Nguyên",
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "1 ngày 1 đêm",
-  "price": "1.090.000đ/khách",
+  "price": "990.000đ/khách",
   "image": "tour-hanh-huong-10-canh-chua-bao-loc-1n1d-cover.jpg",
-  "desc": "Tour Tết hành hương 10 cảnh chùa Bảo Lộc 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết. Giá 1.090.000đ, cọc 30%. Zalo 0902 898 726.",
+  "desc": "Tour Tết hành hương 10 cảnh chùa Bảo Lộc 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết. Giá 990.000đ, cọc 30%. Zalo 0902 898 726.",
   "highlights": [
     "Linh Quy Pháp Ấn – săn mây bình minh",
     "Chùa Di Đà (Đăng Đừng)",
@@ -48,7 +48,7 @@
     {
       "type": "list",
       "items": [
-        "<strong>Giá tour / khách:</strong> Người lớn (từ 10 tuổi) 1.090.000đ",
+        "<strong>Giá tour / khách:</strong> Người lớn (từ 10 tuổi) 990.000đ",
         "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
       ]
     },
@@ -161,5 +161,5 @@
     }
   ],
   "hidden": false,
-  "seo_title": "Tour Tết hành hương 10 cảnh chùa Bảo Lộc 2027 từ Đồng Nai – 1.090.000đ"
+  "seo_title": "Tour Tết hành hương 10 cảnh chùa Bảo Lộc 2027 từ Đồng Nai – 990.000đ"
 }
