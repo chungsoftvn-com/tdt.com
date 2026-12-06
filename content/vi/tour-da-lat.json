@@ -1,0 +1,132 @@
+{
+  "title": "Tour Đà Lạt từ Biên Hòa, Đồng Nai, TP.HCM",
+  "menu_label": "Tour Đà Lạt",
+  "hero_kicker": "Tour Đà Lạt",
+  "hero_title": "Tour Đà Lạt từ Biên Hòa, Đồng Nai, TP.HCM",
+  "hero_text": "Tổng hợp tour Đà Lạt của TodayTourist: 2 ngày 2 đêm, 3 ngày 2 đêm, 3 ngày 3 đêm, 4 ngày 3 đêm, tour Đà Lạt – Nha Trang và các tour chủ đề. Đón khách tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+  "region": "tay-nguyen",
+  "groups": [
+    {
+      "id": "tour-ghep",
+      "heading": "Tour Đà Lạt ghép đoàn từ Biên Hòa, TP.HCM",
+      "text": "Tour ghép hằng tuần, đón tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+      "tour_slugs": [
+        "tour-da-lat-2n2d",
+        "tour-da-lat-3n2d",
+        "tour-da-lat-3n3d",
+        "tour-da-lat-4n3d"
+      ]
+    },
+    {
+      "id": "da-lat-nha-trang",
+      "heading": "Tour Đà Lạt – Nha Trang",
+      "text": "Một chuyến đi cả núi và biển.",
+      "tour_slugs": [
+        "tour-da-lat-nha-trang-3n3d",
+        "tour-da-lat-nha-trang-4n3d"
+      ]
+    },
+    {
+      "id": "chu-de",
+      "heading": "Tour Đà Lạt theo chủ đề",
+      "text": "Đi riêng cho cặp đôi, nhóm bạn hoặc người cần nghỉ chậm; giá báo theo yêu cầu.",
+      "tour_slugs": [
+        "tour-da-lat-trang-mat-3n2d",
+        "tour-chua-lanh-bao-loc-da-lat-3n2d",
+        "tour-lgbt-da-lat-3n2d"
+      ]
+    },
+    {
+      "id": "tet-2027",
+      "heading": "Tour Tết 2027 Đà Lạt",
+      "text": "",
+      "tour_slugs": [
+        "tour-tet-2027-da-lat-3n2d"
+      ]
+    },
+    {
+      "id": "tu-can-tho",
+      "heading": "Tour đoàn Đà Lạt khởi hành từ Cần Thơ",
+      "text": "Chương trình đoàn có Team Building, Gala Dinner, đón khách tại Cần Thơ.",
+      "tour_slugs": [
+        "tour-doan-can-tho-da-lat-3n3d"
+      ]
+    }
+  ],
+  "news_match": [
+    "da-lat"
+  ],
+  "news_limit": 30,
+  "news_heading": "Cẩm nang du lịch Đà Lạt",
+  "cta_label": "Gửi yêu cầu đặt tour Đà Lạt",
+  "intro": [
+    {
+      "type": "h2",
+      "text": "Tour Đà Lạt khởi hành từ Biên Hòa, TP. Đồng Nai và TP.HCM"
+    },
+    {
+      "type": "p",
+      "text": "Đà Lạt là điểm đến cao nguyên quen thuộc của khách Đồng Nai và TP.HCM cho chuyến 2–4 ngày. Trang này gom toàn bộ tour Đà Lạt của TodayTourist để anh chị so sánh số ngày, lịch trình và mức giá, rồi bấm vào từng tour để xem chi tiết."
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Ngắn ngày:</strong> <a href=\"/vi/tours/tour-da-lat-2n2d/\">tour Đà Lạt 2 ngày 2 đêm</a> – Fresh Garden, Langbiang, Ohayo, giá từ 2.490.000đ/khách.",
+        "<strong>Phổ biến nhất:</strong> <a href=\"/vi/tours/tour-da-lat-3n2d/\">tour Đà Lạt 3 ngày 2 đêm</a> – đồi chè Cầu Đất, ga Trại Mát, Mê Linh Coffee Garden, giá từ 2.990.000đ/khách.",
+        "<strong>Săn mây:</strong> <a href=\"/vi/tours/tour-da-lat-3n3d/\">tour Đà Lạt 3 ngày 3 đêm</a> – săn mây Cầu Đất, thác Datanla, Thiền viện Trúc Lâm, giá từ 3.360.000đ/khách.",
+        "<strong>Nghỉ dài:</strong> <a href=\"/vi/tours/tour-da-lat-4n3d/\">tour Đà Lạt 4 ngày 3 đêm</a>, giá từ 4.110.000đ/khách.",
+        "<strong>Kết hợp biển:</strong> <a href=\"/vi/tours/tour-da-lat-nha-trang-3n3d/\">Đà Lạt – Nha Trang 3 ngày 3 đêm</a> hoặc <a href=\"/vi/tours/tour-da-lat-nha-trang-4n3d/\">4 ngày 3 đêm</a>."
+      ]
+    }
+  ],
+  "content": [
+    {
+      "type": "h2",
+      "text": "Điểm đón khách tour Đà Lạt"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực Biên Hòa – TP. Đồng Nai:</strong> trụ sở TodayTourist (80 Đặng Nguyên, KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata và đón tận nơi trong nội ô khu vực Biên Hòa."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực TP.HCM:</strong> Ngã tư Hàng Xanh và khu vực Suối Tiên (Xa lộ Hà Nội)."
+    },
+    {
+      "type": "h2",
+      "text": "Tour Đà Lạt cho đoàn công ty, trường học"
+    },
+    {
+      "type": "p",
+      "text": "Ngoài tour ghép, TodayTourist tổ chức tour Đà Lạt riêng cho doanh nghiệp, cơ quan, trường học và đoàn thể: chọn ngày đi, khách sạn, thực đơn và thêm <a href=\"/vi/to-chuc-team-building/\">Team Building</a>, <a href=\"/vi/to-chuc-gala-dinner/\">Gala Dinner</a> hoặc lửa trại theo yêu cầu. Đoàn cần xe riêng có thể xem dịch vụ <a href=\"/vi/cho-thue-xe/\">thuê xe 16, 29, 45 chỗ và xe giường nằm</a>."
+    },
+    {
+      "type": "h2",
+      "text": "Câu hỏi thường gặp về tour Đà Lạt"
+    },
+    {
+      "type": "h3",
+      "text": "Đi Đà Lạt nên chọn 3 ngày 2 đêm hay 3 ngày 3 đêm?"
+    },
+    {
+      "type": "p",
+      "text": "Tour 3 ngày 2 đêm có 2 đêm nghỉ khách sạn tại Đà Lạt. Tour 3 ngày 3 đêm thường đi xe đêm để sáng sớm có mặt ở Đà Lạt, hợp với khách muốn săn mây Cầu Đất. Anh chị xem lịch trình từng tour để chọn nhịp đi phù hợp với gia đình, người lớn tuổi hoặc trẻ nhỏ."
+    },
+    {
+      "type": "h3",
+      "text": "Tour Đà Lạt có ghép khách lẻ không?"
+    },
+    {
+      "type": "p",
+      "text": "Có. Các tour ghép đi xe khởi hành hằng tuần khi đủ từ 20 khách; tour tàu hỏa chạy theo lịch tàu, còn tour Tết và tour đoàn có ngày khởi hành riêng ghi trong từng tour. Nhóm ít khách hơn được tư vấn tổ chức riêng theo số người."
+    },
+    {
+      "type": "h3",
+      "text": "Làm sao để đặt tour Đà Lạt?"
+    },
+    {
+      "type": "p",
+      "text": "Anh chị gửi yêu cầu qua <a href=\"/vi/dat-tour/\">form đặt tour</a>, gọi hotline 0913 787 647 hoặc nhắn Zalo TodayTourist 0902 898 726 kèm ngày đi, số khách và điểm đón mong muốn."
+    }
+  ]
+}

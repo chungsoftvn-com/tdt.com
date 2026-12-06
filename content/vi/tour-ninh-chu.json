@@ -1,0 +1,111 @@
+{
+  "title": "Tour Ninh Chữ – Vĩnh Hy từ Biên Hòa, Đồng Nai, TP.HCM",
+  "menu_label": "Tour Ninh Chữ",
+  "hero_kicker": "Tour Ninh Chữ",
+  "hero_title": "Tour Ninh Chữ – Vĩnh Hy từ Biên Hòa, Đồng Nai, TP.HCM",
+  "hero_text": "Tổng hợp tour Ninh Chữ – Vĩnh Hy của TodayTourist: 3 ngày 2 đêm kết hợp đảo Bình Ba, Bình Hưng, Cà Ná – Mũi Dinh và tour Phan Rang đi tàu hỏa từ ga Biên Hòa. Đón khách tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+  "region": "nam-trung-bo",
+  "groups": [
+    {
+      "id": "di-xe",
+      "heading": "Tour Ninh Chữ đi xe từ Biên Hòa, TP.HCM",
+      "text": "Tour ghép hằng tuần, đón tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+      "tour_slugs": [
+        "tour-ninh-chu-vinh-hy-3n2d",
+        "tour-dao-binh-ba-ninh-chu-3n2d",
+        "tour-dao-binh-hung-ninh-chu-3n2d",
+        "tour-ca-na-mui-dinh-ninh-chu-3n2d"
+      ]
+    },
+    {
+      "id": "tau-hoa",
+      "heading": "Tour Phan Rang – Ninh Chữ đi tàu hỏa từ ga Biên Hòa",
+      "text": "Đón và trả khách tại ga Biên Hòa; giá tour chưa gồm vé tàu.",
+      "tour_slugs": [
+        "tour-phan-rang-tau-hoa-3n2d-p1",
+        "tour-phan-rang-tau-hoa-4n3d-p2"
+      ]
+    }
+  ],
+  "news_match": [
+    "ninh-chu",
+    "vinh-hy",
+    "phan-rang"
+  ],
+  "news_limit": 30,
+  "news_heading": "Cẩm nang du lịch Ninh Chữ – Vĩnh Hy",
+  "cta_label": "Gửi yêu cầu đặt tour Ninh Chữ",
+  "intro": [
+    {
+      "type": "h2",
+      "text": "Tour Ninh Chữ – Vĩnh Hy khởi hành từ Biên Hòa, TP. Đồng Nai và TP.HCM"
+    },
+    {
+      "type": "p",
+      "text": "Ninh Chữ – Vĩnh Hy là cung biển Ninh Thuận nổi tiếng với vịnh Vĩnh Hy, tàu đáy kính và các đảo tôm hùm Bình Ba, Bình Hưng. Trang này gom toàn bộ tour Ninh Chữ của TodayTourist để anh chị so sánh lịch trình và mức giá."
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Ninh Chữ – Vĩnh Hy:</strong> <a href=\"/vi/tours/tour-ninh-chu-vinh-hy-3n2d/\">tour 3 ngày 2 đêm</a> – tàu đáy kính, tháp Chăm, giá từ 3.570.000đ/khách.",
+        "<strong>Kết hợp đảo tôm hùm:</strong> <a href=\"/vi/tours/tour-dao-binh-ba-ninh-chu-3n2d/\">Bình Ba – Ninh Chữ</a> hoặc <a href=\"/vi/tours/tour-dao-binh-hung-ninh-chu-3n2d/\">Bình Hưng – Ninh Chữ</a> 3 ngày 2 đêm.",
+        "<strong>Cà Ná – Mũi Dinh:</strong> <a href=\"/vi/tours/tour-ca-na-mui-dinh-ninh-chu-3n2d/\">tour 3 ngày 2 đêm</a> – Hang Rái, đồng cừu.",
+        "<strong>Đi tàu hỏa từ ga Biên Hòa:</strong> <a href=\"/vi/tours/tour-phan-rang-tau-hoa-3n2d-p1/\">đi tàu – về xe</a> hoặc <a href=\"/vi/tours/tour-phan-rang-tau-hoa-4n3d-p2/\">đi và về bằng tàu</a>, giá tour chưa gồm vé tàu."
+      ]
+    }
+  ],
+  "content": [
+    {
+      "type": "h2",
+      "text": "Điểm đón khách tour Ninh Chữ"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực Biên Hòa – TP. Đồng Nai:</strong> trụ sở TodayTourist (80 Đặng Nguyên, KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata và đón tận nơi trong nội ô khu vực Biên Hòa."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực TP.HCM:</strong> Ngã tư Hàng Xanh và khu vực Suối Tiên (Xa lộ Hà Nội)."
+    },
+    {
+      "type": "p",
+      "text": "Tour tàu hỏa đón và trả khách tại ga Biên Hòa."
+    },
+    {
+      "type": "h2",
+      "text": "Tour Ninh Chữ cho đoàn công ty, trường học"
+    },
+    {
+      "type": "p",
+      "text": "Ngoài tour ghép, TodayTourist tổ chức tour Ninh Chữ riêng cho doanh nghiệp, cơ quan, trường học và đoàn thể: chọn ngày đi, khách sạn, thực đơn và thêm <a href=\"/vi/to-chuc-team-building/\">Team Building</a>, <a href=\"/vi/to-chuc-gala-dinner/\">Gala Dinner</a> hoặc lửa trại theo yêu cầu. Đoàn cần xe riêng có thể xem dịch vụ <a href=\"/vi/cho-thue-xe/\">thuê xe 16, 29, 45 chỗ và xe giường nằm</a>."
+    },
+    {
+      "type": "h2",
+      "text": "Câu hỏi thường gặp về tour Ninh Chữ"
+    },
+    {
+      "type": "h3",
+      "text": "Đi Ninh Chữ nên ghép đảo Bình Ba hay Bình Hưng?"
+    },
+    {
+      "type": "p",
+      "text": "Cả hai đều là đảo tôm hùm gần Vĩnh Hy và đi được trong tour 3 ngày 2 đêm. Anh chị xem lịch trình từng tour để chọn bãi tắm, hoạt động và nơi nghỉ phù hợp với đoàn."
+    },
+    {
+      "type": "h3",
+      "text": "Tour Ninh Chữ có ghép khách lẻ không?"
+    },
+    {
+      "type": "p",
+      "text": "Có. Các tour ghép đi xe khởi hành hằng tuần khi đủ từ 20 khách; tour tàu hỏa chạy theo lịch tàu, còn tour Tết và tour đoàn có ngày khởi hành riêng ghi trong từng tour. Nhóm ít khách hơn được tư vấn tổ chức riêng theo số người."
+    },
+    {
+      "type": "h3",
+      "text": "Làm sao để đặt tour Ninh Chữ?"
+    },
+    {
+      "type": "p",
+      "text": "Anh chị gửi yêu cầu qua <a href=\"/vi/dat-tour/\">form đặt tour</a>, gọi hotline 0913 787 647 hoặc nhắn Zalo TodayTourist 0902 898 726 kèm ngày đi, số khách và điểm đón mong muốn."
+    }
+  ]
+}

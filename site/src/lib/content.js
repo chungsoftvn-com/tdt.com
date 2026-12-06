@@ -36,6 +36,52 @@ export const PAGE_SLUGS = [
   'tour-hoc-sinh',
   'tour-tet-2027',
   'chinh-sach-bao-mat',
+  // Trang ĐIỂM ĐẾN (V201, 12/2026): gom mọi tour của 1 điểm đến để nhắm từ khoá
+  // rộng ('tour phan thiết'…). Danh sách nằm ở DEST_PAGES bên dưới.
+  'tour-phan-thiet',
+  'tour-da-lat',
+  'tour-nha-trang',
+  'tour-vung-tau',
+  'tour-quy-nhon',
+  'tour-ninh-chu',
+];
+
+/**
+ * CÔNG THỨC PHÂN CẤP TOUR (V201, duyệt 06/12/2026) — mỗi cấp nhắm 1 kiểu từ khoá,
+ * cấp dưới luôn trỏ link lên cấp trên, không 2 trang nào cùng nhắm 1 từ khoá:
+ *   C1  /vi/tours/                    tất cả tour                ("tour du lịch")
+ *   C2  /vi/tours/khu-vuc/<vùng>/     vùng                       ("tour miền tây")
+ *   C3  /vi/tour-<điểm-đến>/          điểm đến (DEST_PAGES)      ("tour phan thiết")
+ *   C4  nhóm trong trang C3 (groups)  biến thể: điểm khởi hành, đối tượng, cách đi
+ *       ("tour phan thiết đi tàu hỏa", "…từ Cần Thơ", "…cho học sinh"). Mặc định là
+ *       MỤC có neo (#id) trong trang C3; chỉ tách thành URL riêng khi có ≥3 tour
+ *       riêng cho nhóm VÀ Search Console cho thấy có người tìm.
+ *       "Khởi hành từ Biên Hòa / TP. Đồng Nai / TP.HCM" là bản sắc của MỌI trang,
+ *       không làm biến thể riêng.
+ *   C5  /vi/tours/<slug>/             1 tour cụ thể              ("tour phan thiết 2 ngày 1 đêm")
+ *   +   /vi/tin-tuc/<slug>/           cẩm nang (câu hỏi thông tin) → link về C3.
+ * Chỉ mở trang C3 khi điểm đến có ≥5 tour đang bán.
+ *
+ * Trang điểm đến — '/vi/tour-<điểm-đến>/'.
+ * Mỗi slug có 1 file content/<lang>/<slug>.json với schema:
+ *   title, hero_kicker, hero_title, hero_text,
+ *   tour_slugs[]   — tour hiển thị, theo thứ tự (tour ẩn/không tồn tại tự bỏ qua),
+ *   groups[]       — (tuỳ chọn) nhóm biến thể C4: { id, heading, text, tour_slugs[] };
+ *                    có groups thì danh sách tour hiển thị theo từng nhóm,
+ *   menu_label     — tên ngắn trên menu/breadcrumb (vd 'Tour Phan Thiết'),
+ *   news_match[]   — chuỗi con của slug bài Tin tức để gom bài cẩm nang liên quan,
+ *   news_limit     — số bài cẩm nang tối đa (mặc định 12),
+ *   intro[]        — khối RichContent đặt TRÊN danh sách tour,
+ *   content[]      — khối RichContent đặt DƯỚI danh sách (FAQ, đi đoàn…).
+ * Thêm điểm đến mới = thêm slug vào đây + PAGE_SLUGS + 1 file content.
+ */
+export const DEST_PAGES = [
+  'tour-phan-thiet',
+  'tour-da-lat',
+  'tour-nha-trang',
+  'tour-vung-tau',
+  'tour-quy-nhon',
+  'tour-ninh-chu',
 ];
 
 /**
@@ -295,6 +341,70 @@ export function getTour(lang, slug) {
   return article && isVisible(article)
     ? normalizeTour(article, slug)
     : getTours(lang).find((x) => x.slug === slug) ?? null;
+}
+
+/**
+ * Dữ liệu 1 trang điểm đến: nội dung + tour (đúng thứ tự tour_slugs) + bài cẩm nang.
+ * Trả null nếu slug không phải trang điểm đến.
+ */
+export function getDestination(lang, page) {
+  if (!DEST_PAGES.includes(page)) return null;
+  const t = getContent(lang, page);
+  const all = getTours(lang);
+  const pick = (list) =>
+    (Array.isArray(list) ? list : []).map((s) => all.find((x) => x.slug === s)).filter(Boolean);
+  const groups = (Array.isArray(t.groups) ? t.groups : [])
+    .map((g) => ({ ...g, tours: pick(g.tour_slugs) }))
+    .filter((g) => g.tours.length);
+  // Danh sách phẳng: tour_slugs nếu có, không thì gộp các nhóm (không trùng).
+  const flat = Array.isArray(t.tour_slugs) && t.tour_slugs.length
+    ? pick(t.tour_slugs)
+    : groups.flatMap((g) => g.tours);
+  const tours = flat.filter((x, i) => flat.indexOf(x) === i);
+  const match = (Array.isArray(t.news_match) ? t.news_match : []).filter(Boolean);
+  const limit = Number(t.news_limit) || 12;
+  const news = match.length
+    ? getNews(lang)
+        .filter((n) => match.some((m) => String(n.slug || '').includes(m)))
+        .slice(0, limit)
+    : [];
+  return {
+    slug: page,
+    ...t,
+    intro: Array.isArray(t.intro) ? t.intro : [],
+    content: Array.isArray(t.content) ? t.content : [],
+    name: t.menu_label || t.hero_kicker || page,
+    groups,
+    tours,
+    news,
+  };
+}
+
+/** Mọi trang điểm đến (menu, trang vùng): [{ slug, name, tourSlugs }]. */
+export function getDestinations(lang) {
+  return DEST_PAGES.map((page) => getDestination(lang, page))
+    .filter(Boolean)
+    .map((d) => ({ slug: d.slug, name: d.name, tourSlugs: d.tours.map((x) => x.slug) }));
+}
+
+/** Trang điểm đến chứa tour này (để tour trỏ link ngược về trang gom) — hoặc null. */
+export function getDestinationForTour(lang, tourSlug) {
+  for (const page of DEST_PAGES) {
+    let t = null;
+    try {
+      t = getContent(lang, page);
+    } catch {
+      t = null;
+    }
+    const slugs = [
+      ...(Array.isArray(t?.tour_slugs) ? t.tour_slugs : []),
+      ...(Array.isArray(t?.groups) ? t.groups.flatMap((g) => g.tour_slugs || []) : []),
+    ];
+    if (t && slugs.includes(tourSlug)) {
+      return { slug: page, name: t.menu_label || t.hero_kicker || t.hero_title || page };
+    }
+  }
+  return null;
 }
 
 /** All news for a language (mới nhất trước). */

@@ -1,0 +1,135 @@
+{
+  "title": "Tour Phan Thiết – Mũi Né từ Biên Hòa, Đồng Nai, TP.HCM",
+  "menu_label": "Tour Phan Thiết",
+  "hero_kicker": "Tour Phan Thiết",
+  "hero_title": "Tour Phan Thiết – Mũi Né từ Biên Hòa, Đồng Nai, TP.HCM",
+  "hero_text": "Tổng hợp tour Phan Thiết – Mũi Né của TodayTourist: 1 ngày, 2 ngày 1 đêm, 3 ngày 2 đêm, đi tàu hỏa từ ga Biên Hòa và tour đoàn riêng. Đón khách tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+  "region": "nam-trung-bo",
+  "groups": [
+    {
+      "id": "di-xe",
+      "heading": "Tour Phan Thiết đi xe từ Biên Hòa, TP.HCM",
+      "text": "Tour ghép hằng tuần, đón tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+      "tour_slugs": [
+        "tour-phan-thiet-1-ngay",
+        "tour-phan-thiet-2n1d",
+        "tour-phan-thiet-3n2d",
+        "tour-co-thach-phan-thiet-dinh-thay-thim-3n2d"
+      ]
+    },
+    {
+      "id": "tau-hoa",
+      "heading": "Tour Phan Thiết đi tàu hỏa từ ga Biên Hòa",
+      "text": "Đón và trả khách tại ga Biên Hòa; giá tour chưa gồm vé tàu.",
+      "tour_slugs": [
+        "tour-phan-thiet-tau-hoa-2n1d-p1",
+        "tour-phan-thiet-tau-hoa-2n1d-p2"
+      ]
+    },
+    {
+      "id": "tet-2027",
+      "heading": "Tour Tết 2027 Phan Thiết – Mũi Né",
+      "text": "",
+      "tour_slugs": [
+        "tour-tet-2027-phan-thiet-mui-ne-2n1d"
+      ]
+    },
+    {
+      "id": "tu-can-tho",
+      "heading": "Tour đoàn Phan Thiết khởi hành từ Cần Thơ",
+      "text": "Chương trình đoàn có Team Building, Gala Dinner, đón khách tại Cần Thơ.",
+      "tour_slugs": [
+        "tour-doan-can-tho-phan-thiet-2n1d"
+      ]
+    }
+  ],
+  "news_match": [
+    "phan-thiet",
+    "mui-ne"
+  ],
+  "news_limit": 30,
+  "news_heading": "Cẩm nang du lịch Phan Thiết – Mũi Né",
+  "cta_label": "Gửi yêu cầu đặt tour Phan Thiết",
+  "intro": [
+    {
+      "type": "h2",
+      "text": "Tour Phan Thiết khởi hành từ Biên Hòa, TP. Đồng Nai và TP.HCM"
+    },
+    {
+      "type": "p",
+      "text": "Phan Thiết – Mũi Né là tuyến biển quen thuộc của khách Đồng Nai và TP.HCM: đi được trong ngày, cuối tuần 2 ngày 1 đêm hoặc nghỉ dài 3 ngày 2 đêm. Trang này gom toàn bộ tour Phan Thiết của TodayTourist để anh chị so sánh số ngày, cách di chuyển và mức giá ở một chỗ, rồi bấm vào từng tour để xem lịch trình chi tiết."
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Đi trong ngày:</strong> <a href=\"/vi/tours/tour-phan-thiet-1-ngay/\">tour Phan Thiết 1 ngày</a> – tắm biển Hòn Rơm, Mũi Né, giá từ 850.000đ/khách.",
+        "<strong>Cuối tuần:</strong> <a href=\"/vi/tours/tour-phan-thiet-2n1d/\">tour Phan Thiết 2 ngày 1 đêm</a> – Bikini Beach, đồi cát Bàu Trắng, khách sạn 3 sao, giá từ 1.990.000đ/khách.",
+        "<strong>Nghỉ dài:</strong> <a href=\"/vi/tours/tour-phan-thiet-3n2d/\">tour Phan Thiết 3 ngày 2 đêm</a> – thêm Suối Tiên, Lâu Đài Rượu Vang, giá từ 2.950.000đ/khách.",
+        "<strong>Đi tàu hỏa từ ga Biên Hòa:</strong> <a href=\"/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p1/\">đi tàu – về xe</a> hoặc <a href=\"/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p2/\">đi tàu – về tàu</a>, giá tour chưa gồm vé tàu.",
+        "<strong>Kết hợp Cổ Thạch – Dinh Thầy Thím:</strong> <a href=\"/vi/tours/tour-co-thach-phan-thiet-dinh-thay-thim-3n2d/\">tour 3 ngày 2 đêm</a> cho khách muốn đi thêm bãi đá bảy màu."
+      ]
+    }
+  ],
+  "content": [
+    {
+      "type": "h2",
+      "text": "Điểm đón khách tour Phan Thiết"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực Biên Hòa – TP. Đồng Nai:</strong> trụ sở TodayTourist (80 Đặng Nguyên, KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata và đón tận nơi trong nội ô khu vực Biên Hòa."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực TP.HCM:</strong> Ngã tư Hàng Xanh và khu vực Suối Tiên (Xa lộ Hà Nội)."
+    },
+    {
+      "type": "p",
+      "text": "Tour tàu hỏa đón và trả khách tại ga Biên Hòa."
+    },
+    {
+      "type": "h2",
+      "text": "Tour Phan Thiết cho đoàn công ty, trường học"
+    },
+    {
+      "type": "p",
+      "text": "Ngoài tour ghép, TodayTourist tổ chức tour Phan Thiết riêng cho doanh nghiệp, cơ quan, trường học và đoàn thể: chọn ngày đi, khách sạn, thực đơn và thêm <a href=\"/vi/to-chuc-team-building/\">Team Building</a>, <a href=\"/vi/to-chuc-gala-dinner/\">Gala Dinner</a> hoặc lửa trại theo yêu cầu. Đoàn cần xe riêng có thể xem dịch vụ <a href=\"/vi/cho-thue-xe/\">thuê xe 16, 29, 45 chỗ và xe giường nằm</a>."
+    },
+    {
+      "type": "h2",
+      "text": "Câu hỏi thường gặp về tour Phan Thiết"
+    },
+    {
+      "type": "h3",
+      "text": "Đi Phan Thiết nên chọn 1 ngày, 2 ngày 1 đêm hay 3 ngày 2 đêm?"
+    },
+    {
+      "type": "p",
+      "text": "Tour 1 ngày hợp với khách muốn tắm biển nhanh trong ngày nghỉ. Tour 2 ngày 1 đêm là lựa chọn phổ biến nhất cho cuối tuần vì có đủ thời gian đi Bàu Trắng và nghỉ đêm gần biển. Tour 3 ngày 2 đêm hợp với gia đình có người lớn tuổi, trẻ nhỏ hoặc đoàn công ty muốn thêm Team Building, Gala Dinner."
+    },
+    {
+      "type": "h3",
+      "text": "Giá tour Phan Thiết đã gồm vé tàu chưa?"
+    },
+    {
+      "type": "p",
+      "text": "Tour đi xe đã gồm xe đưa đón theo chương trình. Hai tour đi tàu hỏa từ ga Biên Hòa có giá tour <strong>chưa gồm vé tàu</strong>; vé tàu tính theo giá thực tế của ngày đi."
+    },
+    {
+      "type": "h3",
+      "text": "Tour Phan Thiết có ghép khách lẻ không?"
+    },
+    {
+      "type": "p",
+      "text": "Có. Các tour ghép đi xe khởi hành hằng tuần khi đủ từ 20 khách; tour tàu hỏa chạy theo lịch tàu, còn tour Tết và tour đoàn có ngày khởi hành riêng ghi trong từng tour. Nhóm ít khách hơn được tư vấn tổ chức riêng theo số người."
+    },
+    {
+      "type": "h3",
+      "text": "Làm sao để đặt tour Phan Thiết?"
+    },
+    {
+      "type": "p",
+      "text": "Anh chị gửi yêu cầu qua <a href=\"/vi/dat-tour/\">form đặt tour</a>, gọi hotline 0913 787 647 hoặc nhắn Zalo TodayTourist 0902 898 726 kèm ngày đi, số khách và điểm đón mong muốn."
+    }
+  ]
+}

@@ -12,7 +12,7 @@
  * tên khu vực hiển thị ở cả 2 ngôn ngữ là tên tiếng Việt — giống cách slug tour
  * dùng chung cho 2 ngôn ngữ.
  */
-import { getContent, getTourRegions, getTours, href } from '@/lib/content.js';
+import { getContent, getDestinations, getTourRegions, getTours, href } from '@/lib/content.js';
 import BaseLayout from './BaseLayout.astro';
 import PageHero from './PageHero.astro';
 import SectionHeading from './SectionHeading.astro';
@@ -36,10 +36,29 @@ if (!current) {
 
 const tours = getTours(lang).filter((x) => current.tourSlugs.includes(x.slug));
 const title = `${c.nav_tours} · ${current.name}`;
+// Trang điểm đến (cấp C3) có tour thuộc vùng này → liệt kê ngay dưới hero.
+const dests = getDestinations(lang).filter((d) => d.tourSlugs.some((s) => current.tourSlugs.includes(s)));
 ---
 
 <BaseLayout lang={lang} title={title} description={t.list_text}>
   <PageHero kicker={current.name} title={title} text={t.list_text} />
+
+  {
+    dests.length > 0 && (
+      <nav class="px-5 pt-10" aria-label={c.nav_tours}>
+        <p class="mx-auto flex max-w-6xl flex-wrap justify-center gap-2">
+          {dests.map((d) => (
+            <a
+              href={href(lang, d.slug)}
+              class="inline-flex min-h-10 items-center rounded-full border border-sea bg-paper px-4 py-2 text-sm font-semibold text-sea transition-colors hover:bg-sea hover:text-white"
+            >
+              {d.name}
+            </a>
+          ))}
+        </p>
+      </nav>
+    )
+  }
 
   <section class="px-5 py-14 sm:py-16">
     <div class="mx-auto max-w-6xl">

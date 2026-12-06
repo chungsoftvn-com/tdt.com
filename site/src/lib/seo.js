@@ -14,6 +14,8 @@
  *  - Mọi thứ trả về chỉ là dữ liệu thuần (object/string) để BaseLayout tự render.
  */
 import {
+  DEST_PAGES,
+  getDestinationForTour,
   DEFAULT_LANG,
   LANGS,
   ROOT_PAGE_EQUIV,
@@ -225,9 +227,21 @@ export function breadcrumbs(lang, pathname, leafLabel) {
       name: c[CRUMB_LABELS[listSection]] || listSection,
       url: `/${lang}/${listSection}/`,
     });
+    // Tour thuộc trang điểm đến (cấp C3) → chèn cấp điểm đến: Trang chủ › Tour › Tour Phan Thiết › tour.
+    if (listSection === 'tours' && seg[1] !== 'khu-vuc') {
+      const dest = getDestinationForTour(DEFAULT_LANG, seg[1]);
+      if (dest) items.push({ name: dest.name, url: `/${lang}/${dest.slug}/` });
+    }
     // Thiếu nhãn bài → dừng ở trang danh sách (tránh 2 crumb trùng tên).
     if (!leafLabel) return items;
     items.push({ name: leafLabel, url: canonicalPath(pathname) });
+    return items;
+  }
+
+  // Trang điểm đến: Trang chủ › Tour du lịch › Tour Phan Thiết.
+  if (DEST_PAGES.includes(section)) {
+    items.push({ name: c[CRUMB_LABELS.tours] || 'tours', url: `/${lang}/tours/` });
+    items.push({ name: leafLabel || section, url: canonicalPath(pathname) });
     return items;
   }
 
