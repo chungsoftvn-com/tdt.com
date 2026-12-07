@@ -1,0 +1,28 @@
+# TodayTourist
+
+> Công ty TNHH Du lịch Ngày Hôm Nay (TodayTourist) là đơn vị lữ hành tại số 80 Đặng Nguyên, Khu phố 29, phường Long Bình, TP. Đồng Nai, Việt Nam.
+
+TodayTourist tổ chức tour trong nước và quốc tế, tour ghép, tour riêng cho gia đình, doanh nghiệp, đoàn thể và trường học, chương trình Team Building, Gala Dinner và thuê xe du lịch có tài xế.
+
+Một số tour ghép đi xe, như Cồn Phụng – Bến Tre và Đà Lạt, khởi hành khi đủ từ 20 khách. Khách lẻ và nhóm nhỏ có thể đăng ký ghép. Tour đoàn riêng được tư vấn và báo giá theo số khách và chương trình. Một số tour đón tận nơi trong nội ô trung tâm Biên Hòa. Tour đoàn và xe thuê có điểm đón theo thỏa thuận tại Đồng Nai, TP.HCM, tùy khả năng xe tiếp cận. Một số tour đoàn có phương án khởi hành từ Cần Thơ, khu vực Bình Dương hoặc Bình Phước.
+
+Xe du lịch có tài xế gồm các dòng 16, 29, 45 chỗ và xe giường nằm. Giá trên website là giá niêm yết hoặc tham khảo tùy trang. Hỏi TodayTourist để xác nhận ngày đi, giá, tình trạng chỗ và điểm đón trước khi đặt.
+
+Hotline 0913 787 647 · Zalo 0902 898 726 · Email lesangtravel@gmail.com
+
+## Thông tin chính thức
+
+- [Giới thiệu và câu hỏi thường gặp](https://todaytourist.com/vi/about/): thông tin doanh nghiệp, quy mô đoàn, khu vực đón, dòng xe và cách liên hệ.
+- [Liên hệ TodayTourist](https://todaytourist.com/vi/contact/): địa chỉ và các kênh liên hệ.
+- [Gửi yêu cầu tư vấn](https://todaytourist.com/vi/dat-tour/): cung cấp ngày đi, số khách, điểm đón và điểm đến.
+- [Sơ đồ website](https://todaytourist.com/sitemap.xml): danh sách URL đang công bố.
+
+## Tour và dịch vụ
+
+- [Danh sách chương trình tour](https://todaytourist.com/vi/tours/): tour trong nước, quốc tế và các chương trình theo tuyến.
+- [Tour Đà Lạt](https://todaytourist.com/vi/tour-da-lat/): tour theo ngày, chủ đề và điểm khởi hành.
+- [Tour Phan Thiết](https://todaytourist.com/vi/tour-phan-thiet/): các chương trình đi xe, tàu hỏa và tour đoàn.
+- [Tour miền Tây](https://todaytourist.com/vi/tour-mien-tay/): các chương trình một ngày và nhiều ngày.
+- [Thuê xe du lịch](https://todaytourist.com/vi/cho-thue-xe/): các dòng xe có tài xế, bảng giá tham khảo và yêu cầu báo giá.
+- [Tour học sinh](https://todaytourist.com/vi/tour-hoc-sinh/): chương trình tham quan và trải nghiệm.
+- [Team Building](https://todaytourist.com/vi/to-chuc-team-building/) và [Gala Dinner](https://todaytourist.com/vi/to-chuc-gala-dinner/): các chương trình cho đoàn.
