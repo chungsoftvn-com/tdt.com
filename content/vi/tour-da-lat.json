@@ -79,6 +79,14 @@
       ]
     }
   ],
+  "comparison_heading": "So sánh tour Đà Lạt theo số ngày và số đêm",
+  "comparison_tours": [
+    "tour-da-lat-2n2d",
+    "tour-da-lat-3n2d",
+    "tour-da-lat-3n3d",
+    "tour-da-lat-4n3d",
+    "tour-da-lat-nha-trang-3n3d"
+  ],
   "guide": [
     {
       "type": "h2",
@@ -137,6 +145,14 @@
     {
       "type": "h2",
       "text": "Câu hỏi thường gặp về tour Đà Lạt"
+    },
+    {
+      "type": "h3",
+      "text": "Tour Đà Lạt 3 ngày 3 đêm tính các đêm như thế nào?"
+    },
+    {
+      "type": "p",
+      "text": "Xem mục từng ngày và đêm trong <a href=\"/vi/tours/tour-da-lat-3n3d/\">tour Đà Lạt 3 ngày 3 đêm</a>, rồi đối chiếu giờ tập trung và giờ về với <a href=\"/vi/tours/tour-da-lat-3n2d/\">tour Đà Lạt 3 ngày 2 đêm</a>. Khi hỏi lịch, ghi ngày anh chị có thể lên xe và ngày cần có mặt ở nhà."
     },
     {
       "type": "h3",

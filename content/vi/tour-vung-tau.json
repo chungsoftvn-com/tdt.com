@@ -70,6 +70,14 @@
       ]
     }
   ],
+  "comparison_heading": "So sánh tour Vũng Tàu, Long Hải và Hồ Tràm",
+  "comparison_tours": [
+    "tour-vung-tau-1-ngay",
+    "tour-vung-tau-2n1d",
+    "tour-vung-tau-ho-may-dao-long-son-1-ngay",
+    "tour-long-hai-phuoc-hai-1-ngay",
+    "tour-ho-coc-ho-tram-1-ngay"
+  ],
   "guide": [
     {
       "type": "h2",
@@ -128,6 +136,14 @@
     {
       "type": "h2",
       "text": "Câu hỏi thường gặp về tour Vũng Tàu"
+    },
+    {
+      "type": "h3",
+      "text": "Có những lựa chọn nào nếu muốn đi Vũng Tàu và về trong ngày?"
+    },
+    {
+      "type": "p",
+      "text": "Xem <a href=\"/vi/tours/tour-vung-tau-1-ngay/\">tour Vũng Tàu 1 ngày</a> nếu muốn đi theo lịch trình Vũng Tàu, hoặc <a href=\"/vi/tours/tour-vung-tau-ho-may-dao-long-son-1-ngay/\">tour Hồ Mây – đảo Long Sơn 1 ngày</a> nếu thích kết hợp hai điểm này. Gửi điểm đón và giờ cần về để TodayTourist kiểm tra chuyến phù hợp."
     },
     {
       "type": "h3",
