@@ -1,0 +1,106 @@
+{
+  "title": "Tour đảo phía Nam – Nam Du, Hòn Sơn, Phú Quốc | TodayTourist",
+  "menu_label": "Tour Nam Du – Hòn Sơn – Phú Quốc",
+  "hero_kicker": "Tour đảo phía Nam",
+  "hero_title": "Tour Nam Du – Hòn Sơn – Phú Quốc",
+  "hero_text": "Chọn tour đảo phía Nam theo thời gian đi, phương tiện và giá niêm yết. Xem chương trình xuất phát từ TP. Đồng Nai, gồm khu vực Biên Hòa, hoặc TP.HCM theo từng tour.",
+  "region": "domestic",
+  "groups": [
+    {
+      "id": "nam-du",
+      "heading": "Tour Nam Du",
+      "text": "Chương trình 2 ngày 2 đêm với Đảo Củ Tron và trải nghiệm biển theo lịch trình.",
+      "tour_slugs": [
+        "tour-nam-du-2n2d"
+      ]
+    },
+    {
+      "id": "hon-son",
+      "heading": "Tour Hòn Sơn",
+      "text": "Chương trình 2 ngày 2 đêm đến Hòn Sơn với Bãi Bàng và Đỉnh Ông Rồng theo lịch trình.",
+      "tour_slugs": [
+        "tour-hon-son-2n2d"
+      ]
+    },
+    {
+      "id": "phu-quoc",
+      "heading": "Tour Phú Quốc",
+      "text": "So sánh phương án máy bay với ô tô kết hợp tàu cao tốc, hoặc chọn chương trình Tết có ngày đi riêng.",
+      "tour_slugs": [
+        "tour-phu-quoc-3n2d-may-bay",
+        "tour-phu-quoc-3n3d-o-to",
+        "tour-tet-2027-phu-quoc-3n3d"
+      ]
+    }
+  ],
+  "news_match": [
+    "nam-du",
+    "hon-son",
+    "phu-quoc"
+  ],
+  "news_limit": 15,
+  "news_heading": "Cẩm nang Nam Du, Hòn Sơn và Phú Quốc",
+  "cta_label": "Gửi yêu cầu tư vấn tour đảo",
+  "intro": [
+    {
+      "type": "h2",
+      "text": "Chọn điểm đến cho chuyến đi đảo"
+    },
+    {
+      "type": "p",
+      "text": "Dành hai ngày tham quan, anh chị có thể xem <a href=\"/vi/tours/tour-nam-du-2n2d/\">Nam Du 2 ngày 2 đêm</a> hoặc <a href=\"/vi/tours/tour-hon-son-2n2d/\">Hòn Sơn 2 ngày 2 đêm</a>. Nếu muốn dành ba ngày cho Phú Quốc, có thể chọn <a href=\"/vi/tours/tour-phu-quoc-3n2d-may-bay/\">phương án máy bay</a> hoặc <a href=\"/vi/tours/tour-phu-quoc-3n3d-o-to/\">ô tô kết hợp tàu cao tốc</a>. Khi chọn, nên tính cả đêm di chuyển và điểm tập trung ghi trong từng chương trình."
+    }
+  ],
+  "comparison_heading": "So sánh tour đảo phía Nam",
+  "comparison_tours": [
+    "tour-nam-du-2n2d",
+    "tour-hon-son-2n2d",
+    "tour-phu-quoc-3n2d-may-bay",
+    "tour-phu-quoc-3n3d-o-to",
+    "tour-tet-2027-phu-quoc-3n3d"
+  ],
+  "guide": [
+    {
+      "type": "h2",
+      "text": "Chuẩn bị trước khi chốt chuyến đi"
+    },
+    {
+      "type": "p",
+      "text": "Với tuyến tàu, hỏi trước bến tập trung, thời gian có mặt và phương án khi lịch tàu thay đổi. Với tuyến bay, kiểm tra sân bay, hành lý và dịch vụ đã bao gồm trong chương trình. Gia đình có trẻ nhỏ hoặc người cao tuổi có thể gửi độ tuổi và nhu cầu nghỉ ngơi để được tư vấn hành trình phù hợp."
+    },
+    {
+      "type": "p",
+      "text": "Đang cân nhắc hai đảo? Xem <a href=\"/vi/tin-tuc/nam-du-hay-hon-son/\">so sánh Nam Du và Hòn Sơn</a>. Đoàn đi Côn Đảo có thể xem <a href=\"/vi/tours/tour-con-dao-2n2d/\">tour tàu cao tốc 2 ngày 2 đêm</a>, <a href=\"/vi/tours/tour-con-dao-2n1d-may-bay/\">tour máy bay 2 ngày 1 đêm</a> và <a href=\"/vi/tin-tuc/di-con-dao-qua-tran-de-xe-noi-tuyen-tau-va-thoi-gian-nghi/\">hướng dẫn vé tàu Trần Đề – Côn Đảo</a>."
+    }
+  ],
+  "content": [
+    {
+      "type": "h2",
+      "text": "Câu hỏi thường gặp về tour đảo phía Nam"
+    },
+    {
+      "type": "h3",
+      "text": "Ngày khởi hành xem ở đâu?"
+    },
+    {
+      "type": "p",
+      "text": "Mở chương trình cần đi để xem lịch được công bố. <a href=\"/vi/tours/tour-tet-2027-phu-quoc-3n3d/\">Tour Phú Quốc Tết 2027</a> có các ngày khởi hành riêng. Với lịch thường, gửi ngày dự kiến để TodayTourist xác nhận chuyến và chỗ trước khi đặt."
+    },
+    {
+      "type": "h3",
+      "text": "Phú Quốc đi máy bay hay ô tô và tàu cao tốc?"
+    },
+    {
+      "type": "p",
+      "text": "Hai chương trình có thời lượng khác nhau. Xem <a href=\"/vi/tours/tour-phu-quoc-3n2d-may-bay/\">tour máy bay 3 ngày 2 đêm</a> và <a href=\"/vi/tours/tour-phu-quoc-3n3d-o-to/\">tour ô tô – tàu cao tốc 3 ngày 3 đêm</a> để đối chiếu điểm tập trung, phương tiện và các khoản đã bao gồm."
+    },
+    {
+      "type": "h3",
+      "text": "Cần gửi gì để hỏi lịch và giá?"
+    },
+    {
+      "type": "p",
+      "text": "Gửi điểm đến, số khách, ngày đi và điểm đón mong muốn qua <a href=\"/vi/dat-tour/\">form đặt tour</a>, gọi <a href=\"tel:0913787647\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a>."
+    }
+  ]
+}
