@@ -60,6 +60,7 @@ const reviews: Array<Record<string, any>> = L.reviews || [];
 const videos: Array<Record<string, any>> = L.videos || [];
 const tel = String(L.hotline || '').replace(/[^\d+]/g, '');
 const cta = 'inline-flex min-h-13 items-center justify-center rounded-full bg-accent px-6 py-3.5 text-base font-bold uppercase tracking-wide text-white shadow-lg transition hover:brightness-110';
+const contactButton = 'inline-flex min-h-12 items-center justify-center rounded-full px-5 py-2.5 text-sm font-bold text-white transition hover:brightness-110';
 const ghost = 'inline-flex min-h-13 items-center justify-center rounded-full border-2 border-white/80 px-5 py-3 text-base font-semibold text-white transition hover:bg-white/10';
 const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
 ---
@@ -91,6 +92,35 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
         </div>
       </div>
     </section>
+
+    {L.quick_contact_text && (
+      <section class="px-5 py-6" aria-label="Liên hệ báo giá nhanh">
+        <div class="mx-auto flex max-w-5xl flex-col gap-4 rounded-2xl bg-sand p-5 lg:flex-row lg:items-center lg:justify-between">
+          <p class="font-semibold text-ink">{L.quick_contact_text}</p>
+          <div class="flex shrink-0 flex-wrap gap-3">
+            {L.zalo_url && <a href={L.zalo_url} target="_blank" rel="noopener" class={`${contactButton} bg-[#0054cc]`}>Zalo {L.zalo_phone}</a>}
+            {tel && <a href={`tel:${tel}`} class={`${contactButton} bg-sea-deep`}>Gọi {L.hotline}</a>}
+          </div>
+        </div>
+      </section>
+    )}
+
+    {/* BẢNG GIÁ & ĐIỀU KIỆN (nội dung hiện có) */}
+    {pricing.length > 0 && (
+      <section id="bang-gia" class="scroll-mt-36 sm:scroll-mt-40 bg-sand px-5 py-12 sm:py-16">
+        <div class="mx-auto max-w-3xl">
+          <RichContent content={pricing} />
+          <div class="mt-6 rounded-2xl bg-paper p-5 text-center shadow-[var(--shadow-lift-1)]">
+            <p class="font-semibold text-ink">{L.mid_cta_text || 'Mỗi chuyến có giá riêng theo tuyến, ngày và số khách.'}</p>
+            <div class="mt-4 flex flex-wrap justify-center gap-3">
+              {L.quick_contact_text && L.zalo_url && <a href={L.zalo_url} target="_blank" rel="noopener" class={`${contactButton} bg-[#0054cc]`}>Zalo {L.zalo_phone}</a>}
+              {L.quick_contact_text && tel && <a href={`tel:${tel}`} class={`${contactButton} bg-sea-deep`}>Gọi {L.hotline}</a>}
+              <a href="#bao-gia" class={cta} data-cta="pricing">{L.cta_label || 'Nhận báo giá'}</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    )}
 
     {/* 2. CHỌN LOẠI XE / GÓI DỊCH VỤ */}
     {vehicles.length > 0 && (
@@ -144,19 +174,6 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
           ) : ph && (
             <div data-placeholder class="mt-3 flex aspect-video max-h-56 w-full items-center justify-center rounded-xl border-2 border-dashed border-ink/25 bg-sand text-sm text-ink-soft">Video ngắn xe / chuyến đi thực tế – chờ tư liệu</div>
           )}
-        </div>
-      </section>
-    )}
-
-    {/* 4. BẢNG GIÁ & ĐIỀU KIỆN (nội dung hiện có) */}
-    {pricing.length > 0 && (
-      <section id="bang-gia" class="scroll-mt-36 sm:scroll-mt-40 bg-sand px-5 py-12 sm:py-16">
-        <div class="mx-auto max-w-3xl">
-          <RichContent content={pricing} />
-          <div class="mt-6 rounded-2xl bg-paper p-5 text-center shadow-[var(--shadow-lift-1)]">
-            <p class="font-semibold text-ink">{L.mid_cta_text || 'Mỗi chuyến có giá riêng theo tuyến, ngày và số khách.'}</p>
-            <a href="#bao-gia" class={`${cta} mt-4 w-full sm:w-auto`} data-cta="pricing">{L.cta_label || 'Nhận báo giá'}</a>
-          </div>
         </div>
       </section>
     )}
