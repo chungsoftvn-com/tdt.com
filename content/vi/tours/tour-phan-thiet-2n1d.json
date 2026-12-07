@@ -19,6 +19,26 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h2",
+      "text": "Giá, điểm đón và lịch tour Phan Thiết 2 ngày 1 đêm"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Giá người lớn niêm yết:</strong> 1.990.000đ/khách. Giá áp dụng cho khách Việt Nam, đoàn từ 20 khách, ngoài dịp lễ, Tết. Đón tại khu vực Biên Hòa, TP. Đồng Nai và các điểm Hàng Xanh, Suối Tiên ở TP.HCM theo lịch trình. Tour ghép dự kiến hằng tuần khi đủ từ 20 khách. Gửi ngày đi và điểm đón để xác nhận chuyến."
+    },
+    {
+      "type": "p",
+      "text": "Xác nhận ngày đi và điểm đón qua <a href=\"tel:0913787647\">0913 787 647</a> hoặc <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a>."
+    },
+    {
+      "type": "html",
+      "html": "<table><caption>So sánh tour Phan Thiết đi ô tô và tàu hỏa</caption><thead><tr><th>Chương trình</th><th>Lịch trình</th><th>Giá niêm yết</th></tr></thead><tbody><tr><th>2 ngày 1 đêm · Ô tô</th><td>Bikini Beach, Bàu Trắng, nghỉ một đêm</td><td>1.990.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-phan-thiet-1-ngay/\">1 ngày · Ô tô</a></th><td>Hòn Rơm, đi về trong ngày</td><td>850.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p1/\">2 ngày 1 đêm · Tàu hỏa</a></th><td>Tập trung tại ga Biên Hòa</td><td>1.890.000đ/khách (chưa gồm vé tàu)</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"/vi/tour-phan-thiet/#so-sanh-tour\">So sánh thêm các tour Phan Thiết – Mũi Né</a>."
+    },
+    {
       "type": "p",
       "text": "🏖️ <strong>Phan Thiết – Mũi Né: biển xanh, cát trắng và nắng vàng chỉ cách vài giờ xe.</strong>"
     },
@@ -289,6 +309,14 @@
     {
       "type": "h3",
       "text": "❓ CÂU HỎI THƯỜNG GẶP"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khi so giá ô tô và tàu hỏa, cần tính thêm khoản nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Giá tour tàu hỏa trong bảng chưa gồm vé tàu. Khi hỏi báo giá, gửi ngày đi và số khách để đối chiếu tổng chi phí, điểm tập trung và phần dịch vụ của mỗi chương trình."
     },
     {
       "type": "p",
