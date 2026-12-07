@@ -227,7 +227,7 @@ const fbPhotos: any[] = Array.isArray(fb.photos) ? fb.photos : [];
                         <img
                           src={imgOf(tour.image)}
                           alt={tour.name}
-                          loading={i === 0 ? 'eager' : 'lazy'}
+                          loading="lazy"
                           decoding="async"
                         />
                         <span class="dv-featured-caption">
@@ -494,7 +494,9 @@ const fbPhotos: any[] = Array.isArray(fb.photos) ? fb.photos : [];
       if (!paused && !hovered && !focused && !document.hidden) void show(1);
     }, 5000);
     updatePause();
-    if (slides[1]) loadImage(slides[1]);
+    // V107: chỉ tải sẵn ảnh slide 2 sau khi trang tải xong, để ảnh hero đầu (LCP) không bị tranh băng thông.
+    const preloadNext = () => { if (slides[1]) loadImage(slides[1]); };
+    if (document.readyState === 'complete') preloadNext(); else window.addEventListener('load', preloadNext, { once: true });
   }
 </script>
 
