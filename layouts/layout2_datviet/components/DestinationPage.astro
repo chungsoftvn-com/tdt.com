@@ -35,6 +35,10 @@ if (!d) {
 }
 const c = getContent(lang, 'common');
 const pageUrl = href(lang, page);
+const compareSlugs = Array.isArray(d.comparison_tours) ? d.comparison_tours : [];
+const compareTours = compareSlugs
+  .map((slug: string) => d.tours.find((tour) => tour.slug === slug))
+  .filter(Boolean);
 
 // Danh sách tour dạng schema.org ItemList — giúp Google hiểu đây là trang gom sản phẩm.
 const itemListLd = d.tours.length
@@ -66,6 +70,46 @@ const itemListLd = d.tours.length
       <section class="px-5 pt-14 sm:pt-16">
         <div data-reveal class="mx-auto max-w-3xl">
           <RichContent content={d.intro} />
+        </div>
+      </section>
+    )
+  }
+
+  {
+    lang === 'vi' && compareTours.length > 0 && (
+      <section id="so-sanh-tour" class="px-5 pt-12">
+        <div class="mx-auto max-w-6xl">
+          <SectionHeading title={d.comparison_heading || 'So sánh tour'} />
+          <div class="mt-6 overflow-x-auto rounded-xl border border-ink/15">
+            <table class="w-full min-w-[34rem] text-left text-sm">
+              <caption class="sr-only">{d.comparison_heading || 'So sánh tour'}</caption>
+              <thead class="bg-sand-deep">
+                <tr>
+                  <th scope="col" class="px-4 py-3">Chương trình</th>
+                  <th scope="col" class="px-4 py-3">Thời lượng</th>
+                  <th scope="col" class="px-4 py-3">Khu vực khởi hành</th>
+                  <th scope="col" class="px-4 py-3">Giá niêm yết</th>
+                </tr>
+              </thead>
+              <tbody>
+                {compareTours.map((tour) => (
+                  <tr class="border-t border-ink/15 align-top">
+                    <th scope="row" class="px-4 py-3 font-medium">
+                      <a class="underline underline-offset-4 hover:text-sea" href={href(lang, `tours/${tour.slug}`)}>
+                        {tour.name}
+                      </a>
+                    </th>
+                    <td class="px-4 py-3">{tour.duration}</td>
+                    <td class="px-4 py-3">{tour.departure || 'Liên hệ xác nhận'}</td>
+                    <td class="px-4 py-3">{tour.price || 'Liên hệ báo giá'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-3 text-sm text-ink">
+            Mở từng chương trình để xem lịch công bố và dịch vụ đã bao gồm. Ngày đi và chỗ được xác nhận khi đặt.
+          </p>
         </div>
       </section>
     )
