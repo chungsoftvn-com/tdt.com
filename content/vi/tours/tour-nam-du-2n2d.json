@@ -19,6 +19,30 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h2",
+      "text": "Chọn tour Nam Du 2 ngày 2 đêm và kiểm tra chuyến tàu"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Giá niêm yết:</strong> 2.590.000đ/khách. Giá áp dụng cho đoàn từ 20 khách ngoài dịp lễ, Tết. Khởi hành từ TP. Đồng Nai hoặc TP.HCM theo chương trình. Lịch dự kiến đón tối trước ngày tham quan, gồm một đêm trên xe và một đêm trên đảo. Vé tàu cao tốc khứ hồi Rạch Giá – Nam Du nằm trong chương trình."
+    },
+    {
+      "type": "html",
+      "html": "<table><caption>So sánh hai chương trình</caption><thead><tr><th>Chương trình</th><th>Khu vực khởi hành</th><th>Chọn theo lịch và nhu cầu</th><th>Giá theo chương trình</th></tr></thead><tbody><tr><th>Nam Du 2 ngày 2 đêm</th><td>TP. Đồng Nai / TP.HCM</td><td>Tham quan Hòn Củ Tron, nghỉ một đêm trên đảo</td><td>2.590.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-hon-son-2n2d/\">Hòn Sơn 2 ngày 2 đêm</a></th><td>TP. Đồng Nai / TP.HCM</td><td>Chọn Hòn Sơn nếu điểm ưu tiên là Bãi Bàng</td><td>2.390.000đ/khách</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"/vi/tour-dao-phia-nam/#so-sanh-tour\">So sánh tour đảo phía Nam</a>."
+    },
+    {
+      "type": "h3",
+      "text": "Nếu lịch tàu đổi, cần xác nhận những gì trước khi đặt?"
+    },
+    {
+      "type": "p",
+      "text": "Hỏi giờ tập trung mới, chuyến tàu thay thế và cách xử lý dịch vụ nếu ảnh hưởng lịch về. Xem <a href=\"/vi/tin-tuc/ve-tau-nam-du/\">lịch tham khảo Rạch Giá – Nam Du và Hòn Sơn</a> để chuẩn bị câu hỏi. Gọi <a href=\"tel:0913787647\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
+    },
+    {
       "type": "p",
       "text": "🏝️ <strong>Nam Du – \"Maldives thu nhỏ\" giữa biển Tây Nam.</strong>"
     },

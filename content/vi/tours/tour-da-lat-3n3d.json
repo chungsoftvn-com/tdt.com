@@ -19,6 +19,30 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h2",
+      "text": "Chọn lịch Đà Lạt 3 ngày 3 đêm"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Giá niêm yết:</strong> 3.360.000đ/khách. Giá áp dụng cho đoàn từ 20 khách ngoài dịp lễ, Tết. Xe dự kiến đón khoảng 22:00 tối hôm trước tại TP. Đồng Nai hoặc TP.HCM. Chương trình tính một đêm trên xe và hai đêm khách sạn. Anh chị ở khu vực Biên Hòa có thể hỏi điểm tập trung và giờ đón thực tế khi chọn chuyến."
+    },
+    {
+      "type": "html",
+      "html": "<table><caption>So sánh hai chương trình</caption><thead><tr><th>Chương trình</th><th>Khu vực khởi hành</th><th>Chọn theo lịch và nhu cầu</th><th>Giá theo chương trình</th></tr></thead><tbody><tr><th>Đà Lạt 3 ngày 3 đêm</th><td>TP. Đồng Nai / TP.HCM</td><td>Khởi hành tối hôm trước, một đêm trên xe</td><td>3.360.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-da-lat-3n2d/\">Đà Lạt 3 ngày 2 đêm</a></th><td>TP. Đồng Nai / TP.HCM</td><td>Khởi hành buổi sáng ngày đầu, hai đêm khách sạn</td><td>2.990.000đ/khách</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"/vi/tour-da-lat/#so-sanh-tour\">Xem các chuyến Đà Lạt khác</a>."
+    },
+    {
+      "type": "h3",
+      "text": "Nếu đi làm đến tối thứ Sáu, để chọn tour cần báo giờ nào?"
+    },
+    {
+      "type": "p",
+      "text": "Gửi giờ có thể tập trung tối thứ Sáu, địa chỉ đón và giờ cần về. TodayTourist sẽ đối chiếu với giờ đón thực tế của chuyến và ngày về. Gọi <a href=\"tel:0913787647\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
+    },
+    {
       "type": "p",
       "text": "🌸"
     },
