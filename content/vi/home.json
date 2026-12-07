@@ -58,6 +58,7 @@
   "cta_title": "Chọn điểm đến, nhận lịch trình hợp ngân sách",
   "cta_text": "Gửi ngày đi và số khách để TodayTourist tư vấn phương án phù hợp.",
   "cta_button": "Nhận tư vấn lịch trình",
+  "home_custom_custom-tu-van-tour-va-xe": "<h2>Chọn tour và thuê xe</h2><ul><li><a href=\"/vi/tours/tour-con-phung-ben-tre-1-ngay/\">Tour Cồn Phụng – Bến Tre 1 ngày</a></li><li><a href=\"/vi/tours/tour-nui-ba-den-tay-ninh-1-ngay/\">Tour Núi Bà Đen – Tây Ninh 1 ngày</a></li><li><a href=\"/vi/tours/tour-chau-doc-rung-tram-tra-su-1n1d/\">Tour Châu Đốc – Trà Sư 1 ngày 1 đêm</a></li><li><a href=\"/vi/tin-tuc/du-lich-da-lat-tong-hop-tour-tu-tphcm-dong-nai/\">So sánh các tour Đà Lạt</a></li><li><a href=\"/vi/tin-tuc/dat-tour-bao-loc-nam-cat-tien-xe-bao-gia-va-dieu-kien-chot/\">Đặt tour Bảo Lộc – Nam Cát Tiên</a></li><li><a href=\"/vi/cho-thue-xe/#bang-gia\">Bảng giá thuê xe tham khảo</a></li></ul>",
   "home_blocks": [
     {
       "id": "blk-hero",
@@ -72,6 +73,11 @@
     {
       "id": "blk-services",
       "type": "services",
+      "enabled": true
+    },
+    {
+      "id": "custom-tu-van-tour-va-xe",
+      "type": "custom",
       "enabled": true
     },
     {

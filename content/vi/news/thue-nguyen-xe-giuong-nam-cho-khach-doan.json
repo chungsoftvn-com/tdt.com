@@ -6,6 +6,31 @@
   "summary": "Thuê nguyên xe giường nằm cho đoàn: khác mua vé tuyến cố định, chốt cấu hình giường, giờ chạy, báo giá theo yêu cầu. Mr Anh Văn 0902 898 726.",
   "body": "",
   "published_at": "2026-10-11",
+  "quick_answer": {
+    "summary": "Báo giá theo tuyến, loại xe và số ngày thuê. Đón tại Biên Hòa, Đồng Nai hoặc TP.HCM theo địa chỉ đã thống nhất. Giờ đi và thời lượng phục vụ theo lịch riêng của đoàn.",
+    "links": [
+      {
+        "href": "/vi/tin-tuc/thue-nguyen-xe-dua-cong-nhan-ve-que-va-don-lai-dip-tet/",
+        "label": "Thuê xe đưa công nhân về quê dịp Tết"
+      },
+      {
+        "href": "/vi/tin-tuc/thue-xe-di-chau-doc-mieu-ba-chua-xu-va-nui-sam/",
+        "label": "Thuê xe đi Châu Đốc"
+      },
+      {
+        "href": "/vi/tin-tuc/du-lich-da-lat-tong-hop-tour-tu-tphcm-dong-nai/",
+        "label": "So sánh các tour Đà Lạt"
+      },
+      {
+        "href": "/vi/tin-tuc/dat-tour-bao-loc-nam-cat-tien-xe-bao-gia-va-dieu-kien-chot/",
+        "label": "Đặt tour Bảo Lộc – Nam Cát Tiên"
+      },
+      {
+        "href": "/vi/cho-thue-xe/#bang-gia",
+        "label": "Bảng giá thuê xe tham khảo"
+      }
+    ]
+  },
   "content": [
     {
       "type": "html",

@@ -56,6 +56,10 @@
   "cta_label": "Gửi yêu cầu đặt tour Miền Tây",
   "intro": [
     {
+      "type": "p",
+      "text": "<strong>Xem thêm:</strong> <a href=\"/vi/tours/tour-con-phung-ben-tre-1-ngay/\">Tour Cồn Phụng – Bến Tre 1 ngày</a> · <a href=\"/vi/tours/tour-chau-doc-rung-tram-tra-su-1n1d/\">Tour Châu Đốc – Trà Sư 1 ngày 1 đêm</a> · <a href=\"/vi/tin-tuc/thue-xe-di-chau-doc-mieu-ba-chua-xu-va-nui-sam/\">Thuê xe đi Châu Đốc</a>"
+    },
+    {
       "type": "h2",
       "text": "Tour Miền Tây khởi hành từ Biên Hòa, TP. Đồng Nai và TP.HCM"
     },

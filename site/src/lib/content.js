@@ -292,6 +292,7 @@ function normalizeTour(t, slug) {
     image: t.image ?? '',
     desc: t.desc ?? '',
     seoTitle: String(t.seo_title ?? '').trim(),
+    quickAnswer: t.quick_answer,
     highlights: Array.isArray(t.highlights) ? t.highlights : [],
     itinerary: Array.isArray(t.itinerary) ? t.itinerary : [],
     content: Array.isArray(t.content) ? t.content : [],

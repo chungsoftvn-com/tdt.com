@@ -6,6 +6,23 @@
   "summary": "Thuê nguyên xe 45 chỗ, xe giường nằm đưa công nhân về quê và đón lại dịp Tết 2027 từ Biên Hòa, Đồng Nai, TP.HCM: chia tuyến, chốt ngày đón lại, báo giá theo đoàn. Mr Anh Văn 0902 898 726.",
   "body": "",
   "published_at": "2026-10-11",
+  "quick_answer": {
+    "summary": "Báo giá theo từng tuyến và ngày chạy dịp Tết. Đón tại Biên Hòa, Đồng Nai hoặc TP.HCM theo điểm tập trung đã thống nhất. Có phương án đi một chiều hoặc đón lại sau Tết.",
+    "links": [
+      {
+        "href": "/vi/tin-tuc/thue-nguyen-xe-giuong-nam-cho-khach-doan/",
+        "label": "Thuê nguyên xe giường nằm"
+      },
+      {
+        "href": "/vi/tin-tuc/thue-xe-di-tay-ninh-nui-ba-den-toa-thanh-va-lich-trinh-rieng/",
+        "label": "Thuê xe đi Tây Ninh"
+      },
+      {
+        "href": "/vi/cho-thue-xe/#bang-gia",
+        "label": "Bảng giá thuê xe tham khảo"
+      }
+    ]
+  },
   "content": [
     {
       "type": "html",

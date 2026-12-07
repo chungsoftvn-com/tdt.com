@@ -5,6 +5,7 @@ import { relatedItems } from '@/features/discovery/article-tools.js';
 import BaseLayout from './BaseLayout.astro';
 import NewsCard from './NewsCard.astro';
 import RichContent from './RichContent.astro';
+import QuickAnswer from './QuickAnswer.astro';
 
 interface Props {
   lang: string;
@@ -80,6 +81,7 @@ function renderBody(body: string): string {
   <!-- Body -->
   <section class="px-5 py-14 sm:py-16">
     <article class="mx-auto max-w-3xl">
+      {item.quick_answer && <QuickAnswer answer={item.quick_answer} zalo={c.zalo} />}
       {item.content.length > 0 ? (
         <RichContent content={item.content} tourContact={!String(item.category || "").startsWith("Vé máy bay")} />
       ) : (

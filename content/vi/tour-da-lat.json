@@ -77,6 +77,10 @@
   "cta_label": "Gửi yêu cầu đặt tour Đà Lạt",
   "intro": [
     {
+      "type": "p",
+      "text": "<strong>Xem thêm:</strong> <a href=\"/vi/tin-tuc/du-lich-da-lat-tong-hop-tour-tu-tphcm-dong-nai/\">So sánh các tour Đà Lạt</a> · <a href=\"/vi/tin-tuc/dat-tour-bao-loc-nam-cat-tien-xe-bao-gia-va-dieu-kien-chot/\">Đặt tour Bảo Lộc – Nam Cát Tiên</a>"
+    },
+    {
       "type": "h2",
       "text": "Tour Đà Lạt khởi hành từ Biên Hòa, TP. Đồng Nai và TP.HCM"
     },

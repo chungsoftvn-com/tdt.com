@@ -6,6 +6,23 @@
   "summary": "Tư vấn đặt tour bảo lộc: lịch trình, dịch vụ và lựa chọn phù hợp đoàn từ Đồng Nai, TP.HCM.",
   "body": "",
   "published_at": "2026-10-16",
+  "quick_answer": {
+    "summary": "Báo giá theo đoàn và dịch vụ đã chọn. Đón theo điểm hẹn tại Đồng Nai hoặc TP.HCM. Có thể tham khảo tour Nam Cát Tiên 2 ngày 1 đêm, lịch kết hợp Bảo Lộc chốt theo yêu cầu.",
+    "links": [
+      {
+        "href": "/vi/tin-tuc/du-lich-da-lat-tong-hop-tour-tu-tphcm-dong-nai/",
+        "label": "So sánh các tour Đà Lạt"
+      },
+      {
+        "href": "/vi/cho-thue-xe/#bang-gia",
+        "label": "Bảng giá thuê xe tham khảo"
+      },
+      {
+        "href": "/vi/tin-tuc/thue-nguyen-xe-giuong-nam-cho-khach-doan/",
+        "label": "Thuê nguyên xe giường nằm"
+      }
+    ]
+  },
   "content": [
     {
       "type": "html",

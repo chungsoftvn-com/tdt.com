@@ -9,6 +9,7 @@ import SectionHeading from './SectionHeading.astro';
 import ToursGrid from './ToursGrid.astro';
 import Icon from './Icon.astro';
 import RichContent from './RichContent.astro';
+import QuickAnswer from './QuickAnswer.astro';
 
 interface Props {
   lang: string;
@@ -102,6 +103,9 @@ const bookLink = `${href(lang, 'dat-tour')}?tour=${encodeURIComponent(slug)}`;
   <section class="px-5 py-14 sm:py-16">
     <div class="mx-auto grid max-w-6xl gap-10 lg:grid-cols-3">
       <div class="lg:col-span-2">
+        {tour.quickAnswer && (
+          <QuickAnswer answer={tour.quickAnswer} zalo={c.zalo} price={tour.price} duration={tour.duration} />
+        )}
         <div data-reveal class="overflow-hidden rounded-2xl shadow-[var(--shadow-lift-1)]">
           <img
             src={tour.image ? `/content/vi/images/${tour.image}` : '/content/vi/images/placeholder-tour.svg'}
