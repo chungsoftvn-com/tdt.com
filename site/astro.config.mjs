@@ -17,6 +17,8 @@ export default defineConfig({
 
   build: {
     format: 'directory',
+    // V107: nhúng CSS vào HTML để bỏ 3 file CSS chặn hiển thị (PageSpeed mobile: FCP/LCP chậm do CSS).
+    inlineStylesheets: 'always',
   },
 
   vite: {
