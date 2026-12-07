@@ -61,6 +61,14 @@
       ]
     }
   ],
+  "comparison_heading": "So sánh tour Quy Nhơn – Phú Yên theo tuyến và điểm đón",
+  "comparison_tours": [
+    "tour-quy-nhon-3n3d",
+    "tour-phu-yen-3n3d",
+    "tour-quy-nhon-phu-yen-4n4d",
+    "tour-quy-nhon-phu-yen-tau-hoa-4n3d",
+    "tour-quy-nhon-cu-lao-xanh-3n2d"
+  ],
   "guide": [
     {
       "type": "h2",
@@ -123,6 +131,14 @@
     {
       "type": "h2",
       "text": "Câu hỏi thường gặp về tour Quy Nhơn"
+    },
+    {
+      "type": "h3",
+      "text": "Chọn tour Quy Nhơn riêng hay đi thêm Phú Yên?"
+    },
+    {
+      "type": "p",
+      "text": "So <a href=\"/vi/tours/tour-quy-nhon-3n3d/\">Quy Nhơn 3 ngày 3 đêm</a> với <a href=\"/vi/tours/tour-quy-nhon-phu-yen-4n4d/\">Quy Nhơn – Phú Yên 4 ngày 4 đêm</a> theo số ngày anh chị có thể đi. Nếu đi tàu hỏa, mở <a href=\"#tau-hoa-may-bay\">nhóm tàu hỏa và máy bay</a> để kiểm tra ga hoặc sân bay và phần vé trong báo giá."
     },
     {
       "type": "h3",
