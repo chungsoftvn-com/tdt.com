@@ -1,0 +1,78 @@
+{
+  "slug": "tour-doan-binh-duong-vung-tau-1-ngay",
+  "name": "Tour đoàn Vũng Tàu 1 ngày từ khu vực Bình Dương (TP.HCM)",
+  "region": "domestic",
+  "region_name": "Đông Nam Bộ",
+  "departure": "Khu vực Bình Dương (TP.HCM)",
+  "duration": "1 ngày",
+  "price": "Liên hệ",
+  "image": "25.jpg",
+  "desc": "Tour đoàn Vũng Tàu 1 ngày từ khu vực Bình Dương (TP.HCM). Chuyến biển đi về trong ngày cho công ty và xí nghiệp, có thể chốt giờ trả khách theo ca làm. Liên hệ 0913 787 647.",
+  "highlights": [
+    "Khởi hành sớm từ khu vực Bình Dương",
+    "Tắm biển Bãi Sau nếu điều kiện phù hợp",
+    "Chọn Tháp Tam Thắng hoặc Thích Ca Phật Đài"
+  ],
+  "itinerary": [],
+  "content": [
+    {
+      "type": "p",
+      "text": "🧭 Chuyến biển đi về trong ngày cho công ty và xí nghiệp, có thể chốt giờ trả khách theo ca làm."
+    },
+    {
+      "type": "p",
+      "text": "📅 <strong>Thời gian:</strong> 1 ngày. Khởi hành theo ngày đoàn chọn."
+    },
+    {
+      "type": "h3",
+      "text": "🚍 ĐIỂM ĐÓN VÀ TRẢ KHÁCH"
+    },
+    {
+      "type": "p",
+      "text": "Đón và trả tại cổng đơn vị hoặc điểm hẹn ở Thủ Dầu Một, Thuận An hoặc Dĩ An. TodayTourist xác nhận địa chỉ và chỗ dừng phù hợp với loại xe của đoàn. Nếu xe không vào được cổng, hai bên thống nhất điểm đón gần nhất."
+    },
+    {
+      "type": "p",
+      "text": "Các mốc dưới đây là giờ dự kiến theo tuyến. Giờ đón, giờ trả và thứ tự điểm tham quan được xác nhận theo địa chỉ, ngày đi và điều kiện giao thông."
+    },
+    {
+      "type": "h3",
+      "text": "🌊 BUỔI SÁNG · KHU VỰC BÌNH DƯƠNG – VŨNG TÀU"
+    },
+    {
+      "type": "list",
+      "items": [
+        "05:00 đón đoàn, nghỉ dọc đường và dự kiến đến Vũng Tàu 08:30–09:30.",
+        "Tham quan khu vực Tháp Tam Thắng, nghỉ biển tại Bãi Sau. Dùng bữa trưa theo chương trình."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "🚍 BUỔI CHIỀU · VŨNG TÀU – TRẢ KHÁCH"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Có thể ghé Thích Ca Phật Đài nếu còn đủ thời gian.",
+        "Khoảng 15:00–15:30 rời Vũng Tàu, dự kiến trả khách 18:30–20:00."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Giá tour: Liên hệ. Báo giá theo ngày đi, số khách, điểm đón và tiêu chuẩn dịch vụ.",
+        "Xe, bữa ăn, vé, lưu trú nếu có và các hạng mục tổ chức riêng được xác nhận trong báo giá trước khi đặt.",
+        "Team Building hoặc Gala Dinner được lên phương án riêng theo thời lượng, địa điểm và ngân sách của đoàn."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "☎️ <strong>Tư vấn đoàn:</strong> Gọi <a href=\"tel:0913787647\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\">Zalo 0902 898 726</a>. Gửi ngày đi, số khách, địa chỉ đón và giờ cần về để nhận báo giá."
+    }
+  ],
+  "hidden": false
+}

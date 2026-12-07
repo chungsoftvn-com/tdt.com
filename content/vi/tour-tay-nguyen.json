@@ -1,0 +1,93 @@
+{
+  "title": "Tour Tây Nguyên từ TP. Đồng Nai, TP.HCM và Cần Thơ",
+  "menu_label": "Tour Tây Nguyên",
+  "hero_kicker": "Tour Tây Nguyên",
+  "hero_title": "Tour Tây Nguyên theo điểm khởi hành",
+  "hero_text": "Chọn chương trình Buôn Ma Thuột, Măng Đen, Pleiku hoặc Tà Đùng theo điểm đón và số ngày. Có tour đoàn riêng từ Cần Thơ, TP.HCM và các khu vực Bình Dương, Bình Phước.",
+  "region": "tay-nguyen",
+  "groups": [
+    {
+      "id": "tu-dong-nai",
+      "heading": "Tour Tây Nguyên từ TP. Đồng Nai và TP.HCM",
+      "text": "Xem hai hành trình thường từ 3 đến 4 ngày.",
+      "tour_slugs": [
+        "tour-tay-nguyen-3n3d",
+        "tour-tay-nguyen-4n4d"
+      ]
+    },
+    {
+      "id": "tet-2027",
+      "heading": "Tour Tết 2027 Tây Nguyên",
+      "text": "Chương trình theo ngày khởi hành công bố trong tour.",
+      "tour_slugs": [
+        "tour-tet-2027-mang-den-pleiku-buon-ma-thuot-3n3d"
+      ]
+    },
+    {
+      "id": "tu-binh-duong",
+      "heading": "Tour đoàn Tây Nguyên từ khu vực Bình Dương (TP.HCM)",
+      "text": "Đón theo địa chỉ đoàn tại Thủ Dầu Một, Thuận An hoặc Dĩ An sau khi xác nhận chỗ dừng xe.",
+      "tour_slugs": [
+        "tour-doan-binh-duong-buon-ma-thuot-3n2d"
+      ]
+    },
+    {
+      "id": "tu-binh-phuoc",
+      "heading": "Tour đoàn Tây Nguyên từ khu vực Bình Phước (Đồng Nai)",
+      "text": "Đón theo địa chỉ đoàn tại Đồng Xoài hoặc Chơn Thành sau khi xác nhận chỗ dừng xe.",
+      "tour_slugs": [
+        "tour-doan-binh-phuoc-buon-ma-thuot-3n2d"
+      ]
+    },
+    {
+      "id": "tu-can-tho",
+      "heading": "Tour đoàn Tây Nguyên từ Cần Thơ",
+      "text": "Đón theo địa chỉ đoàn ở Cần Thơ và báo giá theo ngày đi, điểm đón và số khách.",
+      "tour_slugs": [
+        "tour-doan-can-tho-tay-nguyen-4n4d"
+      ]
+    },
+    {
+      "id": "tu-tp-hcm",
+      "heading": "Tour đoàn Tây Nguyên từ TP.HCM",
+      "text": "Đón đoàn tại điểm hẹn phù hợp ở khu vực trung tâm TP.HCM, khởi hành theo ngày đoàn chọn.",
+      "tour_slugs": [
+        "tour-doan-tp-hcm-mang-den-pleiku-buon-ma-thuot-3n3d"
+      ]
+    }
+  ],
+  "news_match": [
+    "tay-nguyen",
+    "buon-ma-thuot",
+    "mang-den",
+    "pleiku",
+    "ta-dung"
+  ],
+  "news_limit": 15,
+  "news_heading": "Cẩm nang du lịch Tây Nguyên",
+  "cta_label": "Gửi yêu cầu tư vấn tour Tây Nguyên",
+  "intro": [
+    {
+      "type": "h2",
+      "text": "Chọn tour theo điểm đón và thời gian di chuyển"
+    },
+    {
+      "type": "p",
+      "text": "Đi 3 ngày có thể tập trung ở Buôn Ma Thuột – Buôn Đôn. Nếu muốn kết hợp với Măng Đen, Pleiku hoặc Tà Đùng, hãy xem các chương trình có một đêm di chuyển và kiểm tra giờ trả khách."
+    }
+  ],
+  "content": [
+    {
+      "type": "h2",
+      "text": "Báo giá tour Tây Nguyên cho công ty và đoàn thể"
+    },
+    {
+      "type": "p",
+      "text": "Gửi ngày đi, số khách, địa chỉ đón và giờ cần về. TodayTourist xác nhận điểm đón, thời gian chạy và các dịch vụ theo yêu cầu của đoàn trước khi đặt."
+    },
+    {
+      "type": "p",
+      "text": "Gọi <a href=\"tel:0913787647\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\">Zalo 0902 898 726</a>."
+    }
+  ]
+}

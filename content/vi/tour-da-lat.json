@@ -51,6 +51,22 @@
       "tour_slugs": [
         "tour-doan-can-tho-da-lat-3n3d"
       ]
+    },
+    {
+      "id": "tu-binh-duong",
+      "heading": "Tour đoàn Đà Lạt từ khu vực Bình Dương (TP.HCM)",
+      "text": "Đón theo địa chỉ đoàn tại Thủ Dầu Một, Thuận An hoặc Dĩ An sau khi xác nhận chỗ dừng xe.",
+      "tour_slugs": [
+        "tour-doan-binh-duong-da-lat-3n2d"
+      ]
+    },
+    {
+      "id": "tu-binh-phuoc",
+      "heading": "Tour đoàn Đà Lạt từ khu vực Bình Phước (Đồng Nai)",
+      "text": "Đón theo địa chỉ đoàn tại Đồng Xoài hoặc Chơn Thành sau khi xác nhận chỗ dừng xe.",
+      "tour_slugs": [
+        "tour-doan-binh-phuoc-da-lat-3n2d"
+      ]
     }
   ],
   "news_match": [

@@ -31,6 +31,14 @@
         "tour-phu-quoc-3n3d-o-to",
         "tour-tet-2027-phu-quoc-3n3d"
       ]
+    },
+    {
+      "id": "tu-can-tho",
+      "heading": "Tour đoàn Nam Du từ Cần Thơ",
+      "text": "Đón theo địa chỉ đoàn ở Cần Thơ và báo giá theo ngày đi, điểm đón và số khách.",
+      "tour_slugs": [
+        "tour-doan-can-tho-nam-du-2n1d"
+      ]
     }
   ],
   "news_match": [
