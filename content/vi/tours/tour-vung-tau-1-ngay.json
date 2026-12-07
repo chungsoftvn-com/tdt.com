@@ -19,6 +19,30 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h2",
+      "text": "Chọn tour Vũng Tàu 1 ngày theo điểm tham quan"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Giá niêm yết:</strong> 650.000đ/khách. Giá áp dụng cho đoàn từ 20 khách ngoài dịp lễ, Tết. Dự kiến khởi hành lúc 05:00 từ điểm tập trung tại TP. Đồng Nai hoặc TP.HCM. Chương trình trong ngày đi qua Song Vĩnh rồi tham quan Vũng Tàu. Xác nhận điểm đón và giờ về theo ngày đi."
+    },
+    {
+      "type": "html",
+      "html": "<table><caption>So sánh hai chương trình</caption><thead><tr><th>Chương trình</th><th>Khu vực khởi hành</th><th>Chọn theo lịch và nhu cầu</th><th>Giá theo chương trình</th></tr></thead><tbody><tr><th>Vũng Tàu 1 ngày</th><td>TP. Đồng Nai / TP.HCM</td><td>Song Vĩnh và Vũng Tàu</td><td>650.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-vung-tau-ho-may-dao-long-son-1-ngay/\">Hồ Mây – đảo Long Sơn 1 ngày</a></th><td>TP. Đồng Nai / TP.HCM</td><td>Chọn nếu muốn kết hợp Hồ Mây và Long Sơn</td><td>1.190.000đ/khách</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"/vi/tour-vung-tau/#so-sanh-tour\">Xem các lựa chọn Vũng Tàu, Long Hải và Hồ Tràm</a>."
+    },
+    {
+      "type": "h3",
+      "text": "Đoàn cần về đúng giờ tối thì đặt lịch thế nào?"
+    },
+    {
+      "type": "p",
+      "text": "Khi hỏi tour, ghi thời điểm phải có mặt tại điểm trả và số điểm đón. Đoàn đi cuối tuần nên hỏi thời gian dự phòng trước khi chốt. Gọi <a href=\"tel:0913787647\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
+    },
+    {
       "type": "p",
       "text": "🌊 <strong>Vũng Tàu trong ngày – sáng đi, tối về, trọn vẹn nắng gió biển.</strong>"
     },
