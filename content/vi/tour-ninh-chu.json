@@ -54,6 +54,13 @@
       ]
     }
   ],
+  "comparison_heading": "So sánh tour Ninh Chữ – Vĩnh Hy và Phan Rang đi tàu",
+  "comparison_tours": [
+    "tour-ninh-chu-vinh-hy-3n2d",
+    "tour-ca-na-mui-dinh-ninh-chu-3n2d",
+    "tour-phan-rang-tau-hoa-3n2d-p1",
+    "tour-phan-rang-tau-hoa-4n3d-p2"
+  ],
   "guide": [
     {
       "type": "h2",
@@ -116,6 +123,14 @@
     {
       "type": "h2",
       "text": "Câu hỏi thường gặp về tour Ninh Chữ"
+    },
+    {
+      "type": "h3",
+      "text": "Muốn đi Phan Rang bằng tàu, cần chốt dịch vụ nào trước?"
+    },
+    {
+      "type": "p",
+      "text": "Đối chiếu hai chương trình trong <a href=\"#tau-hoa\">nhóm tour tàu hỏa</a>. Khi hỏi lịch, gửi ngày đi, ga dự kiến và số khách để kiểm tra chuyến, hạng chỗ và tổng chi phí. Giá niêm yết của hai chương trình trong bảng chưa gồm vé tàu."
     },
     {
       "type": "h3",
