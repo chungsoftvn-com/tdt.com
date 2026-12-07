@@ -44,6 +44,7 @@ export const PAGE_SLUGS = [
   'tour-vung-tau',
   'tour-quy-nhon',
   'tour-ninh-chu',
+  'tour-mien-tay',
 ];
 
 /**
@@ -83,6 +84,7 @@ export const DEST_PAGES = [
   'tour-vung-tau',
   'tour-quy-nhon',
   'tour-ninh-chu',
+  'tour-mien-tay',
   // Trang mùa vụ dùng chung khuôn trang gom (đứng CUỐI để tour/bài tin vẫn ưu tiên trỏ về điểm đến C3).
   'tour-tet-2027',
 ];

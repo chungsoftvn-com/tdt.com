@@ -2257,7 +2257,7 @@
     "description": ""
   },
   "tin-tuc/tour-mien-tay": {
-    "title": "Tour Miền Tây: chọn tuyến sông nước, văn hóa hay hành hương",
+    "title": "Đi Miền Tây tuyến nào: sông nước, văn hóa Khmer hay hành hương?",
     "description": ""
   },
   "tin-tuc/tour-my-khanh": {
@@ -2273,8 +2273,8 @@
     "description": ""
   },
   "tin-tuc/tour-nam-cat-tien-2-ngay-1-dem-chon-nghi-duong-hay-trekking": {
-    "title": "Tour Nam Cát Tiên 2 ngày 1 đêm: chọn nghỉ dưỡng hay trekking",
-    "description": ""
+    "title": "Nên chọn nghỉ dưỡng hay trekking ở Nam Cát Tiên? So sánh 2 lịch trình",
+    "description": "So sánh 2 cách đi Nam Cát Tiên: nghỉ dưỡng nhẹ nhàng hay trekking, lửa trại giữa rừng. Gợi ý chọn theo sức khỏe, đối tượng đoàn từ TP. Đồng Nai, TP.HCM."
   },
   "tin-tuc/tour-nam-dao-phu-quoc-chon-bien-di-tich-va-trai-nghiem": {
     "title": "Tour Nam đảo Phú Quốc: chọn biển, di tích và trải nghiệm",
@@ -3359,5 +3359,9 @@
   "tour-ninh-chu": {
     "title": "Tour Ninh Chữ – Vĩnh Hy từ Biên Hòa, Đồng Nai, TP.HCM",
     "description": "Tour Ninh Chữ – Vĩnh Hy 3N2Đ từ Biên Hòa, TP. Đồng Nai, TP.HCM: tàu đáy kính, đảo Bình Ba, Bình Hưng, Cà Ná – Mũi Dinh, tour Phan Rang tàu hỏa. Gọi 0913 787 647."
+  },
+  "tour-mien-tay": {
+    "title": "Tour Miền Tây từ Biên Hòa, Đồng Nai, TP.HCM",
+    "description": "Tour Miền Tây từ Biên Hòa, TP. Đồng Nai, TP.HCM: 1 ngày Cồn Phụng – Bến Tre từ 750.000đ, Cần Thơ chợ nổi 2N1Đ, Châu Đốc, Hà Tiên, Cà Mau. Gọi 0913 787 647."
   }
 }

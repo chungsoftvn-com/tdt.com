@@ -1,0 +1,172 @@
+{
+  "title": "Tour Miền Tây từ Biên Hòa, Đồng Nai, TP.HCM",
+  "menu_label": "Tour Miền Tây",
+  "hero_kicker": "Tour Miền Tây",
+  "hero_title": "Tour Miền Tây từ Biên Hòa, Đồng Nai, TP.HCM",
+  "hero_text": "Tổng hợp tour Miền Tây của TodayTourist: đi về trong ngày Cồn Phụng – Bến Tre, Sa Đéc, Đồng Tháp, Trà Vinh; 2 ngày trở lên Cần Thơ – chợ nổi Cái Răng, Châu Đốc, Hà Tiên, Cà Mau – Đất Mũi; tour hành hương và tour Tết 2027. Đón khách tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+  "region": "mien-tay",
+  "groups": [
+    {
+      "id": "1-ngay",
+      "heading": "Tour Miền Tây 1 ngày – đi về trong ngày",
+      "text": "Đi sáng sớm, về chiều tối cùng ngày; ghép đoàn hằng tuần từ 20 khách, đón tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+      "tour_slugs": [
+        "tour-con-phung-ben-tre-1-ngay",
+        "tour-10-canh-chua-mien-tay-1-ngay",
+        "tour-dong-thap-1-ngay",
+        "tour-lang-hoa-sa-dec-1-ngay",
+        "tour-tra-vinh-1-ngay"
+      ]
+    },
+    {
+      "id": "nhieu-ngay",
+      "heading": "Tour Miền Tây 2 ngày trở lên: Cần Thơ, Châu Đốc, Hà Tiên, Cà Mau",
+      "text": "Ngủ lại Cần Thơ để đi chợ nổi Cái Răng lúc bình minh, hoặc đi xa hơn tới Châu Đốc, Hà Tiên, Đất Mũi Cà Mau.",
+      "tour_slugs": [
+        "tour-tien-giang-ben-tre-can-tho-2n1d",
+        "tour-chau-doc-rung-tram-tra-su-1n1d",
+        "tour-chau-doc-ha-tien-2n2d",
+        "tour-luc-tinh-mien-tay-3n3d"
+      ]
+    },
+    {
+      "id": "tet-2027",
+      "heading": "Tour Tết 2027 Miền Tây",
+      "text": "Du xuân sông nước và viếng Bà Chúa Xứ dịp Tết Đinh Mùi; ngày khởi hành ghi trong từng tour.",
+      "tour_slugs": [
+        "tour-tet-2027-mien-tay-my-tho-ben-tre-can-tho-2n1d",
+        "tour-tet-2027-chau-doc-vieng-ba-1n1d"
+      ]
+    }
+  ],
+  "news_match": [
+    "mien-tay",
+    "con-phung",
+    "ben-tre",
+    "can-tho",
+    "cai-rang",
+    "chau-doc",
+    "sa-dec",
+    "tra-vinh",
+    "ca-mau",
+    "ha-tien"
+  ],
+  "news_limit": 30,
+  "news_heading": "Cẩm nang du lịch Miền Tây",
+  "cta_label": "Gửi yêu cầu đặt tour Miền Tây",
+  "intro": [
+    {
+      "type": "h2",
+      "text": "Tour Miền Tây khởi hành từ Biên Hòa, TP. Đồng Nai và TP.HCM"
+    },
+    {
+      "type": "p",
+      "text": "Miền Tây là tuyến gần và dễ đi nhất với khách Đồng Nai, TP.HCM: chỉ một ngày đã kịp ngồi xuồng ba lá trong rạch dừa Bến Tre, còn hai ngày thì ngủ lại Cần Thơ để đi chợ nổi Cái Răng lúc sáng sớm. Trang này gom toàn bộ tour Miền Tây của TodayTourist để anh chị so sánh số ngày, điểm đến và mức giá ở một chỗ, rồi bấm vào từng tour xem lịch trình chi tiết."
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Đi về trong ngày:</strong> <a href=\"/vi/tours/tour-con-phung-ben-tre-1-ngay/\">tour Cồn Phụng – Bến Tre 1 ngày</a> – cù lao Thới Sơn, xuồng ba lá, kẹo dừa, giá từ 750.000đ/khách; <a href=\"/vi/tours/tour-lang-hoa-sa-dec-1-ngay/\">làng hoa Sa Đéc</a> từ 850.000đ; <a href=\"/vi/tours/tour-dong-thap-1-ngay/\">Đồng Tháp – Xẻo Quýt</a> từ 790.000đ; <a href=\"/vi/tours/tour-tra-vinh-1-ngay/\">Trà Vinh – chùa Khmer, Cồn Chim</a> từ 1.240.000đ.",
+        "<strong>Ngủ lại Cần Thơ:</strong> <a href=\"/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/\">tour Tiền Giang – Cần Thơ 2 ngày 1 đêm</a> – du thuyền Ninh Kiều, chợ nổi Cái Răng, giá từ 1.890.000đ/khách.",
+        "<strong>Hành hương:</strong> <a href=\"/vi/tours/tour-chau-doc-rung-tram-tra-su-1n1d/\">tour Châu Đốc 1 ngày 1 đêm</a> viếng Bà Chúa Xứ, rừng tràm Trà Sư từ 1.090.000đ; <a href=\"/vi/tours/tour-10-canh-chua-mien-tay-1-ngay/\">tour 10 cảnh chùa Miền Tây 1 ngày</a> từ 790.000đ.",
+        "<strong>Đi xa:</strong> <a href=\"/vi/tours/tour-chau-doc-ha-tien-2n2d/\">Châu Đốc – Hà Tiên 2 ngày 2 đêm</a> từ 2.290.000đ; <a href=\"/vi/tours/tour-luc-tinh-mien-tay-3n3d/\">Cà Mau – Đất Mũi 3 ngày 3 đêm</a> từ 3.820.000đ/khách."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Giá trên là giá tour ghép tham khảo; giá chính thức được xác nhận theo ngày đi, số khách và điểm đón. Tour Tết 2027 có giá và ngày khởi hành riêng trong từng chương trình."
+    }
+  ],
+  "guide": [
+    {
+      "type": "h2",
+      "text": "Cẩm nang chọn tour Miền Tây"
+    },
+    {
+      "type": "p",
+      "text": "Từ khu vực Biên Hòa, TP. Đồng Nai, xe đi Mỹ Tho – Bến Tre thường mất khoảng 2–3 giờ, tới Cần Thơ khoảng 3,5–4,5 giờ, còn Châu Đốc, Hà Tiên hay Cà Mau phải tính từ 5–8 giờ đường bộ tùy tuyến, điểm đón và giao thông. Vì vậy tuyến gần (Bến Tre, Tiền Giang, Đồng Tháp) hợp đi về trong ngày; Cần Thơ nên ngủ lại một đêm; Châu Đốc, Hà Tiên, Cà Mau nên đi từ 2 ngày trở lên hoặc đi đêm để giữ sức tham quan."
+    },
+    {
+      "type": "h3",
+      "text": "Chọn theo trải nghiệm muốn có"
+    },
+    {
+      "type": "p",
+      "text": "Thích sông nước miệt vườn: chọn Cồn Phụng – Bến Tre hoặc Cần Thơ để đi xuồng ba lá, nghe đờn ca tài tử, ăn trái cây tại vườn. Muốn xem chợ nổi đúng nghĩa: phải ngủ lại Cần Thơ vì chợ nổi Cái Răng họp đông nhất từ sáng sớm. Thích chụp ảnh hoa: làng hoa Sa Đéc đẹp nhất mùa cận Tết. Muốn tìm hiểu văn hóa Khmer: Trà Vinh với chùa Âng, Ao Bà Om. Đi hành hương: Châu Đốc – Miếu Bà Chúa Xứ Núi Sam hoặc tuyến 10 cảnh chùa Long An – Tiền Giang."
+    },
+    {
+      "type": "h3",
+      "text": "Chọn theo đối tượng đi cùng"
+    },
+    {
+      "type": "p",
+      "text": "Gia đình có người lớn tuổi, trẻ nhỏ nên ưu tiên tuyến 1 ngày ít chặng hoặc Cần Thơ 2 ngày 1 đêm có khách sạn nghỉ giữa chuyến. Nhóm bạn trẻ có thể đi Châu Đốc – Hà Tiên hoặc Cà Mau – Đất Mũi để đi được nhiều điểm. Đoàn công ty, trường học thường chọn Cồn Phụng 1 ngày hoặc Cần Thơ 2N1Đ vì dễ kết hợp Team Building, Gala Dinner và giữ chi phí hợp lý."
+    },
+    {
+      "type": "h3",
+      "text": "Mùa đi Miền Tây"
+    },
+    {
+      "type": "p",
+      "text": "Miền Tây đi được quanh năm. Mùa nước nổi (khoảng tháng 8–11) hợp với rừng tràm Trà Sư, Xẻo Quýt; mùa trái cây rộ vào giữa năm; dịp cận Tết có làng hoa Sa Đéc, quýt hồng Lai Vung (theo mùa) và tour du xuân, viếng Bà đầu năm nên cần đặt sớm."
+    }
+  ],
+  "content": [
+    {
+      "type": "h2",
+      "text": "Điểm đón khách tour Miền Tây"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực Biên Hòa – TP. Đồng Nai:</strong> điểm tập kết tại trụ sở TodayTourist (80 Đặng Nguyên, KP 29, P. Long Bình); khách ở dọc tuyến đường đoàn đi qua được đón trên đường."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khu vực TP.HCM:</strong> đón theo tuyến đi Miền Tây, điểm cụ thể xác nhận khi đặt tour."
+    },
+    {
+      "type": "h2",
+      "text": "Tour Miền Tây cho đoàn công ty, trường học"
+    },
+    {
+      "type": "p",
+      "text": "Ngoài tour ghép, TodayTourist tổ chức tour Miền Tây riêng cho doanh nghiệp, cơ quan, trường học và đoàn thể: chọn ngày đi, nhà hàng, khách sạn và thêm <a href=\"/vi/to-chuc-team-building/\">Team Building</a>, <a href=\"/vi/to-chuc-gala-dinner/\">Gala Dinner</a> theo yêu cầu. Xem gợi ý <a href=\"/vi/tin-tuc/tour-mien-tay-cho-cong-ty/\">tour Miền Tây cho công ty</a>; đoàn cần xe riêng xem dịch vụ <a href=\"/vi/cho-thue-xe/\">thuê xe 16, 29, 45 chỗ</a>."
+    },
+    {
+      "type": "h2",
+      "text": "Câu hỏi thường gặp về tour Miền Tây"
+    },
+    {
+      "type": "h3",
+      "text": "Tour Miền Tây 1 ngày đi những đâu?"
+    },
+    {
+      "type": "p",
+      "text": "Phổ biến nhất là Mỹ Tho – Bến Tre (chùa Vĩnh Tràng, cù lao Thới Sơn, Cồn Phụng). Ngoài ra có Sa Đéc – Lai Vung, Đồng Tháp – Xẻo Quýt, Trà Vinh và tuyến hành hương 10 cảnh chùa. Các tour đi sáng sớm, về chiều tối cùng ngày."
+    },
+    {
+      "type": "h3",
+      "text": "Muốn đi chợ nổi Cái Răng thì chọn tour nào?"
+    },
+    {
+      "type": "p",
+      "text": "Chọn tour có ngủ lại Cần Thơ như <a href=\"/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/\">Tiền Giang – Cần Thơ 2 ngày 1 đêm</a> hoặc <a href=\"/vi/tours/tour-luc-tinh-mien-tay-3n3d/\">Cà Mau – Đất Mũi 3 ngày 3 đêm</a>, vì chợ nổi họp đông vào sáng sớm; tour đi về trong ngày từ Biên Hòa không kịp."
+    },
+    {
+      "type": "h3",
+      "text": "Tour Miền Tây có ghép khách lẻ không?"
+    },
+    {
+      "type": "p",
+      "text": "Có. Tour ghép khởi hành hằng tuần khi đủ từ 20 khách. Nhóm 10–15 người được tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng theo ngày nhóm chọn."
+    },
+    {
+      "type": "h3",
+      "text": "Làm sao để đặt tour Miền Tây?"
+    },
+    {
+      "type": "p",
+      "text": "Anh chị gửi yêu cầu qua <a href=\"/vi/dat-tour/\">form đặt tour</a>, gọi hotline 0913 787 647 hoặc nhắn Zalo TodayTourist 0902 898 726 kèm ngày đi, số khách và điểm đón mong muốn."
+    }
+  ]
+}
