@@ -77,6 +77,15 @@
       "text": "Giá trên là giá tour ghép tham khảo; giá chính thức được xác nhận theo ngày đi, số khách và điểm đón. Tour Tết 2027 có giá và ngày khởi hành riêng trong từng chương trình."
     }
   ],
+  "comparison_heading": "So sánh tour Miền Tây 1 ngày và tour có nghỉ đêm",
+  "comparison_tours": [
+    "tour-con-phung-ben-tre-1-ngay",
+    "tour-dong-thap-1-ngay",
+    "tour-lang-hoa-sa-dec-1-ngay",
+    "tour-tra-vinh-1-ngay",
+    "tour-10-canh-chua-mien-tay-1-ngay",
+    "tour-tien-giang-ben-tre-can-tho-2n1d"
+  ],
   "guide": [
     {
       "type": "h2",
@@ -135,6 +144,14 @@
     {
       "type": "h2",
       "text": "Câu hỏi thường gặp về tour Miền Tây"
+    },
+    {
+      "type": "h3",
+      "text": "Đi Bến Tre, Đồng Tháp hay Trà Vinh trong ngày thì so những gì?"
+    },
+    {
+      "type": "p",
+      "text": "Chọn theo trải nghiệm trong <a href=\"#1-ngay\">nhóm tour Miền Tây 1 ngày</a>: Cồn Phụng – Bến Tre cho hành trình sông nước, Đồng Tháp – Xẻo Quýt hoặc làng hoa Sa Đéc cho hai lịch trình khác nhau, Trà Vinh cho trải nghiệm văn hóa Khmer và Cồn Chim. Mở tour để kiểm tra thời gian di chuyển và các điểm dừng trước khi chọn."
     },
     {
       "type": "h3",
