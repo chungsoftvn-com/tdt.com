@@ -70,6 +70,14 @@
       ]
     }
   ],
+  "comparison_heading": "So sánh tour Nha Trang đi xe, tàu hỏa và máy bay",
+  "comparison_tours": [
+    "tour-nha-trang-diep-son-doc-let-3n2d",
+    "tour-nha-trang-tam-bun-hon-tam-3n2d",
+    "tour-nha-trang-bien-dao-3n2d",
+    "tour-nha-trang-tau-hoa-4n3d-p2",
+    "tour-binh-ba-nha-trang-3n3d"
+  ],
   "guide": [
     {
       "type": "h2",
@@ -132,6 +140,14 @@
     {
       "type": "h2",
       "text": "Câu hỏi thường gặp về tour Nha Trang"
+    },
+    {
+      "type": "h3",
+      "text": "Muốn so tổng chi phí Nha Trang đi tàu và đi máy bay thì cần kiểm tra gì?"
+    },
+    {
+      "type": "p",
+      "text": "Xem giá và phần bao gồm trong <a href=\"/vi/tours/tour-nha-trang-tau-hoa-4n3d-p2/\">tour Nha Trang đi tàu hỏa</a> và <a href=\"/vi/tours/tour-nha-trang-bien-dao-3n2d/\">tour Nha Trang biển đảo</a>. Khi xin xác nhận, hỏi riêng vé phương tiện, hành lý, điểm tập trung và đưa đón để so đúng tổng chi phí."
     },
     {
       "type": "h3",
