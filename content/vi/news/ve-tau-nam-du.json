@@ -8,6 +8,22 @@
   "published_at": "2026-10-19",
   "content": [
     {
+      "type": "h2",
+      "text": "Lịch tàu Rạch Giá – Nam Du và Rạch Giá – Hòn Sơn"
+    },
+    {
+      "type": "p",
+      "text": "Tàu cao tốc xuất phát ở cảng Rạch Giá, số 40 Nguyễn Công Trứ, phường Rạch Giá, tỉnh An Giang. Kiểm đúng hãng tàu, cầu cảng trên vé và giờ làm thủ tục. Lịch có thể thay đổi theo thời tiết và điều kiện vận hành."
+    },
+    {
+      "type": "html",
+      "html": "<table><caption>Lịch và giá tham khảo đối chiếu ngày 07/12/2026</caption><thead><tr><th>Tuyến</th><th>Từ Rạch Giá</th><th>Từ đảo về Rạch Giá</th><th>Thời gian đi tàu</th><th>Giá tham khảo</th></tr></thead><tbody><tr><td>Rạch Giá – Nam Du</td><td>07:30 hoặc 08:30</td><td>11:00 hoặc 11:50</td><td>2 giờ đến 2 giờ 30 phút</td><td>Khoảng 500.000đ khứ hồi, hạng phổ thông</td></tr><tr><td>Rạch Giá – Hòn Sơn</td><td>06:35</td><td>12:00</td><td>1 giờ 15 phút đến 1 giờ 30 phút</td><td>Khoảng 140.000–170.000đ/người lớn/chiều</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Giờ chạy theo <a href=\"https://online.superdong.com.vn/Home/ScheduleBoat\">lịch Superdong</a>. Cước tham khảo và thời gian theo cẩm nang <a href=\"https://phuquocexpress.com/5-kinh-nghiem-du-lich-nam-du\">Nam Du</a>, <a href=\"https://phuquocexpress.com/du-lich-dao-hon-son\">Hòn Sơn</a> và <a href=\"https://phuquocexpress.com/ben-cang-rach-gia\">thông tin cảng Rạch Giá</a> của Phú Quốc Express. Kiểm tra chuyến, cước và chỗ trống trên hệ thống của hãng đã chọn trước khi thanh toán."
+    },
+    {
       "type": "html",
       "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Vé tàu cần được kiểm tra cho đúng tuyến, ngày và chiều đi về. Khách muốn kết hợp hai đảo còn phải xác nhận chặng nối. Lịch nhìn thấy trên Internet chỉ giúp tham khảo trước khi đối chiếu chuyến thực tế.</span></p></blockquote>"
     },
@@ -22,18 +38,6 @@
     {
       "type": "html",
       "html": "<figure><img src=\"/content/vi/images/pasted-1792462162912-0.jpg\" alt=\"Nam Du – Hòn Sơn – TodayTourist\"></figure>"
-    },
-    {
-      "type": "h2",
-      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Tàu cao tốc Rạch Giá – Nam Du: hãng tàu, giờ chạy, giá vé</span></strong>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Tuyến Rạch Giá – Nam Du dài khoảng 100 km đường biển, tàu cao tốc chạy khoảng 2 giờ 30 phút. Hãng Superdong công bố 2 chuyến mỗi chiều: từ Rạch Giá lúc 07:30 và 08:30, từ Nam Du về lúc 11:00 và 11:50 (lịch xem ngày 01/12/2026; hãng lưu ý giờ có thể thay đổi theo thủy triều và thời tiết).</span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Giá vé niêm yết của Superdong tuyến Rạch Giá – Nam Du (đã gồm VAT): 245.455đ/người lớn và 183.600đ/trẻ em mỗi lượt, theo thông báo giá của hãng (xem ngày 01/12/2026); lệ phí cảng nếu có tính theo hệ thống đặt vé. Cuối tuần, lễ, Tết vé hết nhanh – đoàn nên giữ chỗ sớm và chừa thời gian dự phòng khi biển động, tàu có thể trễ hoặc hủy chuyến.</span>"
     },
     {
       "type": "h2",
@@ -89,7 +93,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Theo thông báo giá của Superdong (xem ngày 01/12/2026): 245.455đ/người lớn, 183.600đ/trẻ em mỗi lượt, đã gồm VAT; lệ phí cảng nếu có tính riêng. Giá có thể điều chỉnh theo hãng – gửi ngày đi và số khách để TodayTourist kiểm tra; tour Nam Du 2N2Đ của TodayTourist đã gồm vé tàu khứ hồi.</span>"
+      "text": "Cẩm nang Phú Quốc Express ước tính khoảng 500.000đ khứ hồi hạng phổ thông. Tra <a href=\"https://online.superdong.com.vn/\">hệ thống đặt vé Superdong</a> hoặc hệ thống của hãng đã chọn để biết giá theo ngày và đối tượng hành khách."
     },
     {
       "type": "h3",
@@ -97,7 +101,15 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Theo lịch Superdong (xem ngày 01/12/2026): 2 chuyến mỗi chiều – Rạch Giá đi 07:30 và 08:30, Nam Du về 11:00 và 11:50. Giờ có thể thay đổi theo thủy triều và thời tiết.</span>"
+      "text": "Lịch Superdong đối chiếu ngày 07/12/2026 ghi 07:30 và 08:30 chiều đi, 11:00 và 11:50 chiều về. Chọn ngày trên hệ thống hãng để kiểm tra chuyến còn khai thác."
+    },
+    {
+      "type": "h3",
+      "text": "Giá vé tàu Rạch Giá – Hòn Sơn tính một chiều hay khứ hồi?"
+    },
+    {
+      "type": "p",
+      "text": "Cẩm nang Phú Quốc Express ghi khoảng 140.000–170.000đ/người lớn cho một chiều tàu cao tốc. Kiểm tra cả chiều đi và chiều về để tính tổng tiền vé."
     },
     {
       "type": "h2",
@@ -165,7 +177,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Cập nhật 01/12/2026. Lịch chạy và giá vé: trang lịch tàu và thông báo giá chính thức của Superdong (xem ngày 01/12/2026). Quãng đường, thời gian: vietnamtourism.com (Rạch Giá – Nam Du). Vị trí cảng hành khách Rạch Giá (đường Nguyễn Công Trứ, phường Rạch Giá, tỉnh An Giang): angiang.gov.vn.</span>"
+      "text": "Đối chiếu ngày 07/12/2026. Các nguồn chính thức được gắn dưới bảng lịch và giá vé."
     }
   ],
   "hidden": false
