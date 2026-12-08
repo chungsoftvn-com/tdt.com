@@ -113,7 +113,9 @@ const faqPaths = new Set([
   '/vi/ve-may-bay',
 ]);
 const faqEntities = [];
-if (faqPaths.has(Astro.url.pathname.replace(/\/+$/, ''))) {
+const faqPath = Astro.url.pathname.replace(/\/+$/, '');
+/** V243: trang hub điểm đến (/vi/tour-…) cũng xuất FAQPage để Bing/AI đọc được hỏi–đáp. */
+if (faqPaths.has(faqPath) || /^\/vi\/tour-[a-z0-9-]+$/.test(faqPath)) {
   let active = false;
   let question = '';
   for (const block of blocks) {
@@ -134,7 +136,7 @@ if (faqPaths.has(Astro.url.pathname.replace(/\/+$/, ''))) {
     }
   }
 }
-const faqJson = faqEntities.length === 5
+const faqJson = faqEntities.length >= 3
   ? JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqEntities }).replace(/</g, '\\u003c')
   : '';
 
