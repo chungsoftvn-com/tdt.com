@@ -43,6 +43,17 @@ if (!fs.existsSync(VI_DIR)) {
 const c = JSON.parse(fs.readFileSync(path.join(REPO, 'content', 'vi', 'common.json'), 'utf8'));
 const brand = c.brand_name || 'TODAYTOURIST';
 
+/** Lấy title + meta description của trang đích đã build, để trang chuyển hướng không bị Bing báo "meta description quá ngắn". */
+function targetMeta(to) {
+  try {
+    const p = String(to).split(/[?#]/)[0].replace(/^\/+/, '');
+    const f = path.join(DIST, ...p.split('/').filter(Boolean), 'index.html');
+    const h = fs.readFileSync(f, 'utf8').slice(0, 30000);
+    const d = (h.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
+    return { d };
+  } catch { return { d: '' }; }
+}
+
 const esc = (s) =>
   String(s)
     .replace(/&/g, '&amp;')
@@ -58,7 +69,7 @@ function html(target) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Đã gộp về bản tiếng Việt · ${esc(brand)}</title>
-<link rel="canonical" href="${esc(abs)}">
+${targetMeta(target).d ? `<meta name="description" content="${targetMeta(target).d}">\n` : ''}<link rel="canonical" href="${esc(abs)}">
 <meta http-equiv="refresh" content="0; url=${esc(abs)}">
 <script>location.replace(${JSON.stringify(target)});</script>
 </head>
