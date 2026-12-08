@@ -100,5 +100,22 @@
       "text": "<span style=\"font-size:16px;color:#374151\">📍 <strong>Công ty TNHH Du lịch Ngày Hôm Nay (Today Tourist)</strong><br>🏠 Số 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.</span>"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Tour Long Hải – Phước Hải 1 ngày của TodayTourist giá 690.000đ/khách, đón tại TP. Đồng Nai (Biên Hòa) và TP.HCM: nghỉ biển, ăn trưa, viếng Dinh Cô rồi về trong ngày. Đoàn công ty có thể thêm team building; muốn đi thêm Minh Đạm thì nên chọn lịch 2 ngày 1 đêm.",
+    "links": [
+      {
+        "href": "/vi/tours/tour-long-hai-phuoc-hai-1-ngay/",
+        "label": "Tour Long Hải 1 ngày"
+      },
+      {
+        "href": "/vi/tours/tour-long-hai-phuoc-hai-2-ngay-1-dem/",
+        "label": "Tour Long Hải 2N1Đ"
+      },
+      {
+        "href": "/vi/tin-tuc/thue-xe-di-dinh-co-long-hai/",
+        "label": "Thuê xe đi Dinh Cô"
+      }
+    ]
+  }
 }

@@ -108,5 +108,22 @@
       "text": "<span style=\"font-size:16px;color:#374151\">📍 <strong>Công ty TNHH Du lịch Ngày Hôm Nay (Today Tourist)</strong><br>🏠 Số 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.</span>"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Tour Đồng Nai 1 ngày nên chọn một trải nghiệm chính: công viên nước (Sơn Tiên), dã ngoại – cảnh quan (Bửu Long, Giang Điền) hoặc học tập cho học sinh. TodayTourist đón đoàn tại Biên Hòa, khu công nghiệp và TP.HCM, bố trí xe 16–45 chỗ; gửi ngày đi, số người, điểm đón để nhận báo giá.",
+    "links": [
+      {
+        "href": "/vi/to-chuc-team-building/",
+        "label": "Team building cho công ty"
+      },
+      {
+        "href": "/vi/tour-hoc-sinh/",
+        "label": "Tour học sinh"
+      },
+      {
+        "href": "/vi/cho-thue-xe/",
+        "label": "Thuê xe 16–45 chỗ"
+      }
+    ]
+  }
 }

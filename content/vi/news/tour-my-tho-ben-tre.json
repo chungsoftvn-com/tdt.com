@@ -108,5 +108,22 @@
       "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/\"><strong><u><span style=\"color:#00695c\">Tour Tiền Giang – Cần Thơ 2 ngày 1 đêm</span></u></strong></a></span>"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Tour Mỹ Tho – Bến Tre 1 ngày: đi thuyền thăm cù lao, trải nghiệm miệt vườn, ăn trưa rồi về trong ngày; nên xem kỹ chương trình có Cồn Phụng, Thới Sơn hay không. TodayTourist đón khách tại Biên Hòa – TP. Đồng Nai và TP.HCM; muốn nối Cần Thơ thì chọn lịch 2 ngày 1 đêm.",
+    "links": [
+      {
+        "href": "/vi/tours/tour-con-phung-ben-tre-1-ngay/",
+        "label": "Tour Cồn Phụng 1 ngày"
+      },
+      {
+        "href": "/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/",
+        "label": "Tour Mỹ Tho – Bến Tre – Cần Thơ 2N1Đ"
+      },
+      {
+        "href": "/vi/tour-mien-tay/",
+        "label": "Các tour Miền Tây"
+      }
+    ]
+  }
 }

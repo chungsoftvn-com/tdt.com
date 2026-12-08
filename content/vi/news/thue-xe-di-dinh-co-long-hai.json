@@ -133,5 +133,22 @@
       "text": "<span style=\"font-size:16px;color:#374151\">📍 <strong>Công ty TNHH Du lịch Ngày Hôm Nay (Today Tourist)</strong><br>🏠 Số 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.</span>"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Biên Hòa đi Dinh Cô (Long Hải) khoảng 90–100 km, đi 2–2,5 tiếng. Gia đình 7–13 người chọn xe 16 chỗ, hội đoàn 25–35 người xe 29–35 chỗ, đoàn đông xe 45 chỗ. Lễ hội Dinh Cô 10–12 tháng 2 âm lịch rất đông, nên giữ xe sớm. Báo giá theo số người, ngày đi, điểm đón.",
+    "links": [
+      {
+        "href": "/vi/cho-thue-xe/",
+        "label": "Thuê xe du lịch"
+      },
+      {
+        "href": "/vi/tours/tour-long-hai-phuoc-hai-1-ngay/",
+        "label": "Tour Long Hải 1 ngày"
+      },
+      {
+        "href": "/vi/tour-vung-tau/",
+        "label": "Các tour Vũng Tàu – Long Hải"
+      }
+    ]
+  }
 }
