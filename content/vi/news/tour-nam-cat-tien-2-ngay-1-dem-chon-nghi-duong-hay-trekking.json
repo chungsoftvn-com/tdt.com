@@ -116,5 +116,22 @@
       "text": "Để chọn hành trình rừng có một đêm nghỉ, tham khảo <a href=\"/vi/tours/tour-nam-cat-tien-2n1d/\"><strong><u>tour Nam Cát Tiên 2 ngày 1 đêm</u></strong></a>. Lịch đi, điểm đón và dịch vụ được xác nhận theo chương trình đã chọn."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Muốn nhẹ nhàng, có người lớn tuổi hoặc trẻ nhỏ: chọn tour Nam Cát Tiên 2 ngày 1 đêm nghỉ dưỡng. Đoàn khỏe, thích đi bộ rừng (Bàu Sấu) và lửa trại: chọn tour trekking. Cả hai khởi hành từ TP. Đồng Nai, Biên Hòa, TP.HCM; hoạt động tối (xem thú đêm, gala, lửa trại) cần đăng ký trước.",
+    "links": [
+      {
+        "href": "/vi/tours/tour-nam-cat-tien-2n1d/",
+        "label": "Tour Nam Cát Tiên 2N1Đ nghỉ dưỡng"
+      },
+      {
+        "href": "/vi/tours/tour-trekking-nam-cat-tien-lua-trai-2n1d/",
+        "label": "Tour trekking Nam Cát Tiên lửa trại"
+      },
+      {
+        "href": "/vi/tin-tuc/thue-xe-di-nam-cat-tien/",
+        "label": "Thuê xe đi Nam Cát Tiên"
+      }
+    ]
+  }
 }

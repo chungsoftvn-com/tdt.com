@@ -160,5 +160,22 @@
       "text": "<span style=\"font-size:16px;color:#374151\">📍 <strong>Công ty TNHH Du lịch Ngày Hôm Nay (Today Tourist)</strong><br>🏠 Số 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.</span>"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Biên Hòa đi Buôn Ma Thuột khoảng 350–400 km, xe đoàn đi 8–9 tiếng kể cả nghỉ (ước tính), nên chia lịch 3 ngày trở lên. Đoàn 20–30 người chọn xe 29–35 chỗ, đoàn đông xe 45 chỗ; tài xế quen đường đèo. TodayTourist báo giá theo số ngày, loại xe và điểm đón tại Biên Hòa – TP. Đồng Nai, TP.HCM.",
+    "links": [
+      {
+        "href": "/vi/cho-thue-xe/",
+        "label": "Thuê xe du lịch"
+      },
+      {
+        "href": "/vi/tour-tay-nguyen/",
+        "label": "Các tour Tây Nguyên"
+      },
+      {
+        "href": "/vi/tours/tour-doan-binh-duong-buon-ma-thuot-3n2d/",
+        "label": "Tour đoàn Buôn Ma Thuột 3N2Đ"
+      }
+    ]
+  }
 }

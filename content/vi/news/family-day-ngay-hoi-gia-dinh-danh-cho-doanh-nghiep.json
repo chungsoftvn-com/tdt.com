@@ -128,5 +128,22 @@
       "text": "<span style=\"font-size:16px;color:#374151\">📍 <strong>Công ty TNHH Du lịch Ngày Hôm Nay (Today Tourist)</strong><br>🏠 Số 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.</span>"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Family Day nên có phần chơi chung cả nhà và phần riêng cho trẻ nhỏ; báo giá tách địa điểm, ăn uống, xe, kịch bản – MC, thiết bị, trang trí, quà. TodayTourist tổ chức cho doanh nghiệp tại Đồng Nai, TP.HCM: gửi ngày dự kiến, số người lớn – trẻ em, khu vực và ngân sách để nhận kịch bản, dự toán.",
+    "links": [
+      {
+        "href": "/vi/to-chuc-team-building/",
+        "label": "Tổ chức team building"
+      },
+      {
+        "href": "/vi/to-chuc-gala-dinner/",
+        "label": "Tổ chức gala dinner"
+      },
+      {
+        "href": "/vi/cho-thue-xe/",
+        "label": "Thuê xe 16–45 chỗ"
+      }
+    ]
+  }
 }

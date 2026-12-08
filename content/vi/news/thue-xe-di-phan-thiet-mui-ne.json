@@ -164,5 +164,22 @@
       "text": "<span style=\"font-size:16px;color:#374151\">📍 <strong>Công ty TNHH Du lịch Ngày Hôm Nay (Today Tourist)</strong><br>🏠 Số 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.</span>"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Biên Hòa đi Mũi Né khoảng 170–190 km, đi cao tốc Dầu Giây – Phan Thiết. Nhóm 7–13 người chọn xe 16 chỗ, đoàn 20–35 người xe 29–35 chỗ, từ 40 người xe 45 chỗ. TodayTourist đón tại Biên Hòa – TP. Đồng Nai và TP.HCM, báo giá theo số ngày, số km và lịch trình; dịp lễ nên giữ xe trước 1–2 tuần.",
+    "links": [
+      {
+        "href": "/vi/cho-thue-xe/",
+        "label": "Bảng giá thuê xe"
+      },
+      {
+        "href": "/vi/tours/tour-phan-thiet-2n1d/",
+        "label": "Tour Phan Thiết 2N1Đ"
+      },
+      {
+        "href": "/vi/tour-phan-thiet/",
+        "label": "Các tour Phan Thiết"
+      }
+    ]
+  }
 }
