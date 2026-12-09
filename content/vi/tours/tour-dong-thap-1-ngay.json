@@ -17,6 +17,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>790.000đ/khách</strong>. Gói nào cũng có: Xe du lịch; 1 bữa sáng, 1 bữa trưa; vé tham quan và xuồng theo lịch trình; HDV, bảo hiểm, khăn-nón-nước; không lưu trú.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>790.000đ/khách</div></td><td><div>Khám phá Đồng Tháp</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>870.000đ/khách</div></td><td><div>Thêm Gáo Giồng</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>950.000đ/khách</div></td><td><div>Đặc sản miền Tây</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 870.000 – 1.040.000đ/khách<br>Xe 29 chỗ: 810.000 – 910.000đ/khách<br>Xe 45 chỗ: 790.000 – 850.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
+    {
       "type": "h2",
       "text": "Chọn tour Đồng Tháp 1 ngày xuất phát từ Đồng Nai hoặc TP.HCM"
     },
@@ -25,12 +41,16 @@
       "text": "<strong>Giá niêm yết:</strong> 790.000đ/khách. Giá áp dụng cho đoàn từ 20 khách ngoài dịp lễ, Tết. Chương trình đi về trong ngày, dự kiến đón lúc 04:00. Tuyến ghé khu di tích Nguyễn Sinh Sắc và Xẻo Quýt. Giờ đón cụ thể theo địa chỉ tập trung và xác nhận chuyến."
     },
     {
+      "type": "p",
+      "text": "So sánh hai chương trình"
+    },
+    {
       "type": "html",
-      "html": "<table><caption>So sánh hai chương trình</caption><thead><tr><th>Chương trình</th><th>Khu vực khởi hành</th><th>Chọn theo lịch và nhu cầu</th><th>Giá theo chương trình</th></tr></thead><tbody><tr><th>Đồng Tháp – Xẻo Quýt</th><td>TP. Đồng Nai / TP.HCM</td><td>Cao Lãnh và xuồng tham quan Xẻo Quýt</td><td>790.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-lang-hoa-sa-dec-1-ngay/\">Làng hoa Sa Đéc</a></th><td>TP. Đồng Nai / TP.HCM</td><td>Tham khảo nếu ưu tiên làng hoa và điểm dừng ở Sa Đéc</td><td>850.000đ/khách</td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Đồng Tháp – Xẻo Quýt</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Cao Lãnh và xuồng tham quan Xẻo Quýt</div></td><td><div>790.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-lang-hoa-sa-dec-1-ngay/\" target=\"_blank\" rel=\"noopener nofollow\">Làng hoa Sa Đéc</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Tham khảo nếu ưu tiên làng hoa và điểm dừng ở Sa Đéc</div></td><td><div>850.000đ/khách</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "<a href=\"/vi/tour-mien-tay/#1-ngay\">Xem các tour Miền Tây đi về trong ngày</a>."
+      "text": "<a href=\"/vi/tour-mien-tay/#1-ngay\" target=\"_blank\" rel=\"noopener nofollow\">Xem các tour Miền Tây đi về trong ngày</a>."
     },
     {
       "type": "h3",
@@ -38,7 +58,7 @@
     },
     {
       "type": "p",
-      "text": "Báo số khách cần hỗ trợ lên xuống xuồng và mức đi bộ phù hợp. Xác nhận với TodayTourist cách bố trí tham quan theo điều kiện thực tế. Gọi <a href=\"tel:0913787647\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
+      "text": "Báo số khách cần hỗ trợ lên xuống xuồng và mức đi bộ phù hợp. Xác nhận với TodayTourist cách bố trí tham quan theo điều kiện thực tế. Gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
     },
     {
       "type": "p",
@@ -140,62 +160,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn và trẻ em từ 5 tuổi:</strong> 790.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 395.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón tận nơi"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xuồng ba lá tham quan Xẻo Quýt"
-    },
-    {
-      "type": "p",
-      "text": "✅ 01 bữa sáng (tô/ly), 01 bữa trưa (set menu 150.000đ/khách)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan các điểm theo chương trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp, nhiệt tình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, ăn uống ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -289,6 +253,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần – nhắn Zalo 0902 898 726!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 790.000đ/khách: Gói cơ bản, đầy đủ xe, ăn sáng, ăn trưa và tham quan theo chương trình.",
+        "Tiêu chuẩn – 870.000đ/khách: Thêm tham quan Gáo Giồng, vé vào cổng 20.000đ và xuồng 150.000đ/chuyến tối đa 3 khách.",
+        "Cao cấp – 950.000đ/khách: Thêm phần đặc sản cá lóc nướng trui 200.000đ, chia theo nhóm 3 khách."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch; 1 bữa sáng, 1 bữa trưa; vé tham quan và xuồng theo lịch trình; HDV, bảo hiểm, khăn-nón-nước; không lưu trú.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 870.000 – 1.040.000đ/khách · Xe 29 chỗ: 810.000 – 910.000đ/khách · Xe 45 chỗ: 790.000 – 850.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; đồ uống ngoài tiêu chuẩn; chi tiêu cá nhân; dịch vụ ngoài chương trình."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Trẻ 5–dưới 10 tuổi 75%; dưới 5 tuổi miễn phí nếu ngồi chung, ghế riêng tính phí; từ 10 tuổi giá người lớn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Ngày lễ/Tết; đón ngoài tuyến; ghế riêng trẻ nhỏ; dịch vụ xuồng bổ sung."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
