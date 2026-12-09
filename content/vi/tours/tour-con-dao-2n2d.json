@@ -28,7 +28,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>3.090.000đ</strong></div></td><td><div>Tàu khứ hồi, khách sạn</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>3.880.000đ</strong></div></td><td><div>Cano, lặn ngắm san hô</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>4.320.000đ</strong></div></td><td><div>Khám phá biển đảo chuyên sâu</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Tham khảo từ 3.990.000 – 4.310.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>3.090.000đ</strong></div></td><td><div>Tàu khứ hồi, khách sạn</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>3.880.000đ</strong></div></td><td><div>Cano, lặn ngắm san hô</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>4.320.000đ</strong></div></td><td><div>Khám phá biển đảo chuyên sâu</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 3.690.000 – 4.030.000đ/khách<br>Xe 29 chỗ: 3.500.000 – 3.650.000đ/khách<br>Xe 45 chỗ: 3.390.000 – 3.430.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -343,7 +343,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng:</strong> Tham khảo từ 3.990.000 – 4.310.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).. Báo giá chính xác theo số khách, loại xe và ngày đi."
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 3.690.000 – 4.030.000đ/khách · Xe 29 chỗ: 3.500.000 – 3.650.000đ/khách · Xe 45 chỗ: 3.390.000 – 3.430.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
     },
     {
       "type": "p",
