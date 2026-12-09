@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>3.570.000đ/khách</strong>. Gói nào cũng có: Xe, 2 đêm khách sạn, 3 sáng, 5 chính 150k, tàu đáy kính Vĩnh Hy, vé tham quan, HDV, bảo hiểm, khăn, nón, nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>3.570.000đ</strong></div></td><td><div>Vĩnh Hy tiết kiệm</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>3.790.000đ</strong></div></td><td><div>Ẩm thực Ninh Chữ</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>4.090.000đ</strong></div></td><td><div>Biển và hải sản</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
+    {
       "type": "h2",
       "text": "Giá tour Ninh Chữ – Vĩnh Hy 3 ngày 2 đêm và điểm đón"
     },
@@ -28,7 +44,7 @@
     },
     {
       "type": "p",
-      "text": "Tàu đáy kính nằm trong chương trình. Khi chọn ngày, anh chị có thể hỏi trước phương án thay thế nếu tàu tạm ngừng, hoặc <a href=\"/vi/tour-ninh-chu/#so-sanh-tour\">so sánh các chương trình Ninh Chữ – Vĩnh Hy</a>. Xác nhận lịch và chỗ qua <a href=\"tel:0913787647\">0913 787 647</a> hoặc <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a>."
+      "text": "Tàu đáy kính nằm trong chương trình. Khi chọn ngày, anh chị có thể hỏi trước phương án thay thế nếu tàu tạm ngừng, hoặc <a href=\"/vi/tour-ninh-chu/#so-sanh-tour\" target=\"_blank\" rel=\"noopener nofollow\">so sánh các chương trình Ninh Chữ – Vĩnh Hy</a>. Xác nhận lịch và chỗ qua <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "p",
@@ -47,8 +63,12 @@
       "text": "Tóm tắt tour Ninh Chữ – Vĩnh Hy 3 ngày 2 đêm"
     },
     {
+      "type": "p",
+      "text": "Hành trình tham khảo theo chương trình chi tiết bên dưới"
+    },
+    {
       "type": "html",
-      "html": "<table><caption>Hành trình tham khảo theo chương trình chi tiết bên dưới</caption><thead><tr><th scope=\"col\">Ngày</th><th scope=\"col\">Điểm chính</th><th scope=\"col\">Lưu ý</th></tr></thead><tbody><tr><td>Ngày 1</td><td>Đồng Nai/TP.HCM – Tháp Pô Klông Garai – biển Ninh Chữ</td><td>Nhận phòng theo tình trạng thực tế</td></tr><tr><td>Ngày 2</td><td>Vịnh Vĩnh Hy bằng tàu đáy kính – Bãi Cóc – vườn nho Thái An</td><td>Hoạt động tàu phụ thuộc thời tiết</td></tr><tr><td>Ngày 3</td><td>Chùa Trùng Sơn Cổ Tự – trở về Đồng Nai/TP.HCM</td><td>Giờ về theo lịch và điều kiện di chuyển</td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Ngày</div></th><th><div>Điểm chính</div></th><th><div>Lưu ý</div></th></tr></thead><tbody><tr><td><div>Ngày 1</div></td><td><div>Đồng Nai/TP.HCM – Tháp Pô Klông Garai – biển Ninh Chữ</div></td><td><div>Nhận phòng theo tình trạng thực tế</div></td></tr><tr><td><div>Ngày 2</div></td><td><div>Vịnh Vĩnh Hy bằng tàu đáy kính – Bãi Cóc – vườn nho Thái An</div></td><td><div>Hoạt động tàu phụ thuộc thời tiết</div></td></tr><tr><td><div>Ngày 3</div></td><td><div>Chùa Trùng Sơn Cổ Tự – trở về Đồng Nai/TP.HCM</div></td><td><div>Giờ về theo lịch và điều kiện di chuyển</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -56,7 +76,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Nếu biển động:</strong> không mặc định tàu vẫn chạy. Đoàn cần xác nhận phương án tham quan thay thế và cách xử lý phần dịch vụ thay đổi trước khi chốt. Gửi ngày đi, số người lớn–trẻ em, điểm đón và nhu cầu phòng qua <a href=\"https://zalo.me/0902898726\">Zalo 0902 898 726</a> để được tư vấn."
+      "text": "<strong>Nếu biển động:</strong> không mặc định tàu vẫn chạy. Đoàn cần xác nhận phương án tham quan thay thế và cách xử lý phần dịch vụ thay đổi trước khi chốt. Gửi ngày đi, số người lớn–trẻ em, điểm đón và nhu cầu phòng qua <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo 0902 898 726</a> để được tư vấn."
     },
     {
       "type": "p",
@@ -219,74 +239,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 3.570.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 2.680.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 1.785.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón, máy lạnh suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ Khách sạn theo tiêu chuẩn (2–4 khách/phòng)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống theo chương trình: 03 bữa sáng, 05 bữa chính (set menu 150.000đ/khách)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Tàu đáy kính tham quan Vịnh Vĩnh Hy"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan các điểm theo chương trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Dịch vụ vui chơi giải trí tự chọn"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -428,6 +380,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 3.570.000đ/khách: Đầy đủ dịch vụ chung",
+        "Tiêu chuẩn – 3.790.000đ/khách: Nâng 3 bữa chính lên 200k/suất",
+        "Cao cấp – 4.090.000đ/khách: Nâng 5 bữa chính lên 250k, tăng hải sản"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe, 2 đêm khách sạn, 3 sáng, 5 chính 150k, tàu đáy kính Vĩnh Hy, vé tham quan, HDV, bảo hiểm, khăn, nón, nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, dịch vụ vui chơi tự chọn, chi phí cá nhân.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> 5–dưới 10 tuổi khoảng 75%; dưới 5 tuổi miễn phí ngồi chung, ghế riêng 50%.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn, lễ Tết; tàu đáy kính phụ thuộc thời tiết.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
