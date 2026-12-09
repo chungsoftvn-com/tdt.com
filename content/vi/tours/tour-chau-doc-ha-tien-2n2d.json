@@ -5,7 +5,7 @@
   "region_name": "Miền Tây",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 2 đêm",
-  "price": "2.290.000đ/khách",
+  "price": "1.850.000đ/khách",
   "image": "tour-chau-doc-ha-tien-2n2d-todaytourist.webp",
   "desc": "Tour Châu Đốc – Hà Tiên 2 ngày 2 đêm từ TP. Đồng Nai, đón tận nơi Biên Hòa: Bà Chúa Xứ, Thạch Động, biển Mũi Nai. Giá 2.290.000đ. Hotline 0902 898 726.",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>1.850.000đ/khách</strong>. Gói nào cũng có: Xe du lịch suốt tuyến; 1 đêm khách sạn, 1 đêm xe; 2 bữa sáng, 2 bữa trưa, 1 bữa tối; vé tham quan; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>1.850.000đ/khách</div></td><td><div>Hành trình miền Tây</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>2.130.000đ/khách</div></td><td><div>Thêm cáp treo Núi Sam</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>2.170.000đ/khách</div></td><td><div>Bữa tối đặc sản</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 2.480.000 – 2.790.000đ/khách<br>Xe 29 chỗ: 2.350.000 – 2.520.000đ/khách<br>Xe 45 chỗ: 2.290.000 – 2.400.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "p",
       "text": "🙏 <strong>Châu Đốc – Hà Tiên: hai ngày hành hương và nghỉ biển nơi biên giới Tây Nam.</strong>"
@@ -185,66 +201,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 2.290.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 1.718.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 1.145.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch, máy lạnh suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ Khách sạn tiêu chuẩn 3 sao (2–4 khách/phòng), 01 đêm tại Hà Tiên"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống: 02 bữa sáng, 02 bữa trưa, 01 bữa tối (set menu 150.000đ/khách)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan Miếu Bà Chúa Xứ Núi Sam, Chùa Tây An, Lăng Thoại Ngọc Hầu, Thạch Động, Lăng Mạc Cửu, Chùa Phù Dung"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp, nhiệt tình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, ăn uống ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -370,6 +326,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 1.850.000đ/khách: Gói cơ bản, đầy đủ xe, lưu trú, ăn uống và tham quan.",
+        "Tiêu chuẩn – 2.130.000đ/khách: Thêm vé cáp treo Núi Sam khứ hồi, tham khảo 250.000đ/người lớn.",
+        "Cao cấp – 2.170.000đ/khách: Nâng một bữa tối thành set menu đặc sản Mũi Nai 185.000đ/suất."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch suốt tuyến; 1 đêm khách sạn, 1 đêm xe; 2 bữa sáng, 2 bữa trưa, 1 bữa tối; vé tham quan; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 2.480.000 – 2.790.000đ/khách · Xe 29 chỗ: 2.350.000 – 2.520.000đ/khách · Xe 45 chỗ: 2.290.000 – 2.400.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; lễ vật, mua sắm; đồ uống; chi tiêu cá nhân; dịch vụ ngoài gói đã chọn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Trẻ 5–dưới 10 tuổi 75%; dưới 5 tuổi ngủ chung miễn phí phần dịch vụ đất, vé điểm tính theo quy định; từ 10 tuổi giá người lớn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn; ngày lễ/Tết; đón ngoài tuyến; dịch vụ cáp treo thay đổi theo thời điểm."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
