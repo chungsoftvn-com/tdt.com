@@ -5,7 +5,7 @@
   "region_name": "Đông Nam Bộ",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 1 đêm",
-  "price": "1.680.000đ/khách",
+  "price": "1.490.000đ/khách",
   "image": "26.jpg",
   "desc": "Tour Hồ Cốc / Hồ Tràm 2 ngày 1 đêm từ Đồng Nai, đón tại Biên Hòa: đồi cừu Suối Nghệ, biển hoang sơ, khoáng nóng Bình Châu. Giá 1.680.000đ.",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>1.490.000đ/khách</strong>. Gói nào cũng có: Xe, 1 đêm khách sạn/resort, 2 sáng, 3 chính 150k, vé tham quan, HDV, bảo hiểm, khăn, nón, nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>1.490.000đ</strong></div></td><td><div>Nghỉ biển tiết kiệm</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>1.690.000đ</strong></div></td><td><div>Ẩm thực nghỉ dưỡng</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>1.990.000đ</strong></div></td><td><div>Nghỉ dưỡng cao cấp</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "p",
       "text": "🏝️ <strong>Hồ Cốc / Hồ Tràm: biển hoang sơ, rừng xanh và suối khoáng nóng trong một chuyến đi.</strong>"
@@ -140,70 +156,6 @@
     {
       "type": "p",
       "text": "🏠 <strong>Buổi chiều:</strong> Về đến điểm tập kết. HDV chia tay đoàn, kết thúc chương trình."
-    },
-    {
-      "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 1.680.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 1.260.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 840.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch, máy lạnh suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ 01 đêm resort/khách sạn (2–4 khách/phòng)"
-    },
-    {
-      "type": "p",
-      "text": "✅ 02 bữa sáng, 03 bữa chính (set menu 150.000đ/khách)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan theo chương trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, đồ uống ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Vé và dịch vụ tại Suối khoáng nóng Bình Châu (tắm khoáng, tắm bùn)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
     },
     {
       "type": "h3",
@@ -344,6 +296,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 1.490.000đ/khách: Đầy đủ dịch vụ chung",
+        "Tiêu chuẩn – 1.690.000đ/khách: Nâng 2 bữa chính lên 200k/suất",
+        "Cao cấp – 1.990.000đ/khách: Nâng 3 bữa chính lên 250k, bổ sung hải sản"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe, 1 đêm khách sạn/resort, 2 sáng, 3 chính 150k, vé tham quan, HDV, bảo hiểm, khăn, nón, nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, khoáng nóng Bình Châu tự chọn, đồ uống và chi tiêu cá nhân.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> 5–dưới 10 tuổi khoảng 75%; dưới 5 tuổi miễn phí ngồi chung, ghế riêng 50%.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn, cuối tuần, lễ Tết và nâng hạng resort.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
