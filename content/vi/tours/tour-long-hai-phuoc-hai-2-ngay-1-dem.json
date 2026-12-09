@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>1.590.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; 02 bữa sáng; 01 đêm khách sạn/resort; 03 bữa chính; HDV; bảo hiểm; nón, khăn lạnh, nước suối; vé tham quan các điểm chính.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>1.590.000đ</strong></div></td><td><div>khách sạn 3 sao hoặc tương đương; 03 bữa chính set menu tiêu chuẩn; tham quan Dinh Cô, Núi Minh Đạm và các điểm theo chương trình.</div></td><td><div>Nâng hạng resort; BBQ hải sản; thực đơn đặc sản nâng cấp; dịch vụ tự chọn; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>1.790.000đ</strong></div></td><td><div>nâng hạng khách sạn 4 sao hoặc resort tương đương; nâng cấp thực đơn chính.</div></td><td><div>Phòng đơn; BBQ hoặc dịch vụ hải sản gọi thêm; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Trọn gói</strong></div></td><td><div><strong>1.990.000đ</strong></div></td><td><div>lưu trú resort nâng hạng; thực đơn hải sản hoặc BBQ theo thực đơn đã xác nhận.</div></td><td><div>Đồ uống riêng, dịch vụ ngoài hợp đồng, VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 7.950.000đ/xe 29 chỗ khứ hồi theo tuyến Vũng Tàu – Long Hải 2N1Đ; xác nhận lại điểm lưu trú và lộ trình. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+    },
+    {
       "type": "p",
       "text": "🌊 <strong>Long Hải – biển xanh gần nhà, nghỉ cuối tuần trọn vẹn.</strong>"
     },
