@@ -18,47 +18,19 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+      "text": "💰 Giá tour – chọn gói phù hợp"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>790.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; 01 bữa sáng; HDV; bảo hiểm; nón, khăn lạnh, nước suối; vé tham quan các điểm chính trong hành trình 10 cảnh chùa.."
+      "text": "Giá từ <strong>790.000đ/khách</strong>. Gói nào cũng có: Xe du lịch khứ hồi; 01 bữa sáng; 01 bữa trưa set menu 150.000đ/khách; tham quan các điểm theo chương trình; HDV; bảo hiểm du lịch; nón, khăn lạnh, nước suối.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>790.000đ</strong></div></td><td><div>01 bữa trưa set menu 150.000đ/khách; tham quan 10 cảnh chùa theo lịch trình.</div></td><td><div>Thực đơn chay hoặc đặc sản nâng cấp; lễ vật riêng; chi phí cá nhân; VAT.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>890.000đ</strong></div></td><td><div>nâng cấp bữa trưa lên thực đơn chay hoặc đặc sản theo yêu cầu đã xác nhận.</div></td><td><div>Lễ vật riêng, mua sắm, chi phí cá nhân; VAT.</div></td></tr><tr><td><div><strong>Trọn gói</strong></div></td><td><div><strong>980.000đ</strong></div></td><td><div>thực đơn chay/đặc sản nâng cấp; phục vụ theo tiêu chuẩn ăn uống cao hơn và hỗ trợ sắp xếp lễ vật cơ bản theo danh mục xác nhận.</div></td><td><div>Lễ vật phát sinh ngoài danh mục, cúng lễ tự chọn, mua sắm cá nhân; VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 4.270.000đ/xe 29 chỗ/1 ngày theo mốc tuyến miền Tây gần nhất; lộ trình Long An – Tiền Giang cần xác nhận lại, dịch vụ ăn uống và HDV tính theo khách. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>790.000đ</strong></div></td><td><div>Hành hương cơ bản</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>840.000đ</strong></div></td><td><div>Thêm món chay đặc sản</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>880.000đ</strong></div></td><td><div>Mâm chay phong phú</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Tham khảo từ 870.000 – 1.000.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn, dự phòng tuyến nhiều điểm).</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
-    },
-    {
-      "type": "p",
-      "text": "<strong>10 Cảnh Chùa Miền Tây – hành trình chiêm bái đất Phật Long An, Tiền Giang.</strong>"
-    },
-    {
-      "type": "p",
-      "text": "Một ngày để viếng 10 ngôi chùa nổi tiếng qua hai tỉnh: từ Chùa Linh Sơn với tượng Quan Âm sừng sững, Thiền viện Trúc Lâm Chánh Giác, đến Chùa Vĩnh Tràng cổ kính."
-    },
-    {
-      "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 1 ngày"
-    },
-    {
-      "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch đưa đón suốt tuyến, theo Quốc lộ 1A và Quốc lộ 60"
-    },
-    {
-      "type": "p",
-      "text": "🍽️ <strong>Ăn uống:</strong> 01 bữa sáng, 01 bữa trưa"
-    },
-    {
-      "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – ghép đoàn hàng tuần, ghép từ 20 khách. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
-    },
-    {
-      "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
     },
     {
       "type": "h3",
@@ -289,6 +261,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần – nhắn Zalo 0902 898 726!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 790.000đ/khách: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 840.000đ/khách: + thêm 01 phần lẩu nấm chay 165.000đ/4 khách",
+        "Cao cấp – 880.000đ/khách: + thêm 01 phần nấm đúc lò 75.000đ/4 khách; + mì xào thập cẩm 49.000đ/4 khách"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch khứ hồi; 01 bữa sáng; 01 bữa trưa set menu 150.000đ/khách; tham quan các điểm theo chương trình; HDV; bảo hiểm du lịch; nón, khăn lạnh, nước suối.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Tham khảo từ 870.000 – 1.000.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn, dự phòng tuyến nhiều điểm).. Báo giá chính xác theo số khách, loại xe và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; chi phí cá nhân; lễ vật, hoa quả và tiền công đức; mua sắm; đồ uống ngoài chương trình.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Chưa xác minh chính sách trẻ em riêng; cần xác nhận theo tuổi, ghế ngồi và suất ăn.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Lễ/Tết; điểm đón ngoài tuyến; thay đổi số lượng điểm tham quan; phát sinh ngoài chương trình.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
