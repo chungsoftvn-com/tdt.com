@@ -5,7 +5,7 @@
   "region_name": "Miền Tây",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "1 ngày 1 đêm",
-  "price": "1.190.000đ/khách",
+  "price": "750.000đ/khách",
   "image": "tour-cha-diep-me-nam-hai-bac-lieu-chua-som-rong-soc-trang-1n1d-todaytourist.webp",
   "desc": "Tour Cha Diệp – Mẹ Nam Hải 1 ngày 1 đêm từ TP. Đồng Nai, đón tận nơi Biên Hòa: nhà thờ Tắc Sậy, Quán Âm Phật Đài. Giá 1.190.000đ. Hotline 0902 898 726.",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>750.000đ/khách</strong>. Gói nào cũng có: Xe, 1 sáng, 1 trưa 150k, vé tham quan, HDV, bảo hiểm, khăn lạnh, nón, nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>750.000đ</strong></div></td><td><div>Hành hương tiết kiệm</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>890.000đ</strong></div></td><td><div>Hành hương trọn vị</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>1.090.000đ</strong></div></td><td><div>Hành trình an yên</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "p",
       "text": "🙏 <strong>Một ngày hành hương – trọn vẹn bình an cho cả gia đình.</strong>"
@@ -134,62 +150,6 @@
     {
       "type": "p",
       "text": "🏠 <strong>Buổi tối:</strong> Khởi hành về TP. Đồng Nai / TP.HCM, dừng chân tại Tiền Giang cho quý khách nghỉ ngơi, ăn nhẹ (tự túc). Về đến điểm tập kết, HDV chia tay đoàn, kết thúc chương trình."
-    },
-    {
-      "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn và trẻ em từ 5 tuổi:</strong> 1.190.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 595.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón tận nơi"
-    },
-    {
-      "type": "p",
-      "text": "✅ 01 bữa sáng (tô/ly), 01 bữa trưa (set menu 150.000đ/khách)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan theo chương trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp, nhiệt tình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Ăn nhẹ dọc đường tại Tiền Giang (tự túc)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
     },
     {
       "type": "h3",
@@ -334,6 +294,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 750.000đ/khách: Đầy đủ dịch vụ chung",
+        "Tiêu chuẩn – 890.000đ/khách: Nâng bữa trưa 200k, bổ sung đặc sản",
+        "Cao cấp – 1.090.000đ/khách: Nâng bữa trưa 250k, thêm phần quà đặc sản"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe, 1 sáng, 1 trưa 150k, vé tham quan, HDV, bảo hiểm, khăn lạnh, nón, nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, ăn nhẹ dọc đường, mua sắm và chi tiêu cá nhân.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Dưới 5 tuổi miễn phí ngồi chung; ghế riêng 50%; từ 5 tuổi tính giá người lớn.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Lễ Tết báo riêng; không có phòng nghỉ.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
