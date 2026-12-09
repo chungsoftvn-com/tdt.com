@@ -20,19 +20,19 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+      "text": "💰 Giá tour – chọn gói phù hợp"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>790.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; 01 bữa sáng; HDV; bảo hiểm; nón, khăn lạnh, nước suối; vé tham quan các điểm chính theo chương trình.."
+      "text": "Giá từ <strong>790.000đ/khách</strong>. Gói nào cũng có: Xe du lịch khứ hồi; 01 bữa sáng; 01 bữa trưa set menu 150.000đ/khách; vé tham quan theo chương trình; HDV; bảo hiểm du lịch; nón, khăn lạnh, nước suối.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>790.000đ</strong></div></td><td><div>01 bữa trưa set menu 150.000đ/khách; tham quan Bãi Sau, Thích Ca Phật Đài và các điểm trong lịch trình.</div></td><td><div>Vé cáp treo Hồ Mây, trò chơi và trải nghiệm trả phí; nâng cấp thực đơn; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>990.000đ</strong></div></td><td><div>nâng cấp bữa trưa hải sản; bổ sung trải nghiệm biển theo chương trình đã xác nhận.</div></td><td><div>Vé cáp treo và khu vui chơi Hồ Mây nếu chưa chọn; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>1.190.000đ</strong></div></td><td><div>bữa ăn nâng cấp; vé cáp treo và tham quan khu du lịch Hồ Mây theo chương trình; trải nghiệm làng bè hải sản nếu được xác nhận.</div></td><td><div>Đồ uống riêng, mua sắm, dịch vụ cá nhân ngoài chương trình; VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 3.500.000đ/xe 29 chỗ khứ hồi từ Biên Hòa; các dịch vụ cố định còn lại tính theo số khách. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>790.000đ</strong></div></td><td><div>Tham quan biển cơ bản</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>910.000đ</strong></div></td><td><div>Cáp treo, ngắm biển</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>1.330.000đ</strong></div></td><td><div>Vui chơi trọn gói Hồ Mây</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Tham khảo từ 980.000 – 1.130.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
     },
     {
       "type": "h2",
@@ -381,6 +381,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 790.000đ/khách: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 910.000đ/khách: + vé cáp treo khứ hồi và tham quan Royal Garden 100.000đ",
+        "Cao cấp – 1.330.000đ/khách: + nâng vé Royal Garden lên vé vui chơi trọn gói Hồ Mây Park 475.000đ"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch khứ hồi; 01 bữa sáng; 01 bữa trưa set menu 150.000đ/khách; vé tham quan theo chương trình; HDV; bảo hiểm du lịch; nón, khăn lạnh, nước suối.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Tham khảo từ 980.000 – 1.130.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).. Báo giá chính xác theo số khách, loại xe và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; chi phí cá nhân; đồ uống ngoài chương trình; ăn uống và dịch vụ tự chọn khác.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Vé Hồ Mây: người lớn trên 1,3m; trẻ em 1–1,3m; dưới 1m miễn phí. Chính sách trẻ em của tour cần xác nhận thêm theo ghế và suất ăn.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Lễ/Tết; điểm đón ngoài tuyến; thời gian chờ và phát sinh lịch trình.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
