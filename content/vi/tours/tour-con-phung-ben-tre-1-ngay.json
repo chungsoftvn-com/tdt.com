@@ -20,47 +20,19 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+      "text": "💰 Giá tour – chọn gói phù hợp"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>750.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; tàu du ngoạn sông Tiền và xuồng ba lá; 01 bữa sáng; HDV; bảo hiểm; nón, khăn lạnh, nước suối; vé tham quan chính theo chương trình.."
+      "text": "Giá từ <strong>750.000đ/khách</strong>. Gói nào cũng có: Xe du lịch khứ hồi; 01 bữa sáng; 01 bữa trưa set menu 150.000đ/khách; tàu du ngoạn sông Tiền, xuồng chèo ba lá và các trải nghiệm theo lịch trình; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>750.000đ</strong></div></td><td><div>01 bữa trưa set menu miền Tây 150.000đ/khách; trái cây, trà mật ong; tham quan Cồn Phụng, cù lao Thới Sơn, chùa Vĩnh Tràng.</div></td><td><div>Trò chơi tự chọn, dịch vụ trải nghiệm ngoài chương trình; mua sắm; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>850.000đ</strong></div></td><td><div>nâng cấp bữa trưa lên set menu 200.000đ/khách; trải nghiệm địa phương theo chương trình.</div></td><td><div>Mua sắm đặc sản, trò chơi phát sinh, VAT.</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>950.000đ</strong></div></td><td><div>bữa trưa đặc sản/hải sản nâng cấp; phục vụ theo thực đơn đã xác nhận.</div></td><td><div>Đồ uống riêng, mua sắm, VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 4.270.000đ/xe 29 chỗ khứ hồi tuyến Bến Tre 1 ngày; dịch vụ tàu, ăn uống, HDV và vé tính theo số khách. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>750.000đ</strong></div></td><td><div>Trải nghiệm miền Tây</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>840.000đ</strong></div></td><td><div>Thực đơn đặc sản miền Tây</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>890.000đ</strong></div></td><td><div>Thực đơn hải sản cao cấp</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Tham khảo từ 870.000 – 980.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
-    },
-    {
-      "type": "p",
-      "text": "🌴 <strong>Miệt vườn sông nước – một ngày đủ đầy hương vị xứ dừa.</strong>"
-    },
-    {
-      "type": "p",
-      "text": "Xuôi sông Tiền trên tàu du ngoạn, ghé cù lao Thới Sơn nghe đờn ca tài tử, ngồi xuồng ba lá len lỏi rạch dừa nước rồi sang Cồn Phụng xem làm kẹo dừa nóng hổi. Đi sáng về chiều, xe đón tận nơi khu vực Biên Hòa, nhẹ nhàng cho cả gia đình."
-    },
-    {
-      "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 1 ngày (đi sáng sớm, về chiều tối cùng ngày)"
-    },
-    {
-      "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch đưa đón suốt tuyến + tàu du ngoạn sông Tiền"
-    },
-    {
-      "type": "p",
-      "text": "🍽️ <strong>Ăn uống:</strong> 01 bữa sáng (tô/ly), 01 bữa trưa set menu miền Tây"
-    },
-    {
-      "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – ghép đoàn hàng tuần, ghép từ 20 khách. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
-    },
-    {
-      "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
     },
     {
       "type": "h3",
@@ -354,6 +326,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 750.000đ/khách: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 840.000đ/khách: + nâng bữa trưa từ 150.000đ lên set menu Cồn Phụng 230.000đ/khách",
+        "Cao cấp – 890.000đ/khách: + nâng tiếp set menu từ 230.000đ lên 270.000đ/khách"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch khứ hồi; 01 bữa sáng; 01 bữa trưa set menu 150.000đ/khách; tàu du ngoạn sông Tiền, xuồng chèo ba lá và các trải nghiệm theo lịch trình; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Tham khảo từ 870.000 – 980.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).. Báo giá chính xác theo số khách, loại xe và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; chi phí cá nhân; mua sắm đặc sản; đồ uống và dịch vụ tự chọn ngoài chương trình.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Chưa xác minh chính sách trẻ em hiện hành; cần xác nhận tuổi, ghế riêng và suất ăn.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Lễ/Tết; điểm đón ngoài tuyến; phát sinh thời gian hoặc điểm tham quan.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
