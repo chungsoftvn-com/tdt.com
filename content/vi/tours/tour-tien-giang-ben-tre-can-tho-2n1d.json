@@ -28,7 +28,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>1.890.000đ</strong></div></td><td><div>Miền Tây tiết kiệm</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>2.090.000đ</strong></div></td><td><div>Ẩm thực nâng cấp</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>2.390.000đ</strong></div></td><td><div>Ẩm thực đặc sắc</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>1.890.000đ</strong></div></td><td><div>Miền Tây tiết kiệm</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>2.090.000đ</strong></div></td><td><div>Ẩm thực nâng cấp</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>2.390.000đ</strong></div></td><td><div>Ẩm thực đặc sắc</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 2.230.000 – 2.450.000đ/khách<br>Xe 29 chỗ: 2.120.000 – 2.230.000đ/khách<br>Xe 45 chỗ: 2.090.000 – 2.150.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -312,7 +312,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng:</strong> Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày."
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 2.230.000 – 2.450.000đ/khách · Xe 29 chỗ: 2.120.000 – 2.230.000đ/khách · Xe 45 chỗ: 2.090.000 – 2.150.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
     },
     {
       "type": "p",
