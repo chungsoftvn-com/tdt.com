@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>2.290.000đ/khách</strong>. Gói nào cũng có: Xe, tàu đảo khứ hồi, 1 đêm lưu trú, 2 sáng, 2 chính, BBQ tôm hùm, tàu lặn san hô, xe điện, vé, HDV, bảo hiểm, khăn, nón, nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>2.290.000đ</strong></div></td><td><div>Đảo xanh tiết kiệm</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>2.490.000đ</strong></div></td><td><div>Hải sản nâng cấp</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>2.790.000đ</strong></div></td><td><div>BBQ hải sản cao cấp</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
+    {
       "type": "p",
       "text": "🏝️ <strong>Bình Hưng – đảo nhỏ giữa vịnh Cam Ranh, biển trong đến nhìn thấy đáy.</strong>"
     },
@@ -147,70 +163,6 @@
     {
       "type": "p",
       "text": "🏠 <strong>Buổi chiều:</strong> Khởi hành về TP. Đồng Nai / TP.HCM, dừng chân <strong>mua đặc sản</strong> Phan Thiết hoặc bò sữa Long Thành. <strong>Dự kiến 19h00</strong> về đến điểm tập kết, HDV chia tay đoàn, kết thúc chương trình."
-    },
-    {
-      "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 2.290.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 1.718.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 1.145.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón tận nơi"
-    },
-    {
-      "type": "p",
-      "text": "✅ 01 đêm khách sạn/homestay trên đảo (2–4 khách/phòng)"
-    },
-    {
-      "type": "p",
-      "text": "✅ 02 bữa sáng, 02 bữa chính, 01 tiệc BBQ hải sản có tôm hùm"
-    },
-    {
-      "type": "p",
-      "text": "✅ Tàu ra đảo, tàu đi lặn ngắm san hô, xe điện tham quan đảo"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan theo chương trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên nhiệt tình, chuyên nghiệp"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
     },
     {
       "type": "h3",
@@ -355,6 +307,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 2.290.000đ/khách: Đầy đủ dịch vụ chung",
+        "Tiêu chuẩn – 2.490.000đ/khách: Nâng 2 bữa chính lên 200k/suất",
+        "Cao cấp – 2.790.000đ/khách: Nâng 2 bữa chính lên 250k, tăng trải nghiệm hải sản"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe, tàu đảo khứ hồi, 1 đêm lưu trú, 2 sáng, 2 chính, BBQ tôm hùm, tàu lặn san hô, xe điện, vé, HDV, bảo hiểm, khăn, nón, nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, chi tiêu cá nhân, dịch vụ ngoài chương trình.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> 5–dưới 10 tuổi khoảng 75%; dưới 5 tuổi miễn phí ngồi chung, ghế riêng 50%.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn, lễ Tết; tàu và hoạt động biển phụ thuộc thời tiết.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
