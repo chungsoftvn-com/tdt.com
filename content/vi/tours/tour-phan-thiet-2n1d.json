@@ -5,7 +5,7 @@
   "region_name": "Nam Trung Bộ",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 1 đêm",
-  "price": "1.990.000đ/khách",
+  "price": "1.690.000đ/khách",
   "image": "tour-phan-thiet-2-ngay-1-dem-todaytourist.webp",
   "desc": "Tour Phan Thiết 2 ngày 1 đêm từ TP. Đồng Nai, đón Biên Hòa, TP.HCM: Bikini Beach, đồi cát Bàu Trắng, khách sạn 3 sao. Giá 1.990.000đ. Hotline 0902 898 726.",
   "highlights": [
@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>1.690.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; 02 bữa sáng; 01 đêm khách sạn hoặc resort; HDV; bảo hiểm; nón, khăn lạnh, nước suối; các điểm tham quan chính theo lịch trình.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>1.690.000đ</strong></div></td><td><div>khách sạn/resort 3 sao; 02 bữa sáng; 03 bữa chính set menu 150.000đ/khách; vé tham quan theo chương trình.</div></td><td><div>Jeep Bàu Trắng, cáp treo Núi Tà Cú, vé vui chơi tự chọn, thực đơn hải sản nâng cấp; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>1.850.000đ</strong></div></td><td><div>nâng hạng lưu trú; thực đơn hải sản nâng cấp; các vé tham quan chính theo chương trình.</div></td><td><div>Jeep Bàu Trắng và cáp treo nếu chưa chọn; dịch vụ cá nhân; VAT.</div></td></tr><tr><td><div><strong>Trọn gói</strong></div></td><td><div><strong>1.990.000đ</strong></div></td><td><div>lưu trú nâng hạng; thực đơn hải sản; vé Jeep Bàu Trắng và trải nghiệm cáp treo nếu chương trình xác nhận có phục vụ.</div></td><td><div>Chi tiêu cá nhân, đồ uống riêng, VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 9.830.000đ/xe 29 chỗ khứ hồi tuyến Phan Thiết; dịch vụ khách sạn, ăn uống, vé và HDV tính riêng theo số khách. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+    },
+    {
       "type": "h2",
       "text": "Giá, điểm đón và lịch tour Phan Thiết 2 ngày 1 đêm"
     },
@@ -28,15 +44,19 @@
     },
     {
       "type": "p",
-      "text": "Xác nhận ngày đi và điểm đón qua <a href=\"tel:0913787647\">0913 787 647</a> hoặc <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a>."
-    },
-    {
-      "type": "html",
-      "html": "<table><caption>So sánh tour Phan Thiết đi ô tô và tàu hỏa</caption><thead><tr><th>Chương trình</th><th>Lịch trình</th><th>Giá niêm yết</th></tr></thead><tbody><tr><th>2 ngày 1 đêm · Ô tô</th><td>Bikini Beach, Bàu Trắng, nghỉ một đêm</td><td>1.990.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-phan-thiet-1-ngay/\">1 ngày · Ô tô</a></th><td>Hòn Rơm, đi về trong ngày</td><td>850.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p1/\">2 ngày 1 đêm · Tàu hỏa</a></th><td>Tập trung tại ga Biên Hòa</td><td>1.890.000đ/khách (chưa gồm vé tàu)</td></tr></tbody></table>"
+      "text": "Xác nhận ngày đi và điểm đón qua <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "p",
-      "text": "<a href=\"/vi/tour-phan-thiet/#so-sanh-tour\">So sánh thêm các tour Phan Thiết – Mũi Né</a>."
+      "text": "So sánh tour Phan Thiết đi ô tô và tàu hỏa"
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Lịch trình</div></th><th><div>Giá niêm yết</div></th></tr></thead><tbody><tr><th><div>2 ngày 1 đêm · Ô tô</div></th><td><div>Bikini Beach, Bàu Trắng, nghỉ một đêm</div></td><td><div>1.990.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-phan-thiet-1-ngay/\" target=\"_blank\" rel=\"noopener nofollow\">1 ngày · Ô tô</a></div></th><td><div>Hòn Rơm, đi về trong ngày</div></td><td><div>850.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p1/\" target=\"_blank\" rel=\"noopener nofollow\">2 ngày 1 đêm · Tàu hỏa</a></div></th><td><div>Tập trung tại ga Biên Hòa</div></td><td><div>1.890.000đ/khách (chưa gồm vé tàu)</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"/vi/tour-phan-thiet/#so-sanh-tour\" target=\"_blank\" rel=\"noopener nofollow\">So sánh thêm các tour Phan Thiết – Mũi Né</a>."
     },
     {
       "type": "p",
