@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>1.610.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; 02 bữa sáng; 01 đêm khách sạn; 03 bữa chính theo lịch trình; HDV; bảo hiểm; nón, khăn lạnh, nước suối; vé tham quan chính.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>1.610.000đ</strong></div></td><td><div>khách sạn 2 sao hoặc tương đương; thực đơn set menu tiêu chuẩn.</div></td><td><div>Nâng hạng khách sạn; thực đơn hải sản cao cấp; dịch vụ vui chơi tự chọn; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>1.790.000đ</strong></div></td><td><div>khách sạn 3 sao; nâng cấp một số bữa chính.</div></td><td><div>Phòng đơn; dịch vụ cá nhân; hoạt động ngoài chương trình; VAT.</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>2.270.000đ</strong></div></td><td><div>khách sạn 4 sao; thực đơn nâng cấp; lựa chọn trải nghiệm biển và vui chơi trả phí.</div></td><td><div>Phòng đơn, chi tiêu cá nhân, VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 7.950.000đ/xe 29 chỗ khứ hồi tuyến Vũng Tàu 2N1Đ; lưu trú, ăn uống, vé và HDV tính theo số khách. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+    },
+    {
       "type": "p",
       "text": "🌊 <strong>Vũng Tàu hai ngày – đủ để biển, đủ để chơi, đủ để nghỉ.</strong>"
     },
