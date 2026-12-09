@@ -5,7 +5,7 @@
   "region_name": "Miền Tây",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 2 đêm",
-  "price": "2.690.000đ/khách",
+  "price": "2.590.000đ/khách",
   "image": "tour-quan-dao-ba-lua-rung-tram-tra-su-2n2d-todaytourist.jpg",
   "desc": "Tour Quần đảo Bà Lụa – Rừng Tràm Trà Sư 2 ngày 2 đêm từ Đồng Nai, đón tại Biên Hòa: Chùa Hang, Hòn Phụ Tử, rừng tràm Trà Sư. Giá 2.690.000đ.",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>2.590.000đ/khách</strong>. Gói nào cũng có: Xe du lịch suốt tuyến; 1 đêm khách sạn, 1 đêm xe; 2 bữa sáng, 3 bữa chính; tàu Bà Lụa, tàu máy và xuồng Trà Sư; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>2.590.000đ/khách</div></td><td><div>Trọn gói cơ bản</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>2.680.000đ/khách</div></td><td><div>Thêm trải nghiệm Trà Sư</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>2.860.000đ/khách</div></td><td><div>Trọn trải nghiệm rừng tràm</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 2.900.000 – 3.280.000đ/khách<br>Xe 29 chỗ: 2.720.000 – 2.960.000đ/khách<br>Xe 45 chỗ: 2.690.000 – 2.830.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "p",
       "text": "🏝️ <strong>Bà Lụa – Trà Sư: từ Tiểu Vịnh Hạ Long đến rừng tràm mùa nước nổi.</strong>"
@@ -143,78 +159,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 2.690.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 2.020.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 1.345.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch, máy lạnh suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ Tàu tham quan Quần đảo Bà Lụa"
-    },
-    {
-      "type": "p",
-      "text": "✅ Tắc ráng, xuồng ba lá tham quan Rừng Tràm Trà Sư"
-    },
-    {
-      "type": "p",
-      "text": "✅ Lưu trú khách sạn (2–4 khách/phòng)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống: 02 bữa sáng, 03 bữa chính (set menu 150.000đ/khách)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan các điểm theo chương trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp, theo đoàn suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, giặt ủi"
-    },
-    {
-      "type": "p",
-      "text": "❌ Phí hải sản gọi thêm ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -320,6 +264,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 2.590.000đ/khách: Gói cơ bản, đầy đủ dịch vụ chung và trải nghiệm đảo.",
+        "Tiêu chuẩn – 2.680.000đ/khách: Thêm một lượt tàu máy riêng tại Trà Sư, giá dịch vụ 80.000đ/khách.",
+        "Cao cấp – 2.860.000đ/khách: Thêm một lượt xuồng chèo tay riêng tại Trà Sư, giá dịch vụ 70.000đ/khách."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch suốt tuyến; 1 đêm khách sạn, 1 đêm xe; 2 bữa sáng, 3 bữa chính; tàu Bà Lụa, tàu máy và xuồng Trà Sư; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 2.900.000 – 3.280.000đ/khách · Xe 29 chỗ: 2.720.000 – 2.960.000đ/khách · Xe 45 chỗ: 2.690.000 – 2.830.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; đồ uống ngoài tiêu chuẩn; chi tiêu cá nhân; dịch vụ phát sinh ngoài chương trình."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Trẻ 5–dưới 10 tuổi 75%; dưới 5 tuổi miễn phí nếu ngủ chung, ghế riêng tính phí; từ 10 tuổi tính giá người lớn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn; ngày lễ/Tết; đón ngoài tuyến; phụ thu dịch vụ tàu theo điều kiện thời tiết."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
