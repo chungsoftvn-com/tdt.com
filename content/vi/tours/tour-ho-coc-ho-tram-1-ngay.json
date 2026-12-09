@@ -17,6 +17,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>850.000đ/khách</strong>. Gói nào cũng có: Xe du lịch; 1 bữa sáng, 1 bữa trưa; vé điểm theo lịch trình; HDV, bảo hiểm, khăn-nón-nước; không lưu trú.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>850.000đ/khách</div></td><td><div>Biển và nghỉ dưỡng</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>1.290.000đ/khách</div></td><td><div>Day pass Hồ Tràm</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>1.510.000đ/khách</div></td><td><div>Day pass cao cấp</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 920.000 – 1.070.000đ/khách<br>Xe 29 chỗ: 860.000 – 940.000đ/khách<br>Xe 45 chỗ: 850.000 – 900.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
+    {
       "type": "p",
       "text": "🏝️ <strong>Hồ Cốc / Hồ Tràm – tắm biển hoang sơ cả ngày mà tối vẫn về kịp ăn cơm nhà.</strong>"
     },
@@ -111,58 +127,6 @@
     {
       "type": "p",
       "text": "🏠 <strong>Dự kiến 17h30:</strong> Về đến điểm tập kết. HDV chia tay đoàn, kết thúc chương trình."
-    },
-    {
-      "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn và trẻ em từ 5 tuổi:</strong> 850.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 425.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón tận nơi, máy lạnh suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ 01 bữa sáng, 01 bữa trưa tại khu du lịch (set menu 150.000đ/khách)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan các điểm trong lịch trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, đồ uống ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
     },
     {
       "type": "h3",
@@ -283,6 +247,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 850.000đ/khách: Gói cơ bản, đầy đủ xe, ăn sáng, ăn trưa và tham quan.",
+        "Tiêu chuẩn – 1.290.000đ/khách: Thêm day pass Hồ Tràm ngày thường, tham khảo 390.000đ/người.",
+        "Cao cấp – 1.510.000đ/khách: Nâng day pass từ mức ngày thường lên mức cuối tuần 590.000đ/người."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch; 1 bữa sáng, 1 bữa trưa; vé điểm theo lịch trình; HDV, bảo hiểm, khăn-nón-nước; không lưu trú.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 920.000 – 1.070.000đ/khách · Xe 29 chỗ: 860.000 – 940.000đ/khách · Xe 45 chỗ: 850.000 – 900.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; đồ uống; chi tiêu cá nhân; dịch vụ ngoài day pass đã chọn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Trẻ 5–dưới 10 tuổi 75%; dưới 5 tuổi miễn phí nếu ngồi chung, vé khu nghỉ dưỡng tính theo chiều cao; từ 10 tuổi giá người lớn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Ngày lễ/Tết; đón ngoài tuyến; day pass thay đổi theo ngày sử dụng và chính sách khu nghỉ dưỡng."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
