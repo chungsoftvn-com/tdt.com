@@ -5,7 +5,7 @@
   "region_name": "Biển đảo",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 2 đêm",
-  "price": "3.390.000đ/khách",
+  "price": "3.090.000đ/khách",
   "image": "con-dao-2n2d-todaytourist.webp",
   "desc": "Tour Côn Đảo 2 ngày 2 đêm từ TP. Đồng Nai, đón Biên Hòa, TP.HCM: tàu cao tốc, viếng mộ Cô Sáu, nhà tù Côn Đảo. Giá 3.390.000đ. Hotline 0902 898 726.",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>3.090.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi đến cảng Trần Đề; tàu cao tốc khứ hồi Trần Đề – Côn Đảo; 01 đêm nghỉ trên xe và 01 đêm khách sạn trên đảo; ăn sáng theo lịch trình; xe tham quan trên đảo; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>3.090.000đ</strong></div></td><td><div>khách sạn tiêu chuẩn 2 sao; vé tàu cao tốc khứ hồi; các bữa ăn và vé tham quan theo chương trình.</div></td><td><div>Phòng đơn; lễ vật viếng; dịch vụ cá nhân; nâng cấp khách sạn và thực đơn; VAT.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>3.390.000đ</strong></div></td><td><div>nâng hạng khách sạn 3 sao; thực đơn nâng cấp; các điểm tham quan chính.</div></td><td><div>Phòng đơn; lễ vật riêng; mua sắm và chi phí cá nhân; VAT.</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>3.690.000đ</strong></div></td><td><div>lưu trú 4 sao hoặc tương đương nếu có phòng; thực đơn cao cấp; các dịch vụ tham quan theo xác nhận.</div></td><td><div>Phòng đơn; lễ vật riêng; chi phí cá nhân; VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 12.480.000đ/xe 45 chỗ khứ hồi đến khu vực Sóc Trăng; vé tàu cao tốc, xe đảo, lưu trú và dịch vụ theo khách tính riêng. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+    },
     {
       "type": "p",
       "text": "🌊 <strong>Côn Đảo – nơi biển xanh ôm trọn những trang sử hào hùng.</strong>"
