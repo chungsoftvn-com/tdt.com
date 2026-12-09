@@ -5,7 +5,7 @@
   "region_name": "Biển đảo",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 2 đêm",
-  "price": "3.790.000đ/khách",
+  "price": "5.250.000đ/khách",
   "image": "đảo-ngọc-phú-quốc-3n2đ-2.webp",
   "desc": "Tour Phú Quốc 3 ngày 2 đêm đi máy bay từ TP. Đồng Nai, đưa đón tận nơi Biên Hòa ra sân bay: Nhà tù Phú Quốc, Bãi Sao, vườn tiêu. Giá 3.790.000đ (chưa gồm vé máy bay). Hotline 0902 898 726.",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>5.250.000đ/khách</strong>. Gói nào cũng có: Vé máy bay khứ hồi TP.HCM–Phú Quốc; xe đón sân bay và tham quan; tàu trải nghiệm đảo theo chương trình; 2 đêm khách sạn; 2 bữa sáng, 3 bữa trưa; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>5.250.000đ/khách</div></td><td><div>Bay khứ hồi trọn gói</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>6.430.000đ/khách</div></td><td><div>Thêm VinWonders</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>7.150.000đ/khách</div></td><td><div>VinWonders Safari</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 3.930.000 – 4.360.000đ/khách<br>Xe 29 chỗ: 3.830.000 – 4.130.000đ/khách<br>Xe 45 chỗ: 3.790.000 – 3.980.000đ/khách (chưa gồm vé máy bay)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "p",
       "text": "✈️ <strong>Phú Quốc bằng máy bay – nhanh gọn, trọn vẹn 3 ngày biển.</strong>"
@@ -179,86 +195,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "✈️ <strong>Lưu ý:</strong> Giá tour <strong>chưa bao gồm vé máy bay</strong>. Quý khách tự đặt vé hoặc nhờ Today Tourist đặt giúp theo giờ bay và hạng vé phù hợp; giá vé thay đổi theo thời điểm đặt."
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 3.790.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 2.840.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> theo chính sách hãng bay + phụ thu phương tiện mặt đất (liên hệ cụ thể)"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe đón đoàn tại sân bay Phú Quốc, lo trọn phần mặt đất theo chương trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe đưa đón sân bay Tân Sơn Nhất và các điểm tham quan trên đảo"
-    },
-    {
-      "type": "p",
-      "text": "✅ Khách sạn tiêu chuẩn 3 sao (2–4 khách/phòng), 02 đêm"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống: 03 bữa sáng, 03 bữa trưa (set menu 200.000đ/khách, riêng ngày 2 dùng bữa trên tàu)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan cơ sở ngọc trai, Nhà tù Phú Quốc, tàu câu cá Bãi Sao, cơ sở rượu Sim, vườn tiêu"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp, theo đoàn suốt tuyến trên đảo"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Vé Grand World, VinWonders, Vinpearl Safari, Cáp treo Hòn Thơm, Aquatopia (tự túc)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Bữa tối các ngày 1, 2 (tự túc)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Phương tiện tự túc khi tham quan buổi tối"
-    },
-    {
-      "type": "p",
-      "text": "❌ Vé máy bay khứ hồi TP.HCM – Phú Quốc (giá vé theo hãng bay, giờ bay và thời điểm đặt; Today Tourist báo giá vé cụ thể khi khách chốt ngày đi); chi phí cá nhân, giặt ủi, hành lý ký gửi vượt mức quy định"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -327,15 +263,15 @@
     },
     {
       "type": "p",
-      "text": "<strong>Nên đi Phú Quốc bằng máy bay hay đi xe và tàu?</strong> Xem bài <a href=\"https://todaytourist.com/vi/tin-tuc/di-phu-quoc-bang-may-bay-hay-xe-va-tau-so-theo-thoi-gian-ngan-sach/\">Đi Phú Quốc bằng máy bay hay xe và tàu</a>. Tour đi ô tô: <a href=\"https://todaytourist.com/vi/tours/tour-phu-quoc-3n3d-o-to/\">Tour Phú Quốc 3 Ngày 3 Đêm (Ô Tô – Tàu Cao Tốc)</a>."
+      "text": "<strong>Nên đi Phú Quốc bằng máy bay hay đi xe và tàu?</strong> Xem bài <a href=\"https://todaytourist.com/vi/tin-tuc/di-phu-quoc-bang-may-bay-hay-xe-va-tau-so-theo-thoi-gian-ngan-sach/\" target=\"_blank\" rel=\"noopener nofollow\">Đi Phú Quốc bằng máy bay hay xe và tàu</a>. Tour đi ô tô: <a href=\"https://todaytourist.com/vi/tours/tour-phu-quoc-3n3d-o-to/\" target=\"_blank\" rel=\"noopener nofollow\">Tour Phú Quốc 3 Ngày 3 Đêm (Ô Tô – Tàu Cao Tốc)</a>."
     },
     {
       "type": "p",
-      "text": "<strong>Cách tính tổng chi phí tour Phú Quốc?</strong> Xem <a href=\"https://todaytourist.com/vi/tin-tuc/gia-tour-phu-quoc-cach-tinh-tong-chi-phi-truoc-khi-dat/\">giá tour Phú Quốc: cách tính tổng chi phí</a> và <a href=\"https://todaytourist.com/vi/tin-tuc/dat-tour-phu-quoc-kiem-tra-ve-phong-dat-coc-va-doi-huy/\">đặt tour Phú Quốc: kiểm tra vé, phòng, đặt cọc, đổi hủy</a>."
+      "text": "<strong>Cách tính tổng chi phí tour Phú Quốc?</strong> Xem <a href=\"https://todaytourist.com/vi/tin-tuc/gia-tour-phu-quoc-cach-tinh-tong-chi-phi-truoc-khi-dat/\" target=\"_blank\" rel=\"noopener nofollow\">giá tour Phú Quốc: cách tính tổng chi phí</a> và <a href=\"https://todaytourist.com/vi/tin-tuc/dat-tour-phu-quoc-kiem-tra-ve-phong-dat-coc-va-doi-huy/\" target=\"_blank\" rel=\"noopener nofollow\">đặt tour Phú Quốc: kiểm tra vé, phòng, đặt cọc, đổi hủy</a>."
     },
     {
       "type": "p",
-      "text": "<strong>Chọn giờ bay thế nào để lịch tham quan trọn vẹn?</strong> Xem <a href=\"https://todaytourist.com/vi/tin-tuc/tour-phu-quoc-3-ngay-2-dem-bang-may-bay-chon-gio-bay-va-lich/\">tour Phú Quốc 3 ngày 2 đêm bằng máy bay: chọn giờ bay và lịch</a>."
+      "text": "<strong>Chọn giờ bay thế nào để lịch tham quan trọn vẹn?</strong> Xem <a href=\"https://todaytourist.com/vi/tin-tuc/tour-phu-quoc-3-ngay-2-dem-bang-may-bay-chon-gio-bay-va-lich/\" target=\"_blank\" rel=\"noopener nofollow\">tour Phú Quốc 3 ngày 2 đêm bằng máy bay: chọn giờ bay và lịch</a>."
     },
     {
       "type": "h3",
@@ -368,6 +304,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần – nhắn Zalo 0902 898 726!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 5.250.000đ/khách: Gói cơ bản gồm vé máy bay khứ hồi, xe tham quan, khách sạn và dịch vụ chung.",
+        "Tiêu chuẩn – 6.430.000đ/khách: Thêm vé VinWonders Phú Quốc, giá tham khảo 1.050.000đ/người lớn.",
+        "Cao cấp – 7.150.000đ/khách: Nâng vé VinWonders lên combo 2 ngày VinWonders và Safari, chênh lệch dịch vụ 650.000đ."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Vé máy bay khứ hồi TP.HCM–Phú Quốc; xe đón sân bay và tham quan; tàu trải nghiệm đảo theo chương trình; 2 đêm khách sạn; 2 bữa sáng, 3 bữa trưa; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 3.930.000 – 4.360.000đ/khách · Xe 29 chỗ: 3.830.000 – 4.130.000đ/khách · Xe 45 chỗ: 3.790.000 – 3.980.000đ/khách (chưa gồm vé máy bay). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; bữa tối tự túc; hành lý ký gửi, chọn chỗ ngoài hạng vé; chi tiêu cá nhân."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Trẻ em tính theo tuổi và quy định hãng bay; trẻ 5–dưới 10 tuổi áp dụng giá dịch vụ đất theo chương trình; dưới 2 tuổi tính theo hãng."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Giá vé máy bay thay đổi theo ngày và chỗ còn; hành lý ký gửi, chọn chỗ, phòng đơn và lễ/Tết tính thêm."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
