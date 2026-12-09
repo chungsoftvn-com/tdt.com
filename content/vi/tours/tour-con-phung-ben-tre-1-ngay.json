@@ -17,20 +17,23 @@
     "Chiêm ngưỡng Chùa Vĩnh Tràng với kiến trúc Á – Âu độc đáo"
   ],
   "itinerary": [],
-  "quick_answer": {
-    "summary": "Đón tận nơi trong nội ô trung tâm Biên Hòa. Đi sáng sớm, về chiều tối cùng ngày. Giá niêm yết áp dụng cho khách Việt Nam, đoàn từ 20 khách ngoài dịp lễ, Tết.",
-    "links": [
-      {
-        "href": "/vi/tours/tour-chau-doc-rung-tram-tra-su-1n1d/",
-        "label": "Tour Châu Đốc – Trà Sư 1 ngày 1 đêm"
-      },
-      {
-        "href": "/vi/tour-mien-tay/",
-        "label": "Các chương trình tour miền Tây"
-      }
-    ]
-  },
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>750.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; tàu du ngoạn sông Tiền và xuồng ba lá; 01 bữa sáng; HDV; bảo hiểm; nón, khăn lạnh, nước suối; vé tham quan chính theo chương trình.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>750.000đ</strong></div></td><td><div>01 bữa trưa set menu miền Tây 150.000đ/khách; trái cây, trà mật ong; tham quan Cồn Phụng, cù lao Thới Sơn, chùa Vĩnh Tràng.</div></td><td><div>Trò chơi tự chọn, dịch vụ trải nghiệm ngoài chương trình; mua sắm; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>850.000đ</strong></div></td><td><div>nâng cấp bữa trưa lên set menu 200.000đ/khách; trải nghiệm địa phương theo chương trình.</div></td><td><div>Mua sắm đặc sản, trò chơi phát sinh, VAT.</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>950.000đ</strong></div></td><td><div>bữa trưa đặc sản/hải sản nâng cấp; phục vụ theo thực đơn đã xác nhận.</div></td><td><div>Đồ uống riêng, mua sắm, VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 4.270.000đ/xe 29 chỗ khứ hồi tuyến Bến Tre 1 ngày; dịch vụ tàu, ăn uống, HDV và vé tính theo số khách. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+    },
     {
       "type": "p",
       "text": "🌴 <strong>Miệt vườn sông nước – một ngày đủ đầy hương vị xứ dừa.</strong>"
@@ -81,7 +84,7 @@
     },
     {
       "type": "html",
-      "html": "<table style=\"width:100%;min-width:0;border-collapse:separate;border-spacing:0;background-color:#ffffff;background-color:#ffffff;border:1px solid #ecdcc4;border-left:5px solid #7B2437;border-radius:12px;margin:14px 0 20px\"><tbody><tr><td style=\"border:0;padding:14px 16px 8px 16px\"><span style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',serif;font-size:20px;font-weight:700;color:#23266E\">🍜 Thực đơn ăn sáng</span><br><span style=\"font-size:14px;font-weight:600;color:#7B2437\">Mỗi khách chọn 1 món ăn + 1 thức uống</span></td></tr><tr><td style=\"border:0;padding:4px 16px 8px 16px\"><div style=\"background-color:#fff8ec;border-radius:10px;padding:10px 14px\"><div style=\"font-weight:700;color:#23266E;margin-bottom:2px\">🍲 Món ăn <span style=\"color:#7B2437\">(chọn 1)</span></div><div style=\"line-height:1.8;color:#3f4a57\">Hủ tiếu Mỹ Tho &nbsp;·&nbsp; Hủ tiếu sa tế nạm &nbsp;·&nbsp; Phở nạm &nbsp;·&nbsp; Cơm gà rôti &nbsp;·&nbsp; Cơm sườn</div></div></td></tr><tr><td style=\"border:0;padding:0 16px 14px 16px\"><div style=\"background-color:#fff8ec;border-radius:10px;padding:10px 14px\"><div style=\"font-weight:700;color:#23266E;margin-bottom:2px\">🥤 Thức uống <span style=\"color:#7B2437\">(chọn 1)</span></div><div style=\"line-height:1.8;color:#3f4a57\">Cà phê đen &nbsp;·&nbsp; Nước suối &nbsp;·&nbsp; Nước ngọt đóng chai &nbsp;·&nbsp; Trà đường</div></div></td></tr></tbody></table>"
+      "html": "<table><tbody><tr><td><div>🍜 Thực đơn ăn sáng<br><span style=\"font-size:14px;color:#7B2437\">Mỗi khách chọn 1 món ăn + 1 thức uống</span></div></td></tr><tr><td><div style=\"background-color:#fff8ec;border-radius:10px;padding:10px 14px\"><div style=\"font-weight:700;color:#23266E;margin-bottom:2px\">🍲 Món ăn <span style=\"color:#7B2437\">(chọn 1)</span></div><div style=\"line-height:1.8;color:#3f4a57\">Hủ tiếu Mỹ Tho &nbsp;·&nbsp; Hủ tiếu sa tế nạm &nbsp;·&nbsp; Phở nạm &nbsp;·&nbsp; Cơm gà rôti &nbsp;·&nbsp; Cơm sườn</div></div></td></tr><tr><td><div style=\"background-color:#fff8ec;border-radius:10px;padding:10px 14px\"><div style=\"font-weight:700;color:#23266E;margin-bottom:2px\">🥤 Thức uống <span style=\"color:#7B2437\">(chọn 1)</span></div><div style=\"line-height:1.8;color:#3f4a57\">Cà phê đen &nbsp;·&nbsp; Nước suối &nbsp;·&nbsp; Nước ngọt đóng chai &nbsp;·&nbsp; Trà đường</div></div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -128,7 +131,7 @@
     },
     {
       "type": "html",
-      "html": "<table style=\"width:100%;min-width:0;border-collapse:separate;border-spacing:0;background-color:#ffffff;background-color:#ffffff;border:1px solid #ecdcc4;border-left:5px solid #7B2437;border-radius:12px;margin:14px 0 20px\"><tbody><tr><td style=\"border:0;padding:14px 16px 8px 16px\"><span style=\"font-family:'Palatino Linotype',Palatino,'Book Antiqua',serif;font-size:20px;font-weight:700;color:#23266E\">🍽️ Thực đơn cơm trưa</span><br><span style=\"font-size:14px;font-weight:600;color:#7B2437\">Set menu miền Tây – 8 món</span></td></tr><tr><td style=\"border:0;border-bottom:1px solid #f3e7d3;padding:7px 16px;color:#3f4a57;line-height:1.6\"><span style=\"background-color:#7B2437;color:#ffffff;font-size:13px;font-weight:700;border-radius:20px;padding:3px 9px\">1</span>&nbsp; Cá tai tượng chiên xù</td></tr><tr><td style=\"border:0;border-bottom:1px solid #f3e7d3;padding:7px 16px;color:#3f4a57;line-height:1.6\"><span style=\"background-color:#7B2437;color:#ffffff;font-size:13px;font-weight:700;border-radius:20px;padding:3px 9px\">2</span>&nbsp; Chả giò hương sen</td></tr><tr><td style=\"border:0;border-bottom:1px solid #f3e7d3;padding:7px 16px;color:#3f4a57;line-height:1.6\"><span style=\"background-color:#7B2437;color:#ffffff;font-size:13px;font-weight:700;border-radius:20px;padding:3px 9px\">3</span>&nbsp; Củ hủ dừa xào tép</td></tr><tr><td style=\"border:0;border-bottom:1px solid #f3e7d3;padding:7px 16px;color:#3f4a57;line-height:1.6\"><span style=\"background-color:#7B2437;color:#ffffff;font-size:13px;font-weight:700;border-radius:20px;padding:3px 9px\">4</span>&nbsp; Xôi chiên phồng</td></tr><tr><td style=\"border:0;border-bottom:1px solid #f3e7d3;padding:7px 16px;color:#3f4a57;line-height:1.6\"><span style=\"background-color:#7B2437;color:#ffffff;font-size:13px;font-weight:700;border-radius:20px;padding:3px 9px\">5</span>&nbsp; Lẩu chua cá hú</td></tr><tr><td style=\"border:0;border-bottom:1px solid #f3e7d3;padding:7px 16px;color:#3f4a57;line-height:1.6\"><span style=\"background-color:#7B2437;color:#ffffff;font-size:13px;font-weight:700;border-radius:20px;padding:3px 9px\">6</span>&nbsp; Trứng chiên hành</td></tr><tr><td style=\"border:0;border-bottom:1px solid #f3e7d3;padding:7px 16px;color:#3f4a57;line-height:1.6\"><span style=\"background-color:#7B2437;color:#ffffff;font-size:13px;font-weight:700;border-radius:20px;padding:3px 9px\">7</span>&nbsp; Thịt kho tiêu</td></tr><tr><td style=\"border:0;padding:7px 16px;color:#3f4a57;line-height:1.6\"><span style=\"background-color:#7B2437;color:#ffffff;font-size:13px;font-weight:700;border-radius:20px;padding:3px 9px\">8</span>&nbsp; Cơm trắng / Trà đá / Tráng miệng</td></tr></tbody></table>"
+      "html": "<table><tbody><tr><td><div>🍽️ Thực đơn cơm trưa<br><span style=\"font-size:14px;color:#7B2437\">Set menu miền Tây – 8 món</span></div></td></tr><tr><td><div><span style=\"background-color:#7B2437;color:#ffffff\">1</span>&nbsp; Cá tai tượng chiên xù</div></td></tr><tr><td><div><span style=\"background-color:#7B2437;color:#ffffff\">2</span>&nbsp; Chả giò hương sen</div></td></tr><tr><td><div><span style=\"background-color:#7B2437;color:#ffffff\">3</span>&nbsp; Củ hủ dừa xào tép</div></td></tr><tr><td><div><span style=\"background-color:#7B2437;color:#ffffff\">4</span>&nbsp; Xôi chiên phồng</div></td></tr><tr><td><div><span style=\"background-color:#7B2437;color:#ffffff\">5</span>&nbsp; Lẩu chua cá hú</div></td></tr><tr><td><div><span style=\"background-color:#7B2437;color:#ffffff\">6</span>&nbsp; Trứng chiên hành</div></td></tr><tr><td><div><span style=\"background-color:#7B2437;color:#ffffff\">7</span>&nbsp; Thịt kho tiêu</div></td></tr><tr><td><div><span style=\"background-color:#7B2437;color:#ffffff\">8</span>&nbsp; Cơm trắng / Trà đá / Tráng miệng</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
