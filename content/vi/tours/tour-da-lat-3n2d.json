@@ -19,19 +19,19 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+      "text": "💰 Giá tour – chọn gói phù hợp"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>2.990.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; 03 bữa sáng; 02 đêm khách sạn; HDV; bảo hiểm du lịch; nón, khăn lạnh, nước suối; vé tham quan các điểm chính theo lịch trình.."
+      "text": "Giá từ <strong>2.990.000đ/khách</strong>. Gói nào cũng có: Xe du lịch khứ hồi từ Đồng Nai/Biên Hòa hoặc TP.HCM; 02 đêm khách sạn tiêu chuẩn 3 sao, 2–4 khách/phòng; bữa sáng và các bữa chính theo chương trình, định mức set menu 150.000đ/bữa; vé tham quan các điểm cơ bản theo lịch trình; HDV suốt tuyến; bảo hiểm du lịch; nón, khăn lạnh, nước suối.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>2.990.000đ</strong></div></td><td><div>khách sạn 3 sao; 03 bữa sáng; 03 bữa trưa và 02 bữa tối theo set menu; vé Fresh Garden, Langbiang Land, Hoàng Long Ohayo.</div></td><td><div>Trò chơi Go-Kart, bắn cung, cưỡi ngựa, thuê trang phục, trải nghiệm trà đạo có phụ thu; chi phí cá nhân; VAT.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>3.290.000đ</strong></div></td><td><div>Toàn bộ gói Tiết kiệm; nâng chất lượng thực đơn các bữa chính; bổ sung ngân sách trải nghiệm tự chọn tại Langbiang Land và Hoàng Long Ohayo.</div></td><td><div>Phụ thu phòng đơn; trò chơi ngoài danh mục lựa chọn; chi phí cá nhân; VAT.</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>3.890.000đ</strong></div></td><td><div>khách sạn 4 sao; buffet sáng; nâng cấp thực đơn; vé tham quan cơ bản và ngân sách trải nghiệm tự chọn.</div></td><td><div>Phòng đơn; dịch vụ cá nhân; trò chơi phát sinh ngoài danh mục; VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 11.000.000đ/xe 29 chỗ khứ hồi từ Biên Hòa; dịch vụ lưu trú, ăn uống, vé và HDV tính theo quy mô đoàn. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>2.990.000đ</strong></div></td><td><div>Đủ dịch vụ cơ bản</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>3.230.000đ</strong></div></td><td><div>Thác Datanla, máng trượt</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>3.400.000đ</strong></div></td><td><div>Trọn trải nghiệm Đà Lạt</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Tham khảo từ 3.410.000 – 3.820.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
     },
     {
       "type": "h2",
@@ -395,6 +395,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần – nhắn Zalo 0902 898 726!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 2.990.000đ/khách: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 3.230.000đ/khách: + vé tham quan Datanla 80.000đ; + máng trượt khứ hồi 130.000đ",
+        "Cao cấp – 3.400.000đ/khách: + cáp treo Đồi Robin – Thiền Viện Trúc Lâm khứ hồi 150.000đ"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch khứ hồi từ Đồng Nai/Biên Hòa hoặc TP.HCM; 02 đêm khách sạn tiêu chuẩn 3 sao, 2–4 khách/phòng; bữa sáng và các bữa chính theo chương trình, định mức set menu 150.000đ/bữa; vé tham quan các điểm cơ bản theo lịch trình; HDV suốt tuyến; bảo hiểm du lịch; nón, khăn lạnh, nước suối.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Tham khảo từ 3.410.000 – 3.820.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).. Báo giá chính xác theo số khách, loại xe và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; phòng đơn; chi phí cá nhân; đồ uống ngoài chương trình; các dịch vụ vui chơi tự chọn khác.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Chưa xác minh chính sách trẻ em hiện hành của tour; cần xác nhận theo tuổi, chiều cao, ghế ngồi, suất ăn và phòng.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn theo giá khách sạn tại ngày đi; Lễ/Tết; điểm đón ngoài tuyến; phát sinh lịch trình.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
