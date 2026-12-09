@@ -20,47 +20,19 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+      "text": "💰 Giá tour – chọn gói phù hợp"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>3.090.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi đến cảng Trần Đề; tàu cao tốc khứ hồi Trần Đề – Côn Đảo; 01 đêm nghỉ trên xe và 01 đêm khách sạn trên đảo; ăn sáng theo lịch trình; xe tham quan trên đảo; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
+      "text": "Giá từ <strong>3.090.000đ/khách</strong>. Gói nào cũng có: Xe du lịch khứ hồi từ Đồng Nai/Biên Hòa hoặc TP.HCM đến cảng Trần Đề; vé tàu cao tốc Trần Đề – Côn Đảo hai chiều; 01 đêm nghỉ trên xe, 01 đêm khách sạn tiêu chuẩn 2 sao; bữa sáng và các bữa chính theo chương trình, định mức set menu 150.000đ/bữa; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>3.090.000đ</strong></div></td><td><div>khách sạn tiêu chuẩn 2 sao; vé tàu cao tốc khứ hồi; các bữa ăn và vé tham quan theo chương trình.</div></td><td><div>Phòng đơn; lễ vật viếng; dịch vụ cá nhân; nâng cấp khách sạn và thực đơn; VAT.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>3.390.000đ</strong></div></td><td><div>nâng hạng khách sạn 3 sao; thực đơn nâng cấp; các điểm tham quan chính.</div></td><td><div>Phòng đơn; lễ vật riêng; mua sắm và chi phí cá nhân; VAT.</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>3.690.000đ</strong></div></td><td><div>lưu trú 4 sao hoặc tương đương nếu có phòng; thực đơn cao cấp; các dịch vụ tham quan theo xác nhận.</div></td><td><div>Phòng đơn; lễ vật riêng; chi phí cá nhân; VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 12.480.000đ/xe 45 chỗ khứ hồi đến khu vực Sóc Trăng; vé tàu cao tốc, xe đảo, lưu trú và dịch vụ theo khách tính riêng. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>3.090.000đ</strong></div></td><td><div>Tàu khứ hồi, khách sạn</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>3.880.000đ</strong></div></td><td><div>Cano, lặn ngắm san hô</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>4.320.000đ</strong></div></td><td><div>Khám phá biển đảo chuyên sâu</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Tham khảo từ 3.990.000 – 4.310.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
-    },
-    {
-      "type": "p",
-      "text": "🌊 <strong>Côn Đảo – nơi biển xanh ôm trọn những trang sử hào hùng.</strong>"
-    },
-    {
-      "type": "p",
-      "text": "Chỉ 2 ngày 2 đêm, quý khách vừa được thắp nén nhang tri ân giữa Nghĩa trang Hàng Dương linh thiêng, vừa đắm mình trong làn nước trong vắt của một trong những bãi biển hoang sơ đẹp nhất Việt Nam. Xe đón tận nơi khu vực Biên Hòa, quý khách chỉ việc xách balo lên đường."
-    },
-    {
-      "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 2 ngày 2 đêm (1 đêm trên xe, 1 đêm khách sạn)"
-    },
-    {
-      "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch + tàu cao tốc Trần Đề – Côn Đảo"
-    },
-    {
-      "type": "p",
-      "text": "🏨 <strong>Lưu trú:</strong> khách sạn tiêu chuẩn 2 sao tại Côn Đảo"
-    },
-    {
-      "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – ghép đoàn hàng tuần, ghép từ 20 khách. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
-    },
-    {
-      "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
     },
     {
       "type": "h3",
@@ -424,6 +396,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 3.090.000đ/khách: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 3.880.000đ/khách: + tour ghép cano Hòn Bảy Cạnh – Hòn Cau 4–5 giờ, giá tham khảo 700.000đ/khách",
+        "Cao cấp – 4.320.000đ/khách: + nâng tour cano Hòn Bảy Cạnh – Hòn Cau lên chương trình 6–8 giờ, giá tham khảo 1.090.000đ/khách"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch khứ hồi từ Đồng Nai/Biên Hòa hoặc TP.HCM đến cảng Trần Đề; vé tàu cao tốc Trần Đề – Côn Đảo hai chiều; 01 đêm nghỉ trên xe, 01 đêm khách sạn tiêu chuẩn 2 sao; bữa sáng và các bữa chính theo chương trình, định mức set menu 150.000đ/bữa; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Tham khảo từ 3.990.000 – 4.310.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).. Báo giá chính xác theo số khách, loại xe và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; phòng đơn; chi phí cá nhân; lễ vật viếng Cô Sáu; mua sắm và đồ uống ngoài chương trình.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Vé tàu trẻ em áp dụng theo chính sách hãng tàu và độ tuổi; giá tour cần xác nhận theo ghế, suất ăn và phòng.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn; Lễ/Tết; thay đổi giá vé tàu theo hãng và ngày khởi hành; phát sinh ngoài lịch trình.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
