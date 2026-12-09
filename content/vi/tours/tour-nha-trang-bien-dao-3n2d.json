@@ -20,51 +20,19 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+      "text": "💰 Giá tour – chọn gói phù hợp"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>3.990.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; 03 bữa sáng; 02 đêm khách sạn; tàu/cano du ngoạn biển đảo; HDV; bảo hiểm; nón, khăn lạnh, nước suối; các điểm tham quan chính.."
+      "text": "Giá từ <strong>3.990.000đ/khách</strong>. Gói nào cũng có: Xe du lịch khứ hồi; 02 đêm khách sạn tiêu chuẩn 3 sao, 2–4 khách/phòng; bữa sáng và các bữa chính theo chương trình, định mức set menu 150.000đ/bữa; vé VinWonders và cáp treo theo chương trình; tàu tham quan biển đảo; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>3.990.000đ</strong></div></td><td><div>khách sạn 3 sao; chương trình du ngoạn biển đảo; vé VinWonders và cáp treo theo chương trình cơ bản; các bữa ăn theo lịch trình.</div></td><td><div>Nâng hạng khách sạn; dịch vụ vui chơi hoặc trải nghiệm ngoài danh mục; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>4.190.000đ</strong></div></td><td><div>khách sạn 4 sao; vé VinWonders, cáp treo; nâng cấp thực đơn và trải nghiệm biển đảo theo chương trình.</div></td><td><div>Dịch vụ cá nhân ngoài chương trình; phòng đơn; VAT.</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>4.990.000đ</strong></div></td><td><div>khách sạn 5 sao; vé VinWonders, cáp treo; buffet và thực đơn nâng cấp; trải nghiệm biển đảo.</div></td><td><div>Phòng đơn; đồ uống riêng; dịch vụ cá nhân; VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 22.000.000đ/xe giường nằm khứ hồi tuyến Nha Trang/Cam Ranh 3N2Đ; tàu/cano, phòng, ăn uống, vé và HDV tính theo số khách. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>3.990.000đ</strong></div></td><td><div>VinWonders và biển đảo</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>4.600.000đ</strong></div></td><td><div>Thêm đảo Hòn Tằm</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>4.960.000đ</strong></div></td><td><div>Hòn Tằm và buffet</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Tham khảo từ 4.820.000 – 5.380.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
-    },
-    {
-      "type": "p",
-      "text": "🌊"
-    },
-    {
-      "type": "p",
-      "text": "Nha Trang 3 ngày 2 đêm bay thẳng Cam Ranh: tiết kiệm hơn 8 tiếng ngồi xe so với đi đường bộ, dành trọn thời gian cho Tháp Bà Ponagar, Chùa Long Sơn, một ngày tàu tham quan vịnh và hải sản tươi bên bờ biển."
-    },
-    {
-      "type": "p",
-      "text": "Tour dạng land tour: công ty lo toàn bộ phần mặt đất từ khi xuống sân bay Cam Ranh, quý khách tự đặt vé máy bay hoặc nhờ Today Tourist đặt giúp theo giờ bay phù hợp. Xe công ty đưa đón Biên Hòa – Tân Sơn Nhất. Phù hợp quý khách ít thời gian, đi cuối tuần hoặc ngày thường."
-    },
-    {
-      "type": "p",
-      "text": "📅 Thời gian: 3 ngày 2 đêm"
-    },
-    {
-      "type": "p",
-      "text": "✈️ Phương tiện: máy bay TP.HCM – Cam Ranh (vé tính riêng), xe du lịch và tàu tham quan đảo"
-    },
-    {
-      "type": "p",
-      "text": "🏨 Lưu trú: khách sạn 3 sao trung tâm Nha Trang (2 đêm)"
-    },
-    {
-      "type": "p",
-      "text": "📍 Khởi hành: TP. Đồng Nai / TP.HCM"
-    },
-    {
-      "type": "p",
-      "text": "📞 Tư vấn: Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
     },
     {
       "type": "h3",
@@ -311,6 +279,42 @@
     {
       "type": "p",
       "text": "👉 Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 3.990.000đ/khách: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 4.600.000đ/khách: + vé Hòn Tằm Khu A, cano khứ hồi và tắm bùn 540.000đ",
+        "Cao cấp – 4.960.000đ/khách: + nâng combo Hòn Tằm từ 540.000đ lên 855.000đ, thêm buffet trưa và vui chơi khu A&B"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch khứ hồi; 02 đêm khách sạn tiêu chuẩn 3 sao, 2–4 khách/phòng; bữa sáng và các bữa chính theo chương trình, định mức set menu 150.000đ/bữa; vé VinWonders và cáp treo theo chương trình; tàu tham quan biển đảo; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Tham khảo từ 4.820.000 – 5.380.000đ/khách (nhóm 10–25 khách, xe 16/29 chỗ; tính theo gói Tiêu chuẩn).. Báo giá chính xác theo số khách, loại xe và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; phòng đơn; chi phí cá nhân; đồ uống ngoài chương trình; lặn biển, mô tô nước và các trò chơi tự chọn khác.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Vé Hòn Tằm áp dụng theo chiều cao: người lớn trên 1,4m; trẻ em 1–1,4m; dưới 1m miễn phí. Chính sách tour và các vé khác cần xác nhận.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn; Lễ/Tết; thay đổi vé tàu hoặc lịch hoạt động biển theo điều kiện khai thác.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
