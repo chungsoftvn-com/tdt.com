@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>850.000đ/khách</strong>. Gói nào cũng có: Xe, 1 sáng, 1 trưa 150k, vé tham quan, HDV, bảo hiểm, khăn lạnh, nón, nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>850.000đ</strong></div></td><td><div>Vườn hoa tiết kiệm</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>990.000đ</strong></div></td><td><div>Ẩm thực miệt vườn</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>1.190.000đ</strong></div></td><td><div>Trải nghiệm đặc sản</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
+    {
       "type": "p",
       "text": "🌸 <strong>Sa Đéc – nơi hàng ngàn loài hoa khoe sắc quanh năm.</strong>"
     },
@@ -115,62 +131,6 @@
     {
       "type": "p",
       "text": "🏠 <strong>Buổi tối:</strong> Khởi hành về TP. Đồng Nai / TP.HCM. Về đến điểm tập kết, HDV chia tay đoàn, kết thúc chương trình."
-    },
-    {
-      "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn và trẻ em từ 5 tuổi:</strong> 850.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 425.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón tận nơi"
-    },
-    {
-      "type": "p",
-      "text": "✅ 01 bữa sáng (tô/ly), 01 bữa trưa (set menu 150.000đ/khách)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan theo chương trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp, nhiệt tình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, khăn lạnh, nước suối phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, mua sắm ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Quýt mua mang về (tự túc theo giá nhà vườn)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
     },
     {
       "type": "h3",
@@ -319,6 +279,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 850.000đ/khách: Đủ dịch vụ chung, ăn trưa 150k",
+        "Tiêu chuẩn – 990.000đ/khách: Nâng bữa trưa lên 200k, thêm đặc sản",
+        "Cao cấp – 1.190.000đ/khách: Bữa trưa 250k, thêm trải nghiệm ẩm thực địa phương"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe, 1 sáng, 1 trưa 150k, vé tham quan, HDV, bảo hiểm, khăn lạnh, nón, nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, quýt mua mang về, chi tiêu cá nhân.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Dưới 5 tuổi miễn phí ngồi chung; có ghế riêng 50%; từ 5 tuổi tính giá người lớn.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn không áp dụng; lễ Tết báo riêng.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
