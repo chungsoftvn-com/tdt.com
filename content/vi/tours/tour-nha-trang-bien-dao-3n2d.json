@@ -5,7 +5,7 @@
   "region_name": "Nam Trung Bộ",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 2 đêm",
-  "price": "3.490.000đ/khách",
+  "price": "3.990.000đ/khách",
   "image": "tour-nha-trang-bien-dao-3n2d-v3.jpg",
   "desc": "Bay Cam Ranh, khách sạn 3 sao Nha Trang 2 đêm: Tháp Bà Ponagar, Chùa Long Sơn, tàu tham quan vịnh, Nhà thờ Đá. Xe đón Biên Hòa. Giá 3.490.000đ (chưa gồm vé bay). Hotline 0902 898 726.",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>3.990.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; 03 bữa sáng; 02 đêm khách sạn; tàu/cano du ngoạn biển đảo; HDV; bảo hiểm; nón, khăn lạnh, nước suối; các điểm tham quan chính.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>3.990.000đ</strong></div></td><td><div>khách sạn 3 sao; chương trình du ngoạn biển đảo; vé VinWonders và cáp treo theo chương trình cơ bản; các bữa ăn theo lịch trình.</div></td><td><div>Nâng hạng khách sạn; dịch vụ vui chơi hoặc trải nghiệm ngoài danh mục; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>4.190.000đ</strong></div></td><td><div>khách sạn 4 sao; vé VinWonders, cáp treo; nâng cấp thực đơn và trải nghiệm biển đảo theo chương trình.</div></td><td><div>Dịch vụ cá nhân ngoài chương trình; phòng đơn; VAT.</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>4.990.000đ</strong></div></td><td><div>khách sạn 5 sao; vé VinWonders, cáp treo; buffet và thực đơn nâng cấp; trải nghiệm biển đảo.</div></td><td><div>Phòng đơn; đồ uống riêng; dịch vụ cá nhân; VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 22.000.000đ/xe giường nằm khứ hồi tuyến Nha Trang/Cam Ranh 3N2Đ; tàu/cano, phòng, ăn uống, vé và HDV tính theo số khách. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+    },
     {
       "type": "p",
       "text": "🌊"
