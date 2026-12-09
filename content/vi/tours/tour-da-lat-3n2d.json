@@ -18,6 +18,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>2.990.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; 03 bữa sáng; 02 đêm khách sạn; HDV; bảo hiểm du lịch; nón, khăn lạnh, nước suối; vé tham quan các điểm chính theo lịch trình.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>2.990.000đ</strong></div></td><td><div>khách sạn 3 sao; 03 bữa sáng; 03 bữa trưa và 02 bữa tối theo set menu; vé Fresh Garden, Langbiang Land, Hoàng Long Ohayo.</div></td><td><div>Trò chơi Go-Kart, bắn cung, cưỡi ngựa, thuê trang phục, trải nghiệm trà đạo có phụ thu; chi phí cá nhân; VAT.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>3.290.000đ</strong></div></td><td><div>Toàn bộ gói Tiết kiệm; nâng chất lượng thực đơn các bữa chính; bổ sung ngân sách trải nghiệm tự chọn tại Langbiang Land và Hoàng Long Ohayo.</div></td><td><div>Phụ thu phòng đơn; trò chơi ngoài danh mục lựa chọn; chi phí cá nhân; VAT.</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>3.890.000đ</strong></div></td><td><div>khách sạn 4 sao; buffet sáng; nâng cấp thực đơn; vé tham quan cơ bản và ngân sách trải nghiệm tự chọn.</div></td><td><div>Phòng đơn; dịch vụ cá nhân; trò chơi phát sinh ngoài danh mục; VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 11.000.000đ/xe 29 chỗ khứ hồi từ Biên Hòa; dịch vụ lưu trú, ăn uống, vé và HDV tính theo quy mô đoàn. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+    },
+    {
       "type": "h2",
       "text": "Giá, điểm đón và lịch tour Đà Lạt 3 ngày 2 đêm"
     },
@@ -27,15 +43,19 @@
     },
     {
       "type": "p",
-      "text": "Xác nhận ngày đi và điểm đón qua <a href=\"tel:0913787647\">0913 787 647</a> hoặc <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a>."
-    },
-    {
-      "type": "html",
-      "html": "<table><caption>So sánh tour Đà Lạt 3 ngày 2 đêm và 3 ngày 3 đêm</caption><thead><tr><th>Chương trình</th><th>Lịch trình</th><th>Giá niêm yết</th></tr></thead><tbody><tr><th>Đà Lạt 3 ngày 2 đêm</th><td>Khởi hành buổi sáng, 2 đêm khách sạn</td><td>2.990.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-da-lat-3n3d/\">Đà Lạt 3 ngày 3 đêm</a></th><td>Khởi hành tối hôm trước, 1 đêm trên xe và 2 đêm khách sạn</td><td>3.360.000đ/khách</td></tr></tbody></table>"
+      "text": "Xác nhận ngày đi và điểm đón qua <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "p",
-      "text": "<a href=\"/vi/tour-da-lat/#so-sanh-tour\">Xem thêm các lựa chọn tour Đà Lạt</a>."
+      "text": "So sánh tour Đà Lạt 3 ngày 2 đêm và 3 ngày 3 đêm"
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Lịch trình</div></th><th><div>Giá niêm yết</div></th></tr></thead><tbody><tr><th><div>Đà Lạt 3 ngày 2 đêm</div></th><td><div>Khởi hành buổi sáng, 2 đêm khách sạn</div></td><td><div>2.990.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-da-lat-3n3d/\" target=\"_blank\" rel=\"noopener nofollow\">Đà Lạt 3 ngày 3 đêm</a></div></th><td><div>Khởi hành tối hôm trước, 1 đêm trên xe và 2 đêm khách sạn</div></td><td><div>3.360.000đ/khách</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"/vi/tour-da-lat/#so-sanh-tour\" target=\"_blank\" rel=\"noopener nofollow\">Xem thêm các lựa chọn tour Đà Lạt</a>."
     },
     {
       "type": "p",
