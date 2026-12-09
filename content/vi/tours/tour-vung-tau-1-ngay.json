@@ -5,7 +5,7 @@
   "region_name": "Đông Nam Bộ",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "1 ngày",
-  "price": "650.000đ/khách",
+  "price": "790.000đ/khách",
   "image": "25.jpg",
   "desc": "Tour Vũng Tàu 1 ngày từ TP. Đồng Nai, đón Biên Hòa, TP.HCM: tắm biển Bãi Sau, Thích Ca Phật Đài, hải sản. Giá 650.000đ. Hotline 0902 898 726.",
   "highlights": [
@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Bảng giá các gói – chọn theo nhu cầu"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>790.000đ/khách</strong>. Tất cả các gói đều có: Xe du lịch khứ hồi; 01 bữa sáng; HDV; bảo hiểm; nón, khăn lạnh, nước suối; vé tham quan các điểm chính theo chương trình.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá người lớn</div></th><th><div>Bao gồm</div></th><th><div>Chưa bao gồm</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>790.000đ</strong></div></td><td><div>01 bữa trưa set menu 150.000đ/khách; tham quan Bãi Sau, Thích Ca Phật Đài và các điểm trong lịch trình.</div></td><td><div>Vé cáp treo Hồ Mây, trò chơi và trải nghiệm trả phí; nâng cấp thực đơn; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>990.000đ</strong></div></td><td><div>nâng cấp bữa trưa hải sản; bổ sung trải nghiệm biển theo chương trình đã xác nhận.</div></td><td><div>Vé cáp treo và khu vui chơi Hồ Mây nếu chưa chọn; VAT; chi phí cá nhân.</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>1.190.000đ</strong></div></td><td><div>bữa ăn nâng cấp; vé cáp treo và tham quan khu du lịch Hồ Mây theo chương trình; trải nghiệm làng bè hải sản nếu được xác nhận.</div></td><td><div>Đồ uống riêng, mua sắm, dịch vụ cá nhân ngoài chương trình; VAT.</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"3\"><div>Tham khảo từ 3.500.000đ/xe 29 chỗ khứ hồi từ Biên Hòa; các dịch vụ cố định còn lại tính theo số khách. – báo giá theo số khách, loại xe và ngày đi.</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Giá áp dụng ngày thường trước Tết, chưa gồm VAT. Lễ, Tết, cuối tuần cao điểm và trẻ em (theo chiều cao) báo giá theo ngày đi. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+    },
+    {
       "type": "h2",
       "text": "Chọn tour Vũng Tàu 1 ngày theo điểm tham quan"
     },
@@ -27,12 +43,16 @@
       "text": "<strong>Giá niêm yết:</strong> 650.000đ/khách. Giá áp dụng cho đoàn từ 20 khách ngoài dịp lễ, Tết. Dự kiến khởi hành lúc 05:00 từ điểm tập trung tại TP. Đồng Nai hoặc TP.HCM. Chương trình trong ngày đi qua Song Vĩnh rồi tham quan Vũng Tàu. Xác nhận điểm đón và giờ về theo ngày đi."
     },
     {
+      "type": "p",
+      "text": "So sánh hai chương trình"
+    },
+    {
       "type": "html",
-      "html": "<table><caption>So sánh hai chương trình</caption><thead><tr><th>Chương trình</th><th>Khu vực khởi hành</th><th>Chọn theo lịch và nhu cầu</th><th>Giá theo chương trình</th></tr></thead><tbody><tr><th>Vũng Tàu 1 ngày</th><td>TP. Đồng Nai / TP.HCM</td><td>Song Vĩnh và Vũng Tàu</td><td>650.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-vung-tau-ho-may-dao-long-son-1-ngay/\">Hồ Mây – đảo Long Sơn 1 ngày</a></th><td>TP. Đồng Nai / TP.HCM</td><td>Chọn nếu muốn kết hợp Hồ Mây và Long Sơn</td><td>1.190.000đ/khách</td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Vũng Tàu 1 ngày</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Song Vĩnh và Vũng Tàu</div></td><td><div>650.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-vung-tau-ho-may-dao-long-son-1-ngay/\" target=\"_blank\" rel=\"noopener nofollow\">Hồ Mây – đảo Long Sơn 1 ngày</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Chọn nếu muốn kết hợp Hồ Mây và Long Sơn</div></td><td><div>1.190.000đ/khách</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "<a href=\"/vi/tour-vung-tau/#so-sanh-tour\">Xem các lựa chọn Vũng Tàu, Long Hải và Hồ Tràm</a>."
+      "text": "<a href=\"/vi/tour-vung-tau/#so-sanh-tour\" target=\"_blank\" rel=\"noopener nofollow\">Xem các lựa chọn Vũng Tàu, Long Hải và Hồ Tràm</a>."
     },
     {
       "type": "h3",
@@ -40,7 +60,7 @@
     },
     {
       "type": "p",
-      "text": "Khi hỏi tour, ghi thời điểm phải có mặt tại điểm trả và số điểm đón. Đoàn đi cuối tuần nên hỏi thời gian dự phòng trước khi chốt. Gọi <a href=\"tel:0913787647\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
+      "text": "Khi hỏi tour, ghi thời điểm phải có mặt tại điểm trả và số điểm đón. Đoàn đi cuối tuần nên hỏi thời gian dự phòng trước khi chốt. Gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
     },
     {
       "type": "p",
