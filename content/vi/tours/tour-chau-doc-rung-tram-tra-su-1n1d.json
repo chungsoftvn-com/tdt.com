@@ -5,7 +5,7 @@
   "region_name": "Miền Tây",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "1 ngày 1 đêm",
-  "price": "1.090.000đ/khách",
+  "price": "790.000đ/khách",
   "image": "tour-chau-doc-rung-tram-tra-su-1n1đ-todaytourist.webp",
   "desc": "Tour Châu Đốc 1 ngày 1 đêm từ TP. Đồng Nai, đón tận nơi Biên Hòa: viếng Bà Chúa Xứ Núi Sam, đi xuồng Trà Sư. Giá 1.090.000đ. Hotline 0902 898 726.",
   "highlights": [
@@ -17,43 +17,42 @@
     "Thưởng thức đặc sản miền Tây"
   ],
   "itinerary": [],
-  "quick_answer": {
-    "summary": "Đón tại Đồng Nai hoặc TP.HCM theo điểm hẹn, dự kiến 21:00–22:00 tối hôm trước. Giá niêm yết áp dụng cho khách Việt Nam, đoàn từ 20 khách ngoài dịp lễ, Tết.",
-    "links": [
-      {
-        "href": "/vi/tours/tour-con-phung-ben-tre-1-ngay/",
-        "label": "Tour Cồn Phụng – Bến Tre 1 ngày"
-      },
-      {
-        "href": "/vi/tin-tuc/thue-xe-di-chau-doc-mieu-ba-chua-xu-va-nui-sam/",
-        "label": "Thuê xe đi Châu Đốc"
-      },
-      {
-        "href": "/vi/tours/tour-nui-ba-den-tay-ninh-1-ngay/",
-        "label": "Tour Núi Bà Đen – Tây Ninh 1 ngày"
-      },
-      {
-        "href": "/vi/tour-mien-tay/",
-        "label": "Các chương trình tour miền Tây"
-      }
-    ]
-  },
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>790.000đ/khách</strong>. Gói nào cũng có: Xe, 1 sáng, 1 trưa 150k, vé Trà Sư, tắc ráng, xuồng chèo, HDV, bảo hiểm, khăn, nón, nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>790.000đ</strong></div></td><td><div>Hành hương tiết kiệm</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>950.000đ</strong></div></td><td><div>Ẩm thực miền Tây</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>1.150.000đ</strong></div></td><td><div>Hành trình trọn vị</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "h2",
       "text": "Lịch đi rừng tràm Trà Sư trong tour Châu Đốc 1 ngày 1 đêm"
     },
     {
       "type": "p",
-      "text": "<strong>Giá niêm yết:</strong> 1.090.000đ/khách. Giá áp dụng cho đoàn từ 20 khách ngoài dịp lễ, Tết. Đoàn lên xe tối hôm trước, dự kiến từ 21:00 đến 22:00 theo điểm đón ở TP. Đồng Nai hoặc TP.HCM. Ngày tham quan gồm Miếu Bà Chúa Xứ, rừng tràm Trà Sư và Chùa Hang. Ngày đi cần tính cả đêm di chuyển."
-    },
-    {
-      "type": "html",
-      "html": "<table><caption>So sánh hai chương trình</caption><thead><tr><th>Chương trình</th><th>Khu vực khởi hành</th><th>Chọn theo lịch và nhu cầu</th><th>Giá theo chương trình</th></tr></thead><tbody><tr><th>Châu Đốc – Trà Sư 1 ngày 1 đêm</th><td>TP. Đồng Nai / TP.HCM</td><td>Đi xe tối hôm trước, tham quan và về trong ngày hôm sau</td><td>1.090.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-chau-doc-ha-tien-2n2d/\">Châu Đốc – Hà Tiên 2 ngày 2 đêm</a></th><td>TP. Đồng Nai / TP.HCM</td><td>Đi thêm Hà Tiên khi có thêm thời gian</td><td>2.290.000đ/khách</td></tr></tbody></table>"
+      "text": "Giá từ <strong>790.000đ/khách</strong> (gói Tiết kiệm, người lớn, ngày thường). Xem bảng giá các gói ở đầu trang để chọn gói phù hợp; giá lễ, Tết báo theo ngày đi."
     },
     {
       "type": "p",
-      "text": "<a href=\"/vi/tour-mien-tay/#nhieu-ngay\">Xem các tuyến Châu Đốc và Miền Tây</a>."
+      "text": "So sánh hai chương trình"
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Châu Đốc – Trà Sư 1 ngày 1 đêm</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Đi xe tối hôm trước, tham quan và về trong ngày hôm sau</div></td><td><div>1.090.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-chau-doc-ha-tien-2n2d/\" target=\"_blank\" rel=\"noopener nofollow\">Châu Đốc – Hà Tiên 2 ngày 2 đêm</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Đi thêm Hà Tiên khi có thêm thời gian</div></td><td><div>2.290.000đ/khách</div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"/vi/tour-mien-tay/#nhieu-ngay\" target=\"_blank\" rel=\"noopener nofollow\">Xem các tuyến Châu Đốc và Miền Tây</a>."
     },
     {
       "type": "h3",
@@ -61,7 +60,7 @@
     },
     {
       "type": "p",
-      "text": "Gửi khung giờ có thể lên xe đêm hôm trước và giờ cần về. Đoàn cần đối chiếu cả thời gian di chuyển với lịch tham quan trước khi chốt. Gọi <a href=\"tel:0913787647\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
+      "text": "Gửi khung giờ có thể lên xe đêm hôm trước và giờ cần về. Đoàn cần đối chiếu cả thời gian di chuyển với lịch tham quan trước khi chốt. Gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
     },
     {
       "type": "p",
@@ -180,62 +179,6 @@
     {
       "type": "p",
       "text": "🏠 <strong>Buổi tối:</strong> Khởi hành về TP. Đồng Nai / TP.HCM, dừng chân dùng bữa nhẹ tại Tiền Giang (tự túc). Về đến điểm tập kết, trả khách tận nơi. HDV chia tay đoàn, kết thúc chương trình."
-    },
-    {
-      "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn và trẻ em từ 5 tuổi:</strong> 1.090.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 545.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón theo chương trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ 01 bữa sáng (tô/ly), 01 bữa trưa (set menu 150.000đ/khách)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan và dịch vụ Trà Sư (xuồng chèo, tắc ráng)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên du lịch chuyên nghiệp"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, khăn lạnh, nước suối phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, mua sắm ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Bữa ăn nhẹ dọc đường tại Tiền Giang (tự túc)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
     },
     {
       "type": "h3",
@@ -380,6 +323,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 790.000đ/khách: Đầy đủ dịch vụ chung",
+        "Tiêu chuẩn – 950.000đ/khách: Nâng bữa trưa 200k, bổ sung đặc sản Châu Đốc",
+        "Cao cấp – 1.150.000đ/khách: Bữa trưa 250k, bổ sung quà đặc sản địa phương"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe, 1 sáng, 1 trưa 150k, vé Trà Sư, tắc ráng, xuồng chèo, HDV, bảo hiểm, khăn, nón, nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng:</strong> Báo giá theo số khách (nhóm 10–25 khách), loại xe 16/29 chỗ và ngày đi – liên hệ để nhận giá trong ngày."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, ăn nhẹ dọc đường, mua sắm, chi tiêu cá nhân.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Dưới 5 tuổi miễn phí ngồi chung; có ghế riêng 50%; từ 5 tuổi tính giá người lớn.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Lễ Tết và yêu cầu phòng nghỉ riêng báo giá riêng.."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
