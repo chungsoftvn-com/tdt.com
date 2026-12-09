@@ -5,7 +5,7 @@
   "region_name": "Tây Nguyên",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "4 ngày 4 đêm",
-  "price": "4.690.000đ/khách",
+  "price": "3.990.000đ/khách",
   "image": "theo-dấu-đại-ngàn-tây-nguyên-1.webp",
   "desc": "Tour Tây Nguyên 4 ngày 4 đêm từ TP. Đồng Nai, đón tận nơi Biên Hòa: Măng Đen, Biển Hồ, Buôn Đôn, hồ Tà Đùng. Giá 4.690.000đ. Hotline 0902 898 726.",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>3.990.000đ/khách</strong>. Gói nào cũng có: Xe du lịch suốt tuyến; 3 đêm khách sạn, 1 đêm xe; 4 bữa sáng, 4 bữa trưa, 3 bữa tối; vé điểm, thuyền theo lịch trình; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>3.990.000đ/khách</div></td><td><div>Tây Nguyên 4 ngày</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>4.100.000đ/khách</div></td><td><div>Giao lưu cồng chiêng</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>4.210.000đ/khách</div></td><td><div>Ẩm thực đặc sản</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 5.160.000 – 5.970.000đ/khách<br>Xe 29 chỗ: 4.780.000 – 5.270.000đ/khách<br>Xe 45 chỗ: 4.690.000 – 4.980.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "p",
       "text": "🌿 <strong>Tây Nguyên 4 ngày: đi trọn đại ngàn, về với “Vịnh Hạ Long trên cao”.</strong>"
@@ -220,66 +236,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 4.690.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 3.520.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 2.345.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch, máy lạnh suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ Khách sạn tiêu chuẩn 3 sao (2–4 khách/phòng), 03 đêm"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống: 04 bữa sáng, 04 bữa trưa, 03 bữa tối (set menu 150.000đ/khách)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan Nhà thờ gỗ Kon Tum, Cầu treo Kon Klor, Măng Đen, Biển Hồ T'Nưng, Chùa Minh Thành, Buôn Đôn và thuyền tham quan hồ Tà Đùng"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp, nhiệt tình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, ăn uống ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -397,6 +353,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 3.990.000đ/khách: Gói cơ bản, đầy đủ xe, lưu trú, ăn uống và tham quan.",
+        "Tiêu chuẩn – 4.100.000đ/khách: Thêm chương trình giao lưu cồng chiêng, tham khảo 2.000.000đ/show cho đoàn 20 khách.",
+        "Cao cấp – 4.210.000đ/khách: Thêm một bữa tối đặc sản Tây Nguyên nâng cấp lên 250.000đ/suất."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch suốt tuyến; 3 đêm khách sạn, 1 đêm xe; 4 bữa sáng, 4 bữa trưa, 3 bữa tối; vé điểm, thuyền theo lịch trình; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 5.160.000 – 5.970.000đ/khách · Xe 29 chỗ: 4.780.000 – 5.270.000đ/khách · Xe 45 chỗ: 4.690.000 – 4.980.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT; đồ uống; chi tiêu cá nhân; bữa ăn ngoài chương trình; dịch vụ phát sinh."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Trẻ 5–dưới 10 tuổi 75%; dưới 5 tuổi ngủ chung miễn phí phần dịch vụ đất; từ 10 tuổi giá người lớn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn; ngày lễ/Tết; phụ thu lưu trú ngoài chương trình; đón ngoài tuyến."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
