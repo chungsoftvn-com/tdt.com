@@ -5,7 +5,7 @@
   "region_name": "Biển đảo",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 2 đêm",
-  "price": "3.490.000đ/khách",
+  "price": "2.790.000đ/khách",
   "image": "bình-ba-ninh-chữ-biển-xanh-3.webp",
   "desc": "Tour Bình Ba – Ninh Chữ 2N2Đ từ Đồng Nai: tàu từ cảng Ba Ngòi, BBQ tôm hùm, Bãi Nồm – Bãi Chưởng, biển Ninh Chữ, vườn nho Thái An. Giá 3.490.000đ. Hotline 0902 898 726.",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>2.790.000đ/khách</strong>. Gói nào cũng có: Xe du lịch; tàu khứ hồi Bình Ba; 1 đêm KS; 2 sáng, 2 trưa, 1 tối; BBQ hải sản; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>2.790.000đ</div></td><td><div>Bình Ba và Ninh Chữ</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>2.880.000đ</div></td><td><div>Tàu đáy kính Vĩnh Hy</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>2.960.000đ</div></td><td><div>Lặn ngắm san hô</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: Tham khảo 3.050.000–3.310.000đ/khách<br>Xe 29 chỗ: 3.010.000–3.280.000đ/khách<br>Xe 45 chỗ: 3.010.000–3.210.000đ/khách (nhóm 10–25 khách)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "p",
       "text": "🦞 <strong>Bình Ba – Ninh Chữ: một đêm trên đảo tôm hùm, một buổi chiều giữa vườn nho xứ nắng.</strong>"
@@ -166,66 +182,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 3.490.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 2.620.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 1.745.000đ nếu có ghế riêng (vé tàu trẻ em theo chính sách hãng tàu)"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón tận nơi, máy lạnh suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tàu ra đảo Bình Ba"
-    },
-    {
-      "type": "p",
-      "text": "✅ Lưu trú homestay/nhà nghỉ trên đảo, 01 đêm"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống: 02 bữa sáng, 02 bữa trưa, 01 bữa tối, 01 BBQ hải sản (có tôm hùm)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan Tháp Pô Klông Garai"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp, bảo hiểm du lịch"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -339,6 +295,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 2.790.000đ: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 2.880.000đ: Thêm tàu đáy kính Vĩnh Hy (+90.000đ)",
+        "Cao cấp – 2.960.000đ: Nâng lên trải nghiệm lặn ngắm san hô (+80.000đ)"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch; tàu khứ hồi Bình Ba; 1 đêm KS; 2 sáng, 2 trưa, 1 tối; BBQ hải sản; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: Tham khảo 3.050.000–3.310.000đ/khách · Xe 29 chỗ: 3.010.000–3.280.000đ/khách · Xe 45 chỗ: 3.010.000–3.210.000đ/khách (nhóm 10–25 khách). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, chi phí cá nhân, đồ uống, phòng đơn, dịch vụ biển tự chọn ngoài gói."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> 5–9 tuổi: 75%; dưới 5 tuổi miễn phí nếu dùng chung ghế và giường; vé tàu theo quy định hãng."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn; cuối tuần, Lễ Tết; phụ thu theo lịch tàu và thời tiết."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": true
