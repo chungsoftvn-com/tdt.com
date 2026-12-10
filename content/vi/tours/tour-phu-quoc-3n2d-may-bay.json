@@ -24,43 +24,15 @@
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>5.250.000đ/khách</strong>. Gói nào cũng có: Vé máy bay khứ hồi TP.HCM–Phú Quốc; xe đón sân bay và tham quan; tàu trải nghiệm đảo theo chương trình; 2 đêm khách sạn; 2 bữa sáng, 3 bữa trưa; HDV, bảo hiểm, khăn-nón-nước.."
+      "text": "Giá từ <strong>5.250.000đ/khách</strong>. Gói nào cũng có: Vé máy bay khứ hồi SGN–PQC; xe đưa đón sân bay và tham quan đảo; 2 đêm KS 3 sao; 3 sáng, 3 trưa, 2 tối; HDV, BH, khăn-nón-nước.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>5.250.000đ/khách</div></td><td><div>Bay khứ hồi trọn gói</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>6.430.000đ/khách</div></td><td><div>Thêm VinWonders</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>7.150.000đ/khách</div></td><td><div>VinWonders Safari</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 3.930.000 – 4.360.000đ/khách<br>Xe 29 chỗ: 3.830.000 – 4.130.000đ/khách<br>Xe 45 chỗ: 3.790.000 – 3.980.000đ/khách (chưa gồm vé máy bay)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>5.250.000đ</div></td><td><div>Bay khứ hồi, đủ dịch vụ</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>6.430.000đ</div></td><td><div>Trải nghiệm VinWonders</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>6.940.000đ</div></td><td><div>Trọn bộ vui chơi Bắc đảo</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: Tham khảo 5.490.000–5.690.000đ/khách<br>Xe 29 chỗ: 5.390.000–5.590.000đ/khách<br>Xe 45 chỗ: 5.290.000–5.490.000đ/khách (nhóm riêng từ 10 khách)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
     },
     {
       "type": "p",
       "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
-    },
-    {
-      "type": "p",
-      "text": "✈️ <strong>Phú Quốc bằng máy bay – nhanh gọn, trọn vẹn 3 ngày biển.</strong>"
-    },
-    {
-      "type": "p",
-      "text": "Không mất thời gian ngồi xe đêm, bay thẳng ra đảo ngọc để có trọn 3 ngày khám phá: tìm hiểu nghề nuôi cấy ngọc trai, lắng đọng trước Di tích Nhà tù Phú Quốc, tắm biển Bãi Sao cát trắng rồi lên tàu câu cá, ghé vườn tiêu và cơ sở rượu Sim đặc sản đảo."
-    },
-    {
-      "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 3 ngày 2 đêm"
-    },
-    {
-      "type": "p",
-      "text": "✈️ <strong>Phương tiện:</strong> xe đưa đón ra sân bay Tân Sơn Nhất + máy bay TP.HCM – Phú Quốc (khách mua vé riêng)"
-    },
-    {
-      "type": "p",
-      "text": "🏨 <strong>Lưu trú:</strong> khách sạn 3 sao tại Phú Quốc, 02 đêm"
-    },
-    {
-      "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – ghép đoàn hàng tuần, ghép từ 20 khách. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
-    },
-    {
-      "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
     },
     {
       "type": "h3",
@@ -312,30 +284,30 @@
     {
       "type": "list",
       "items": [
-        "Tiết kiệm – 5.250.000đ/khách: Gói cơ bản gồm vé máy bay khứ hồi, xe tham quan, khách sạn và dịch vụ chung.",
-        "Tiêu chuẩn – 6.430.000đ/khách: Thêm vé VinWonders Phú Quốc, giá tham khảo 1.050.000đ/người lớn.",
-        "Cao cấp – 7.150.000đ/khách: Nâng vé VinWonders lên combo 2 ngày VinWonders và Safari, chênh lệch dịch vụ 650.000đ."
+        "Tiết kiệm – 5.250.000đ: Vé bay khứ hồi và dịch vụ đất cơ bản",
+        "Tiêu chuẩn – 6.430.000đ: Thêm vé VinWonders Phú Quốc (+1.180.000đ)",
+        "Cao cấp – 6.940.000đ: Nâng thành combo VinWonders và Safari (+510.000đ)"
       ]
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Vé máy bay khứ hồi TP.HCM–Phú Quốc; xe đón sân bay và tham quan; tàu trải nghiệm đảo theo chương trình; 2 đêm khách sạn; 2 bữa sáng, 3 bữa trưa; HDV, bảo hiểm, khăn-nón-nước.."
+      "text": "<strong>Gói nào cũng có:</strong> Vé máy bay khứ hồi SGN–PQC; xe đưa đón sân bay và tham quan đảo; 2 đêm KS 3 sao; 3 sáng, 3 trưa, 2 tối; HDV, BH, khăn-nón-nước.."
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 3.930.000 – 4.360.000đ/khách · Xe 29 chỗ: 3.830.000 – 4.130.000đ/khách · Xe 45 chỗ: 3.790.000 – 3.980.000đ/khách (chưa gồm vé máy bay). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: Tham khảo 5.490.000–5.690.000đ/khách · Xe 29 chỗ: 5.390.000–5.590.000đ/khách · Xe 45 chỗ: 5.290.000–5.490.000đ/khách (nhóm riêng từ 10 khách). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
     },
     {
       "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> VAT; bữa tối tự túc; hành lý ký gửi, chọn chỗ ngoài hạng vé; chi tiêu cá nhân."
+      "text": "<strong>Chưa bao gồm:</strong> Hành lý ký gửi nếu vé không kèm, VAT, chi phí cá nhân, dịch vụ vui chơi ngoài gói."
     },
     {
       "type": "p",
-      "text": "<strong>Trẻ em:</strong> Trẻ em tính theo tuổi và quy định hãng bay; trẻ 5–dưới 10 tuổi áp dụng giá dịch vụ đất theo chương trình; dưới 2 tuổi tính theo hãng."
+      "text": "<strong>Trẻ em:</strong> Vé máy bay trẻ em theo hãng; dịch vụ đất trẻ 5–9 tuổi tham khảo 75%; dưới 2 tuổi theo quy định hãng."
     },
     {
       "type": "p",
-      "text": "<strong>Phụ thu:</strong> Giá vé máy bay thay đổi theo ngày và chỗ còn; hành lý ký gửi, chọn chỗ, phòng đơn và lễ/Tết tính thêm."
+      "text": "<strong>Phụ thu:</strong> Giá vé máy bay thay đổi theo ngày; phụ thu cuối tuần, Lễ Tết, phòng đơn và hành lý ký gửi."
     },
     {
       "type": "p",
