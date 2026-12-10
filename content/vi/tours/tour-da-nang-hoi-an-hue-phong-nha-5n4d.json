@@ -5,7 +5,7 @@
   "region_name": "Miền Trung",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "5 ngày 4 đêm",
-  "price": "5.890.000đ/khách",
+  "price": "8.590.000đ/khách",
   "image": "hành-trình-kỳ-quan-miền-trung-2.webp",
   "desc": "Tour Đà Nẵng – Hội An – Huế – Phong Nha 5 ngày 4 đêm bay từ TP.HCM: Bà Nà Hills, Đại Nội Huế, động Phong Nha. Giá 5.890.000đ (chưa gồm vé máy bay).",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>8.590.000đ/khách</strong>. Gói nào cũng có: Vé bay 2 chặng ngày thường TP.HCM–Đà Nẵng/Đồng Hới–TP.HCM; xe sân bay và xe tuyến; khách sạn 3 sao 4 đêm; ăn theo lịch; vé Bà Nà, Phong Nha; HDV, bảo hiểm, khăn–nón–nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>8.590.000đ</div></td><td><div>Khám phá miền Trung</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>9.250.000đ</div></td><td><div>Show Ký Ức Hội An</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>9.550.000đ</div></td><td><div>Động Thiên Đường</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 10.250.000 – 10.500.000đ/khách<br>Xe 29 chỗ: 10.050.000 – 10.250.000đ/khách<br>Xe 45 chỗ: 9.850.000 – 10.050.000đ/khách (đã gồm vé máy bay)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "p",
       "text": "🌉"
@@ -226,90 +242,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "✈️ <strong>Lưu ý:</strong> Giá tour <strong>chưa bao gồm vé máy bay</strong>. Quý khách tự đặt vé hoặc nhờ Today Tourist đặt giúp theo giờ bay và hạng vé phù hợp; giá vé thay đổi theo thời điểm đặt."
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 5.890.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 4.415.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> theo chính sách hãng bay + phụ thu mặt đất (liên hệ)"
-    },
-    {
-      "type": "p",
-      "text": "🛏️ <strong>Phụ thu phòng đơn:</strong> 450.000đ/khách/đêm"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe đón đoàn tại sân bay Đà Nẵng và tiễn đoàn tại sân bay Đồng Hới, lo trọn phần mặt đất theo chương trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón tận nơi khu vực Biên Hòa ra sân bay và suốt tuyến tham quan, máy lạnh"
-    },
-    {
-      "type": "p",
-      "text": "✅ Khách sạn tiêu chuẩn 3 sao (2–4 khách/phòng), 04 đêm (1 đêm Hội An, 1 đêm Đà Nẵng, 1 đêm Huế, 1 đêm Đồng Hới)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống: 05 bữa sáng, 05 bữa trưa (có 1 bữa buffet Bà Nà), 04 bữa tối"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé cáp treo Bà Nà Hills; vé tham quan Ngũ Hành Sơn, Đại Nội Huế, Lăng Khải Định; vé thuyền và tham quan Động Phong Nha"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Vé Động Thiên Đường (nếu chọn thay Động Phong Nha, phụ thu theo giá vé hiện hành)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Các trò chơi tính phí trong Fantasy Park"
-    },
-    {
-      "type": "p",
-      "text": "❌ Vé máy bay TP.HCM – Đà Nẵng và Đồng Hới – TP.HCM, hai chiều khác sân bay (giá vé theo hãng bay, giờ bay và thời điểm đặt; Today Tourist báo giá vé cụ thể khi khách chốt ngày đi); hành lý ký gửi vượt mức theo quy định hãng bay"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, tiền tip, cà phê, mua sắm ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -443,6 +375,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 8.590.000đ: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 9.250.000đ: Thêm show Ký Ức Hội An hạng ECO (600.000đ).",
+        "Cao cấp – 9.550.000đ: Thêm vé Động Thiên Đường và xe điện (270.000đ)."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Vé bay 2 chặng ngày thường TP.HCM–Đà Nẵng/Đồng Hới–TP.HCM; xe sân bay và xe tuyến; khách sạn 3 sao 4 đêm; ăn theo lịch; vé Bà Nà, Phong Nha; HDV, bảo hiểm, khăn–nón–nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 10.250.000 – 10.500.000đ/khách · Xe 29 chỗ: 10.050.000 – 10.250.000đ/khách · Xe 45 chỗ: 9.850.000 – 10.050.000đ/khách (đã gồm vé máy bay). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, hành lý ký gửi, chi phí cá nhân, đồ uống ngoài bữa, phụ thu phòng đơn và chênh lệch vé bay theo ngày."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> 5–dưới 10 tuổi: 75% phần mặt đất; vé bay theo hãng; vé show và hang động theo tuổi, chiều cao."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn: báo theo khách sạn và ngày đi; vé bay hai chặng tính chênh lệch theo ngày."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
