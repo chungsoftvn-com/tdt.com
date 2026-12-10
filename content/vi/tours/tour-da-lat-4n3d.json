@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>4.110.000đ/khách</strong>. Gói nào cũng có: Xe du lịch; 3 đêm KS 3 sao; 4 sáng, 4 trưa, 3 tối; vé Fresh Garden, Langbiang Land, Hoàng Long Ohayo; HDV, BH, khăn-nón-nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>4.110.000đ</div></td><td><div>Đà Lạt 4 ngày</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>4.390.000đ</div></td><td><div>Thung Lũng Tình Yêu</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>4.660.000đ</div></td><td><div>Cầu kính và buffet</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: Tham khảo 4.590.000–4.880.000đ/khách<br>Xe 29 chỗ: 4.550.000–4.940.000đ/khách<br>Xe 45 chỗ: 4.540.000–4.770.000đ/khách (nhóm 10–25 khách)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
+    {
       "type": "p",
       "text": "🌸 <strong>Đà Lạt 4 ngày 3 đêm: đi ban ngày, ngắm trọn đèo Bảo Lộc, ở đủ 3 đêm giữa thành phố ngàn hoa, có cả buổi chiều tự do dạo Ga Đà Lạt.</strong>"
     },
@@ -198,82 +214,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 4.110.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 3.085.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 2.055.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "p",
-      "text": "🛏️ <strong>Phụ thu phòng đơn:</strong> liên hệ để được báo giá"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch, máy lạnh suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ Khách sạn tiêu chuẩn 3 sao (2–4 khách/phòng), 03 đêm"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống: 04 bữa sáng, 04 bữa trưa, 03 bữa tối"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan Fresh Garden, Langbiang Land (gồm giao lưu cồng chiêng), Hoàng Long Ohayo; tham quan Thiền viện Trúc Lâm (miễn phí vào cổng)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp, nhiệt tình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Cáp treo lên Thiền viện Trúc Lâm (tự túc)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Các trò chơi trải nghiệm thêm tại Langbiang Land: Go-Kart, bắn cung, cưỡi ngựa, thuê trang phục dân tộc (tự túc)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Trà đạo, làm nông tại Hoàng Long Ohayo (nếu có phụ thu riêng)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, ăn uống ngoài chương trình, vé tàu hỏa du lịch Ga Đà Lạt (nếu đi)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -403,6 +343,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 4.110.000đ: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 4.390.000đ: Thêm vé Thung Lũng Tình Yêu (+280.000đ)",
+        "Cao cấp – 4.660.000đ: Nâng combo cầu kính và buffet (+270.000đ)"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch; 3 đêm KS 3 sao; 4 sáng, 4 trưa, 3 tối; vé Fresh Garden, Langbiang Land, Hoàng Long Ohayo; HDV, BH, khăn-nón-nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: Tham khảo 4.590.000–4.880.000đ/khách · Xe 29 chỗ: 4.550.000–4.940.000đ/khách · Xe 45 chỗ: 4.540.000–4.770.000đ/khách (nhóm 10–25 khách). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, chi phí cá nhân, đồ uống, trò chơi tự chọn ngoài gói, phòng đơn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> 5–9 tuổi: 75%; dưới 5 tuổi miễn phí nếu dùng chung ghế và giường; vé vui chơi theo chiều cao."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn; cuối tuần, Lễ Tết; phụ thu theo ngày áp dụng vé tham quan."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
