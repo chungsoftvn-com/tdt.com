@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>4.200.000đ/khách</strong>. Gói nào cũng có: Xe du lịch; tàu cao tốc khứ hồi; 2 đêm nhà nghỉ trên đảo; 3 sáng, 3 trưa, 2 tối; xe tham quan đảo; HDV, BH, khăn-nón-nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>4.200.000đ</div></td><td><div>Phú Quý 3 ngày</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>4.600.000đ</div></td><td><div>Cano Hòn Tranh</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>4.720.000đ</div></td><td><div>Quay chụp dưới nước</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: Tham khảo 4.810.000–5.020.000đ/khách<br>Xe 29 chỗ: 4.720.000–5.020.000đ/khách<br>Xe 45 chỗ: 4.690.000–4.930.000đ/khách (nhóm 10–25 khách)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
+    {
       "type": "p",
       "text": "🕯️ <strong>Phú Quý theo hướng văn hóa – tâm linh:</strong> không chạy theo “check-in cho đủ”, tour dành thời gian cho Vạn An Thạnh – nơi lưu giữ gần 100 bộ xương cá voi, rùa biển; ngôi chùa trên đỉnh Cao Cát; và những bãi đá, bãi cát nhỏ yên tĩnh nhìn ra biển."
     },
@@ -153,82 +169,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 4.200.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 3.150.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 2.100.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "p",
-      "text": "🚢 <strong>Vé tàu cao tốc trẻ em:</strong> theo chính sách của hãng tàu"
-    },
-    {
-      "type": "p",
-      "text": "🛏️ <strong>Phụ thu phòng đơn:</strong> liên hệ để được báo giá"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch, máy lạnh suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tàu cao tốc khứ hồi Phan Thiết – Phú Quý"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nhà nghỉ du lịch trên đảo (2–4 khách/phòng), 02 đêm"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống: 03 bữa sáng, 03 bữa trưa, 02 bữa tối"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe tham quan đảo và vé tham quan Vạn An Thạnh, Bãi Nhỏ – Gành Hang, Chùa Linh Sơn"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Dịch vụ tự chọn: ca nô Hòn Tranh, lặn ngắm san hô"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -350,6 +290,42 @@
     {
       "type": "p",
       "text": "👉 Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 4.200.000đ: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 4.600.000đ: Thêm cano Hòn Tranh gói 350.000đ (+400.000đ)",
+        "Cao cấp – 4.720.000đ: Nâng cano lên gói 450.000đ (+120.000đ)"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch; tàu cao tốc khứ hồi; 2 đêm nhà nghỉ trên đảo; 3 sáng, 3 trưa, 2 tối; xe tham quan đảo; HDV, BH, khăn-nón-nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: Tham khảo 4.810.000–5.020.000đ/khách · Xe 29 chỗ: 4.720.000–5.020.000đ/khách · Xe 45 chỗ: 4.690.000–4.930.000đ/khách (nhóm 10–25 khách). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, chi phí cá nhân, đồ uống, phòng đơn, dịch vụ cano tự chọn ngoài gói."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> 5–9 tuổi: 75%; dưới 5 tuổi miễn phí nếu dùng chung ghế và giường; vé tàu theo hãng."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn; cuối tuần, Lễ Tết; phụ thu tàu cao tốc theo ngày khởi hành."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
