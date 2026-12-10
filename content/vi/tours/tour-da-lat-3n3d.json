@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>3.360.000đ/khách</strong>. Gói nào cũng có: Xe du lịch; 2 đêm KS 3 sao; 3 sáng, 3 trưa, 2 tối; vé Datanla và điểm theo lịch trình; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>3.360.000đ</div></td><td><div>Đà Lạt trọn tuyến</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>3.640.000đ</div></td><td><div>Thung Lũng Tình Yêu</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>3.910.000đ</div></td><td><div>Cầu kính và buffet</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: Tham khảo 3.800.000–4.040.000đ/khách<br>Xe 29 chỗ: 3.770.000–4.090.000đ/khách<br>Xe 45 chỗ: 3.770.000–3.950.000đ/khách (nhóm 10–25 khách)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
+    {
       "type": "h2",
       "text": "Chọn lịch Đà Lạt 3 ngày 3 đêm"
     },
@@ -27,12 +43,16 @@
       "text": "<strong>Giá niêm yết:</strong> 3.360.000đ/khách. Giá áp dụng cho đoàn từ 20 khách ngoài dịp lễ, Tết. Xe dự kiến đón khoảng 22:00 tối hôm trước tại TP. Đồng Nai hoặc TP.HCM. Chương trình tính một đêm trên xe và hai đêm khách sạn. Anh chị ở khu vực Biên Hòa có thể hỏi điểm tập trung và giờ đón thực tế khi chọn chuyến."
     },
     {
+      "type": "p",
+      "text": "So sánh hai chương trình"
+    },
+    {
       "type": "html",
-      "html": "<table><caption>So sánh hai chương trình</caption><thead><tr><th>Chương trình</th><th>Khu vực khởi hành</th><th>Chọn theo lịch và nhu cầu</th><th>Giá theo chương trình</th></tr></thead><tbody><tr><th>Đà Lạt 3 ngày 3 đêm</th><td>TP. Đồng Nai / TP.HCM</td><td>Khởi hành tối hôm trước, một đêm trên xe</td><td>3.360.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-da-lat-3n2d/\">Đà Lạt 3 ngày 2 đêm</a></th><td>TP. Đồng Nai / TP.HCM</td><td>Khởi hành buổi sáng ngày đầu, hai đêm khách sạn</td><td>2.990.000đ/khách</td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Đà Lạt 3 ngày 3 đêm</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Khởi hành tối hôm trước, một đêm trên xe</div></td><td><div>3.360.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-da-lat-3n2d/\" target=\"_blank\" rel=\"noopener nofollow\">Đà Lạt 3 ngày 2 đêm</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Khởi hành buổi sáng ngày đầu, hai đêm khách sạn</div></td><td><div>2.990.000đ/khách</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "<a href=\"/vi/tour-da-lat/#so-sanh-tour\">Xem các chuyến Đà Lạt khác</a>."
+      "text": "<a href=\"/vi/tour-da-lat/#so-sanh-tour\" target=\"_blank\" rel=\"noopener nofollow\">Xem các chuyến Đà Lạt khác</a>."
     },
     {
       "type": "h3",
@@ -40,7 +60,7 @@
     },
     {
       "type": "p",
-      "text": "Gửi giờ có thể tập trung tối thứ Sáu, địa chỉ đón và giờ cần về. TodayTourist sẽ đối chiếu với giờ đón thực tế của chuyến và ngày về. Gọi <a href=\"tel:0913787647\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
+      "text": "Gửi giờ có thể tập trung tối thứ Sáu, địa chỉ đón và giờ cần về. TodayTourist sẽ đối chiếu với giờ đón thực tế của chuyến và ngày về. Gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
     },
     {
       "type": "p",
@@ -223,57 +243,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 Người lớn (từ 10 tuổi): 3.360.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 Trẻ em 5 đến dưới 10 tuổi: 2.520.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 Trẻ dưới 5 tuổi: miễn phí nếu ngồi cùng bố mẹ · 1.680.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "p",
-      "text": "🛏️ Phụ thu phòng đơn: liên hệ để được báo giá"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Xe du lịch, máy lạnh suốt tuyến",
-        "Khách sạn tiêu chuẩn 3 sao (2–4 khách/phòng), 02 đêm",
-        "Ăn uống: 03 bữa sáng, 03 bữa trưa, 02 bữa tối",
-        "Vé tham quan Thác Datanla; tham quan Đồi chè Cầu Đất, Ga Trại Mát, Mê Linh Coffee Garden, Thiền viện Trúc Lâm (vào cổng miễn phí); giao lưu cồng chiêng Tây Nguyên",
-        "Hướng dẫn viên chuyên nghiệp, nhiệt tình",
-        "Bảo hiểm du lịch theo quy định",
-        "Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-      ]
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Cáp treo lên Thiền viện Trúc Lâm (tự túc)",
-        "Máng trượt, cáp treo và các trò chơi mạo hiểm tại thác Datanla (tự túc)",
-        "Vé tàu hỏa cổ Đà Lạt – Trại Mát (nếu đi)",
-        "Đồ uống tại các quán cà phê (tự túc)",
-        "Chi phí cá nhân, ăn uống ngoài chương trình",
-        "Thuế VAT (nếu xuất hóa đơn)"
-      ]
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -386,6 +355,42 @@
     {
       "type": "p",
       "text": "👉 Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 3.360.000đ: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 3.640.000đ: Thêm vé Thung Lũng Tình Yêu (+280.000đ)",
+        "Cao cấp – 3.910.000đ: Nâng combo cầu kính và buffet (+270.000đ)"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch; 2 đêm KS 3 sao; 3 sáng, 3 trưa, 2 tối; vé Datanla và điểm theo lịch trình; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: Tham khảo 3.800.000–4.040.000đ/khách · Xe 29 chỗ: 3.770.000–4.090.000đ/khách · Xe 45 chỗ: 3.770.000–3.950.000đ/khách (nhóm 10–25 khách). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, chi phí cá nhân, đồ uống, trò chơi tự chọn ngoài gói, phòng đơn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> 5–9 tuổi: 75%; dưới 5 tuổi miễn phí nếu dùng chung ghế và giường; vé vui chơi theo chiều cao."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn; cuối tuần, Lễ Tết; phụ thu theo ngày áp dụng vé tham quan."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
