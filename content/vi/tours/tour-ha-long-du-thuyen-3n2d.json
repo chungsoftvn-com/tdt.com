@@ -5,7 +5,7 @@
   "region_name": "Miền Bắc",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 2 đêm",
-  "price": "5.990.000đ/khách",
+  "price": "8.690.000đ/khách",
   "image": "đêm-êm-giữa-vịnh-xanh-6.webp",
   "desc": "Tour Hạ Long du thuyền ngủ đêm 3 ngày 2 đêm bay từ TP.HCM: chèo kayak, đảo Ti Tốp, BBQ hải sản. Giá 5.990.000đ (chưa gồm vé máy bay). Hotline 0902 898 726.",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>8.690.000đ/khách</strong>. Gói nào cũng có: Vé máy bay khứ hồi ngày thường; xe Biên Hòa/TP.HCM–sân bay và xe tuyến; khách sạn 3 sao 1 đêm, du thuyền 4 sao 1 đêm; ăn theo lịch; vé vịnh; HDV, bảo hiểm, khăn–nón–nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>8.690.000đ</div></td><td><div>Du thuyền Hạ Long</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>9.790.000đ</div></td><td><div>Du thuyền ngủ đêm 5 sao</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>10.820.000đ</div></td><td><div>Du thuyền ăn tối</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 10.400.000 – 10.600.000đ/khách<br>Xe 29 chỗ: 10.200.000 – 10.400.000đ/khách<br>Xe 45 chỗ: 10.000.000 – 10.200.000đ/khách (đã gồm vé máy bay)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "p",
       "text": "🛳️ <strong>Hạ Long du thuyền ngủ đêm 3 ngày 2 đêm: một đêm giữa vịnh, nghỉ dưỡng trên sóng nước.</strong>"
@@ -163,86 +179,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "✈️ <strong>Lưu ý:</strong> Giá tour <strong>chưa bao gồm vé máy bay</strong>. Quý khách tự đặt vé hoặc nhờ Today Tourist đặt giúp theo giờ bay và hạng vé phù hợp; giá vé thay đổi theo thời điểm đặt."
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 5.990.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 4.490.000đ/khách (ngủ chung cabin với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> theo chính sách hãng bay và du thuyền + phụ thu mặt đất (liên hệ)"
-    },
-    {
-      "type": "p",
-      "text": "🛏️ <strong>Phụ thu cabin/phòng đơn:</strong> liên hệ (cabin du thuyền đơn có mức phụ thu riêng)"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe đón đoàn tại sân bay Nội Bài, lo trọn phần mặt đất theo chương trình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón tận nơi khu vực Biên Hòa ra sân bay và suốt tuyến tham quan, máy lạnh"
-    },
-    {
-      "type": "p",
-      "text": "✅ Lưu trú: 01 đêm du thuyền 4 sao (cabin 2 khách), 01 đêm khách sạn tiêu chuẩn 3 sao tại Hà Nội (2–4 khách/phòng)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống: 03 bữa sáng, 03 bữa trưa, 02 bữa tối (có BBQ hải sản trên tàu)"
-    },
-    {
-      "type": "p",
-      "text": "✅ Phí tham quan Vịnh Hạ Long và các hoạt động trên tàu: chèo kayak, lớp học nấu ăn, Thái cực quyền"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Vé máy bay khứ hồi TP.HCM – Hà Nội (giá vé theo hãng bay, giờ bay và thời điểm đặt; Today Tourist báo giá vé cụ thể khi khách chốt ngày đi); hành lý ký gửi vượt mức theo quy định hãng bay"
-    },
-    {
-      "type": "p",
-      "text": "❌ Đồ uống ngoài chương trình trên du thuyền"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, tiền tip, cà phê, mua sắm ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -368,6 +304,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 8.690.000đ: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 9.790.000đ: Nâng du thuyền ngủ đêm từ 4 sao lên 5 sao.",
+        "Cao cấp – 10.820.000đ: Thêm trải nghiệm du thuyền ăn tối Hạ Long (930.000đ)."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Vé máy bay khứ hồi ngày thường; xe Biên Hòa/TP.HCM–sân bay và xe tuyến; khách sạn 3 sao 1 đêm, du thuyền 4 sao 1 đêm; ăn theo lịch; vé vịnh; HDV, bảo hiểm, khăn–nón–nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 10.400.000 – 10.600.000đ/khách · Xe 29 chỗ: 10.200.000 – 10.400.000đ/khách · Xe 45 chỗ: 10.000.000 – 10.200.000đ/khách (đã gồm vé máy bay). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, hành lý ký gửi, chi phí cá nhân, đồ uống ngoài bữa, phụ thu cabin đơn và chênh lệch vé bay theo ngày."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> 5–dưới 10 tuổi: tính theo chính sách tàu và khách sạn; vé bay theo hãng; trẻ nhỏ báo riêng về cabin."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Cabin đơn: báo theo hạng tàu; phòng đơn khách sạn tính riêng; phụ thu lễ Tết."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
