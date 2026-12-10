@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>1.190.000đ/khách</strong>. Gói nào cũng có: Xe du lịch khứ hồi; ăn sáng và trưa theo lịch; vé cáp treo Hồ Mây, tham quan Long Sơn; HDV, bảo hiểm, khăn–nón–nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>1.190.000đ</div></td><td><div>Khám phá Vũng Tàu</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>1.600.000đ</div></td><td><div>Trọn gói Hồ Mây</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>1.820.000đ</div></td><td><div>Show Hồ Mây tối T7</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 1.750.000 – 1.900.000đ/khách<br>Xe 29 chỗ: 1.680.000 – 1.780.000đ/khách<br>Xe 45 chỗ: 1.620.000 – 1.700.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
+    {
       "type": "p",
       "text": "🌊"
     },
@@ -138,66 +154,6 @@
     {
       "type": "p",
       "text": "🏠 <strong>Chiều muộn:</strong> Xe đưa đoàn khởi hành về, dừng chân vệ sinh, nghỉ ngơi dọc đường. <strong>Dự kiến 18h30</strong> về đến điểm tập kết, HDV chia tay đoàn, kết thúc chương trình."
-    },
-    {
-      "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 1.190.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 1.190.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 595.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón tận nơi khu vực Biên Hòa, máy lạnh suốt tuyến"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống: 01 bữa sáng, 01 bữa trưa hải sản tại làng bè"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé cáp treo Hồ Mây, tham quan Đảo Long Sơn"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp, nhiệt tình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Các trò chơi giải trí tại Hồ Mây (tự túc)"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, cà phê, mua sắm ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
     },
     {
       "type": "h3",
@@ -322,6 +278,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 1.190.000đ: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 1.600.000đ: Nâng vé Hồ Mây lên trọn gói cáp treo và trò chơi (475.000đ).",
+        "Cao cấp – 1.820.000đ: Thêm vé Hồ Mây Show tối thứ Bảy (200.000đ)."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch khứ hồi; ăn sáng và trưa theo lịch; vé cáp treo Hồ Mây, tham quan Long Sơn; HDV, bảo hiểm, khăn–nón–nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 1.750.000 – 1.900.000đ/khách · Xe 29 chỗ: 1.680.000 – 1.780.000đ/khách · Xe 45 chỗ: 1.620.000 – 1.700.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, chi phí cá nhân, đồ uống ngoài bữa và dịch vụ vui chơi ngoài vé đã chọn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Hồ Mây: dưới 1m miễn vé; từ 1m đến 1,3m vé trẻ em; trên 1,3m tính vé người lớn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Không lưu trú; gói show tối thứ Bảy kết thúc 22h; phụ thu điểm đón ngoài tuyến."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
