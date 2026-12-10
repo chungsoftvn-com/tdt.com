@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>4.990.000đ/khách</strong>. Gói nào cũng có: Xe du lịch; 3 đêm KS 3 sao; 4 sáng, 4 trưa, 3 tối; cano Kỳ Co, vé điểm theo lịch trình; HDV, BH, khăn-nón-nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>4.990.000đ</div></td><td><div>Quy Nhơn, Phú Yên</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>5.510.000đ</div></td><td><div>Hòn Khô và hải sản</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>5.850.000đ</div></td><td><div>Buffet hải sản Quy Nhơn</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: Tham khảo 5.970.000–6.510.000đ/khách<br>Xe 29 chỗ: 5.850.000–6.520.000đ/khách<br>Xe 45 chỗ: 5.770.000–6.310.000đ/khách (nhóm 10–25 khách)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
+    {
       "type": "h2",
       "text": "Chọn tour Quy Nhơn – Phú Yên 4 ngày 4 đêm"
     },
@@ -27,12 +43,16 @@
       "text": "<strong>Giá niêm yết:</strong> 4.990.000đ/khách. Giá áp dụng cho đoàn từ 20 khách ngoài dịp lễ, Tết. Chương trình đi xe từ TP. Đồng Nai hoặc TP.HCM, gồm một đêm trên xe và ba đêm khách sạn. Chặng Quy Nhơn ghé Tháp Bánh Ít, Bảo tàng Quang Trung và Hầm Hô. Chặng Phú Yên ghé Gành Đá Dĩa, nhà thờ Mằng Lăng và đầm Ô Loan theo lịch trình."
     },
     {
+      "type": "p",
+      "text": "So sánh hai chương trình"
+    },
+    {
       "type": "html",
-      "html": "<table><caption>So sánh hai chương trình</caption><thead><tr><th>Chương trình</th><th>Khu vực khởi hành</th><th>Chọn theo lịch và nhu cầu</th><th>Giá theo chương trình</th></tr></thead><tbody><tr><th>Quy Nhơn – Phú Yên 4 ngày 4 đêm</th><td>TP. Đồng Nai / TP.HCM</td><td>Chọn khi có đủ thời gian cho cả hai chặng</td><td>4.990.000đ/khách</td></tr><tr><th><a href=\"/vi/tours/tour-quy-nhon-3n3d/\">Quy Nhơn 3 ngày 3 đêm</a></th><td>TP. Đồng Nai / TP.HCM</td><td>Tập trung Quy Nhơn với Kỳ Co và Eo Gió theo chương trình</td><td>3.890.000đ/khách</td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Quy Nhơn – Phú Yên 4 ngày 4 đêm</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Chọn khi có đủ thời gian cho cả hai chặng</div></td><td><div>4.990.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-quy-nhon-3n3d/\" target=\"_blank\" rel=\"noopener nofollow\">Quy Nhơn 3 ngày 3 đêm</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Tập trung Quy Nhơn với Kỳ Co và Eo Gió theo chương trình</div></td><td><div>3.890.000đ/khách</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "<a href=\"/vi/tour-quy-nhon/#so-sanh-tour\">So sánh tour Quy Nhơn và Phú Yên</a>."
+      "text": "<a href=\"/vi/tour-quy-nhon/#so-sanh-tour\" target=\"_blank\" rel=\"noopener nofollow\">So sánh tour Quy Nhơn và Phú Yên</a>."
     },
     {
       "type": "h3",
@@ -40,7 +60,7 @@
     },
     {
       "type": "p",
-      "text": "Mở chương trình Quy Nhơn 3 ngày 3 đêm để xem ngày tham quan Kỳ Co – Eo Gió. Nếu muốn thêm Phú Yên, gửi các điểm ưu tiên để kiểm tra chương trình phù hợp. Gọi <a href=\"tel:0913787647\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
+      "text": "Mở chương trình Quy Nhơn 3 ngày 3 đêm để xem ngày tham quan Kỳ Co – Eo Gió. Nếu muốn thêm Phú Yên, gửi các điểm ưu tiên để kiểm tra chương trình phù hợp. Gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
     },
     {
       "type": "p",
@@ -242,70 +262,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 GIÁ TOUR"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 4.990.000đ/khách"
-    },
-    {
-      "type": "p",
-      "text": "🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 3.743.000đ/khách (ngủ chung với bố mẹ)"
-    },
-    {
-      "type": "p",
-      "text": "👶 <strong>Trẻ dưới 5 tuổi:</strong> miễn phí nếu ngồi cùng bố mẹ · 2.495.000đ nếu có ghế riêng"
-    },
-    {
-      "type": "p",
-      "text": "🛏️ <strong>Phụ thu phòng đơn:</strong> liên hệ để được báo giá"
-    },
-    {
-      "type": "h3",
-      "text": "✅ GIÁ TOUR BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "✅ Xe du lịch đưa đón tận nơi khu vực Biên Hòa"
-    },
-    {
-      "type": "p",
-      "text": "✅ Khách sạn tiêu chuẩn 3 sao (2–4 khách/phòng), 03 đêm"
-    },
-    {
-      "type": "p",
-      "text": "✅ Ăn uống: 04 bữa sáng, 04 bữa trưa, 03 bữa tối"
-    },
-    {
-      "type": "p",
-      "text": "✅ Vé tham quan Tháp Bánh Ít, Bảo tàng Quang Trung, Hầm Hô, Gành Đá Dĩa, Nhà thờ Mằng Lăng"
-    },
-    {
-      "type": "p",
-      "text": "✅ Hướng dẫn viên chuyên nghiệp, nhiệt tình"
-    },
-    {
-      "type": "p",
-      "text": "✅ Bảo hiểm du lịch theo quy định"
-    },
-    {
-      "type": "p",
-      "text": "✅ Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-    },
-    {
-      "type": "h3",
-      "text": "❌ GIÁ TOUR KHÔNG BAO GỒM"
-    },
-    {
-      "type": "p",
-      "text": "❌ Chi phí cá nhân, cà phê, mua sắm ngoài chương trình"
-    },
-    {
-      "type": "p",
-      "text": "❌ Thuế VAT (nếu xuất hóa đơn)"
-    },
-    {
-      "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
     {
@@ -439,6 +395,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 4.990.000đ: Gói cơ bản – đủ dịch vụ chung",
+        "Tiêu chuẩn – 5.510.000đ: Thêm tour Hòn Khô, cano và hải sản (+520.000đ)",
+        "Cao cấp – 5.850.000đ: Thêm buffet hải sản Quy Nhơn (+340.000đ)"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch; 3 đêm KS 3 sao; 4 sáng, 4 trưa, 3 tối; cano Kỳ Co, vé điểm theo lịch trình; HDV, BH, khăn-nón-nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: Tham khảo 5.970.000–6.510.000đ/khách · Xe 29 chỗ: 5.850.000–6.520.000đ/khách · Xe 45 chỗ: 5.770.000–6.310.000đ/khách (nhóm 10–25 khách). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> VAT, chi phí cá nhân, đồ uống, phòng đơn, dịch vụ ngoài lịch trình."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> 5–9 tuổi: 75%; dưới 5 tuổi miễn phí nếu dùng chung ghế và giường; vé cano theo quy định đơn vị khai thác."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn; cuối tuần, Lễ Tết; phụ thu theo thời tiết và lịch cano."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
