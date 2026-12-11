@@ -5,7 +5,7 @@
   "region_name": "Nam Trung Bộ",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 2 đêm",
-  "price": "2.990.000đ/khách",
+  "price": "5.390.000đ/khách",
   "image": "bia-tour-phu-yen-may-bay-todaytourist.jpg",
   "desc": "Tour Phú Yên 3 ngày 2 đêm bay từ TP.HCM: Gành Đá Dĩa, Đầm Ô Loan, Bãi Xép, Mũi Điện, Vũng Rô, Tháp Nhạn. Giá 2.990.000đ (chưa gồm vé máy bay).",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>5.390.000đ/khách</strong>. Gói nào cũng có: Vé bay khứ hồi TP.HCM–Tuy Hòa ngày thường; xe 16–45 chỗ; 2 đêm khách sạn; ăn sáng, bữa chính; vé điểm theo chương trình; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>5.390.000đ</div></td><td><div>Khám phá xứ hoa vàng</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>6.060.000đ</div></td><td><div>Trải nghiệm biển đảo</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>6.340.000đ</div></td><td><div>Biển xanh trải nghiệm VIP</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 6.300.000 – 6.480.000đ/khách<br>Xe 29 chỗ: 6.150.000 – 6.340.000đ/khách<br>Xe 45 chỗ: 6.100.000 – 6.290.000đ/khách (đã gồm vé máy bay)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "p",
       "text": "<strong>🌾 Phú Yên 3 ngày 2 đêm: xứ “hoa vàng trên cỏ xanh” với đá, biển và những bình minh đầu tiên của đất nước.</strong>"
@@ -146,44 +162,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 Giá tour"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Người lớn (từ 10 tuổi):</strong> 2.990.000đ/khách (chưa gồm vé máy bay)<br>🧒 <strong>Trẻ em 5 đến dưới 10 tuổi:</strong> 2.245.000đ/khách (ngủ chung với bố mẹ)<br>👶 <strong>Trẻ dưới 5 tuổi:</strong> theo chính sách hãng bay + phụ thu mặt đất (liên hệ)<br>🛏️ <strong>Phụ thu phòng đơn:</strong> 450.000đ/khách/đêm"
-    },
-    {
-      "type": "h3",
-      "text": "✅ Giá tour bao gồm"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Xe đón đoàn tại sân bay Tuy Hòa, lo trọn phần mặt đất theo chương trình",
-        "Xe du lịch đưa đón tận nơi khu vực Biên Hòa ra sân bay và suốt tuyến tham quan, máy lạnh",
-        "Khách sạn tiêu chuẩn 3 sao (2–4 khách/phòng), 02 đêm tại Tuy Hòa",
-        "Ăn uống: 02 bữa sáng, 05 bữa chính theo chương trình",
-        "Vé tham quan các điểm theo chương trình",
-        "Hướng dẫn viên chuyên nghiệp suốt tuyến",
-        "Bảo hiểm du lịch theo quy định",
-        "Nón du lịch, nước suối, khăn lạnh phục vụ đoàn"
-      ]
-    },
-    {
-      "type": "h3",
-      "text": "❌ Giá tour không bao gồm"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Vé máy bay khứ hồi TP.HCM – Tuy Hòa (giá vé theo hãng bay, giờ bay và thời điểm đặt; Today Tourist báo giá vé cụ thể khi khách chốt ngày đi); hành lý ký gửi vượt mức theo quy định hãng bay",
-        "Lặn ngắm san hô và các hoạt động tự túc",
-        "Chi phí cá nhân, tiền tip, cà phê, mua sắm ngoài chương trình",
-        "Thuế VAT (nếu xuất hóa đơn)"
-      ]
-    },
-    {
-      "type": "h3",
       "text": "📌 Điều khoản & lưu ý"
     },
     {
@@ -248,6 +226,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 5.390.000đ: Gói cơ bản – đủ dịch vụ chung.",
+        "Tiêu chuẩn – 6.060.000đ: Thêm tour cano Hòn Nưa, giá 599.000đ.",
+        "Cao cấp – 6.340.000đ: Nâng tour Hòn Nưa lên gói VIP, giá 850.000đ."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Vé bay khứ hồi TP.HCM–Tuy Hòa ngày thường; xe 16–45 chỗ; 2 đêm khách sạn; ăn sáng, bữa chính; vé điểm theo chương trình; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 6.300.000 – 6.480.000đ/khách · Xe 29 chỗ: 6.150.000 – 6.340.000đ/khách · Xe 45 chỗ: 6.100.000 – 6.290.000đ/khách (đã gồm vé máy bay). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> Tour cano Hòn Nưa, lặn biển nếu không chọn gói; đồ uống, chi phí cá nhân, tiền tip và VAT."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Trẻ 2–10 tuổi: giá mặt đất theo tuổi; vé bay theo hãng; dưới 2 tuổi tính vé em bé; từ 11 tuổi tính người lớn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn theo khách sạn; phụ thu cuối tuần, lễ Tết; vé bay và hành lý ký gửi theo ngày xuất vé; cano tùy thời tiết."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
