@@ -5,7 +5,7 @@
   "region_name": "Biển đảo",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 1 đêm",
-  "price": "2.490.000đ/khách",
+  "price": "6.190.000đ/khách",
   "image": "bia-tour-con-dao-may-bay-todaytourist.jpg",
   "desc": "Bay Côn Đảo, viếng Nghĩa trang Hàng Dương, Trại Phú Hải, Chuồng Cọp, Chùa Núi Một. Xe đón Biên Hòa, khách sạn 3 sao. Giá 2.490.000đ (chưa gồm vé máy bay).",
   "highlights": [
@@ -18,6 +18,22 @@
   ],
   "itinerary": [],
   "content": [
+    {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>6.190.000đ/khách</strong>. Gói nào cũng có: Vé bay khứ hồi TP.HCM–Côn Đảo ngày thường; xe tham quan trên đảo; 1 đêm khách sạn; ăn sáng, bữa chính; vé điểm lịch sử; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>6.190.000đ</div></td><td><div>Khám phá Côn Đảo</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>6.960.000đ</div></td><td><div>Trải nghiệm biển đảo</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>7.410.000đ</div></td><td><div>Khám phá hai hòn đảo</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 7.050.000 – 7.240.000đ/khách<br>Xe 29 chỗ: 6.960.000 – 7.150.000đ/khách<br>Xe 45 chỗ: 6.950.000 – 7.140.000đ/khách (đã gồm vé máy bay)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
     {
       "type": "p",
       "text": "Côn Đảo là vùng đất linh thiêng của lịch sử Việt Nam, nơi từng giam giữ hàng chục nghìn chiến sĩ yêu nước, và cũng là hòn đảo biển xanh, rừng nguyên sinh rất yên bình. Tour 2 ngày 1 đêm bay thẳng giúp quý khách đi nhanh, về gọn, vẫn viếng đủ các di tích chính và thăm nơi an nghỉ của chị Võ Thị Sáu."
@@ -93,19 +109,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 Giá tour"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Người lớn: 2.490.000đ/khách (chưa gồm vé máy bay)",
-        "Trẻ em 5 đến dưới 10 tuổi: 1.868.000đ (75%)",
-        "Trẻ em dưới 5 tuổi: theo chính sách của hãng hàng không, báo giá khi đặt",
-        "Phụ thu phòng đơn: 450.000đ/khách/đêm"
-      ]
-    },
-    {
-      "type": "h3",
       "text": "✅ Bao gồm"
     },
     {
@@ -174,6 +177,42 @@
     {
       "type": "p",
       "text": "Công ty TNHH Du Lịch Ngày Hôm Nay (Today Tourist)<br>Địa chỉ: 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai<br>Zalo tư vấn: 0902 898 726 (Anh Văn)<br>Hotline: 0913 78 76 47 (Lê Sang)"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 6.190.000đ: Gói cơ bản – đủ dịch vụ chung.",
+        "Tiêu chuẩn – 6.960.000đ: Thêm tour cano Hòn Bảy Cạnh, giá 690.000đ.",
+        "Cao cấp – 7.410.000đ: Nâng tuyến cano Hòn Bảy Cạnh–Hòn Cau, giá 1.090.000đ."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Vé bay khứ hồi TP.HCM–Côn Đảo ngày thường; xe tham quan trên đảo; 1 đêm khách sạn; ăn sáng, bữa chính; vé điểm lịch sử; HDV, bảo hiểm, khăn-nón-nước.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 7.050.000 – 7.240.000đ/khách · Xe 29 chỗ: 6.960.000 – 7.150.000đ/khách · Xe 45 chỗ: 6.950.000 – 7.140.000đ/khách (đã gồm vé máy bay). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> Cano ra đảo nhỏ, lặn biển nếu không chọn gói; đồ uống, chi phí cá nhân, tiền tip và VAT."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Trẻ 2–10 tuổi: giá mặt đất theo tuổi; vé bay theo hãng; dưới 2 tuổi tính vé em bé; từ 11 tuổi tính người lớn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Phòng đơn theo khách sạn; phụ thu cuối tuần, lễ Tết; vé bay và hành lý ký gửi theo ngày xuất vé; cano tùy thời tiết."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
