@@ -19,6 +19,22 @@
   "itinerary": [],
   "content": [
     {
+      "type": "h3",
+      "text": "💰 Giá tour – chọn gói phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <strong>890.000đ/khách</strong>. Gói nào cũng có: Xe 16–45 chỗ từ Biên Hòa/TP.HCM; bánh và nước ăn sáng; ăn trưa; cano Rừng Sác; vé Đảo Khỉ, Rừng Sác; HDV, bảo hiểm, khăn lạnh.."
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>890.000đ</div></td><td><div>Một ngày xanh Cần Giờ</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>1.540.000đ</div></td><td><div>Khám phá rừng ngập mặn</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>1.670.000đ</div></td><td><div>Trải nghiệm cano riêng</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 1.640.000 – 1.800.000đ/khách<br>Xe 29 chỗ: 1.600.000 – 1.760.000đ/khách<br>Xe 45 chỗ: 1.540.000 – 1.700.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+    },
+    {
       "type": "p",
       "text": "<strong>🌴 Cần Giờ 1 ngày: lá phổi xanh của Sài Gòn, gần mà nhiều người chưa từng đến.</strong>"
     },
@@ -100,41 +116,6 @@
     },
     {
       "type": "h3",
-      "text": "💰 Giá tour"
-    },
-    {
-      "type": "p",
-      "text": "💵 <strong>Giá tour:</strong> 890.000đ/khách"
-    },
-    {
-      "type": "h3",
-      "text": "✅ Giá tour bao gồm"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Xe du lịch đưa đón tận nơi khu vực Biên Hòa và suốt tuyến tham quan, máy lạnh",
-        "Vé tham quan Đảo Khỉ, Khu bảo tồn Cá Sấu Hoa Cà, cano Rừng Sác, vé vào khu resort Bãi biển 30/4; thức ăn cho khỉ",
-        "Ăn uống: 01 bữa trưa theo chương trình; bánh và nước suối trên xe",
-        "Hướng dẫn viên chuyên nghiệp suốt tuyến",
-        "Bảo hiểm du lịch theo quy định",
-        "Nước suối, khăn lạnh phục vụ đoàn"
-      ]
-    },
-    {
-      "type": "h3",
-      "text": "❌ Giá tour không bao gồm"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Đồ uống trong bữa ăn, nước mía, chi phí cá nhân, tiền tip",
-        "Mua sắm hải sản và các hoạt động ngoài chương trình",
-        "Thuế VAT (nếu xuất hóa đơn)"
-      ]
-    },
-    {
-      "type": "h3",
       "text": "📌 Điều khoản & lưu ý"
     },
     {
@@ -193,6 +174,42 @@
     {
       "type": "p",
       "text": "👉 <strong>Tour ghép đoàn, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+    },
+    {
+      "type": "h3",
+      "text": "📋 Chi tiết giá các gói"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm – 890.000đ: Gói cơ bản – đủ dịch vụ chung.",
+        "Tiêu chuẩn – 1.540.000đ: Thêm tour Vàm Sát trọn gói, giá 580.000đ/khách.",
+        "Cao cấp – 1.670.000đ: Nâng tàu gỗ lên cano tham quan Đầm Dơi, phụ thu 120.000đ."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào cũng có:</strong> Xe 16–45 chỗ từ Biên Hòa/TP.HCM; bánh và nước ăn sáng; ăn trưa; cano Rừng Sác; vé Đảo Khỉ, Rừng Sác; HDV, bảo hiểm, khăn lạnh.."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 1.640.000 – 1.800.000đ/khách · Xe 29 chỗ: 1.600.000 – 1.760.000đ/khách · Xe 45 chỗ: 1.540.000 – 1.700.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Chưa bao gồm:</strong> Dịch vụ Vàm Sát nếu không chọn gói, hải sản mua thêm, trò chơi ngoài chương trình, đồ uống riêng, chi phí cá nhân và VAT."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Trẻ em:</strong> Dưới 6 tuổi miễn phí vé điểm; 6–11 tuổi tính theo chính sách vé điểm; ghế xe theo quy định."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Phụ thu:</strong> Đón ngoài tuyến; phụ thu cuối tuần, lễ Tết; VAT nếu yêu cầu xuất hóa đơn."
+    },
+    {
+      "type": "p",
+      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false
