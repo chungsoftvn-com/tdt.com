@@ -132,8 +132,8 @@ with sync_playwright() as p:
     # ---------- T7: Gửi thật 2 yêu cầu khác nhau → 2 bản ghi ----------
     sink('/__reset')
     c = ctx(); pg = c.new_page(); pg.goto(BASE)
-    fill(pg, '0900000005', '16-cho'); pg.click('form.lead-form .lead-submit'); pg.wait_for_timeout(800)
-    fill(pg, '0900000006', '45-cho'); pg.click('form.lead-form .lead-submit'); pg.wait_for_timeout(800)
+    fill(pg, '0900000005', '16-cho'); pg.click('form.lead-form .lead-submit'); pg.wait_for_selector('form.lead-form .lead-msg:not(.hidden)')
+    fill(pg, '0900000006', '45-cho'); pg.click('form.lead-form .lead-submit'); pg.wait_for_selector('form.lead-form .lead-msg:not(.hidden)')
     L = leads()
     check('T7 Hai khách khác nhau → 2 bản ghi, 2 mã khác nhau', len(L) == 2 and L[0]['lead_id'] != L[1]['lead_id'] and len(lead_events(pg)) == 2, f'{len(L)} bản ghi')
     c.close()
@@ -143,10 +143,12 @@ with sync_playwright() as p:
     pg.evaluate("document.querySelectorAll('a[href^=\"tel:\"],a[href*=\"zalo.me\"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()))")
     pg.locator('.lp-sticky a[href^="tel:"]').evaluate('e => e.click()'); pg.locator('.lp-sticky a[href*="zalo.me"]').evaluate('e => e.click()')
     names = pg.evaluate("(window.dataLayer||[]).map(a=>Array.from(a||[])).filter(a=>a[0]==='event').map(a=>a[1])")
-    check('T8 Thanh nổi mobile: Gọi → call_click, Zalo → zalo_click', 'call_click' in names and 'zalo_click' in names, ','.join(names))
+    check('T8 Thanh nổi mobile: Gọi → call_click, Zalo → zalo_click', names.count('call_click') == 1 and names.count('zalo_click') == 1, ','.join(names))
     c.close()
     browser.close()
 
 passed = sum(1 for r in results if r[1])
 print(f'\n{passed}/{len(results)} PASS')
 json.dump([{'test': n, 'pass': ok, 'detail': d} for n, ok, d in results], open(f'{OUT}/results.json', 'w'), ensure_ascii=False, indent=2)
+
+sys.exit(0 if passed == len(results) else 1)

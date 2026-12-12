@@ -11,7 +11,7 @@ const c = getContent('vi', 'common');
 const cfg = getSiteConfig();
 
 // URL kiểm tra phiên đăng nhập trên Worker (dùng cho guard chặn vào trang admin khi chưa login).
-const authSessionUrl = `${ADMIN_WORKER_ORIGIN}/${ADMIN_SITE_ID}/api/session`;
+const authSessionUrl = ADMIN_WORKER_ORIGIN ? `${ADMIN_WORKER_ORIGIN}/${ADMIN_SITE_ID}/api/session` : '';
 
 const statusRows = [
   { label: t.layout_label, value: cfg.layout },
