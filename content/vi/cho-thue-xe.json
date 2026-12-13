@@ -27,51 +27,6 @@
     "options_intro": "Chưa chắc chọn xe nào? Gửi số khách và hành lý, TodayTourist tư vấn loại xe phù hợp.",
     "options": [
       {
-        "id": "16-cho",
-        "anchor": "xe-16-cho",
-        "name": "Xe 16 chỗ",
-        "fit": "Nhóm nhỏ, gia đình, công tác",
-        "desc": "Gọn cho gia đình nhiều thế hệ, nhóm bạn, đoàn công tác hoặc đưa đón sân bay.",
-        "cta": "Báo giá xe 16 chỗ",
-        "photos": [
-          {
-            "src": "/content/vi/images/xe-16-cho-todaytourist-1.webp",
-            "alt": "Xe 16 chỗ Hyundai Solati của TodayTourist",
-            "caption": "Xe 16 chỗ – Hyundai Solati"
-          },
-          {
-            "src": "/content/vi/images/xe-16-cho-ford-transit-todaytourist.webp",
-            "alt": "Xe 16 chỗ Ford Transit đời mới của TodayTourist",
-            "caption": "Xe 16 chỗ – Ford Transit"
-          },
-          {
-            "src": "/content/vi/images/xe-16-cho-noi-that-todaytourist-1.webp",
-            "alt": "Nội thất ghế bọc da xe 16 chỗ",
-            "caption": "Xe 16 chỗ – nội thất"
-          },
-          {
-            "src": "/content/vi/images/xe-16-cho-noi-that-todaytourist-2.webp",
-            "alt": "Nội thất xe 16 chỗ có đèn trần LED",
-            "caption": "Xe 16 chỗ – nội thất đèn LED"
-          }
-        ]
-      },
-      {
-        "id": "29-cho",
-        "anchor": "xe-29-cho",
-        "name": "Xe 29 chỗ",
-        "fit": "Đoàn vừa",
-        "desc": "Cho đoàn công ty, hội nhóm, gia đình đông người đi tham quan trong ngày hoặc nhiều ngày.",
-        "cta": "Báo giá xe 29 chỗ",
-        "photos": [
-          {
-            "src": "/content/vi/images/xe-29-cho-todaytourist-1.webp",
-            "alt": "Xe 29 chỗ TodayTourist – ngoại thất",
-            "caption": "Xe 29 chỗ"
-          }
-        ]
-      },
-      {
         "id": "45-cho",
         "anchor": "xe-45-cho",
         "name": "Xe 45 chỗ",
@@ -118,6 +73,51 @@
             "src": "/content/vi/images/xe-giuong-nam-todaytourist-2.webp",
             "alt": "Xe giường nằm VIP Limousine chuẩn bị xuất phát ban đêm",
             "caption": "Xe giường nằm – khởi hành đêm"
+          }
+        ]
+      },
+      {
+        "id": "29-cho",
+        "anchor": "xe-29-cho",
+        "name": "Xe 29 chỗ",
+        "fit": "Đoàn vừa",
+        "desc": "Cho đoàn công ty, hội nhóm, gia đình đông người đi tham quan trong ngày hoặc nhiều ngày.",
+        "cta": "Báo giá xe 29 chỗ",
+        "photos": [
+          {
+            "src": "/content/vi/images/xe-29-cho-todaytourist-1.webp",
+            "alt": "Xe 29 chỗ TodayTourist – ngoại thất",
+            "caption": "Xe 29 chỗ"
+          }
+        ]
+      },
+      {
+        "id": "16-cho",
+        "anchor": "xe-16-cho",
+        "name": "Xe 16 chỗ",
+        "fit": "Nhóm nhỏ, gia đình, công tác",
+        "desc": "Gọn cho gia đình nhiều thế hệ, nhóm bạn, đoàn công tác hoặc đưa đón sân bay.",
+        "cta": "Báo giá xe 16 chỗ",
+        "photos": [
+          {
+            "src": "/content/vi/images/xe-16-cho-todaytourist-1.webp",
+            "alt": "Xe 16 chỗ Hyundai Solati của TodayTourist",
+            "caption": "Xe 16 chỗ – Hyundai Solati"
+          },
+          {
+            "src": "/content/vi/images/xe-16-cho-ford-transit-todaytourist.webp",
+            "alt": "Xe 16 chỗ Ford Transit đời mới của TodayTourist",
+            "caption": "Xe 16 chỗ – Ford Transit"
+          },
+          {
+            "src": "/content/vi/images/xe-16-cho-noi-that-todaytourist-1.webp",
+            "alt": "Nội thất ghế bọc da xe 16 chỗ",
+            "caption": "Xe 16 chỗ – nội thất"
+          },
+          {
+            "src": "/content/vi/images/xe-16-cho-noi-that-todaytourist-2.webp",
+            "alt": "Nội thất xe 16 chỗ có đèn trần LED",
+            "caption": "Xe 16 chỗ – nội thất đèn LED"
           }
         ]
       }
@@ -346,8 +346,16 @@
       "text": "Bảng giá thuê xe tham khảo từ Biên Hòa"
     },
     {
+      "type": "p",
+      "text": "<strong>Trả lời nhanh:</strong> Thuê xe từ Biên Hòa (TP. Đồng Nai), khứ hồi nội tỉnh 1 ngày: xe 45 chỗ từ 3,5 triệu đồng, xe giường nằm từ 4,5 triệu, xe 29 chỗ từ 3 triệu, xe 16 chỗ từ 2 triệu. Sân bay Tân Sơn Nhất 1 chiều: 45 chỗ từ 3,0 triệu, 29 chỗ từ 2,2 triệu, 16 chỗ từ 1,4 triệu, giường nằm báo giá riêng. Giá gồm xe, nhiên liệu, tài xế, phí cầu đường; chưa gồm VAT, ăn nghỉ tài xế và bến bãi."
+    },
+    {
       "type": "html",
-      "html": "<table style=\"width:100%;border-collapse:collapse\"><caption style=\"caption-side:top;text-align:left;padding:4px 0;font-size:14px\">Đơn vị: triệu đồng, trọn gói, chưa VAT, xe xuất phát từ Biên Hòa (TP. Đồng Nai), khứ hồi</caption><thead><tr><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Tuyến</th><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Số ngày</th><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Xe 16 chỗ</th><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Xe 29 chỗ</th><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Xe 45 chỗ</th><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Xe giường nằm</th></tr></thead><tbody><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Nội tỉnh Đồng Nai (Long Thành, Nhơn Trạch, Giang Điền) 1 ngày</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">1</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">2 – 2,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3 – 3,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3,5 – 4</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4,5 – 5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>TP.HCM 1 ngày</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">1</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">2 – 2,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3 – 3,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4 – 4,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4,5 – 5,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Vũng Tàu 1 ngày</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">1</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">2,5 – 3</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3,5 – 4</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">5,5 – 6</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">6 – 7</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Hồ Tràm / Bình Châu 1 ngày</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">1</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3 – 3,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4 – 4,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">6 – 6,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">7 – 7,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Tây Ninh – Núi Bà Đen 1 ngày</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">1</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3 – 3,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">5 – 5,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">6 – 6,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">6,5 – 7,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Phan Thiết – Mũi Né 2N1Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">2</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">5,5 – 6</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">7 – 8</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">10 – 11,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">12 – 13</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Cần Thơ 2N1Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">2</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">6 – 6,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">8 – 8,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">11 – 12</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">12,5 – 14</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Đà Lạt 3N2Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">8 – 9</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">11 – 12,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">16 – 16,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">18,5 – 20,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Nha Trang / Cam Ranh 3N2Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">9,5 – 11</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">13 – 14</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">19 – 20</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">22 – 24,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Châu Đốc – Cần Thơ 3N2Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">8,5 – 9,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">11 – 12,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">16 – 17,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">18,5 – 20,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Cà Mau – Đất Mũi 4N3Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">11,5 – 13</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">15,5 – 17,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">22 – 24,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">25,5 – 28,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Quy Nhơn 4N3Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">17,5 – 19,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">23 – 25,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">32 – 35,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">35,5 – 39,5</td></tr></tbody></table>"
+      "html": "<table style=\"width:100%;border-collapse:collapse\"><caption style=\"caption-side:top;text-align:left;padding:4px 0;font-size:14px\">Đơn vị: triệu đồng, trọn gói, chưa VAT, xe xuất phát từ Biên Hòa (TP. Đồng Nai), khứ hồi (riêng sân bay Tân Sơn Nhất là giá 1 chiều)</caption><thead><tr><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Tuyến</th><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Số ngày</th><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Xe 45 chỗ</th><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Xe giường nằm</th><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Xe 29 chỗ</th><th style=\"border:1px solid #cbd5e1;padding:8px;background:#e0f2f1;color:#004d40;font-size:14px;text-align:center\">Xe 16 chỗ</th></tr></thead><tbody><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Nội tỉnh Đồng Nai (Long Thành, Nhơn Trạch, Giang Điền) 1 ngày</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">1</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3,5 – 4</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4,5 – 5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3 – 3,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">2 – 2,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>TP.HCM 1 ngày</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">1</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4 – 4,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4,5 – 5,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3 – 3,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">2 – 2,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Sân bay Tân Sơn Nhất (1 chiều)</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">1 chiều</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">từ 3,0</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">Báo giá riêng</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">từ 2,2</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">từ 1,4</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Vũng Tàu 1 ngày</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">1</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">5,5 – 6</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">6 – 7</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3,5 – 4</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">2,5 – 3</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Hồ Tràm / Bình Châu 1 ngày</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">1</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">6 – 6,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">7 – 7,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4 – 4,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3 – 3,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Tây Ninh – Núi Bà Đen 1 ngày</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">1</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">6 – 6,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">6,5 – 7,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">5 – 5,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3 – 3,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Phan Thiết – Mũi Né 2N1Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">2</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">10 – 11,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">12 – 13</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">7 – 8</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">5,5 – 6</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Cần Thơ 2N1Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">2</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">11 – 12</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">12,5 – 14</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">8 – 8,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">6 – 6,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Đà Lạt 3N2Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">16 – 16,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">18,5 – 20,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">11 – 12,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">8 – 9</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Nha Trang / Cam Ranh 3N2Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">17,5 – 20</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">22 – 24,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">13 – 14</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">9,5 – 11</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Châu Đốc – Cần Thơ 3N2Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">3</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">16 – 17,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">18,5 – 20,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">11 – 12,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">8,5 – 9,5</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Cà Mau – Đất Mũi 4N3Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">22 – 24,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">25,5 – 28,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">15,5 – 17,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">11,5 – 13</td></tr><tr><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:left\"><strong>Quy Nhơn 4N3Đ</strong></td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">4</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">32 – 35,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">35,5 – 39,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">23 – 25,5</td><td style=\"border:1px solid #cbd5e1;padding:8px;font-size:14px;text-align:center\">17,5 – 19,5</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Số ghế xe 45 chỗ:</strong> Xe 45 chỗ khách (47 chỗ đăng kiểm: 45 ghế khách + 1 tài + 1 phụ xe), áp dụng cho đội xe chính chủ Kim Long 99 và Thaco Cruizer 120-47."
     },
     {
       "type": "p",
