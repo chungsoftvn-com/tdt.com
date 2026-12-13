@@ -749,7 +749,7 @@
     "description": ""
   },
   "tin-tuc/gia-tour-ha-giang": {
-    "title": "Giá tour Hà Giang, Cao Bằng: tính riêng vé bay và phần mặt đất",
+    "title": "Giá tour Hà Giang, Cao Bằng: vé bay tính riêng",
     "description": ""
   },
   "tin-tuc/gia-tour-ha-noi-ha-long-ninh-binh": {
@@ -2909,8 +2909,8 @@
     "description": "Tham quan Cổ Thạch, Dinh Thầy Thím, Phan Thiết và Bàu Trắng. Giá từ 2.790.000đ/khách. Nhắn Zalo 0902 898 726."
   },
   "tours/tour-con-dao-2n1d-may-bay": {
-    "title": "Tour Côn Đảo 2N1Đ máy bay | Từ 6.190.000đ",
-    "description": "Viếng Nghĩa trang Hàng Dương, tham quan Trại Phú Hải và nghỉ khách sạn. Giá gói đã gồm vé máy bay khứ hồi. Giá từ 6.190.000đ/khách. Nhắn Zalo 0902 898 726."
+    "title": "Tour Côn Đảo 2N1Đ máy bay",
+    "description": "Viếng Nghĩa trang Hàng Dương, tham quan Trại Phú Hải và nghỉ khách sạn. Nhắn Zalo 0902 898 726. Giá tour chưa bao gồm vé máy bay."
   },
   "tours/tour-con-dao-2n2d": {
     "title": "Tour Côn Đảo 2 ngày 2 đêm – Tàu Cao Tốc, Viếng Mộ Cô Sáu từ Đồng Nai",
@@ -2926,7 +2926,7 @@
   },
   "tours/tour-da-lat-3n2d": {
     "title": "Tour Đà Lạt 3 ngày 2 đêm từ Đồng Nai, TP.HCM – giá từ 2.990.000đ",
-    "description": "Khám phá Đà Lạt 3 ngày 2 đêm từ Đồng Nai cùng gia đình, nhóm bạn. Nhận lịch trình, giá và điều kiện tour. Zalo TodayTourist 0902 898 726."
+    "description": "Khám phá Đà Lạt 3 ngày 2 đêm từ Đồng Nai cùng gia đình, nhóm bạn. Nhận lịch trình, giá và điều kiện tour. Hotline/Zalo 0902 898 726. Giá tour chưa bao gồm vé tàu hỏa Đà Lạt – Trại Mát."
   },
   "tours/tour-da-lat-3n3d": {
     "title": "Tour Đà Lạt 3 ngày 3 đêm – Săn Mây Cầu Đất, Thác Datanla, Thiền Viện Trúc Lâm",
@@ -3154,7 +3154,7 @@
   },
   "tours/tour-nha-trang-bien-dao-3n2d": {
     "title": "Tour Nha Trang biển đảo 3N2Đ đường bay | Từ 3.990.000đ",
-    "description": "Bay TP.HCM – Cam Ranh, ở khách sạn 3 sao và tham quan vịnh theo chương trình. Vé máy bay tính riêng. Giá từ 3.990.000đ/khách. Nhắn Zalo 0902 898 726."
+    "description": "Bay TP.HCM – Cam Ranh, ở khách sạn 3 sao và tham quan vịnh theo chương trình. Vé máy bay tính riêng. Giá từ 3.990.000đ/khách. Nhắn Zalo 0902 898 726. Giá tour chưa bao gồm vé máy bay."
   },
   "tours/tour-nha-trang-diep-son-doc-let-3n2d": {
     "title": "Tour Nha Trang 3 ngày 2 đêm – Đảo Điệp Sơn, Dốc Lết, Tháp Bà Ponagar",

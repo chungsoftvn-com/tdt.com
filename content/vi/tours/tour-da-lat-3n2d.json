@@ -7,7 +7,7 @@
   "duration": "3 ngày 2 đêm",
   "price": "2.990.000đ/khách",
   "image": "da-lat-trong-suong-som.webp",
-  "desc": "Khám phá Đà Lạt 3 ngày 2 đêm từ Đồng Nai cùng gia đình, nhóm bạn. Nhận lịch trình, giá và điều kiện tour. Hotline/Zalo 0902 898 726.",
+  "desc": "Khám phá Đà Lạt 3 ngày 2 đêm từ Đồng Nai cùng gia đình, nhóm bạn. Nhận lịch trình, giá và điều kiện tour. Hotline/Zalo 0902 898 726. Giá tour chưa bao gồm vé tàu hỏa Đà Lạt – Trại Mát.",
   "highlights": [
     "Check-in Quảng trường Lâm Viên, hồ Xuân Hương",
     "Dạo giữa đồi chè Cầu Đất ở độ cao khoảng 1.650 m",
@@ -31,11 +31,15 @@
     },
     {
       "type": "p",
+      "text": "<strong>Giá tour chưa bao gồm vé tàu hỏa Đà Lạt – Trại Mát.</strong> Vé tham quan tự chọn tính riêng theo giá đơn vị khai thác."
+    },
+    {
+      "type": "p",
       "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
     },
     {
       "type": "p",
-      "text": "Gói Tiết kiệm: trẻ từ 5 đến dưới 10 tuổi giá 2.243.000đ, ngủ chung với bố mẹ. Mức này áp dụng cho khách Việt Nam, đoàn từ 20 khách, ngoài dịp lễ, Tết và chưa gồm VAT. Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé"
+      "text": "Gói Tiết kiệm: trẻ từ 5 đến dưới 10 tuổi giá 2.243.000đ, ngủ chung với bố mẹ. Mức này áp dụng cho khách Việt Nam, đoàn từ 20 khách, ngoài dịp lễ, Tết và chưa gồm VAT. Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé tàu hỏa của bé tính riêng theo quy định của hãng."
     },
     {
       "type": "h2",
@@ -202,7 +206,7 @@
     },
     {
       "type": "p",
-      "text": "📌 Đặt cọc 30–50% khi đăng ký, thanh toán trước ngày khởi hành"
+      "text": "📌 Đặt cọc 30–50% khi đăng ký, thanh toán trước ngày khởi hành. Vé tàu hỏa Đà Lạt – Trại Mát là dịch vụ tham quan tự chọn và tính riêng theo giá đơn vị khai thác."
     },
     {
       "type": "p",
@@ -266,7 +270,7 @@
     },
     {
       "type": "p",
-      "text": "Gói Tiết kiệm: trẻ từ 5 đến dưới 10 tuổi giá 2.243.000đ, ngủ chung với bố mẹ. Mức này áp dụng cho khách Việt Nam, đoàn từ 20 khách, ngoài dịp lễ, Tết và chưa gồm VAT. Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé"
+      "text": "Gói Tiết kiệm: trẻ từ 5 đến dưới 10 tuổi giá 2.243.000đ, ngủ chung với bố mẹ. Mức này áp dụng cho khách Việt Nam, đoàn từ 20 khách, ngoài dịp lễ, Tết và chưa gồm VAT. Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé tàu hỏa của bé tính riêng theo quy định của hãng."
     },
     {
       "type": "p",
@@ -366,11 +370,11 @@
     },
     {
       "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> VAT; phòng đơn; chi phí cá nhân; đồ uống ngoài chương trình; các dịch vụ vui chơi tự chọn khác.."
+      "text": "<strong>Chưa bao gồm:</strong> VAT; phòng đơn; chi phí cá nhân; đồ uống ngoài chương trình; các dịch vụ vui chơi tự chọn khác. Vé tàu hỏa Đà Lạt – Trại Mát là dịch vụ tham quan tự chọn và tính riêng theo giá đơn vị khai thác."
     },
     {
       "type": "p",
-      "text": "<strong>Trẻ em:</strong> Gói Tiết kiệm: trẻ từ 5 đến dưới 10 tuổi giá 2.243.000đ, ngủ chung với bố mẹ. Mức này áp dụng cho khách Việt Nam, đoàn từ 20 khách, ngoài dịp lễ, Tết và chưa gồm VAT. Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé"
+      "text": "<strong>Trẻ em:</strong> Gói Tiết kiệm: trẻ từ 5 đến dưới 10 tuổi giá 2.243.000đ, ngủ chung với bố mẹ. Mức này áp dụng cho khách Việt Nam, đoàn từ 20 khách, ngoài dịp lễ, Tết và chưa gồm VAT. Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé tàu hỏa của bé tính riêng theo quy định của hãng."
     },
     {
       "type": "p",
@@ -381,5 +385,6 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "offer_terms": "Giá tour chưa bao gồm vé tàu hỏa Đà Lạt – Trại Mát (tự chọn)."
 }

@@ -7,7 +7,7 @@
   "duration": "3 ngày 2 đêm",
   "price": "3.990.000đ/khách",
   "image": "tour-nha-trang-bien-dao-3n2d-v3.jpg",
-  "desc": "Bay TP.HCM – Cam Ranh, ở khách sạn 3 sao và tham quan vịnh theo chương trình. Vé máy bay tính riêng. Giá từ 3.990.000đ/khách. Nhắn Zalo 0902 898 726.",
+  "desc": "Bay TP.HCM – Cam Ranh, ở khách sạn 3 sao và tham quan vịnh theo chương trình. Vé máy bay tính riêng. Giá từ 3.990.000đ/khách. Nhắn Zalo 0902 898 726. Giá tour chưa bao gồm vé máy bay.",
   "highlights": [
     "Bay thẳng TP.HCM – Cam Ranh, vé máy bay tính riêng theo giờ bay",
     "Khách sạn 3 sao trung tâm Nha Trang, gần biển, 2 đêm",
@@ -20,7 +20,7 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Giá tour – chọn gói phù hợp"
+      "text": "Giá tour chưa bao gồm vé máy bay"
     },
     {
       "type": "p",
@@ -147,7 +147,7 @@
         "Biển êm đẹp nhất từ tháng 2 đến tháng 9. Mùa mưa bão thường từ tháng 10 đến tháng 12, tàu ra đảo có thể đổi lịch hoặc đổi điểm dừng theo lệnh của cảng vụ",
         "Mang kem chống nắng, nón rộng vành, đồ bơi",
         "Thứ tự điểm tham quan có thể thay đổi theo giờ bay và thời tiết",
-        "Đặt cọc 30–50% khi đăng ký, thanh toán trước ngày khởi hành",
+        "Đặt cọc 30–50% khi đăng ký, thanh toán trước ngày khởi hành. Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay.",
         "Quý khách tự bảo quản tài sản cá nhân"
       ]
     },
@@ -198,7 +198,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Giá trẻ em tính thế nào?</strong> Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Vé Hòn Tằm áp dụng theo chiều cao: dưới 1 m miễn phí, từ 1 m đến 1,4 m tính vé trẻ em, trên 1,4 m tính vé người lớn."
+      "text": "<strong>Giá trẻ em tính thế nào?</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính riêng theo quy định của hãng. Vé Hòn Tằm tính theo chiều cao: dưới 1 m miễn phí, từ 1 m đến 1,4 m tính vé trẻ em, trên 1,4 m tính vé người lớn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -258,11 +258,11 @@
     },
     {
       "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> VAT; phòng đơn; chi phí cá nhân; đồ uống ngoài chương trình; lặn biển, mô tô nước và các trò chơi tự chọn khác.."
+      "text": "<strong>Chưa bao gồm:</strong> VAT; phòng đơn; chi phí cá nhân; đồ uống ngoài chương trình; lặn biển, mô tô nước và các trò chơi tự chọn khác. Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
     },
     {
       "type": "p",
-      "text": "<strong>Trẻ em:</strong> Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Vé Hòn Tằm áp dụng theo chiều cao: dưới 1 m miễn phí, từ 1 m đến 1,4 m tính vé trẻ em, trên 1,4 m tính vé người lớn."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính riêng theo quy định của hãng. Vé Hòn Tằm tính theo chiều cao: dưới 1 m miễn phí, từ 1 m đến 1,4 m tính vé trẻ em, trên 1,4 m tính vé người lớn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -275,5 +275,5 @@
   ],
   "hidden": false,
   "seo_title": "Tour Nha Trang biển đảo 3N2Đ đường bay | Từ 3.990.000đ",
-  "offer_terms": "Gói Tiết kiệm, chưa gồm vé máy bay và VAT. Điều kiện theo báo giá."
+  "offer_terms": "Giá tour chưa bao gồm vé máy bay. Giá theo báo giá đã xác nhận, chưa VAT."
 }

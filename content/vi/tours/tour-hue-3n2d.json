@@ -5,9 +5,9 @@
   "region_name": "Miền Trung",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 2 đêm",
-  "price": "5.690.000đ/khách",
+  "price": "Liên hệ báo giá",
   "image": "bia-tour-hue-3n2d-todaytourist.jpg",
-  "desc": "Tour Huế 3 ngày 2 đêm bay từ TP.HCM: Đại Nội, chùa Thiên Mụ, lăng Khải Định, lăng Minh Mạng, thuyền rồng sông Hương. Giá 3.490.000đ (chưa gồm vé máy bay).",
+  "desc": "Tour Huế 3 ngày 2 đêm bay từ TP.HCM: Đại Nội, chùa Thiên Mụ, lăng Khải Định, lăng Minh Mạng, thuyền rồng sông Hương. Giá tour chưa bao gồm vé máy bay.",
   "highlights": [
     "Bay thẳng từ TP.HCM ra Huế, xe đón tận nơi Biên Hòa ra sân bay Tân Sơn Nhất",
     "Tham quan Đại Nội Huế, kinh thành của triều Nguyễn với Ngọ Môn, Điện Thái Hòa, Tử Cấm Thành",
@@ -20,15 +20,15 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Giá tour – chọn gói phù hợp"
+      "text": "Giá tour chưa bao gồm vé máy bay"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>5.690.000đ/khách</strong>. Gói nào cũng có: Vé bay khứ hồi TP.HCM–Huế ngày thường; xe 16–45 chỗ; 2 đêm khách sạn; ăn sáng, bữa chính; vé tham quan, thuyền rồng; HDV, bảo hiểm, khăn-nón-nước.."
+      "text": "Gói nào cũng có: Xe 16–45 chỗ; 2 đêm khách sạn; ăn sáng, bữa chính; vé tham quan, thuyền rồng; HDV, bảo hiểm, khăn-nón-nước.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>5.690.000đ</div></td><td><div>Cố đô di sản</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>5.970.000đ</div></td><td><div>Thưởng thức buffet Huế</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>6.130.000đ</div></td><td><div>Ẩm thực nâng hạng</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 6.170.000 – 6.360.000đ/khách<br>Xe 29 chỗ: 6.020.000 – 6.210.000đ/khách<br>Xe 45 chỗ: 6.010.000 – 6.200.000đ/khách (đã gồm vé máy bay)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Cố đô di sản</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Thưởng thức buffet Huế</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Ẩm thực nâng hạng</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16, 29 hoặc 45 chỗ: liên hệ báo giá theo số khách, điểm đón và ngày đi.</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -40,7 +40,7 @@
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>5.690.000đ/khách</strong> (gói Tiết kiệm, người lớn, ngày thường). Xem bảng giá các gói ở đầu trang để chọn gói phù hợp; giá lễ, Tết báo theo ngày đi."
+      "text": "Giá tour xác nhận khi tư vấn (gói Tiết kiệm, người lớn, ngày thường). Xem bảng giá các gói ở đầu trang để chọn gói phù hợp; giá lễ, Tết báo theo ngày đi."
     },
     {
       "type": "p",
@@ -48,7 +48,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Huế 3 ngày 2 đêm</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Tập trung tham quan Huế</div></td><td><div>3.490.000đ/khách (chưa gồm vé máy bay)</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-da-nang-hoi-an-hue-tau-di-san-4n3d/\" target=\"_blank\" rel=\"noopener nofollow\">Đà Nẵng – Hội An – Huế 4 ngày 3 đêm</a></div></th><td><div>TP.HCM (đón tận nơi TP. Đồng Nai, Biên Hòa)</div></td><td><div>Kết hợp ba điểm đến và chuyến tàu di sản</div></td><td><div>8.190.000đ/khách (gói tháng 01/2027, đã gồm vé máy bay)</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Huế 3 ngày 2 đêm</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Tập trung tham quan Huế</div></td><td><div>Liên hệ báo giá (chưa gồm vé máy bay)</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-da-nang-hoi-an-hue-tau-di-san-4n3d/\" target=\"_blank\" rel=\"noopener nofollow\">Đà Nẵng – Hội An – Huế 4 ngày 3 đêm</a></div></th><td><div>TP.HCM (đón tận nơi TP. Đồng Nai, Biên Hòa)</div></td><td><div>Kết hợp ba điểm đến và chuyến tàu di sản</div></td><td><div>Liên hệ báo giá (vé máy bay và vé tàu hỏa tính riêng)</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -185,7 +185,7 @@
       "type": "list",
       "items": [
         "Giá áp dụng cho khách Việt Nam, đoàn từ 20 khách, không áp dụng dịp Lễ – Tết",
-        "Đặt cọc 30–50% khi đăng ký; riêng vé máy bay xuất ngay khi có đủ thông tin, không hoàn không đổi theo quy định hãng",
+        "Đặt cọc 30–50% khi đăng ký. Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay. Điều kiện xuất, đổi và hoàn vé theo quy định của hãng.",
         "Giá vé máy bay biến động theo ngày bay và được tính riêng ngoài giá tour; giá tour có thể điều chỉnh theo thời điểm khởi hành, công ty báo giá cụ thể khi nhận đăng ký",
         "Trẻ dưới 5 tuổi: vui lòng liên hệ để được báo giá theo chính sách hãng bay",
         "Quý khách mang theo CCCD bản gốc (trẻ em mang giấy khai sinh) để làm thủ tục bay và nhận phòng khách sạn",
@@ -208,7 +208,7 @@
       "items": [
         "Hành trình văn hóa – lịch sử cho đoàn cơ quan, hội nhóm, cựu chiến binh",
         "Gala dinner phong cách cung đình: thực đơn đặc sản Huế, tiết mục nhã nhạc, ca Huế",
-        "Tùy chọn phương tiện: máy bay hoặc tàu hỏa theo ngân sách và thời gian của đoàn",
+        "Tùy chọn phương tiện: máy bay hoặc tàu hỏa theo ngân sách và thời gian của đoàn. Nếu chọn phương án này, vé máy bay hoặc vé tàu hỏa tính riêng theo giá hãng.",
         "Tham quan học tập lịch sử triều Nguyễn cho đoàn học sinh – sinh viên"
       ]
     },
@@ -242,7 +242,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Bé dưới 5 tuổi đi tour thế nào?</strong> Giá theo chính sách hãng bay cộng phụ thu mặt đất, quý khách liên hệ để được báo giá chính xác theo độ tuổi của bé."
+      "text": "<strong>Giá trẻ em tính thế nào?</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính riêng theo quy định của hãng. Trẻ từ 2 đến 10 tuổi tính theo độ tuổi. Từ 11 tuổi áp dụng giá chương trình của người lớn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -267,26 +267,26 @@
     {
       "type": "list",
       "items": [
-        "Tiết kiệm – 5.690.000đ: Gói cơ bản – đủ dịch vụ chung.",
-        "Tiêu chuẩn – 5.970.000đ: Thêm buffet Sayaka Huế, giá 249.000đ/khách.",
-        "Cao cấp – 6.130.000đ: Nâng buffet Sayaka lên mức 389.000đ/khách."
+        "Tiết kiệm – liên hệ báo giá: Gói cơ bản – đủ dịch vụ chung.",
+        "Tiêu chuẩn – liên hệ báo giá: Thêm buffet Sayaka Huế, giá 249.000đ/khách.",
+        "Cao cấp – liên hệ báo giá: Nâng buffet Sayaka lên mức 389.000đ/khách."
       ]
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Vé bay khứ hồi TP.HCM–Huế ngày thường; xe 16–45 chỗ; 2 đêm khách sạn; ăn sáng, bữa chính; vé tham quan, thuyền rồng; HDV, bảo hiểm, khăn-nón-nước.."
+      "text": "<strong>Gói nào cũng có:</strong> Xe 16–45 chỗ; 2 đêm khách sạn; ăn sáng, bữa chính; vé tham quan, thuyền rồng; HDV, bảo hiểm, khăn-nón-nước.."
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 6.170.000 – 6.360.000đ/khách · Xe 29 chỗ: 6.020.000 – 6.210.000đ/khách · Xe 45 chỗ: 6.010.000 – 6.200.000đ/khách (đã gồm vé máy bay). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+      "text": "<strong>Xe riêng:</strong> Xe 16, 29 hoặc 45 chỗ báo giá theo số khách, điểm đón và ngày đi."
     },
     {
       "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> Buffet nâng cấp ngoài gói, đồ uống ngoài bữa, chi phí cá nhân, tiền tip và VAT."
+      "text": "<strong>Chưa bao gồm:</strong> Buffet nâng cấp ngoài gói, đồ uống ngoài bữa, chi phí cá nhân, tiền tip và VAT. Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
     },
     {
       "type": "p",
-      "text": "<strong>Trẻ em:</strong> Trẻ 2–10 tuổi: giá mặt đất theo tuổi; vé bay theo hãng; dưới 2 tuổi tính vé em bé; từ 11 tuổi tính người lớn."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính riêng theo quy định của hãng. Trẻ từ 2 đến 10 tuổi tính theo độ tuổi. Từ 11 tuổi áp dụng giá chương trình của người lớn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -297,5 +297,6 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "offer_terms": "Giá tour chưa bao gồm vé máy bay. Giá theo báo giá đã xác nhận, chưa VAT."
 }
