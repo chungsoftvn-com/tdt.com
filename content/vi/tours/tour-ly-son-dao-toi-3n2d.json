@@ -5,9 +5,9 @@
   "region_name": "Miền Trung",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 2 đêm",
-  "price": "Liên hệ báo giá",
+  "price": "Từ 2.990.000đ/khách",
   "image": "ly-son-3-ngay-2-dem.jpg",
-  "desc": "Bay Chu Lai, tàu cao tốc ra Lý Sơn: Cổng Tò Vò, Chùa Hang, núi Thới Lới, cánh đồng tỏi, Đảo Bé. Xe đón Biên Hòa. Giá tour chưa bao gồm vé máy bay.",
+  "desc": "Từ 2.990.000đ/khách với Gói 1 Tiêu chuẩn, chưa gồm vé máy bay. Bay Chu Lai, tàu cao tốc ra Lý Sơn: Cổng Tò Vò, Chùa Hang, núi Thới Lới, cánh đồng tỏi, Đảo Bé. Xe đón Biên Hòa.",
   "highlights": [
     "Bay thẳng TP.HCM – Chu Lai, vé máy bay tính riêng theo giờ bay",
     "Tàu cao tốc Sa Kỳ – Lý Sơn, khoảng 35 phút",
@@ -20,7 +20,7 @@
   "content": [
     {
       "type": "h3",
-      "text": "Giá tour chưa bao gồm vé máy bay"
+      "text": "Bảng giá 5 gói tour"
     },
     {
       "type": "p",
@@ -28,11 +28,11 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Khám phá đảo Lý Sơn</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Lặn ngắm san hô</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Lặn biển chuyên sâu</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16, 29 hoặc 45 chỗ: liên hệ báo giá theo số khách, điểm đón và ngày đi.</div></td></tr></tbody></table>"
+      "html": "<table><caption>Giá áp dụng cho người lớn</caption><thead><tr><th scope=\"col\">Lựa chọn</th><th scope=\"col\">Giá/khách</th><th scope=\"col\">Điều kiện vé</th></tr></thead><tbody><tr><th scope=\"row\"><strong>Gói 1 – Tiêu chuẩn</strong></th><td><strong>2.990.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 2 – Nâng cao</strong><br>Khách sạn 3 sao</th><td><strong>3.390.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 3 – Cao cấp</strong><br>Khách sạn 4 sao</th><td><strong>3.990.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 4 – Trọn gói kèm vé</strong></th><td><strong>Từ 5.290.000đ</strong></td><td>Trọn gói kèm vé (tham khảo)</td></tr><tr><th scope=\"row\"><strong>Gói 5 – Linh động / Đoàn riêng</strong></th><td><strong>Báo giá qua Zalo 0902 898 726</strong></td><td>Trọn gói kèm vé (tham khảo) theo yêu cầu</td></tr></tbody></table><p style=\"margin-top:12px\"><a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\" style=\"display:inline-block;background-color:#0054cc;color:#ffffff;padding:14px 16px;border-radius:8px;text-decoration:none;font-weight:700\">Nhắn Zalo TodayTourist 0902 898 726</a></p><p>Gửi ngày đi và số khách để TodayTourist kiểm tra giờ bay, giờ tàu và chốt vé theo giá hãng thực tế.</p>"
     },
     {
       "type": "p",
-      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+      "text": "Gói 1–3 chưa bao gồm vé. Với Gói 4–5, TodayTourist xác nhận chặng, giờ và giá vé theo hãng trước khi chốt. Tiêu chuẩn lưu trú theo gói đã chọn."
     },
     {
       "type": "p",
@@ -129,7 +129,7 @@
     {
       "type": "list",
       "items": [
-        "Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay.",
+        "Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay.",
         "Chi phí cá nhân, đồ uống ngoài bữa ăn, lặn biển, chèo sup và dịch vụ phát sinh khác",
         "Hành lý ký gửi vượt tiêu chuẩn của hãng bay",
         "Thuế VAT"
@@ -163,7 +163,7 @@
     },
     {
       "type": "p",
-      "text": "Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
+      "text": "Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
     },
     {
       "type": "h3",
@@ -177,7 +177,7 @@
         "Tháng nào đi Lý Sơn đẹp nhất? Từ tháng 4 đến tháng 8 biển êm. Tháng 2–3 thấy cảnh thu hoạch tỏi.",
         "Nếu biển động, tour có bị hủy không? Công ty sẽ báo trước và dời ngày hoặc đổi chương trình theo thỏa thuận.",
         "Tour có xe đưa đón từ Đồng Nai không? Có, xe công ty đưa đón Biên Hòa – sân bay Tân Sơn Nhất. Vé máy bay khách tự đặt hoặc nhờ Today Tourist đặt giúp, giá theo hãng và giờ bay.",
-        "Giá trẻ em tính thế nào? Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính riêng theo quy định của hãng. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
+        "Giá trẻ em tính thế nào? Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
       ]
     },
     {
@@ -190,31 +190,15 @@
     },
     {
       "type": "h3",
-      "text": "📋 Chi tiết giá các gói"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Tiết kiệm – liên hệ báo giá: Gói cơ bản – đủ dịch vụ chung.",
-        "Tiêu chuẩn – liên hệ báo giá: Thêm lặn ngắm san hô có hướng dẫn, giá 200.000đ.",
-        "Cao cấp – liên hệ báo giá: Thêm tour lặn biển hai lần kèm hai bữa ăn, giá 1.500.000đ."
-      ]
+      "text": "Dịch vụ, giá trẻ em và phụ thu"
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Xe tại điểm đến; tàu cao tốc Sa Kỳ–Lý Sơn khứ hồi, cano Đảo Bé; 2 đêm khách sạn; ăn sáng, bữa chính; HDV, bảo hiểm, khăn-nón-nước.."
+      "text": "<strong>Chưa bao gồm:</strong> Lặn biển, SUP, kayak ngoài gói; đồ uống, chi phí cá nhân, tiền tip và VAT. Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng:</strong> Xe 16, 29 hoặc 45 chỗ báo giá theo số khách, điểm đón và ngày đi."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> Lặn biển, SUP, kayak ngoài gói; đồ uống, chi phí cá nhân, tiền tip và VAT. Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính riêng theo quy định của hãng. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -226,5 +210,11 @@
     }
   ],
   "hidden": false,
-  "offer_terms": "Giá tour chưa bao gồm vé máy bay. Giá theo báo giá đã xác nhận, chưa VAT."
+  "offer_terms": "Gói 1 Tiêu chuẩn, giá người lớn mỗi khách, chưa bao gồm vé máy bay hoặc vé tàu hỏa và chưa gồm VAT.",
+  "offer_package_prices": [
+    2990000,
+    3390000,
+    3990000
+  ],
+  "seo_title": "Tour Lý Sơn – Đảo Tỏi 3 ngày 2 đêm từ Đồng Nai | Từ 2.990.000đ"
 }

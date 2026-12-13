@@ -5,9 +5,9 @@
   "region_name": "Miền Bắc",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 2 đêm",
-  "price": "Liên hệ báo giá",
+  "price": "Từ 3.390.000đ/khách",
   "image": "bia-tour-moc-chau-mua-hoa-todaytourist.jpg",
-  "desc": "Tour Mộc Châu 3 ngày 2 đêm bay từ TP.HCM: đồi chè Trái tim, thác Dải Yếm, rừng thông Bản Áng, săn mùa hoa Tây Bắc. Giá tour chưa bao gồm vé máy bay.",
+  "desc": "Từ 3.390.000đ/khách với Gói 1 Tiêu chuẩn, chưa gồm vé máy bay. Tour Mộc Châu 3 ngày 2 đêm bay từ TP.HCM: đồi chè Trái tim, thác Dải Yếm, rừng thông Bản Áng, săn mùa hoa Tây Bắc.",
   "highlights": [
     "Bay thẳng từ TP.HCM ra Hà Nội, xe đón tận nơi Biên Hòa ra sân bay Tân Sơn Nhất",
     "Check-in đồi chè Trái tim giữa thảo nguyên Mộc Châu",
@@ -20,7 +20,7 @@
   "content": [
     {
       "type": "h3",
-      "text": "Giá tour chưa bao gồm vé máy bay"
+      "text": "Bảng giá 5 gói tour"
     },
     {
       "type": "p",
@@ -28,11 +28,11 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Săn mùa hoa Mộc Châu</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Trải nghiệm cầu kính</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Vui chơi trọn trải nghiệm</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16, 29 hoặc 45 chỗ: liên hệ báo giá theo số khách, điểm đón và ngày đi.</div></td></tr></tbody></table>"
+      "html": "<table><caption>Giá áp dụng cho người lớn</caption><thead><tr><th scope=\"col\">Lựa chọn</th><th scope=\"col\">Giá/khách</th><th scope=\"col\">Điều kiện vé</th></tr></thead><tbody><tr><th scope=\"row\"><strong>Gói 1 – Tiêu chuẩn</strong></th><td><strong>3.390.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 2 – Nâng cao</strong><br>Khách sạn 3 sao</th><td><strong>3.790.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 3 – Cao cấp</strong><br>Khách sạn 4 sao</th><td><strong>4.390.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 4 – Trọn gói kèm vé</strong></th><td><strong>Từ 6.390.000đ</strong></td><td>Trọn gói kèm vé (tham khảo)</td></tr><tr><th scope=\"row\"><strong>Gói 5 – Linh động / Đoàn riêng</strong></th><td><strong>Báo giá qua Zalo 0902 898 726</strong></td><td>Trọn gói kèm vé (tham khảo) theo yêu cầu</td></tr></tbody></table><p style=\"margin-top:12px\"><a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\" style=\"display:inline-block;background-color:#0054cc;color:#ffffff;padding:14px 16px;border-radius:8px;text-decoration:none;font-weight:700\">Nhắn Zalo TodayTourist 0902 898 726</a></p><p>Gửi ngày đi và số khách để TodayTourist kiểm tra giờ bay, giờ tàu và chốt vé theo giá hãng thực tế.</p>"
     },
     {
       "type": "p",
-      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+      "text": "Gói 1–3 chưa bao gồm vé. Với Gói 4–5, TodayTourist xác nhận chặng, giờ và giá vé theo hãng trước khi chốt. Tiêu chuẩn lưu trú theo gói đã chọn."
     },
     {
       "type": "p",
@@ -161,8 +161,8 @@
       "type": "list",
       "items": [
         "Giá áp dụng cho khách Việt Nam, đoàn từ 20 khách, không áp dụng dịp Lễ – Tết",
-        "Đặt cọc 30–50% khi đăng ký. Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay. Điều kiện xuất, đổi và hoàn vé theo quy định của hãng.",
-        "Giá vé máy bay biến động theo ngày bay và được tính riêng ngoài giá tour; giá tour có thể điều chỉnh theo thời điểm khởi hành, công ty báo giá cụ thể khi nhận đăng ký",
+        "Đặt cọc 30–50% khi đăng ký. Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay. Điều kiện xuất, đổi và hoàn vé theo quy định của hãng.",
+        "Giá vé máy bay biến động theo ngày bay và tính riêng khi chọn Gói 1–3; giá tour có thể điều chỉnh theo thời điểm khởi hành, công ty báo giá cụ thể khi nhận đăng ký",
         "Trẻ dưới 5 tuổi: vui lòng liên hệ để được báo giá theo chính sách hãng bay",
         "Quý khách mang theo CCCD bản gốc (trẻ em mang giấy khai sinh) để làm thủ tục bay và nhận phòng khách sạn",
         "Mỗi ngày xe chạy Hà Nội – Mộc Châu khoảng 3,5 đến 4 giờ nên chuyến bay về nên chọn từ chiều muộn. Hoa nở theo mùa và phụ thuộc thời tiết, công ty chọn vườn hoa đang đẹp nhất tại thời điểm đi. Đường đèo có thể sương mù, quý khách mang áo ấm vào mùa lạnh",
@@ -218,7 +218,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Giá trẻ em tính thế nào?</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính riêng theo quy định của hãng. Trẻ từ 2 đến 10 tuổi tính theo độ tuổi. Từ 11 tuổi áp dụng giá chương trình của người lớn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
+      "text": "<strong>Giá trẻ em tính thế nào?</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Trẻ từ 2 đến 10 tuổi tính theo độ tuổi. Từ 11 tuổi áp dụng giá chương trình của người lớn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -238,31 +238,15 @@
     },
     {
       "type": "h3",
-      "text": "📋 Chi tiết giá các gói"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Tiết kiệm – liên hệ báo giá: Gói cơ bản – đủ dịch vụ chung.",
-        "Tiêu chuẩn – liên hệ báo giá: Thêm vé cầu kính Bạch Long ngày thường, giá 550.000đ.",
-        "Cao cấp – liên hệ báo giá: Nâng vé cầu kính lên Combo Play All, giá 799.000đ."
-      ]
+      "text": "Dịch vụ, giá trẻ em và phụ thu"
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Xe 16–45 chỗ; 2 đêm lưu trú; ăn sáng, bữa chính; vé điểm theo chương trình; HDV, bảo hiểm, khăn-nón-nước.."
+      "text": "<strong>Chưa bao gồm:</strong> Vé cầu kính, trò chơi ngoài gói, đồ uống, chi phí cá nhân, tiền tip và VAT. Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng:</strong> Xe 16, 29 hoặc 45 chỗ báo giá theo số khách, điểm đón và ngày đi."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> Vé cầu kính, trò chơi ngoài gói, đồ uống, chi phí cá nhân, tiền tip và VAT. Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính riêng theo quy định của hãng. Trẻ từ 2 đến 10 tuổi tính theo độ tuổi. Từ 11 tuổi áp dụng giá chương trình của người lớn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Trẻ từ 2 đến 10 tuổi tính theo độ tuổi. Từ 11 tuổi áp dụng giá chương trình của người lớn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -274,5 +258,11 @@
     }
   ],
   "hidden": false,
-  "offer_terms": "Giá tour chưa bao gồm vé máy bay. Giá theo báo giá đã xác nhận, chưa VAT."
+  "offer_terms": "Gói 1 Tiêu chuẩn, giá người lớn mỗi khách, chưa bao gồm vé máy bay hoặc vé tàu hỏa và chưa gồm VAT.",
+  "offer_package_prices": [
+    3390000,
+    3790000,
+    4390000
+  ],
+  "seo_title": "Tour Mộc Châu 3 ngày 2 đêm – Đồi chè Trái tim, Thác Dải Yếm từ Đồng Nai | Từ 3.390.000đ"
 }

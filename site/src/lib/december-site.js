@@ -80,7 +80,7 @@ export function pageDetails({ canonical, title, description, webSite, breadcrumb
   };
 }
 
-export function tourDetails(product, terms) {
+export function tourDetails(product, terms, packagePrices) {
   const { additionalType, offers, ...base } = product;
   const trip = {
     '@type': 'TouristTrip',
@@ -96,8 +96,23 @@ export function tourDetails(product, terms) {
   }
   const { availability, ...confirmedOffer } = offers;
   const offerId = product.url + '#offer';
+  const startingPrice = Number(confirmedOffer.price);
+  const hasPackagePrices = Array.isArray(packagePrices) && packagePrices.length === 3
+    && packagePrices[0] === startingPrice
+    && packagePrices.every(price => Number.isSafeInteger(price) && price >= startingPrice);
+  const tripOffers = hasPackagePrices
+    ? {
+        '@type': 'AggregateOffer',
+        priceCurrency: 'VND',
+        lowPrice: startingPrice,
+        highPrice: Math.max(...packagePrices),
+        offerCount: packagePrices.length,
+        url: product.url,
+        description: 'Giá người lớn mỗi khách cho Gói 1–3, chưa bao gồm vé máy bay hoặc vé tàu hỏa.',
+      }
+    : { '@id': offerId };
   return [
     { ...base, offers: { ...confirmedOffer, '@id': offerId, priceCurrency: 'VND', ...(terms ? { description: terms } : {}) } },
-    { ...trip, offers: { '@id': offerId } },
+    { ...trip, offers: tripOffers },
   ];
 }

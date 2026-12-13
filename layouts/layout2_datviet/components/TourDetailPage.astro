@@ -36,18 +36,18 @@ const others = [
 ].slice(0, 3);
 const destHref = dest ? href(lang, dest.slug) : '';
 const zaloHref = ZALO_URL;
-const terms = getContent('vi', `tours/${tour.slug}`)?.offer_terms;
+const pricing = getContent('vi', `tours/${tour.slug}`);
 const bookLink = `${href(lang, 'dat-tour')}?tour=${encodeURIComponent(slug)}`;
 ---
 
 <BaseLayout
   lang={lang}
   title={tour.name}
-  seoTitle={tour.seoTitle}
+  seoTitle={pricing?.offer_package_prices ? pricing.seo_title : tour.seoTitle}
   description={tour.desc}
   image={tour.image}
   type="product"
-  jsonLd={tourDetails(tourLd(lang, tour), terms)}
+  jsonLd={tourDetails(tourLd(lang, tour), pricing?.offer_terms, pricing?.offer_package_prices)}
 >
   <!-- Tour hero -->
   <section class="relative overflow-hidden bg-ink px-5 py-20 text-sand sm:py-28">

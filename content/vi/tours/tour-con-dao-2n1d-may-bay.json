@@ -5,9 +5,9 @@
   "region_name": "Biển đảo",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 1 đêm",
-  "price": "Liên hệ báo giá",
+  "price": "Từ 2.490.000đ/khách",
   "image": "bia-tour-con-dao-may-bay-todaytourist.jpg",
-  "desc": "Viếng Nghĩa trang Hàng Dương, tham quan Trại Phú Hải và nghỉ khách sạn. Nhắn Zalo 0902 898 726. Giá tour chưa bao gồm vé máy bay.",
+  "desc": "Từ 2.490.000đ/khách với Gói 1 Tiêu chuẩn, chưa gồm vé máy bay. Viếng Nghĩa trang Hàng Dương, tham quan Trại Phú Hải và nghỉ khách sạn. Nhắn Zalo 0902 898 726.",
   "highlights": [
     "Bay thẳng TP.HCM – Côn Đảo, vé máy bay khứ hồi tính riêng theo giá hãng, giờ bay xác nhận theo ngày",
     "Viếng Nghĩa trang Hàng Dương, nơi an nghỉ của chị Võ Thị Sáu",
@@ -20,7 +20,7 @@
   "content": [
     {
       "type": "h3",
-      "text": "Giá tour chưa bao gồm vé máy bay"
+      "text": "Bảng giá 5 gói tour"
     },
     {
       "type": "p",
@@ -28,15 +28,11 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Khám phá Côn Đảo</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Trải nghiệm biển đảo</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>Liên hệ báo giá</div></td><td><div>Khám phá hai hòn đảo</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16, 29 hoặc 45 chỗ: liên hệ báo giá theo số khách, điểm đón và ngày đi.</div></td></tr></tbody></table>"
+      "html": "<table><caption>Giá áp dụng cho người lớn</caption><thead><tr><th scope=\"col\">Lựa chọn</th><th scope=\"col\">Giá/khách</th><th scope=\"col\">Điều kiện vé</th></tr></thead><tbody><tr><th scope=\"row\"><strong>Gói 1 – Tiêu chuẩn</strong></th><td><strong>2.490.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 2 – Nâng cao</strong><br>Khách sạn 3 sao</th><td><strong>2.990.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 3 – Cao cấp</strong><br>Khách sạn 4 sao</th><td><strong>3.690.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 4 – Trọn gói kèm vé</strong></th><td><strong>Từ 5.890.000đ</strong></td><td>Trọn gói kèm vé (tham khảo)</td></tr><tr><th scope=\"row\"><strong>Gói 5 – Linh động / Đoàn riêng</strong></th><td><strong>Báo giá qua Zalo 0902 898 726</strong></td><td>Trọn gói kèm vé (tham khảo) theo yêu cầu</td></tr></tbody></table><p style=\"margin-top:12px\"><a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\" style=\"display:inline-block;background-color:#0054cc;color:#ffffff;padding:14px 16px;border-radius:8px;text-decoration:none;font-weight:700\">Nhắn Zalo TodayTourist 0902 898 726</a></p><p>Gửi ngày đi và số khách để TodayTourist kiểm tra giờ bay, giờ tàu và chốt vé theo giá hãng thực tế.</p>"
     },
     {
       "type": "p",
-      "text": "<a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>"
-    },
-    {
-      "type": "p",
-      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+      "text": "Gói 1–3 chưa bao gồm vé. Với Gói 4–5, TodayTourist xác nhận chặng, giờ và giá vé theo hãng trước khi chốt. Tiêu chuẩn lưu trú theo gói đã chọn."
     },
     {
       "type": "p",
@@ -133,7 +129,7 @@
     {
       "type": "list",
       "items": [
-        "Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay.",
+        "Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay.",
         "Chi phí cá nhân, đồ uống ngoài bữa ăn và hành lý ký gửi vượt tiêu chuẩn của hãng bay",
         "Thuế VAT"
       ]
@@ -166,7 +162,7 @@
     },
     {
       "type": "p",
-      "text": "Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
+      "text": "Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
     },
     {
       "type": "h3",
@@ -179,7 +175,7 @@
         "Bay hãng nào, mất bao lâu? Chuyến bay từ TP.HCM ra Côn Đảo khoảng 1 giờ, do Vietnam Airlines (VASCO) hoặc Vietjet khai thác, hãng cụ thể theo chuyến.",
         "Có xe đưa đón từ Đồng Nai không? Có, xe công ty đưa đón Biên Hòa – sân bay Tân Sơn Nhất. Vé máy bay khách tự đặt hoặc nhờ Today Tourist đặt giúp, giá theo hãng và giờ bay.",
         "Nếu chuyến bay bị hoãn thì sao? Công ty phối hợp hãng bay đổi chuyến và giữ lại các dịch vụ trên đảo, chi phí phát sinh tính theo quy định của hãng.",
-        "Giá trẻ em tính thế nào? Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính riêng theo quy định của hãng. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
+        "Giá trẻ em tính thế nào? Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
       ]
     },
     {
@@ -192,31 +188,15 @@
     },
     {
       "type": "h3",
-      "text": "📋 Chi tiết giá các gói"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Tiết kiệm – liên hệ báo giá: Gói cơ bản – đủ dịch vụ chung.",
-        "Tiêu chuẩn – liên hệ báo giá: Thêm tour cano Hòn Bảy Cạnh, giá 690.000đ.",
-        "Cao cấp – liên hệ báo giá: Nâng tuyến cano Hòn Bảy Cạnh–Hòn Cau, giá 1.090.000đ."
-      ]
+      "text": "Dịch vụ, giá trẻ em và phụ thu"
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Xe tham quan trên đảo; 1 đêm khách sạn; ăn sáng, bữa chính; vé điểm lịch sử; HDV, bảo hiểm, khăn-nón-nước.."
+      "text": "<strong>Chưa bao gồm:</strong> Cano ra đảo nhỏ, lặn biển nếu không chọn gói; đồ uống, chi phí cá nhân, tiền tip và VAT. Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng:</strong> Xe 16, 29 hoặc 45 chỗ báo giá theo số khách, điểm đón và ngày đi."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> Cano ra đảo nhỏ, lặn biển nếu không chọn gói; đồ uống, chi phí cá nhân, tiền tip và VAT. Giá tour chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính riêng theo quy định của hãng. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -228,6 +208,11 @@
     }
   ],
   "hidden": false,
-  "seo_title": "Tour Côn Đảo 2N1Đ máy bay",
-  "offer_terms": "Giá tour chưa bao gồm vé máy bay. Giá theo báo giá đã xác nhận, chưa VAT."
+  "seo_title": "Tour Côn Đảo 2N1Đ máy bay | Từ 2.490.000đ",
+  "offer_terms": "Gói 1 Tiêu chuẩn, giá người lớn mỗi khách, chưa bao gồm vé máy bay hoặc vé tàu hỏa và chưa gồm VAT.",
+  "offer_package_prices": [
+    2490000,
+    2990000,
+    3690000
+  ]
 }
