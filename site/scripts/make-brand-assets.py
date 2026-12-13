@@ -123,7 +123,7 @@ def make_og_image():
         font=load_font(FONT_BOLD_CANDIDATES, 36),
         fill=SAND,
     )
-    hotline = "Hotline 0913.78.76.47"
+    hotline = "Hotline 0913 787 647"
     fnt = load_font(FONT_REGULAR_CANDIDATES, 36)
     w = draw.textbbox((0, 0), hotline, font=fnt)[2]
     draw.text((width - 72 - w, height - bar + 34), hotline, font=fnt, fill=(255, 237, 213))

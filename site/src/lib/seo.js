@@ -271,7 +271,7 @@ export function breadcrumbLd(items) {
  * Dữ liệu doanh nghiệp (NAP)
  * ------------------------------------------------------------------ */
 
-/** '0913.78.76.47' → '+84913787647' (E.164 cho schema.org/telephone). */
+/** '0913 787 647' → '+84913787647' (E.164 cho schema.org/telephone). */
 export function toE164(raw) {
   const s = String(raw || '').trim();
   if (!s) return '';

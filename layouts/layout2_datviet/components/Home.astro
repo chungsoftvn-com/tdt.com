@@ -508,7 +508,7 @@ const fbPhotos: any[] = Array.isArray(fb.photos) ? fb.photos : [];
 <style>
   .dv-hero-layout.dv-hero-text-only { grid-template-columns: 1fr; }
   .dv-hero-stage { aspect-ratio: 3 / 2; overflow: hidden; }
-  .dv-hero-stage img { width: 100%; height: 100%; object-fit: contain; }
+  .dv-hero-stage img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
   .dv-hero-stage img[hidden] { display: none; }
   .dv-hero-visual .dv-hero-caption { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
   .dv-hero-controls { display: flex; align-items: center; gap: .45rem; }
