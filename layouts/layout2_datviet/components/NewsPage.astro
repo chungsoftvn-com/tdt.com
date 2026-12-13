@@ -1,6 +1,7 @@
 ---
 import { getContent, getNews } from '@/lib/content.js';
 import BaseLayout from './BaseLayout.astro';
+import HandoffCover from './HandoffCover.astro';
 import PageHero from './PageHero.astro';
 import NewsCard from './NewsCard.astro';
 
@@ -26,6 +27,7 @@ const pageTitle = page > 1 ? `${t.list_title} – Trang ${page}` : t.list_title;
 
 <BaseLayout lang={lang} title={pageTitle}>
   <PageHero kicker={t.list_title} title={t.list_title} text={t.list_text} />
+    {page === 1 && <HandoffCover lang={lang} page="tin-tuc" />}
 
   <section class="px-5 py-14 sm:py-16">
     <div class="mx-auto max-w-6xl">

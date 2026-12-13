@@ -125,9 +125,14 @@ const label = (k) => t[k] || k;
         </details>
         <p id="booking-msg" role="status" aria-live="polite" class="hidden text-sm font-medium text-ink-soft sm:col-span-2"></p>
 <div class="sm:col-span-2">
-          <button type="submit" class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-sea px-7 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:scale-[1.02]">
+          <button type="submit" aria-describedby="booking-privacy-note" class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-sea px-7 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:scale-[1.02]">
             {label('submit')}
           </button>
+          <p id="booking-privacy-note" class="mt-3 text-sm leading-relaxed text-ink-soft">
+            TodayTourist dùng họ tên, số điện thoại và thông tin chuyến đi quý khách cung cấp để liên hệ, tư vấn và báo giá.<br />
+            Xem <a class="underline" href="/vi/chinh-sach-bao-mat/">Chính sách bảo mật</a> và
+            <a class="underline" href="/vi/dieu-khoan/">Điều khoản sử dụng dịch vụ du lịch</a> trước khi gửi.
+          </p>
         </div>
       </form>
       <p class="mt-4 text-sm text-ink-soft">Cần tư vấn trực tiếp? <a href="https://zalo.me/0902898726" target="_blank" rel="noopener noreferrer" class="font-semibold text-sea underline">Nhắn Zalo 0902 898 726</a> hoặc <a href="tel:0902898726" class="font-semibold text-sea underline">gọi Mr. Anh Văn</a>.</p>
@@ -207,7 +212,7 @@ const label = (k) => t[k] || k;
       } else {
         msg.classList.remove('hidden');
         msg.classList.add('text-red-600');
-        msg.textContent = 'Gửi thất bại. Vui lòng thử lại hoặc gọi hotline.';
+        msg.textContent = 'Gửi thất bại. Vui lòng thử lại hoặc nhắn Zalo TodayTourist 0902 898 726.';
       }
     } catch (err) {
       msg.classList.remove('hidden');

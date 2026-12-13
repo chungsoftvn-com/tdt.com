@@ -1,13 +1,13 @@
 {
   "slug": "tour-phan-thiet-2n1d",
-  "name": "Tour Phan Thiết 2 Ngày 1 Đêm từ Đồng Nai – Mũi Né, Bàu Trắng",
+  "name": "Tour Phan Thiết 2 ngày 1 đêm từ TP. Đồng Nai – Mũi Né, Bàu Trắng",
   "region": "domestic",
   "region_name": "Nam Trung Bộ",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 1 đêm",
   "price": "1.690.000đ/khách",
   "image": "tour-phan-thiet-2-ngay-1-dem-todaytourist.webp",
-  "desc": "Tour Phan Thiết 2 ngày 1 đêm từ TP. Đồng Nai, đón Biên Hòa, TP.HCM: Bikini Beach, đồi cát Bàu Trắng, khách sạn 3 sao. Giá 1.990.000đ. Hotline 0902 898 726.",
+  "desc": "Tour Phan Thiết – Mũi Né 2N1Đ từ TP. Đồng Nai: nghỉ biển, tham quan Bàu Trắng. Giá từ 1.690.000đ/khách. Nhắn Zalo 0902 898 726.",
   "highlights": [
     "Check-in Bikini Beach NovaWorld Phan Thiết",
     "Ngắm bình minh trên đồi cát Bàu Trắng",
@@ -19,8 +19,8 @@
   "itinerary": [],
   "content": [
     {
-      "type": "h3",
-      "text": "💰 Giá tour – chọn gói phù hợp"
+      "type": "h2",
+      "text": "Giá tour Phan Thiết – Mũi Né 2 ngày 1 đêm"
     },
     {
       "type": "p",
@@ -29,6 +29,10 @@
     {
       "type": "html",
       "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>1.690.000đ</strong></div></td><td><div>Nghỉ dưỡng biển cơ bản</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>1.730.000đ</strong></div></td><td><div>Thêm bữa hải sản</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>1.820.000đ</strong></div></td><td><div>Hải sản thực đơn cao cấp</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 1.890.000 – 2.040.000đ/khách<br>Xe 29 chỗ: 1.820.000 – 1.900.000đ/khách<br>Xe 45 chỗ: 1.740.000 – 1.830.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>"
     },
     {
       "type": "p",
@@ -44,7 +48,7 @@
     },
     {
       "type": "p",
-      "text": "Xác nhận ngày đi và điểm đón qua <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a>."
+      "text": "Xác nhận ngày đi và điểm đón qua <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "p",
@@ -80,7 +84,7 @@
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – ghép đoàn hàng tuần, ghép từ 20 khách. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
+      "text": "Ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
     },
     {
       "type": "p",
@@ -263,6 +267,18 @@
       "text": "📞 Nhận báo giá đoàn: <strong>Mr. Anh Văn – 0902 898 726</strong>"
     },
     {
+      "type": "h2",
+      "text": "Chọn tour biển theo thời lượng"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"/vi/tours/tour-vung-tau-1-ngay/\">Tour Vũng Tàu 1 ngày từ TP. Đồng Nai</a>",
+        "<a href=\"/vi/tours/tour-ninh-chu-vinh-hy-3n2d/\">Tour Ninh Chữ – Vĩnh Hy 3 ngày 2 đêm</a>",
+        "<a href=\"/vi/cho-thue-xe/\">Thuê xe du lịch cho đoàn riêng</a>"
+      ]
+    },
+    {
       "type": "h3",
       "text": "❓ CÂU HỎI THƯỜNG GẶP"
     },
@@ -288,7 +304,7 @@
     },
     {
       "type": "p",
-      "text": "Tour ghép đoàn khởi hành hàng tuần, từ 20 khách trở lên."
+      "text": "Ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
     },
     {
       "type": "p",
@@ -352,7 +368,7 @@
     },
     {
       "type": "p",
-      "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+      "text": "Ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
     },
     {
       "type": "h3",
@@ -391,5 +407,7 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Phan Thiết 2N1Đ – Mũi Né, Bàu Trắng | Từ 1.690.000đ",
+  "offer_terms": "Gói Tiết kiệm, đoàn từ 20 khách ngày thường, chưa VAT. Lịch và điểm đón xác nhận theo ngày."
 }

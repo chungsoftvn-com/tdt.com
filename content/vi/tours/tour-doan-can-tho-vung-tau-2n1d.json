@@ -7,7 +7,7 @@
   "duration": "2 ngày 1 đêm",
   "price": "1.790.000đ/khách",
   "image": "tour-doan-can-tho-vung-tau-2n1d-v2.jpg",
-  "desc": "Tour đoàn Vũng Tàu 2N1Đ từ Cần Thơ. Nghỉ một đêm ở phố biển, ưu tiên Bãi Sau và một cụm tham quan gần để giữ giờ về Cần Thơ. Liên hệ 0913 787 647.",
+  "desc": "Tour đoàn Vũng Tàu 2N1Đ từ Cần Thơ. Nghỉ một đêm ở phố biển, ưu tiên Bãi Sau và một cụm tham quan gần để giữ giờ về Cần Thơ.",
   "highlights": [
     "Nghỉ biển Bãi Sau",
     "Dạo Tháp Tam Thắng",
@@ -29,7 +29,11 @@
     },
     {
       "type": "p",
-      "text": "Đón và trả tại cổng đơn vị hoặc điểm hẹn ở khu vực trung tâm Cần Thơ. TodayTourist xác nhận địa chỉ và chỗ dừng phù hợp với loại xe của đoàn. Nếu xe không vào được cổng, hai bên thống nhất điểm đón gần nhất."
+      "text": "Đoàn từ TP. Cần Thơ có thể tập kết tại cổng đơn vị ở khu vực Ninh Kiều hoặc điểm hẹn đã thống nhất. TodayTourist kiểm tra hành trình đường bộ từ Cần Thơ đến Vũng Tàu, chọn điểm dừng ăn sáng và thời gian trả đoàn theo điểm đón thực tế. Với hai ngày, có thể dành ngày đầu cho khu nghỉ và bãi tắm, ngày về cho một cụm tham quan. Chi phí đón ngoài tuyến, thêm điểm dừng hoặc thêm giờ được báo trước khi xác nhận. <a href=\"https://zalo.me/0902898726\">Nhắn Zalo 0902 898 726 để kiểm tra lịch xe</a>."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Báo giá xe theo vùng đón:</strong> Giá thực tế theo điểm đón, ngày khởi hành, loại xe và số điểm đón. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "p",
@@ -71,7 +75,7 @@
     },
     {
       "type": "p",
-      "text": "☎️ <strong>Tư vấn đoàn:</strong> Gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo 0902 898 726</a>. Gửi ngày đi, số khách, địa chỉ đón và giờ cần về để nhận báo giá."
+      "text": "☎️ <strong>Tư vấn đoàn:</strong> <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo 0902 898 726</a>. Gửi ngày đi, số khách, địa chỉ đón và giờ cần về để nhận báo giá."
     }
   ],
   "hidden": false

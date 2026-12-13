@@ -2,8 +2,8 @@
   "title": "Tour Miền Tây từ Biên Hòa, Đồng Nai, TP.HCM",
   "menu_label": "Tour Miền Tây",
   "hero_kicker": "Tour Miền Tây",
-  "hero_title": "Tour Miền Tây từ Biên Hòa, Đồng Nai, TP.HCM",
-  "hero_text": "Tổng hợp tour Miền Tây của TodayTourist: đi về trong ngày Cồn Phụng – Bến Tre, Sa Đéc, Đồng Tháp, Trà Vinh; 2 ngày trở lên Cần Thơ – chợ nổi Cái Răng, Châu Đốc, Hà Tiên, Cà Mau – Đất Mũi; tour hành hương và tour Tết 2027. Đón khách tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+  "hero_title": "Tour Miền Tây 1 ngày và tour đoàn riêng từ TP. Đồng Nai",
+  "hero_text": "Khám phá Mỹ Tho – Bến Tre, Cồn Phụng, Sa Đéc, Cần Thơ và Châu Đốc. Chọn lịch ghép từ 10 khách cho tuyến Cồn Phụng hoặc nhận báo giá đoàn riêng. Nhắn Zalo TodayTourist 0902 898 726.",
   "region": "mien-tay",
   "groups": [
     {
@@ -57,6 +57,10 @@
   "intro": [
     {
       "type": "p",
+      "text": "Xem <a href=\"/vi/tours/tour-con-phung-ben-tre-1-ngay/\">tour Cồn Phụng – Bến Tre 1 ngày</a> hoặc <a href=\"/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/\">tour Miền Tây 2N1Đ</a>."
+    },
+    {
+      "type": "p",
       "text": "<strong>Xem thêm:</strong> <a href=\"/vi/tours/tour-con-phung-ben-tre-1-ngay/\">Tour Cồn Phụng – Bến Tre 1 ngày</a> · <a href=\"/vi/tours/tour-chau-doc-rung-tram-tra-su-1n1d/\">Tour Châu Đốc – Trà Sư 1 ngày 1 đêm</a> · <a href=\"/vi/tin-tuc/thue-xe-di-chau-doc-mieu-ba-chua-xu-va-nui-sam/\">Thuê xe đi Châu Đốc</a>"
     },
     {
@@ -65,7 +69,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Trả lời nhanh:</strong> TodayTourist có tour Miền Tây 1 ngày từ 750.000đ/khách (Cồn Phụng – Bến Tre), Tiền Giang – Cần Thơ 2 ngày 1 đêm từ 1.890.000đ/khách, Châu Đốc 1 ngày 1 đêm từ 1.090.000đ, Châu Đốc – Hà Tiên 2 ngày 2 đêm từ 2.290.000đ và Cà Mau – Đất Mũi 3 ngày 3 đêm từ 3.820.000đ/khách. Khởi hành từ khu vực Biên Hòa (TP. Đồng Nai) và TP.HCM. Đặt tour: Gọi 0913 787 647 hoặc nhắn Zalo TodayTourist 0902 898 726."
+      "text": "<strong>Trả lời nhanh:</strong> TodayTourist có tour Miền Tây 1 ngày từ 750.000đ/khách (Cồn Phụng – Bến Tre), Tiền Giang – Cần Thơ 2 ngày 1 đêm từ 1.890.000đ/khách, Châu Đốc 1 ngày 1 đêm từ 1.090.000đ, Châu Đốc – Hà Tiên 2 ngày 2 đêm từ 2.290.000đ và Cà Mau – Đất Mũi 3 ngày 3 đêm từ 3.820.000đ/khách. Khởi hành từ khu vực Biên Hòa (TP. Đồng Nai) và TP.HCM. Đặt tour: hoặc nhắn Zalo TodayTourist 0902 898 726."
     },
     {
       "type": "p",
@@ -191,7 +195,7 @@
     },
     {
       "type": "p",
-      "text": "Anh chị gửi yêu cầu qua <a href=\"/vi/dat-tour/\">form đặt tour</a>, gọi hotline 0913 787 647 hoặc nhắn Zalo TodayTourist 0902 898 726 kèm ngày đi, số khách và điểm đón mong muốn."
+      "text": "Anh chị gửi yêu cầu qua <a href=\"/vi/dat-tour/\">form đặt tour</a>, gọi hoặc nhắn Zalo TodayTourist 0902 898 726 kèm ngày đi, số khách và điểm đón mong muốn."
     },
     {
       "type": "h3",

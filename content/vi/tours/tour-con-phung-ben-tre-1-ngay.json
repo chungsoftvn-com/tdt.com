@@ -1,13 +1,13 @@
 {
   "slug": "tour-con-phung-ben-tre-1-ngay",
-  "name": "Tour Cồn Phụng – Bến Tre 1 Ngày từ Đồng Nai – Cù Lao Thới Sơn, Chùa Vĩnh Tràng",
+  "name": "Tour Cồn Phụng – Cù Lao Thới Sơn 1 ngày từ TP. Đồng Nai – Bến Tre",
   "region": "domestic",
   "region_name": "Miền Tây",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "1 ngày",
   "price": "750.000đ/khách",
   "image": "21.jpg",
-  "desc": "Tour Cồn Phụng – Bến Tre 1 ngày từ TP. Đồng Nai, đón tận nơi Biên Hòa: cù lao Thới Sơn, Cồn Phụng, chùa Vĩnh Tràng. Giá 750.000đ. Hotline 0902 898 726.",
+  "desc": "Đi tàu sông Tiền, chèo xuồng ba lá, tham quan Cồn Phụng và chùa Vĩnh Tràng. Tour ghép khởi hành khi đủ từ 10 khách. Giá từ 750.000đ/khách. Nhắn Zalo 0902 898 726.",
   "highlights": [
     "Du ngoạn sông Tiền, ngắm cầu Rạch Miễu và bốn cồn Tứ Linh",
     "Ghé cù lao Thới Sơn, thưởng thức trái cây và trà mật ong chanh",
@@ -29,6 +29,10 @@
     {
       "type": "html",
       "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>750.000đ</strong></div></td><td><div>Trải nghiệm miền Tây</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>840.000đ</strong></div></td><td><div>Thực đơn đặc sản miền Tây</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>890.000đ</strong></div></td><td><div>Thực đơn hải sản cao cấp</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 870.000 – 1.000.000đ/khách<br>Xe 29 chỗ: 870.000 – 930.000đ/khách<br>Xe 45 chỗ: 840.000 – 880.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>"
     },
     {
       "type": "p",
@@ -137,7 +141,7 @@
     },
     {
       "type": "p",
-      "text": "📌 Giá áp dụng cho khách Việt Nam, đoàn từ 20 khách, không áp dụng dịp Lễ – Tết"
+      "text": "📌 Giá áp dụng cho khách Việt Nam, đoàn từ 10 khách, không áp dụng dịp Lễ – Tết"
     },
     {
       "type": "p",
@@ -269,7 +273,7 @@
     },
     {
       "type": "p",
-      "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+      "text": "Tour ghép khởi hành khi đủ từ 10 khách. <a href=\"https://zalo.me/0902898726\">Nhắn Zalo TodayTourist 0902 898 726</a> để kiểm tra ngày đi và chỗ trống."
     },
     {
       "type": "h3",
@@ -308,5 +312,7 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Cồn Phụng – Bến Tre 1 ngày | Từ 750.000đ",
+  "offer_terms": "Gói Tiết kiệm ngày thường, ghép khi đủ từ 10 khách, chưa VAT. Đoàn riêng báo giá theo yêu cầu."
 }

@@ -1,15 +1,15 @@
 {
   "slug": "tour-con-dao-2n1d-may-bay",
-  "name": "Tour Côn Đảo 2 Ngày 1 Đêm từ Đồng Nai (bay từ TP.HCM)",
+  "name": "Tour Côn Đảo 2 ngày 1 đêm từ TP. Đồng Nai – Máy bay",
   "region": "domestic",
   "region_name": "Biển đảo",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 1 đêm",
   "price": "6.190.000đ/khách",
   "image": "bia-tour-con-dao-may-bay-todaytourist.jpg",
-  "desc": "Bay Côn Đảo, viếng Nghĩa trang Hàng Dương, Trại Phú Hải, Chuồng Cọp, Chùa Núi Một. Xe đón Biên Hòa, khách sạn 3 sao. Giá 2.490.000đ (chưa gồm vé máy bay).",
+  "desc": "Viếng Nghĩa trang Hàng Dương, tham quan Trại Phú Hải và nghỉ khách sạn. Giá gói đã gồm vé máy bay khứ hồi. Giá từ 6.190.000đ/khách. Nhắn Zalo 0902 898 726.",
   "highlights": [
-    "Bay thẳng TP.HCM – Côn Đảo, vé máy bay tính riêng theo giờ bay",
+    "Bay thẳng TP.HCM – Côn Đảo, gói đã gồm vé máy bay khứ hồi, giờ bay xác nhận theo ngày",
     "Viếng Nghĩa trang Hàng Dương, nơi an nghỉ của chị Võ Thị Sáu",
     "Tham quan hệ thống nhà tù: Trại Phú Hải, Chuồng Cọp, Chuồng Bò",
     "Miếu Bà Phi Yến và Chùa Núi Một",
@@ -29,6 +29,10 @@
     {
       "type": "html",
       "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>6.190.000đ</div></td><td><div>Khám phá Côn Đảo</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>6.960.000đ</div></td><td><div>Trải nghiệm biển đảo</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>7.410.000đ</div></td><td><div>Khám phá hai hòn đảo</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 7.050.000 – 7.240.000đ/khách<br>Xe 29 chỗ: 6.960.000 – 7.150.000đ/khách<br>Xe 45 chỗ: 6.950.000 – 7.140.000đ/khách (đã gồm vé máy bay)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>"
     },
     {
       "type": "p",
@@ -114,6 +118,7 @@
     {
       "type": "list",
       "items": [
+        "Vé máy bay khứ hồi TP.HCM – Côn Đảo theo gói đã xác nhận.",
         "Hướng dẫn viên đón đoàn tại sân bay Côn Đảo, lo trọn phần mặt đất",
         "Xe đưa đón Biên Hòa – Tân Sơn Nhất và xe tham quan tại Côn Đảo",
         "1 đêm khách sạn 3 sao, tiêu chuẩn 2 khách/phòng",
@@ -129,7 +134,6 @@
     {
       "type": "list",
       "items": [
-        "Vé máy bay khứ hồi TP.HCM – Côn Đảo (giá vé theo hãng bay, giờ bay và thời điểm đặt; Today Tourist báo giá vé cụ thể khi khách chốt ngày đi)",
         "Chi phí cá nhân, đồ uống ngoài bữa ăn và hành lý ký gửi vượt tiêu chuẩn của hãng bay",
         "Thuế VAT"
       ]
@@ -215,5 +219,7 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Côn Đảo 2N1Đ máy bay | Từ 6.190.000đ",
+  "offer_terms": "Gói Tiết kiệm gồm vé bay khứ hồi TP.HCM – Côn Đảo, chưa VAT. Hãng và giờ được xác nhận theo ngày."
 }

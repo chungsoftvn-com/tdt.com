@@ -1,0 +1,64 @@
+{
+  "title": "Chính sách đặt cọc, đổi, hủy và hoàn tiền",
+  "hero_title": "Chính sách đặt cọc, đổi, hủy và hoàn tiền",
+  "hero_kicker": "Chính sách",
+  "hero_text": "Thông tin đặt cọc, thanh toán, đổi ngày, hủy tour, nhận hoàn tiền và gửi phản ánh cho TodayTourist.",
+  "content": [
+    {
+      "type": "html",
+      "html": "<p>Mỗi chương trình có điều kiện đặt dịch vụ riêng theo ngày khởi hành, số lượng khách và các dịch vụ đã giữ chỗ. Trước khi quý khách xác nhận, TodayTourist sẽ gửi điều kiện áp dụng bằng văn bản để quý khách kiểm tra.</p>"
+    },
+    {
+      "type": "h2",
+      "text": "1. Đặt cọc và thanh toán"
+    },
+    {
+      "type": "html",
+      "html": "<p>Báo giá hoặc hợp đồng ghi số tiền cọc, thời điểm giữ chỗ, hạn thanh toán phần còn lại và phương thức thanh toán. Quý khách chỉ chuyển tiền theo thông tin thanh toán chính thức đã được xác nhận cho đơn hàng. Sau khi đối chiếu, TodayTourist thông báo tình trạng nhận tiền và xác nhận đặt dịch vụ.</p>"
+    },
+    {
+      "type": "h2",
+      "text": "2. Đổi ngày, đổi số khách hoặc đổi tên"
+    },
+    {
+      "type": "html",
+      "html": "<p>Gửi yêu cầu sớm qua Zalo hoặc kênh đã dùng để đặt dịch vụ. TodayTourist kiểm tra chỗ trống, thời điểm yêu cầu, điều kiện của vé, phòng, vận chuyển và các dịch vụ liên quan. Trước khi xác nhận thay đổi, công ty thông báo phương án mới, phần chênh lệch hoặc khoản phí áp dụng. Thay đổi có hiệu lực khi được xác nhận bằng văn bản.</p>"
+    },
+    {
+      "type": "h2",
+      "text": "3. Khi khách yêu cầu hủy"
+    },
+    {
+      "type": "html",
+      "html": "<p>Gửi tên người đặt, ngày khởi hành, mã xác nhận nếu có và phần dịch vụ cần hủy. TodayTourist ghi nhận thời điểm tiếp nhận, đối chiếu điều kiện đã thông báo khi đặt và cung cấp bảng tính khoản hoàn, khoản giữ lại hoặc chi phí đã phát sinh nếu có căn cứ áp dụng. Nếu chỉ hủy một phần đoàn, TodayTourist kiểm tra lại giá và điều kiện cho số khách còn lại trước khi hai bên xác nhận.</p>"
+    },
+    {
+      "type": "h2",
+      "text": "4. Khi hành trình hoặc dịch vụ bị thay đổi"
+    },
+    {
+      "type": "html",
+      "html": "<p>Nếu chuyến tàu, chuyến bay, điểm tham quan hoặc dịch vụ thay đổi, TodayTourist sẽ báo phần bị ảnh hưởng và lựa chọn có thể thực hiện như điều chỉnh lịch, thay thế dịch vụ hoặc hoàn phần tiền đủ điều kiện. Nếu TodayTourist không thể cung cấp dịch vụ đã xác nhận, công ty thông báo phương án xử lý và thực hiện các nghĩa vụ theo hợp đồng và pháp luật. Quyền lợi của khách được xem xét theo nguyên nhân, điều kiện đã xác nhận và quy định hiện hành.</p>"
+    },
+    {
+      "type": "h2",
+      "text": "5. Xác nhận khoản hoàn tiền"
+    },
+    {
+      "type": "html",
+      "html": "<p>Khi có khoản hoàn, TodayTourist xác nhận số tiền, căn cứ tính, phương thức và thời gian dự kiến bằng văn bản. Nếu cần đối soát với nhà cung cấp, công ty thông báo mốc dự kiến và cập nhật khi có kết quả. Quý khách kiểm tra thông tin nhận tiền qua kênh đã dùng để xác nhận dịch vụ.</p>"
+    },
+    {
+      "type": "h2",
+      "text": "6. Gửi phản ánh"
+    },
+    {
+      "type": "html",
+      "html": "<p>Gửi thông tin đặt dịch vụ, vấn đề cần giải quyết và chứng từ liên quan nếu có. TodayTourist kiểm tra, phản hồi và cập nhật kết quả xử lý qua kênh đã tiếp nhận. Xem thêm <a href=\"/vi/dieu-khoan/\">Điều khoản sử dụng dịch vụ du lịch</a> và <a href=\"/vi/chinh-sach-bao-mat/\">Chính sách bảo mật</a>.</p>"
+    },
+    {
+      "type": "html",
+      "html": "<p><a href=\"https://zalo.me/0902898726\">Nhắn Zalo TodayTourist 0902 898 726</a></p>"
+    }
+  ]
+}

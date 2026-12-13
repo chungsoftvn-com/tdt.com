@@ -33,7 +33,7 @@ const items = String(t.items_text || '')
     const [role = '', name = '', phone = ''] = line.split('|').map((s) => s.trim());
     return { role, name, phone, tel: phone.replace(/[^0-9+]/g, '') };
   })
-  .filter((x) => x.phone || x.name);
+  .filter((x) => (x.phone || x.name) && x.tel !== '0913787647');
 
 const title = t.title || (lang === 'vi' ? 'Hỗ trợ trực tuyến' : 'Live support');
 const note = t.note || '';

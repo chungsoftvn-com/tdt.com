@@ -21,7 +21,8 @@ import {
   getTourRegions,
   getTours,
 } from '@/lib/content.js';
-import { DEFAULT_LANG, absUrl, altPath, alternates, viOnlyRootSlug } from '@/lib/seo.js';
+import { absUrl } from '@/lib/seo.js';
+import { LEGAL_PAGES } from '@/lib/december-site.js';
 
 export const prerender = true;
 
@@ -73,7 +74,7 @@ function collectPaths() {
 
   for (const lang of LANGS) {
     paths.add(`/${lang}/`);
-    for (const page of PAGE_SLUGS) paths.add(`/${lang}/${page}/`);
+    for (const page of [...PAGE_SLUGS, ...LEGAL_PAGES]) paths.add(`/${lang}/${page}/`);
     paths.add(`/${lang}/tin-tuc/`);
     for (const slug of tourSlugs) paths.add(`/${lang}/tours/${slug}/`);
     for (const slug of regionSlugs) paths.add(`/${lang}/tours/khu-vuc/${slug}/`);
@@ -130,15 +131,7 @@ export const GET: APIRoute = () => {
     if (modified) lines.push(`    <lastmod>${escapeXml(modified)}</lastmod>`);
     // Chỉ phát alternate cho bản ngôn ngữ THỰC SỰ tồn tại: trang VI-only ở cấp gốc
     // không có '/en/<slug>/' → phát vào sẽ khiến Google nhận 404 từ sitemap.
-    for (const a of alternates(path)) {
-      lines.push(
-        `    <xhtml:link rel="alternate" hreflang="${a.lang}" href="${escapeXml(a.href)}"/>`,
-      );
-    }
-    const xDefault = viOnlyRootSlug(path) ? path : altPath(path, DEFAULT_LANG);
-    lines.push(
-      `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(absUrl(xDefault))}"/>`,
-    );
+    lines.push(`    <xhtml:link rel="alternate" hreflang="vi-VN" href="${escapeXml(absUrl(path))}"/>`);
     return ['  <url>', ...lines, '  </url>'].join('\n');
   });
 

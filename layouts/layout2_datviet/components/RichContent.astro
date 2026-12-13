@@ -256,7 +256,7 @@ const richHtml = (html) =>
       if (!b) return null;
       switch (b.type) {
         case 'p':
-          return <p class="rich-p" set:html={rich(b.text)} />;
+          return <p class="rich-p" data-cta={String(b.text || '').includes('data-cta="price_table"') ? 'price_table' : undefined} set:html={rich(b.text)} />;
         case 'h2':
           return <h2 id={b.id} class="rich-h2" set:html={rich(b.text)} />;
         case 'h3':

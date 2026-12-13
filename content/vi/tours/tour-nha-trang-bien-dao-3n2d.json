@@ -1,13 +1,13 @@
 {
   "slug": "tour-nha-trang-bien-dao-3n2d",
-  "name": "Tour Nha Trang 3 Ngày 2 Đêm từ Đồng Nai (bay từ TP.HCM) – Tháp Bà Ponagar, Chùa Long Sơn, Tàu Tham Quan Vịnh",
+  "name": "Tour Nha Trang 3 ngày 2 đêm đường bay – Tháp Bà Ponagar, Chùa Long Sơn, Vịnh Nha Trang",
   "region": "domestic",
   "region_name": "Nam Trung Bộ",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 2 đêm",
   "price": "3.990.000đ/khách",
   "image": "tour-nha-trang-bien-dao-3n2d-v3.jpg",
-  "desc": "Bay Cam Ranh, khách sạn 3 sao Nha Trang 2 đêm: Tháp Bà Ponagar, Chùa Long Sơn, tàu tham quan vịnh, Nhà thờ Đá. Xe đón Biên Hòa. Giá 3.490.000đ (chưa gồm vé bay). Hotline 0902 898 726.",
+  "desc": "Bay TP.HCM – Cam Ranh, ở khách sạn 3 sao và tham quan vịnh theo chương trình. Vé máy bay tính riêng. Giá từ 3.990.000đ/khách. Nhắn Zalo 0902 898 726.",
   "highlights": [
     "Bay thẳng TP.HCM – Cam Ranh, vé máy bay tính riêng theo giờ bay",
     "Khách sạn 3 sao trung tâm Nha Trang, gần biển, 2 đêm",
@@ -29,6 +29,10 @@
     {
       "type": "html",
       "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>3.990.000đ</strong></div></td><td><div>VinWonders và biển đảo</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>4.600.000đ</strong></div></td><td><div>Thêm đảo Hòn Tằm</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>4.960.000đ</strong></div></td><td><div>Hòn Tằm và buffet</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 4.960.000 – 5.380.000đ/khách<br>Xe 29 chỗ: 4.820.000 – 4.980.000đ/khách<br>Xe 45 chỗ: 4.730.000 – 4.850.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>"
     },
     {
       "type": "p",
@@ -269,5 +273,7 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Nha Trang biển đảo 3N2Đ đường bay | Từ 3.990.000đ",
+  "offer_terms": "Gói Tiết kiệm, chưa gồm vé máy bay và VAT. Điều kiện theo báo giá."
 }

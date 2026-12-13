@@ -7,7 +7,7 @@
   "duration": "2 ngày 1 đêm",
   "price": "1.590.000đ/khách",
   "image": "tour-doan-binh-phuoc-vung-tau-2n1d-v2.jpg",
-  "desc": "Tour đoàn Vũng Tàu 2N1Đ từ khu vực Bình Phước (Đồng Nai). Một đêm nghỉ biển cho đoàn khởi hành từ Đồng Xoài hoặc Chơn Thành, thuận tiện bố trí buổi tối giao lưu. Liên hệ 0913 787 647.",
+  "desc": "Tour đoàn Vũng Tàu 2N1Đ từ khu vực Bình Phước (Đồng Nai). Một đêm nghỉ biển cho đoàn khởi hành từ Đồng Xoài hoặc Chơn Thành, thuận tiện bố trí buổi tối giao lưu.",
   "highlights": [
     "Bãi Sau và Tháp Tam Thắng",
     "Thời gian nghỉ biển trong ngày đầu",
@@ -29,7 +29,11 @@
     },
     {
       "type": "p",
-      "text": "Đón và trả tại cổng đơn vị hoặc điểm hẹn ở Đồng Xoài hoặc Chơn Thành. TodayTourist xác nhận địa chỉ và chỗ dừng phù hợp với loại xe của đoàn. Nếu xe không vào được cổng, hai bên thống nhất điểm đón gần nhất."
+      "text": "Đoàn có thể đề xuất điểm tập kết tại cổng đơn vị ở Đồng Xoài hoặc Chơn Thành. Xe đi đường bộ qua hướng thích hợp về Vũng Tàu, bố trí điểm nghỉ và giờ nhận phòng theo thời gian xuất phát. Chương trình hai ngày phù hợp khi đoàn muốn dành buổi chiều cho tắm biển hoặc sinh hoạt và tách phần tham quan sang ngày về. Nếu cần trả hai điểm, TodayTourist kiểm tra thêm thời gian và chi phí xe trước khi xác nhận. <a href=\"https://zalo.me/0902898726\">Nhắn Zalo 0902 898 726 để lấy phương án đoàn riêng</a>."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Báo giá xe theo vùng đón:</strong> Giá thực tế theo điểm đón, ngày khởi hành, loại xe và số điểm đón. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "p",
@@ -71,7 +75,7 @@
     },
     {
       "type": "p",
-      "text": "☎️ <strong>Tư vấn đoàn:</strong> Gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo 0902 898 726</a>. Gửi ngày đi, số khách, địa chỉ đón và giờ cần về để nhận báo giá."
+      "text": "☎️ <strong>Tư vấn đoàn:</strong> <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo 0902 898 726</a>. Gửi ngày đi, số khách, địa chỉ đón và giờ cần về để nhận báo giá."
     }
   ],
   "hidden": false

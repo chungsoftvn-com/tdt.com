@@ -1,20 +1,20 @@
 {
   "_comment": "Preview khi chia sẻ link lên Facebook, Zalo, Threads, LinkedIn… cho trang tĩnh/landing. Key = slug trên URL (giống seo.json, 'home' = trang chủ). Chỉ đổi thẻ og:/twitter:, KHÔNG đổi title/description trên Google. og_image: tên file trong content/vi/images, chuẩn 1200×630. Trang tour/tin tức tự dùng ảnh bìa riêng nên không khai báo ở đây. Tách riêng khỏi seo.json để trang Quản trị → SEO (chỉ lưu title/description) không làm mất dữ liệu này.",
   "cho-thue-xe": {
-    "og_title": "Thuê xe du lịch Biên Hòa – Đồng Nai | Xe 4–45 chỗ, giường nằm",
-    "og_description": "TodayTourist cho thuê xe du lịch có tài xế đón tại Biên Hòa, TP. Đồng Nai, TP.HCM: xe gia đình, xe đoàn công ty, trường học, đưa đón sân bay. Báo giá nhanh qua Zalo 0902 898 726.",
+    "og_title": "Thuê xe du lịch TP. Đồng Nai | Xe 47 chỗ chính chủ",
+    "og_description": "Thuê xe 47 chỗ Kim Long 99, Thaco Cruizer 120-47 chính chủ tại TP. Đồng Nai. Có xe 16–45 chỗ và giường nằm. Nhắn Zalo 0902 898 726.",
     "og_image": "og-cho-thue-xe.jpg",
     "og_image_alt": "Đội xe du lịch 16, 29, 45 chỗ của TodayTourist – thuê xe Biên Hòa, Đồng Nai, TP.HCM"
   },
   "to-chuc-team-building": {
-    "og_title": "Tổ chức Team Building trọn gói cho công ty | Đồng Nai – TP.HCM",
-    "og_description": "Kịch bản theo chủ đề doanh nghiệp, MC hoạt náo, đạo cụ và xe đưa đón từ Biên Hòa, TP. Đồng Nai, TP.HCM. Nhận phương án qua Zalo 0902 898 726.",
+    "og_title": "Tổ chức Team Building doanh nghiệp tại TP. Đồng Nai | TodayTourist",
+    "og_description": "TodayTourist tư vấn địa điểm, kịch bản, MC, đạo cụ và xe đưa đón theo quy mô đoàn. Nhắn Zalo 0902 898 726 để nhận phương án.",
     "og_image": "og-team-building.jpg",
     "og_image_alt": "Đoàn doanh nghiệp chơi kéo co team building trên bãi biển cùng TodayTourist"
   },
   "to-chuc-gala-dinner": {
-    "og_title": "Tổ chức Gala Dinner, Year End Party trọn gói | TodayTourist",
-    "og_description": "Kịch bản, MC, sân khấu, âm thanh ánh sáng và phần vinh danh cho doanh nghiệp tại TP. Đồng Nai, Biên Hòa, TP.HCM và các điểm đến. Nhận dự toán qua Zalo 0902 898 726.",
+    "og_title": "Tổ chức Gala Dinner và tiệc tất niên tại TP. Đồng Nai | TodayTourist",
+    "og_description": "Tư vấn kịch bản, MC, sân khấu, tiệc và vinh danh theo mục tiêu của doanh nghiệp. Nhắn Zalo TodayTourist 0902 898 726.",
     "og_image": "og-gala-dinner.jpg",
     "og_image_alt": "MC TodayTourist dẫn chương trình Gala Dinner cho doanh nghiệp"
   },
@@ -53,5 +53,101 @@
     "og_description": "Gửi điểm đến, thời gian và số khách để nhận chương trình, báo giá cho khách lẻ, gia đình, nhóm và doanh nghiệp tại Biên Hòa, TP. Đồng Nai, TP.HCM. Zalo 0902 898 726.",
     "og_image": "og-trang-chu.jpg",
     "og_image_alt": "Đoàn khách tham quan cùng hướng dẫn viên TodayTourist"
+  },
+  "tin-tuc/team-building-bai-bien-chon-khong-gian-va-lich-cho-doanh-nghiep": {
+    "og_image": "tt-20261214-team-building-bai-bien.jpg",
+    "og_image_alt": "Đoàn doanh nghiệp Team Building bãi biển Vũng Tàu",
+    "og_image_width": 1600,
+    "og_image_height": 900
+  },
+  "tin-tuc/di-con-dao-qua-tran-de-xe-noi-tuyen-tau-va-thoi-gian-nghi": {
+    "og_image": "tt-20261214-ve-tau-tran-de-con-dao.jpg",
+    "og_image_alt": "Cảnh biển nhìn từ khu vực bến đò Côn Đảo",
+    "og_image_width": 1600,
+    "og_image_height": 900,
+    "og_title": "Vé tàu Trần Đề – Côn Đảo | Lịch tàu, Superdong và phí cảng",
+    "og_description": "Tra lịch tàu Trần Đề – Côn Đảo, giá Superdong, Phú Quốc Express và phí cảng Bến Đầm. Nhắn Zalo 0902 898 726 để kiểm tra chuyến."
+  },
+  "tour-mien-tay": {
+    "og_image": "tt-20261214-tour-mien-tay.jpg",
+    "og_image_alt": "Chèo xuồng qua rạch dừa nước ở cồn Quy",
+    "og_image_width": 1600,
+    "og_image_height": 900
+  },
+  "tour-vung-tau": {
+    "og_image": "tt-20261214-tour-vung-tau.jpg",
+    "og_image_alt": "Bãi Sau Vũng Tàu nhìn về phía Hòn Bà",
+    "og_image_width": 1600,
+    "og_image_height": 900
+  },
+  "tour-da-lat": {
+    "og_image": "tt-20261214-tour-da-lat.jpg",
+    "og_image_alt": "Hồ Xuân Hương ở Đà Lạt",
+    "og_image_width": 1600,
+    "og_image_height": 900
+  },
+  "tour-ninh-chu": {
+    "og_image": "tt-20261214-tour-ninh-chu.jpg",
+    "og_image_alt": "Tàu thuyền neo trong vịnh Vĩnh Hy",
+    "og_image_width": 1600,
+    "og_image_height": 900
+  },
+  "tin-tuc": {
+    "og_image": "tt-20261214-tin-tuc.jpg",
+    "og_image_alt": "Xe du lịch TodayTourist",
+    "og_image_width": 1600,
+    "og_image_height": 900
+  },
+  "about": {
+    "og_image": "tt-20261214-gioi-thieu-todaytourist.jpg",
+    "og_image_alt": "Dàn xe du lịch TodayTourist",
+    "og_image_width": 1600,
+    "og_image_height": 900,
+    "og_title": "Giới thiệu TodayTourist | Giấy phép lữ hành và đội xe tại Đồng Nai",
+    "og_description": "Hồ sơ pháp lý TodayTourist, đội xe 47 chỗ chính chủ và khách hàng đã phục vụ. Văn phòng tại TP. Đồng Nai. Zalo 0902 898 726."
+  },
+  "doi-tac": {
+    "og_title": "Khách hàng và đối tác TodayTourist | Tour đoàn, Family Day, MICE",
+    "og_description": "Khách hàng tiêu biểu TodayTourist đã phục vụ tại TP. Đồng Nai và các chương trình tour đoàn, Family Day, Team Building và MICE."
+  },
+  "tours/tour-phu-quoc-3n3d-o-to": {
+    "og_title": "Tour Phú Quốc 3N3Đ xe giường nằm và tàu cao tốc | Từ 3.490.000đ",
+    "og_description": "Tour Phú Quốc 3 ngày 3 đêm bằng xe giường nằm và tàu cao tốc từ TP. Đồng Nai. Ba gói từ 3.490.000đ/khách. Nhắn Zalo 0902 898 726."
+  },
+  "tours/tour-nam-du-2n2d": {
+    "og_title": "Tour Nam Du 2N2Đ xe giường nằm và tàu cao tốc | Từ 2.290.000đ",
+    "og_description": "Tour Nam Du 2 ngày 2 đêm bằng xe giường nằm và tàu cao tốc từ TP. Đồng Nai. Ba gói từ 2.290.000đ/khách. Nhắn Zalo 0902 898 726."
+  },
+  "tin-tuc/tour-50-plus-minera-binh-chau-ho-coc-2-ngay-1-dem": {
+    "og_title": "Tour 50+ Minera Bình Châu – Hồ Cốc 2 ngày 1 đêm | Từ TP. Đồng Nai",
+    "og_description": "Lịch gợi ý tour 50+ Minera Bình Châu – Hồ Cốc 2N1Đ: nghỉ dưỡng, đi bộ ngắn, xe đoàn từ TP. Đồng Nai. Nhắn Zalo 0902 898 726 để hỏi lịch."
+  },
+  "tin-tuc/family-day-ngay-hoi-gia-dinh-danh-cho-doanh-nghiep": {
+    "og_title": "Tổ chức Family Day cho doanh nghiệp tại TP. Đồng Nai | TodayTourist",
+    "og_description": "Kịch bản Family Day cho doanh nghiệp tại TP. Đồng Nai: hoạt động cho trẻ và người lớn, bảng nhóm chi phí, phương án mưa. Zalo 0902 898 726."
+  },
+  "tin-tuc/to-chuc-team-building-cho-doanh-nghiep-tai-dong-nai-va-tp-hcm": {
+    "og_title": "Tổ chức Team Building doanh nghiệp tại TP. Đồng Nai, TP.HCM",
+    "og_description": "Gợi ý kịch bản Team Building cho doanh nghiệp, chia đội, chọn địa điểm và dự toán theo đoàn. Nhắn Zalo 0902 898 726."
+  },
+  "tin-tuc/hoi-nghi-ket-hop-nghi-bien-lap-chuong-trinh-mice-vung-tau-ho-tram": {
+    "og_title": "Tổ chức MICE Vũng Tàu – Hồ Tràm | Hội nghị kết hợp nghỉ biển",
+    "og_description": "Chọn địa điểm hội nghị, phòng lưu trú, xe đoàn và kịch bản MICE ở Vũng Tàu – Hồ Tràm. Nhắn Zalo 0902 898 726 nhận báo giá."
+  },
+  "tin-tuc/mice-phu-quoc-ket-hop-hoi-nghi-nghi-duong-va-su-kien-cong-ty": {
+    "og_title": "Tổ chức MICE Phú Quốc | Hội nghị và nghỉ dưỡng doanh nghiệp",
+    "og_description": "Lập lịch hội nghị, nghỉ dưỡng và Gala Dinner cho đoàn MICE Phú Quốc. Tra phương án xe, tàu và lưu trú qua Zalo 0902 898 726."
+  },
+  "tours/tour-phan-thiet-2n1d": {
+    "og_title": "Tour Phan Thiết 2N1Đ – Mũi Né, Bàu Trắng | Từ 1.690.000đ",
+    "og_description": "Tour Phan Thiết – Mũi Né 2N1Đ từ TP. Đồng Nai: nghỉ biển, tham quan Bàu Trắng. Giá từ 1.690.000đ/khách. Nhắn Zalo 0902 898 726."
+  },
+  "tours/tour-vung-tau-1-ngay": {
+    "og_title": "Tour Vũng Tàu 1 ngày từ TP. Đồng Nai | Từ 690.000đ",
+    "og_description": "Tour Vũng Tàu 1 ngày: Bãi Sau, Tháp Tam Thắng và Thích Ca Phật Đài. Giá từ 690.000đ/khách từ TP. Đồng Nai. Zalo 0902 898 726."
+  },
+  "tours/tour-ninh-chu-vinh-hy-3n2d": {
+    "og_title": "Tour Ninh Chữ – Vĩnh Hy 3N2Đ | Từ 2.890.000đ",
+    "og_description": "Tour Ninh Chữ – Vĩnh Hy 3N2Đ từ TP. Đồng Nai, có tàu đáy kính theo điều kiện vận hành. Giá từ 2.890.000đ/khách. Zalo 0902 898 726."
   }
 }

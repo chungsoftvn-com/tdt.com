@@ -2,7 +2,7 @@
   "title": "Tour học sinh Đồng Nai, TP.HCM: tham quan, ngoại khóa, về nguồn",
   "hero_kicker": "Tour học sinh",
   "hero_title": "Tour học sinh – ngoại khóa, về nguồn, trải nghiệm từ Đồng Nai và TP.HCM",
-  "hero_text": "Chương trình theo khối lớp, xe đưa đón, hướng dẫn viên đi cùng đoàn. Gọi 0902 898 726 để nhận chương trình.",
+  "hero_text": "Chương trình ngoại khóa theo cấp học, có xe đưa đón và hướng dẫn viên đi cùng đoàn. Nhắn Zalo TodayTourist 0902 898 726.",
   "content": [
     {
       "type": "h2",
@@ -88,6 +88,30 @@
     {
       "type": "p",
       "text": "Giá tour học sinh phụ thuộc số học sinh, thời gian, điểm đến, xe, ăn uống và vé tham quan. Chúng tôi báo giá theo từng hạng mục để nhà trường so sánh đúng. Cách đọc báo giá: <a href=\"https://todaytourist.com/vi/tin-tuc/gia-tour-hoc-sinh-so-sanh-bao-gia-ngoai-khoa-dung-hang-muc/\"><strong><u>Giá tour học sinh: so sánh báo giá ngoại khóa đúng hạng mục</u></strong></a>."
+    },
+    {
+      "type": "h2",
+      "text": "Chương trình mẫu theo cấp học"
+    },
+    {
+      "type": "html",
+      "html": "<table>\n<thead>\n<tr class=\"header\">\n<th>Cấp học</th>\n<th>Nửa ngày</th>\n<th>Một ngày</th>\n<th>Nhiều ngày</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>Tiểu học</td>\n<td>Trang trại trải nghiệm gần trường, quan sát cây trồng và tham gia hoạt động theo nhóm nhỏ</td>\n<td>Dinh Độc Lập và Đầm Sen Khô, điều chỉnh số điểm và thời gian nghỉ theo khối lớp</td>\n<td>Xem xét với khối lớn khi trường có phương án giám sát và lưu trú phù hợp</td>\n</tr>\n<tr class=\"even\">\n<td>THCS</td>\n<td>Bảo tàng hoặc khu di tích, kết hợp phiếu quan sát theo chủ đề</td>\n<td>Giang Điền hoặc khu sinh thái phù hợp, hoạt động nhóm theo trạm</td>\n<td>Chương trình trải nghiệm 2 ngày 1 đêm, tích hợp nội dung thiên nhiên hoặc kỹ năng</td>\n</tr>\n<tr class=\"odd\">\n<td>THPT</td>\n<td>Bảo tàng hoặc chương trình định hướng nghề nghiệp theo lịch đơn vị tiếp đón</td>\n<td>Củ Chi, tìm hiểu lịch sử và tổng kết theo nhóm</td>\n<td>Đà Lạt 2 ngày 1 đêm hoặc dài hơn theo mục tiêu học tập, thời gian di chuyển và tiêu chuẩn lưu trú</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "type": "h2",
+      "text": "Báo giá cho trường tính theo những hạng mục nào?"
+    },
+    {
+      "type": "html",
+      "html": "<table>\n<thead>\n<tr class=\"header\">\n<th>Chương trình</th>\n<th>Hạng mục dự toán</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>Nửa ngày</td>\n<td>Xe, vé hoặc phí trải nghiệm, điều phối, nước, bảo hiểm và ăn nhẹ nếu có</td>\n</tr>\n<tr class=\"even\">\n<td>Một ngày</td>\n<td>Các hạng mục trên, thêm suất ăn, vé theo điểm và thiết bị hoạt động nếu cần</td>\n</tr>\n<tr class=\"odd\">\n<td>Nhiều ngày</td>\n<td>Thêm phòng ở, các bữa ăn theo lịch, chi phí xe và nhân sự theo ngày, phương án hỗ trợ tại chỗ</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "type": "html",
+      "html": "<p>Giá tính theo tuyến điểm, số học sinh và giáo viên, loại xe, lịch hoạt động, suất ăn, vé và dịch vụ trường chọn. TodayTourist gửi báo giá theo đoàn và ghi riêng các khoản có thể phát sinh. Nhà trường cho biết cấp học, số học sinh và giáo viên, ngày dự kiến, địa chỉ đón và mục tiêu của chuyến đi để lên lịch phù hợp.</p>"
+    },
+    {
+      "type": "html",
+      "html": "<p><a href=\"https://zalo.me/0902898726\">Nhắn Zalo TodayTourist 0902 898 726 để nhận phương án cho trường</a></p>"
     },
     {
       "type": "h2",

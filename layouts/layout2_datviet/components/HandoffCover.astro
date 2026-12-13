@@ -1,0 +1,31 @@
+---
+import { getContent } from '@/lib/content.js';
+
+interface Props { lang: string; page: string }
+const { lang, page } = Astro.props;
+const entry = getContent(lang, 'social-preview')?.[page];
+const filename = String(entry?.og_image || '');
+const verified = filename.startsWith('tt-20261214-');
+const credits = {
+  'tour-mien-tay': ['Bùi Thụy Đào Nguyên', 'Chèo_xuồng_ở_cồn_Quy.jpg', 'by-sa/3.0'],
+  'tour-vung-tau': ['Willyvu', 'Ảnh_đẹp_Vũng_Tàu_-_Biển_bãi_sau_-_Gần_Hòn_Bà.jpg', 'by-sa/4.0'],
+  'tour-da-lat': ['P. Hughes (Indies1)', 'Da_Lat_-_Xuan_Huong_Lake.jpg', 'by/4.0'],
+  'tour-ninh-chu': ['Karel Bilek', 'Vinh_hy_bay.jpg', 'by-sa/4.0'],
+  'tin-tuc/di-con-dao-qua-tran-de-xe-noi-tuyen-tau-va-thoi-gian-nghi': ['ChieuTimViet', 'Bến_đò_Côn_Đảo_-_panoramio.jpg', 'by/3.0'],
+};
+const credit = credits[page as keyof typeof credits];
+---
+{verified && (
+  <figure class="mx-auto my-6 w-full max-w-3xl">
+    <img src={`/content/vi/images/${filename}`} alt={entry.og_image_alt}
+      width="1600" height="900" loading="lazy" decoding="async"
+      class="aspect-video h-auto w-full rounded-xl object-cover" />
+    {credit && (
+      <figcaption class="mt-2 text-xs text-ink-soft">
+        Ảnh: <a class="underline" href={`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(credit[1])}`}>{credit[0]}</a>
+        {' · '}<a class="underline" href={`https://creativecommons.org/licenses/${credit[2]}/`}>Creative Commons</a>
+        {' · '}Đã cắt khung, thêm lớp màu, chữ và nhận diện TodayTourist
+      </figcaption>
+    )}
+  </figure>
+)}
