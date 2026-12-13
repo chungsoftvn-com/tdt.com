@@ -83,6 +83,19 @@
     },
     {
       "type": "h2",
+      "text": "Quy trình an toàn và điều hành tour học sinh tại TodayTourist"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>1. Phân chia phương tiện theo lớp:</strong> lập danh sách từng xe, đánh số xe, hạn chế đổi xe trong suốt chuyến đi.",
+        "<strong>2. Điểm danh học sinh tại từng chặng:</strong> trước khi xuất phát, khi đến điểm, trước khi rời điểm, sau ăn uống/vui chơi và khi bàn giao.",
+        "<strong>3. Bố trí hướng dẫn viên và nhân sự quản lý đoàn:</strong> mỗi xe 1 hướng dẫn viên/nhân sự chuyên trách phối hợp cùng giáo viên; đoàn lớn có đầu mối tổng điều hành.",
+        "<strong>4. Phương án y tế, bảo hiểm và xử lý sự cố:</strong> nắm thông tin dị ứng, say xe trước chuyến đi; chuẩn bị sơ cứu và xác định cơ sở y tế trên tuyến; thống nhất bảo hiểm du lịch; có phương án dự phòng thời tiết."
+      ]
+    },
+    {
+      "type": "h2",
       "text": "Giá tour học sinh"
     },
     {
