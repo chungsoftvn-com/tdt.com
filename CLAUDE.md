@@ -45,7 +45,8 @@ Cần thêm thư mục: `git sparse-checkout add <đường dẫn>`.
     node --test tests/*.test.mjs
     node scripts/copy-layout.mjs && npm run build:astro
 
-Build đầy đủ cần toàn bộ `content/`; bản sparse thiếu bài viết và ảnh.
+Bản sparse thiếu bài viết và ảnh: build không đầy đủ, 1 test ảnh trong
+`contact-images.test.mjs` sẽ báo lỗi. Muốn build/test đủ: `git sparse-checkout disable`.
 
 ## Deploy
 
