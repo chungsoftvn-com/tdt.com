@@ -814,3 +814,9 @@ h1, h2, h3 { font-family: var(--font-display); }
  .dv-about-photos { gap: .4rem; }
  .dv-stat-card dd { font-size: .8rem; line-height: 1.35; }
 }
+
+/* V251: 9 mục menu phải nằm gọn 1 hàng ở màn hình 1024–1180px. */
+@media (min-width: 1024px) and (max-width: 1180px) {
+  .dv-nav-item > a { padding-left: .5rem; padding-right: .5rem; font-size: .78rem; }
+}
+[data-nav-list] > li > a { display: flex; align-items: center; min-height: 2.75rem; }

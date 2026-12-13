@@ -299,6 +299,7 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
     :global(body:has(.lp-sticky) .dv-sticky-actions),
     :global(body:has(.lp-sticky) .dv-back-to-top) { display: none !important; }
   }
-  /* Landing đã có nút Gọi / Zalo TodayTourist riêng: ẩn danh sách nhân viên hỗ trợ chung. */
-  :global(body:has(.lp-sticky) .dv-support) { display: none !important; }
+  /* V251: landing có widget hỗ trợ (đủ Lê Sang gọi + Zalo). Riêng dòng Mr. Anh Văn vẫn ẩn
+     theo yêu cầu 02/12: landing chỉ ghi "Zalo TodayTourist", không nêu tên cá nhân. */
+  :global(body:has(.lp-sticky) .dv-support li:has(a[href="tel:0902898726"])) { display: none; }
 </style>
