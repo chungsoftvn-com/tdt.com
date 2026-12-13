@@ -3,7 +3,7 @@
   "title": "Hội nghị kết hợp nghỉ biển: lập chương trình MICE Vũng Tàu – Hồ Tràm",
   "category": "Tour Vũng Tàu – Tư vấn đoàn",
   "image": "anh-bia-vt-hoi-nghi-ket-hop-nghi-bien-lap-v2.jpg",
-  "summary": "Chương trình hội nghị kết hợp nghỉ biển cần đáp ứng việc họp trước, rồi mới bố trí nghỉ dưỡng và giao lưu.",
+  "summary": "Chọn địa điểm hội nghị, phòng lưu trú, xe đoàn và kịch bản MICE ở Vũng Tàu – Hồ Tràm. Nhắn Zalo 0902 898 726 nhận báo giá.",
   "body": "",
   "published_at": "2026-10-17",
   "content": [
@@ -42,6 +42,18 @@
     {
       "type": "p",
       "text": "Muốn đi theo lịch trình có sẵn? Xem <a href=\"/vi/tours/tour-vung-tau-1-ngay/\" target=\"_blank\" rel=\"noopener nofollow\">tour Vũng Tàu 1 ngày từ Đồng Nai, TP.HCM</a> hoặc <a href=\"/vi/tours/tour-vung-tau-2n1d/\" target=\"_blank\" rel=\"noopener nofollow\">tour Vũng Tàu 2 ngày 1 đêm</a>."
+    },
+    {
+      "type": "h2",
+      "text": "Tham khảo dịch vụ và chương trình theo đoàn"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"/vi/doi-tac/\">Khách hàng TodayTourist đã phục vụ</a>",
+        "<a href=\"/vi/tin-tuc/family-day-ngay-hoi-gia-dinh-danh-cho-doanh-nghiep/\">Kịch bản Family Day cho doanh nghiệp</a>",
+        "<a href=\"/vi/to-chuc-team-building/\">Tổ chức Team Building theo quy mô đoàn</a>"
+      ]
     },
     {
       "type": "h2",
@@ -104,5 +116,6 @@
       "text": "<span style=\"font-size:16px;color:#374151\">📍 <strong>Công ty TNHH Du lịch Ngày Hôm Nay (Today Tourist)</strong><br>🏠 Số 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.</span>"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tổ chức MICE Vũng Tàu – Hồ Tràm | Hội nghị kết hợp nghỉ biển"
 }

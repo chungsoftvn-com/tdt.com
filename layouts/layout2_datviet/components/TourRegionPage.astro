@@ -17,6 +17,7 @@ import BaseLayout from './BaseLayout.astro';
 import PageHero from './PageHero.astro';
 import SectionHeading from './SectionHeading.astro';
 import ToursGrid from './ToursGrid.astro';
+import RichContent from './RichContent.astro';
 
 interface Props {
   lang: string;
@@ -36,12 +37,14 @@ if (!current) {
 
 const tours = getTours(lang).filter((x) => current.tourSlugs.includes(x.slug));
 const title = `${c.nav_tours} · ${current.name}`;
+const copy = getContent(lang, 'region-handoff')?.[region];
+const summary = copy?.text || t.list_text;
 // Trang điểm đến (cấp C3) có tour thuộc vùng này → liệt kê ngay dưới hero.
 const dests = getDestinations(lang).filter((d) => d.tourSlugs.some((s) => current.tourSlugs.includes(s)));
 ---
 
-<BaseLayout lang={lang} title={title} description={t.list_text}>
-  <PageHero kicker={current.name} title={title} text={t.list_text} />
+<BaseLayout lang={lang} title={title} description={summary}>
+  <PageHero kicker={current.name} title={title} text={summary} />
 
   {
     dests.length > 0 && (
@@ -65,6 +68,12 @@ const dests = getDestinations(lang).filter((d) => d.tourSlugs.some((s) => curren
       <ToursGrid lang={lang} tours={tours} />
     </div>
   </section>
+
+  {copy?.content?.length > 0 && (
+    <section class="mx-auto max-w-3xl px-5 pb-12" aria-label="Chọn hành trình">
+      <RichContent content={copy.content} />
+    </section>
+  )}
 
   <!-- Các khu vực khác + về danh sách đầy đủ (internal link cho trang mới). -->
   <section class="bg-sand-deep px-5 py-14">

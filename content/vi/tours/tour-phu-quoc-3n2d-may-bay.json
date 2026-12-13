@@ -5,9 +5,9 @@
   "region_name": "Biển đảo",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 2 đêm",
-  "price": "5.250.000đ/khách",
+  "price": "Từ 3.490.000đ/khách",
   "image": "đảo-ngọc-phú-quốc-3n2đ-2.webp",
-  "desc": "Tour Phú Quốc 3 ngày 2 đêm đi máy bay từ TP. Đồng Nai, đưa đón tận nơi Biên Hòa ra sân bay: Nhà tù Phú Quốc, Bãi Sao, vườn tiêu. Giá 3.790.000đ (chưa gồm vé máy bay). Hotline 0902 898 726.",
+  "desc": "Từ 3.490.000đ/khách với Gói 1 Tiêu chuẩn, chưa gồm vé máy bay. Tour Phú Quốc 3 ngày 2 đêm đi máy bay từ TP. Đồng Nai, đưa đón tận nơi Biên Hòa ra sân bay: Nhà tù Phú Quốc, Bãi Sao, vườn tiêu. Hotline 0902 898 726.",
   "highlights": [
     "Bay thẳng ra đảo ngọc Phú Quốc, tiết kiệm thời gian",
     "Tham quan cơ sở nuôi cấy ngọc trai",
@@ -20,19 +20,19 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Giá tour – chọn gói phù hợp"
+      "text": "Bảng giá 5 gói tour"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>5.250.000đ/khách</strong>. Gói nào cũng có: Vé máy bay khứ hồi SGN–PQC; xe đưa đón sân bay và tham quan đảo; 2 đêm KS 3 sao; 3 sáng, 3 trưa, 2 tối; HDV, BH, khăn-nón-nước.."
+      "text": "Gói nào cũng có: Xe đưa đón sân bay và tham quan đảo; 2 đêm khách sạn theo gói; 3 sáng, 3 trưa, 2 tối; HDV, BH, khăn-nón-nước.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>5.250.000đ</div></td><td><div>Bay khứ hồi, đủ dịch vụ</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>6.430.000đ</div></td><td><div>Trải nghiệm VinWonders</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>6.940.000đ</div></td><td><div>Trọn bộ vui chơi Bắc đảo</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: Tham khảo 5.490.000–5.690.000đ/khách<br>Xe 29 chỗ: 5.390.000–5.590.000đ/khách<br>Xe 45 chỗ: 5.290.000–5.490.000đ/khách (nhóm riêng từ 10 khách)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><caption>Giá áp dụng cho người lớn</caption><thead><tr><th scope=\"col\">Lựa chọn</th><th scope=\"col\">Giá/khách</th><th scope=\"col\">Điều kiện vé</th></tr></thead><tbody><tr><th scope=\"row\"><strong>Gói 1 – Tiêu chuẩn</strong></th><td><strong>3.490.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 2 – Nâng cao</strong><br>Khách sạn 3 sao</th><td><strong>3.790.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 3 – Cao cấp</strong><br>Khách sạn 4 sao</th><td><strong>4.490.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 4 – Trọn gói kèm vé</strong></th><td><strong>Từ 4.890.000đ</strong></td><td>Trọn gói kèm vé (tham khảo)</td></tr><tr><th scope=\"row\"><strong>Gói 5 – Linh động / Đoàn riêng</strong></th><td><strong>Báo giá qua Zalo 0902 898 726</strong></td><td>Trọn gói kèm vé (tham khảo) theo yêu cầu</td></tr></tbody></table><p style=\"margin-top:12px\"><a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\" style=\"display:inline-block;background-color:#0054cc;color:#ffffff;padding:14px 16px;border-radius:8px;text-decoration:none;font-weight:700\">Nhắn Zalo TodayTourist 0902 898 726</a></p><p>Gửi ngày đi và số khách để TodayTourist kiểm tra giờ bay, giờ tàu và chốt vé theo giá hãng thực tế.</p>"
     },
     {
       "type": "p",
-      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+      "text": "Gói 1–3 chưa bao gồm vé. Với Gói 4–5, TodayTourist xác nhận chặng, giờ và giá vé theo hãng trước khi chốt. Tiêu chuẩn lưu trú theo gói đã chọn."
     },
     {
       "type": "h3",
@@ -175,7 +175,7 @@
     },
     {
       "type": "p",
-      "text": "📌 Đặt cọc 30–50% khi đăng ký; riêng <strong>vé máy bay (tính riêng ngoài giá tour) xuất ngay khi có đủ thông tin</strong>, không hoàn/hủy linh hoạt như vé xe"
+      "text": "📌 Đặt cọc 30–50% khi đăng ký. Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay. Điều kiện xuất, đổi và hoàn vé theo quy định của hãng."
     },
     {
       "type": "p",
@@ -223,7 +223,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Bé dưới 5 tuổi có cần mua vé không?</strong> Vé máy bay của bé áp dụng theo chính sách hãng bay, liên hệ để được báo giá cụ thể."
+      "text": "<strong>Giá trẻ em tính thế nào?</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Trẻ 5–9 tuổi áp dụng mức tham khảo 75% giá người lớn cho chương trình tham quan, ăn uống và lưu trú. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -279,31 +279,15 @@
     },
     {
       "type": "h3",
-      "text": "📋 Chi tiết giá các gói"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Tiết kiệm – 5.250.000đ: Vé bay khứ hồi và dịch vụ đất cơ bản",
-        "Tiêu chuẩn – 6.430.000đ: Thêm vé VinWonders Phú Quốc (+1.180.000đ)",
-        "Cao cấp – 6.940.000đ: Nâng thành combo VinWonders và Safari (+510.000đ)"
-      ]
+      "text": "Dịch vụ, giá trẻ em và phụ thu"
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Vé máy bay khứ hồi SGN–PQC; xe đưa đón sân bay và tham quan đảo; 2 đêm KS 3 sao; 3 sáng, 3 trưa, 2 tối; HDV, BH, khăn-nón-nước.."
+      "text": "<strong>Chưa bao gồm:</strong> Hành lý ký gửi nếu vé không kèm, VAT, chi phí cá nhân, dịch vụ vui chơi ngoài gói. Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: Tham khảo 5.490.000–5.690.000đ/khách · Xe 29 chỗ: 5.390.000–5.590.000đ/khách · Xe 45 chỗ: 5.290.000–5.490.000đ/khách (nhóm riêng từ 10 khách). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> Hành lý ký gửi nếu vé không kèm, VAT, chi phí cá nhân, dịch vụ vui chơi ngoài gói."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Trẻ em:</strong> Vé máy bay trẻ em theo hãng; dịch vụ đất trẻ 5–9 tuổi tham khảo 75%; dưới 2 tuổi theo quy định hãng."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Trẻ 5–9 tuổi áp dụng mức tham khảo 75% giá người lớn cho chương trình tham quan, ăn uống và lưu trú. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -314,5 +298,12 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "offer_terms": "Gói 1 Tiêu chuẩn, giá người lớn mỗi khách, chưa bao gồm vé máy bay hoặc vé tàu hỏa và chưa gồm VAT.",
+  "offer_package_prices": [
+    3490000,
+    3790000,
+    4490000
+  ],
+  "seo_title": "Tour Phú Quốc 3 ngày 2 đêm bay từ TP. Đồng Nai, Biên Hòa, TP.HCM | Từ 3.490.000đ"
 }

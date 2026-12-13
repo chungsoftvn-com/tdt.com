@@ -1,13 +1,13 @@
 {
   "slug": "tour-vung-tau-1-ngay",
-  "name": "Tour Vũng Tàu 1 Ngày từ Đồng Nai – Tắm Biển Bãi Sau, Thích Ca Phật Đài",
+  "name": "Tour Vũng Tàu 1 ngày từ TP. Đồng Nai – Bãi Sau, Tháp Tam Thắng, Thích Ca Phật Đài",
   "region": "domestic",
   "region_name": "Đông Nam Bộ",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "1 ngày",
-  "price": "790.000đ/khách",
+  "price": "690.000đ/khách",
   "image": "25.jpg",
-  "desc": "Tour Vũng Tàu 1 ngày từ TP. Đồng Nai, đón Biên Hòa, TP.HCM: tắm biển Bãi Sau, Thích Ca Phật Đài, hải sản. Giá 650.000đ. Hotline 0902 898 726.",
+  "desc": "Tour Vũng Tàu 1 ngày: Bãi Sau, Tháp Tam Thắng và Thích Ca Phật Đài. Giá từ 690.000đ/khách từ TP. Đồng Nai. Zalo 0902 898 726.",
   "highlights": [
     "Check-in Giáo xứ Song Vĩnh kiến trúc Gothic",
     "Chụp ảnh cùng những cánh buồm Tháp Tam Thắng",
@@ -19,16 +19,24 @@
   "itinerary": [],
   "content": [
     {
-      "type": "h3",
-      "text": "💰 Giá tour – chọn gói phù hợp"
+      "type": "h2",
+      "text": "Giá tour Vũng Tàu 1 ngày từ TP. Đồng Nai"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>790.000đ/khách</strong>. Gói nào cũng có: Xe du lịch khứ hồi; 01 bữa sáng; 01 bữa trưa set menu 150.000đ/khách; vé tham quan theo chương trình; HDV; bảo hiểm du lịch; nón, khăn lạnh, nước suối.."
+      "text": "Giá từ <strong>690.000đ/khách</strong>. Gói nào cũng có: Xe du lịch khứ hồi; 01 bữa sáng; 01 bữa trưa set menu 150.000đ/khách; vé tham quan theo chương trình; HDV; bảo hiểm du lịch; nón, khăn lạnh, nước suối.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>790.000đ</strong></div></td><td><div>Tham quan biển cơ bản</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>910.000đ</strong></div></td><td><div>Cáp treo, ngắm biển</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>1.330.000đ</strong></div></td><td><div>Vui chơi trọn gói Hồ Mây</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 1.020.000 – 1.140.000đ/khách<br>Xe 29 chỗ: 980.000 – 1.040.000đ/khách<br>Xe 45 chỗ: 970.000 – 1.010.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><th scope=\"row\">Tiết kiệm</th><td>690.000đ</td><td>Tham quan theo lịch trình cơ bản</td></tr><tr><th scope=\"row\">Tiêu chuẩn</th><td>790.000đ</td><td>Chương trình theo gói Tiêu chuẩn</td></tr><tr><th scope=\"row\">Cao cấp</th><td>1.090.000đ</td><td>Chương trình theo gói Cao cấp</td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 1.020.000 – 1.140.000đ/khách<br>Xe 29 chỗ: 980.000 – 1.040.000đ/khách<br>Xe 45 chỗ: 970.000 – 1.010.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>"
+    },
+    {
+      "type": "p",
+      "text": "Gói Tiết kiệm áp dụng đoàn từ 20 khách ngày thường, chưa VAT. Đoàn 10–19 khách báo giá riêng."
     },
     {
       "type": "p",
@@ -40,7 +48,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Giá: xem Bảng giá các gói ở đầu trang (từ 790.000đ/khách). Giá áp dụng cho đoàn từ 20 khách ngoài dịp lễ, Tết. Dự kiến khởi hành lúc 05:00 từ điểm tập trung tại TP. Đồng Nai hoặc TP.HCM. Chương trình trong ngày đi qua Song Vĩnh rồi tham quan Vũng Tàu. Xác nhận điểm đón và giờ về theo ngày đi.</strong>"
+      "text": "<strong>Giá: xem Bảng giá các gói ở đầu trang (từ 690.000đ/khách). Giá áp dụng cho đoàn từ 20 khách ngoài dịp lễ, Tết. Dự kiến khởi hành lúc 05:00 từ điểm tập trung tại TP. Đồng Nai hoặc TP.HCM. Chương trình trong ngày đi qua Song Vĩnh rồi tham quan Vũng Tàu. Xác nhận điểm đón và giờ về theo ngày đi.</strong>"
     },
     {
       "type": "p",
@@ -48,7 +56,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Vũng Tàu 1 ngày</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Song Vĩnh và Vũng Tàu</div></td><td><div>650.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-vung-tau-ho-may-dao-long-son-1-ngay/\" target=\"_blank\" rel=\"noopener nofollow\">Hồ Mây – đảo Long Sơn 1 ngày</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Chọn nếu muốn kết hợp Hồ Mây và Long Sơn</div></td><td><div>1.190.000đ/khách</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Vũng Tàu 1 ngày</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Song Vĩnh và Vũng Tàu</div></td><td><div>690.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-vung-tau-ho-may-dao-long-son-1-ngay/\" target=\"_blank\" rel=\"noopener nofollow\">Hồ Mây – đảo Long Sơn 1 ngày</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Chọn nếu muốn kết hợp Hồ Mây và Long Sơn</div></td><td><div>1.190.000đ/khách</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -60,7 +68,7 @@
     },
     {
       "type": "p",
-      "text": "Khi hỏi tour, ghi thời điểm phải có mặt tại điểm trả và số điểm đón. Đoàn đi cuối tuần nên hỏi thời gian dự phòng trước khi chốt. Gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
+      "text": "Khi hỏi tour, ghi thời điểm phải có mặt tại điểm trả và số điểm đón. Đoàn đi cuối tuần nên hỏi thời gian dự phòng trước khi chốt. <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
     },
     {
       "type": "p",
@@ -84,7 +92,7 @@
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – ghép đoàn hàng tuần, ghép từ 20 khách. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
+      "text": "Ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
     },
     {
       "type": "p",
@@ -252,7 +260,27 @@
     },
     {
       "type": "h2",
+      "text": "Chọn tour biển theo thời lượng"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"/vi/tours/tour-phan-thiet-2n1d/\">Tour Phan Thiết – Mũi Né 2 ngày 1 đêm</a>",
+        "<a href=\"/vi/tours/tour-ninh-chu-vinh-hy-3n2d/\">Tour Ninh Chữ – Vĩnh Hy 3 ngày 2 đêm</a>",
+        "Tour 50+ Minera Bình Châu – Hồ Cốc 2 ngày 1 đêm"
+      ]
+    },
+    {
+      "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Giá trẻ em tính thế nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Nếu chọn gói có Hồ Mây, vé Hồ Mây áp dụng theo chiều cao: dưới 1 m miễn phí, từ 1 m đến 1,3 m tính vé trẻ em, trên 1,3 m tính vé người lớn."
     },
     {
       "type": "p",
@@ -260,7 +288,7 @@
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>790.000đ/khách</strong> (gói Tiết kiệm, người lớn, ngày thường). Xem bảng giá các gói ở đầu trang để chọn gói phù hợp; giá lễ, Tết báo theo ngày đi."
+      "text": "Giá từ <strong>690.000đ/khách</strong> (gói Tiết kiệm, người lớn, ngày thường). Xem bảng giá các gói ở đầu trang để chọn gói phù hợp; giá lễ, Tết báo theo ngày đi."
     },
     {
       "type": "p",
@@ -328,7 +356,7 @@
     },
     {
       "type": "p",
-      "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+      "text": "Ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
     },
     {
       "type": "h3",
@@ -337,9 +365,9 @@
     {
       "type": "list",
       "items": [
-        "Tiết kiệm – 790.000đ/khách: Gói cơ bản – đủ dịch vụ chung",
-        "Tiêu chuẩn – 910.000đ/khách: + vé cáp treo khứ hồi và tham quan Royal Garden 100.000đ",
-        "Cao cấp – 1.330.000đ/khách: + nâng vé Royal Garden lên vé vui chơi trọn gói Hồ Mây Park 475.000đ"
+        "Tiết kiệm – 690.000đ/khách: Tham quan theo lịch trình cơ bản.",
+        "Tiêu chuẩn – 790.000đ/khách: Chương trình theo gói Tiêu chuẩn.",
+        "Cao cấp – 1.090.000đ/khách: Chương trình theo gói Cao cấp."
       ]
     },
     {
@@ -356,7 +384,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Trẻ em:</strong> Vé Hồ Mây: người lớn trên 1,3m; trẻ em 1–1,3m; dưới 1m miễn phí. Chính sách trẻ em của tour cần xác nhận thêm theo ghế và suất ăn.."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Nếu chọn gói có Hồ Mây, vé Hồ Mây áp dụng theo chiều cao: dưới 1 m miễn phí, từ 1 m đến 1,3 m tính vé trẻ em, trên 1,3 m tính vé người lớn."
     },
     {
       "type": "p",
@@ -367,5 +395,7 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Vũng Tàu 1 ngày từ TP. Đồng Nai | Từ 690.000đ",
+  "offer_terms": "Gói Tiết kiệm áp dụng đoàn từ 20 khách ngày thường, chưa VAT. Đoàn 10–19 khách báo giá riêng."
 }

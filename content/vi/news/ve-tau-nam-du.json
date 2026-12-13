@@ -1,31 +1,47 @@
 {
   "slug": "ve-tau-nam-du",
-  "title": "Vé tàu Rạch Giá – Nam Du: giờ tàu, bến đi, cách giữ vé và chuyến nối Hòn Sơn",
+  "title": "Vé tàu Rạch Giá đi Nam Du, Hòn Sơn và Hòn Tre",
   "category": "Tour Nam Du – Hòn Sơn – Tư vấn đoàn",
   "image": "ve-tau-nam-du-v2.jpg",
-  "summary": "Tàu cao tốc Rạch Giá – Nam Du khoảng 2 giờ 30 phút, Superdong chạy 2 chuyến mỗi chiều (07:30, 08:30 từ Rạch Giá). Bến đi, bến đến và lưu ý giữ vé cho đoàn.",
+  "summary": "Phân biệt ba tuyến Rạch Giá đi Nam Du, Hòn Sơn và Hòn Tre. Tra lịch theo ngày và giá từng chiều. Nhắn Zalo 0902 898 726.",
   "body": "",
   "published_at": "2026-10-19",
   "content": [
     {
       "type": "h2",
-      "text": "Lịch tàu Rạch Giá – Nam Du và Rạch Giá – Hòn Sơn"
+      "text": "Từ Rạch Giá, chọn đúng đảo trước khi đặt vé"
     },
     {
       "type": "p",
-      "text": "Tàu cao tốc xuất phát ở cảng Rạch Giá, số 40 Nguyễn Công Trứ, phường Rạch Giá, tỉnh An Giang. Kiểm đúng hãng tàu, cầu cảng trên vé và giờ làm thủ tục. Lịch có thể thay đổi theo thời tiết và điều kiện vận hành."
+      "text": "Giá thực tế tùy tuyến, ngày khởi hành, chiều đi và phí theo vé. Gửi ngày đi, ngày về và tên đảo để TodayTourist kiểm tra cùng hãng. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "html",
-      "html": "<table><caption>Lịch và giá tham khảo đối chiếu ngày 07/12/2026</caption><thead><tr><th>Tuyến</th><th>Từ Rạch Giá</th><th>Từ đảo về Rạch Giá</th><th>Thời gian đi tàu</th><th>Giá tham khảo</th></tr></thead><tbody><tr><td>Rạch Giá – Nam Du</td><td>07:30 hoặc 08:30</td><td>11:00 hoặc 11:50</td><td>2 giờ đến 2 giờ 30 phút</td><td>Khoảng 500.000đ khứ hồi, hạng phổ thông</td></tr><tr><td>Rạch Giá – Hòn Sơn</td><td>06:35</td><td>12:00</td><td>1 giờ 15 phút đến 1 giờ 30 phút</td><td>Khoảng 140.000–170.000đ/người lớn/chiều</td></tr></tbody></table>"
+      "html": "<p>Bến đi nằm tại khu cảng Rạch Giá, tỉnh An Giang. Nam Du, Hòn Sơn và Hòn Tre là ba điểm đến khác nhau. Hãy kiểm tra đảo, bến cập và từng chiều đi về trên vé. Bảng dưới là giá tham khảo người lớn một chiều do đại lý công bố cho tàu Superdong, chưa tính các khoản phí phát sinh nếu có. Đối chiếu ngày 12/12/2026.</p>"
+    },
+    {
+      "type": "html",
+      "html": "<table>\n<thead>\n<tr class=\"header\">\n<th>Tuyến</th>\n<th>Bến cập</th>\n<th style=\"text-align: right;\">Giá tham khảo một chiều</th>\n<th>Nguồn lịch và giá</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>Rạch Giá – Nam Du</td>\n<td>Cảng Nam Du, Hòn Củ Tron (Hòn Lớn)</td>\n<td style=\"text-align: right;\">Từ 245.455đ</td>\n<td><a href=\"https://online.superdong.com.vn/Home/ScheduleBoat\">Lịch khung Superdong</a>, <a href=\"https://veve.vn/khoi-hanh-tu/cang-rach-gia/\">giá đại lý</a></td>\n</tr>\n<tr class=\"even\">\n<td>Rạch Giá – Hòn Sơn</td>\n<td>Bến Bãi Nhà, Hòn Sơn (Lại Sơn)</td>\n<td style=\"text-align: right;\">Từ 157.091đ</td>\n<td><a href=\"https://online.superdong.com.vn/Home/ScheduleBoat\">Lịch khung Superdong</a>, <a href=\"https://veve.vn/khoi-hanh-tu/cang-rach-gia/\">giá đại lý</a></td>\n</tr>\n<tr class=\"odd\">\n<td>Rạch Giá – Hòn Tre</td>\n<td>Cầu cảng Hòn Tre</td>\n<td style=\"text-align: right;\">Từ 78.545đ</td>\n<td><a href=\"https://ferry.com.vn/product/ve-tau-rach-gia-hon-tre/\">Lịch và vé tham khảo của đại lý</a>, <a href=\"https://www.baolau.com/vi/s/rach-gia/hon-tre/boat\">đối chiếu Baolau</a></td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "type": "h3",
+      "text": "Khung giờ tham khảo"
+    },
+    {
+      "type": "html",
+      "html": "<ul>\n<li>Nam Du. Bảng lịch Superdong có mốc đi 07:30, 08:30 và mốc về 11:00, 11:50.</li>\n<li>Hòn Sơn. Bảng lịch Superdong có mốc đi 06:35 và về 12:00.</li>\n<li>Hòn Tre. Đại lý có ghi mốc đi 06:35 và về 12:50. Kiểm tra chuyến theo ngày trên kênh đặt vé trước khi sắp xe nối tuyến.</li>\n</ul>"
+    },
+    {
+      "type": "html",
+      "html": "<p>Nếu muốn đi cả Nam Du và Hòn Sơn, kiểm tra và đặt riêng <strong>chặng nối Hòn Sơn – Nam Du</strong> theo thứ tự hành trình. Phú Quốc Express thông báo đang chuẩn bị khai thác trở lại tuyến Rạch Giá – Hòn Sơn – Nam Du. Hãng chưa nêu ngày chạy lại chính thức ở thời điểm đối chiếu, nên chưa dùng bảng ECO cũ để chào vé. Xem <a href=\"https://phuquocexpress.com/dat-ve-tau-di-dao-nam-du\">thông báo và thông tin tuyến của Phú Quốc Express</a>.</p>"
+    },
+    {
+      "type": "html",
+      "html": "<p><a href=\"https://zalo.me/0902898726\">Nhắn Zalo TodayTourist 0902 898 726 để tra từng chiều và tình trạng chỗ</a></p>"
     },
     {
       "type": "p",
-      "text": "Giờ chạy theo <a href=\"https://online.superdong.com.vn/Home/ScheduleBoat\">lịch Superdong</a>. Cước tham khảo và thời gian theo cẩm nang <a href=\"https://phuquocexpress.com/5-kinh-nghiem-du-lich-nam-du\">Nam Du</a>, <a href=\"https://phuquocexpress.com/du-lich-dao-hon-son\">Hòn Sơn</a> và <a href=\"https://phuquocexpress.com/ben-cang-rach-gia\">thông tin cảng Rạch Giá</a> của Phú Quốc Express. Kiểm tra chuyến, cước và chỗ trống trên hệ thống của hãng đã chọn trước khi thanh toán."
-    },
-    {
-      "type": "html",
-      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Vé tàu cần được kiểm tra cho đúng tuyến, ngày và chiều đi về. Khách muốn kết hợp hai đảo còn phải xác nhận chặng nối. Lịch nhìn thấy trên Internet chỉ giúp tham khảo trước khi đối chiếu chuyến thực tế.</span></p></blockquote>"
+      "text": "Xem thêm <a href=\"/vi/tours/tour-nam-du-2n2d/\">tour Nam Du 2N2Đ</a> và <a href=\"/vi/tours/tour-hon-son-2n2d/\">tour Hòn Sơn 2N2Đ</a>."
     },
     {
       "type": "h2",
@@ -89,51 +105,11 @@
     },
     {
       "type": "h3",
-      "text": "<strong>Giá vé tàu Rạch Giá – Nam Du bao nhiêu?</strong>"
-    },
-    {
-      "type": "p",
-      "text": "Cẩm nang Phú Quốc Express ước tính khoảng 500.000đ khứ hồi hạng phổ thông. Tra <a href=\"https://online.superdong.com.vn/\">hệ thống đặt vé Superdong</a> hoặc hệ thống của hãng đã chọn để biết giá theo ngày và đối tượng hành khách."
-    },
-    {
-      "type": "h3",
       "text": "<strong>Mỗi ngày có mấy chuyến tàu Rạch Giá – Nam Du?</strong>"
     },
     {
       "type": "p",
       "text": "Lịch Superdong đối chiếu ngày 07/12/2026 ghi 07:30 và 08:30 chiều đi, 11:00 và 11:50 chiều về. Chọn ngày trên hệ thống hãng để kiểm tra chuyến còn khai thác."
-    },
-    {
-      "type": "h3",
-      "text": "Giá vé tàu Rạch Giá – Hòn Sơn tính một chiều hay khứ hồi?"
-    },
-    {
-      "type": "p",
-      "text": "Cẩm nang Phú Quốc Express ghi khoảng 140.000–170.000đ/người lớn cho một chiều tàu cao tốc. Kiểm tra cả chiều đi và chiều về để tính tổng tiền vé."
-    },
-    {
-      "type": "h2",
-      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Tư vấn cùng TodayTourist</span></strong>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Mr Anh Văn tiếp nhận yêu cầu cho công ty, cơ quan, xí nghiệp, đoàn thể, nhóm và gia đình từ Biên Hòa, Đồng Nai, TP.HCM. Hãy gửi ngày đi, số người, điểm đón, ngân sách và nhu cầu phòng, ăn uống, hoạt động chung. TodayTourist tư vấn lựa chọn và kiểm tra dịch vụ để báo giá theo đoàn; việc giữ chỗ chỉ xác nhận theo điều kiện được thống nhất.</span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"tel:0902898726\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Gọi tư vấn: 0902.898.726 – Mr Anh Văn</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Zalo: 0902.898.726 (Today Tourist)</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Địa chỉ: Số 80 Đặng Nguyên, Khu phố 29, Phường Long Bình, TP. Đồng Nai.</span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">TODAYTOURIST – CÙNG BẠN ĐI KHẮP NĂM CHÂU</span>"
     },
     {
       "type": "h2",
@@ -150,35 +126,8 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-nam-du/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Tour Nam Du: chọn hành trình biển đảo theo nhu cầu của đoàn</span></u></strong></a></span>"
-    },
-    {
-      "type": "h2",
-      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Tham khảo và trao đổi</span></strong>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Xem lịch và phần dịch vụ tại trang tour dưới đây. Giá, chỗ, ngày khởi hành và phần bổ sung cần xác nhận theo chuyến.</span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-nam-du-2n2d/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Tour Nam Du 2 ngày 2 đêm — TodayTourist</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-hon-son-2n2d/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Tour Hòn Sơn 2 ngày 2 đêm — TodayTourist</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">📍 <strong>Công ty TNHH Du lịch Ngày Hôm Nay (Today Tourist)</strong><br>🏠 Số 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.</span>"
-    },
-    {
-      "type": "h3",
-      "text": "<strong>Nguồn đối chiếu và cập nhật</strong>"
-    },
-    {
-      "type": "p",
-      "text": "Đối chiếu ngày 07/12/2026. Các nguồn chính thức được gắn dưới bảng lịch và giá vé."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Vé tàu Rạch Giá đi Nam Du, Hòn Sơn và Hòn Tre"
 }

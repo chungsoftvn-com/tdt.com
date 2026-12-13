@@ -18,6 +18,7 @@
 import { getContent, getDestination, href } from '@/lib/content.js';
 import { absUrl } from '@/lib/seo.js';
 import BaseLayout from './BaseLayout.astro';
+import HandoffCover from './HandoffCover.astro';
 import PageHero from './PageHero.astro';
 import RichContent from './RichContent.astro';
 import SectionHeading from './SectionHeading.astro';
@@ -64,6 +65,7 @@ const itemListLd = d.tours.length
   jsonLd={itemListLd ? [itemListLd] : []}
 >
   <PageHero kicker={d.hero_kicker} title={d.hero_title} text={d.hero_text} />
+    <HandoffCover lang={lang} page={page} />
 
   {
     d.intro.length > 0 && (

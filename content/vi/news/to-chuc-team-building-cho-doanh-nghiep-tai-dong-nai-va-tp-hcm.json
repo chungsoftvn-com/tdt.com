@@ -3,7 +3,7 @@
   "title": "Tổ chức Team Building cho doanh nghiệp tại Đồng Nai và TP.HCM",
   "category": "Sự kiện & Teambuilding",
   "image": "to-chuc-team-building-cho-doanh-nghiep-tai-dong-nai-va-tp-hcm-v2.jpg",
-  "summary": "Tổ chức team building: chọn chương trình, phạm vi dịch vụ và cách chuẩn bị cho doanh nghiệp tại Đồng Nai, TP.HCM. Tư vấn cùng TodayTourist.",
+  "summary": "Gợi ý kịch bản Team Building cho doanh nghiệp, chia đội, chọn địa điểm và dự toán theo đoàn. Nhắn Zalo 0902 898 726.",
   "body": "",
   "published_at": "2026-10-16",
   "content": [
@@ -80,6 +80,18 @@
     },
     {
       "type": "h2",
+      "text": "Tham khảo dịch vụ và chương trình theo đoàn"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"/vi/doi-tac/\">Khách hàng TodayTourist đã phục vụ</a>",
+        "<a href=\"/vi/tin-tuc/family-day-ngay-hoi-gia-dinh-danh-cho-doanh-nghiep/\">Kịch bản Family Day cho doanh nghiệp</a>",
+        "<a href=\"/vi/to-chuc-team-building/\">Tổ chức Team Building theo quy mô đoàn</a>"
+      ]
+    },
+    {
+      "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
     },
     {
@@ -151,5 +163,6 @@
       "text": "Doanh nghiệp cần hoạt động theo mục tiêu và ngân sách có thể xem <a href=\"/vi/to-chuc-team-building/\"><strong><u>tổ chức team building Đồng Nai</u></strong></a>. Lịch đi, điểm đón và dịch vụ được xác nhận theo chương trình đã chọn."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tổ chức Team Building doanh nghiệp tại TP. Đồng Nai, TP.HCM"
 }

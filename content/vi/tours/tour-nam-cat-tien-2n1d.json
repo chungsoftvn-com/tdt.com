@@ -1,13 +1,13 @@
 {
   "slug": "tour-nam-cat-tien-2n1d",
-  "name": "Tour Nam Cát Tiên 2 Ngày 1 Đêm từ Đồng Nai – Vườn quốc gia, Cao nguyên Rừng Giá Tỵ",
+  "name": "Tour Nam Cát Tiên 2 ngày 1 đêm từ TP. Đồng Nai – nghỉ dưỡng, khám phá rừng",
   "region": "domestic",
   "region_name": "Đông Nam Bộ",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 1 đêm",
   "price": "3.090.000đ/khách",
   "image": "nam-cat-tien-2-ngay-1-dem.jpg",
-  "desc": "Trải nghiệm thiên nhiên Nam Cát Tiên 2 ngày 1 đêm. Gọi/Zalo 0902 898 726 để nhận lịch trình, báo giá và tư vấn hoạt động phù hợp.",
+  "desc": "Trải nghiệm thiên nhiên Nam Cát Tiên 2 ngày 1 đêm. Gọi/Zalo 0902 898 726 để nhận lịch trình, báo giá và tư vấn hoạt động phù hợp. Nhắn Zalo 0902 898 726 để kiểm tra lịch.",
   "highlights": [
     "Xe đón tận nơi khu vực Biên Hòa, đi về gọn trong 2 ngày 1 đêm",
     "Ghé làng bè La Ngà, đá Ba Chồng và Suối Mơ trên đường đi",
@@ -44,7 +44,7 @@
     },
     {
       "type": "p",
-      "text": "Xác nhận ngày đi và điểm đón qua <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a>."
+      "text": "Xác nhận ngày đi và điểm đón qua <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "p",
@@ -222,6 +222,14 @@
     },
     {
       "type": "p",
+      "text": "<strong>Giá trẻ em tính thế nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé"
+    },
+    {
+      "type": "p",
       "text": "<strong>Đi cùng người muốn nghỉ dưỡng và người muốn trekking thì cần hỏi gì?</strong>"
     },
     {
@@ -310,7 +318,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Trẻ em:</strong> Trẻ 5–9 tuổi tính theo dịch vụ thực tế; dưới 5 tuổi miễn phí khi ngủ chung và không chiếm ghế; từ 10 tuổi tính người lớn."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé"
     },
     {
       "type": "p",
@@ -321,5 +329,6 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Nam Cát Tiên 2N1Đ từ TP. Đồng Nai | Lịch trình và giá"
 }

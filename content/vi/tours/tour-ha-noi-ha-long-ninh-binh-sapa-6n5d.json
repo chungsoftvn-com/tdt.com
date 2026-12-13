@@ -5,9 +5,9 @@
   "region_name": "Miền Bắc",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "6 ngày 5 đêm",
-  "price": "9.690.000đ/khách",
+  "price": "Từ 5.890.000đ/khách",
   "image": "từ-vịnh-xanh-đến-mây-ngàn-4.webp",
-  "desc": "Tour Hà Nội – Hạ Long – Ninh Bình – Sapa 6 ngày 5 đêm bay từ TP.HCM: Fansipan, Vịnh Hạ Long, Tràng An, Bái Đính. Giá 6.990.000đ (chưa gồm vé máy bay).",
+  "desc": "Từ 5.890.000đ/khách với Gói 1 Tiêu chuẩn, chưa gồm vé máy bay. Tour Hà Nội – Hạ Long – Ninh Bình – Sapa 6 ngày 5 đêm bay từ TP.HCM: Fansipan, Vịnh Hạ Long, Tràng An, Bái Đính.",
   "highlights": [
     "Bay thẳng từ TP.HCM ra Hà Nội, xe đón tận nơi Biên Hòa ra sân bay Tân Sơn Nhất",
     "Chinh phục đỉnh Fansipan cao 3.143m bằng cáp treo, dạo Bản Cát Cát của người H'Mông",
@@ -20,19 +20,19 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Giá tour – chọn gói phù hợp"
+      "text": "Bảng giá 5 gói tour"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>9.690.000đ/khách</strong>. Gói nào cũng có: Vé máy bay khứ hồi ngày thường; xe Biên Hòa/TP.HCM–sân bay và xe tuyến; khách sạn 3 sao 5 đêm; ăn theo lịch; vé Fansipan, Hạ Long, Tràng An, Bái Đính; HDV, bảo hiểm, khăn–nón–nước.."
+      "text": "Gói nào cũng có: Xe Biên Hòa/TP.HCM–sân bay và xe tuyến; khách sạn theo gói 5 đêm; ăn theo lịch; vé Fansipan, Hạ Long, Tràng An, Bái Đính; HDV, bảo hiểm, khăn–nón–nước.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>9.690.000đ</div></td><td><div>Khám phá Đông Bắc</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>10.050.000đ</div></td><td><div>Buffet trên Fansipan</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>10.270.000đ</div></td><td><div>Tàu Mường Hoa</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 11.350.000 – 11.550.000đ/khách<br>Xe 29 chỗ: 11.150.000 – 11.350.000đ/khách<br>Xe 45 chỗ: 10.950.000 – 11.150.000đ/khách (đã gồm vé máy bay)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><caption>Giá áp dụng cho người lớn</caption><thead><tr><th scope=\"col\">Lựa chọn</th><th scope=\"col\">Giá/khách</th><th scope=\"col\">Điều kiện vé</th></tr></thead><tbody><tr><th scope=\"row\"><strong>Gói 1 – Tiêu chuẩn</strong></th><td><strong>5.890.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 2 – Nâng cao</strong><br>Khách sạn 3 sao</th><td><strong>6.490.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 3 – Cao cấp</strong><br>Khách sạn 4 sao</th><td><strong>7.390.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 4 – Trọn gói kèm vé</strong></th><td><strong>Từ 8.990.000đ</strong></td><td>Trọn gói kèm vé (tham khảo)</td></tr><tr><th scope=\"row\"><strong>Gói 5 – Linh động / Đoàn riêng</strong></th><td><strong>Báo giá qua Zalo 0902 898 726</strong></td><td>Trọn gói kèm vé (tham khảo) theo yêu cầu</td></tr></tbody></table><p style=\"margin-top:12px\"><a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\" style=\"display:inline-block;background-color:#0054cc;color:#ffffff;padding:14px 16px;border-radius:8px;text-decoration:none;font-weight:700\">Nhắn Zalo TodayTourist 0902 898 726</a></p><p>Gửi ngày đi và số khách để TodayTourist kiểm tra giờ bay, giờ tàu và chốt vé theo giá hãng thực tế.</p>"
     },
     {
       "type": "p",
-      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+      "text": "Gói 1–3 chưa bao gồm vé. Với Gói 4–5, TodayTourist xác nhận chặng, giờ và giá vé theo hãng trước khi chốt. Tiêu chuẩn lưu trú theo gói đã chọn."
     },
     {
       "type": "p",
@@ -265,11 +265,11 @@
     },
     {
       "type": "p",
-      "text": "📌 Đặt cọc 30–50% khi đăng ký; riêng vé máy bay (tính riêng ngoài giá tour) xuất ngay khi có đủ thông tin, không hoàn không đổi theo quy định hãng"
+      "text": "📌 Đặt cọc 30–50% khi đăng ký. Gói 1–3 chưa bao gồm vé máy bay và vé tàu hỏa khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay hoặc ga tàu. Điều kiện xuất, đổi và hoàn vé theo quy định của hãng."
     },
     {
       "type": "p",
-      "text": "📌 Giá vé máy bay biến động theo ngày bay và được tính riêng ngoài giá tour; giá tour có thể điều chỉnh theo thời điểm khởi hành, công ty báo giá cụ thể khi nhận đăng ký"
+      "text": "📌 Giá vé máy bay biến động theo ngày bay và tính riêng khi chọn Gói 1–3; giá tour có thể điều chỉnh theo thời điểm khởi hành, công ty báo giá cụ thể khi nhận đăng ký"
     },
     {
       "type": "p",
@@ -313,7 +313,7 @@
     },
     {
       "type": "p",
-      "text": "✅ <strong>Tùy chọn phương tiện:</strong> máy bay, tàu hỏa hoặc xe giường nằm theo ngân sách và thời gian của đoàn"
+      "text": "✅ <strong>Tùy chọn phương tiện:</strong> máy bay, tàu hỏa hoặc xe giường nằm theo ngân sách và thời gian của đoàn. Nếu chọn phương án này, vé máy bay hoặc vé tàu hỏa tính riêng theo giá hãng."
     },
     {
       "type": "p",
@@ -337,7 +337,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Giá tour đã gồm vé máy bay và cáp treo Fansipan chưa?</strong> Giá tour chưa gồm vé máy bay (vé tính riêng theo hãng bay, giờ bay và thời điểm đặt; Today Tourist báo giá vé cụ thể khi khách chốt ngày đi), đã gồm cáp treo Fansipan. Hành lý ký gửi vượt mức theo quy định hãng và tàu hỏa leo núi Mường Hoa là chi phí tự túc."
+      "text": "<strong>Giá tour tính thế nào với vé máy bay và cáp treo Fansipan?</strong> Gói 1–3 chưa bao gồm vé máy bay và vé tàu hỏa khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay hoặc ga tàu. Đã gồm cáp treo Fansipan. Hành lý ký gửi theo điều kiện vé."
     },
     {
       "type": "p",
@@ -353,7 +353,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Bé dưới 5 tuổi đi tour thế nào?</strong> Giá theo chính sách hãng bay cộng phụ thu mặt đất, quý khách liên hệ để được báo giá chính xác theo độ tuổi của bé."
+      "text": "<strong>Giá trẻ em tính thế nào?</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay và vé tàu hỏa của bé tính theo quy định của hãng và gói đã chọn. Trẻ từ 5 đến dưới 10 tuổi tính 75% giá người lớn cho chương trình tham quan, ăn uống và lưu trú. Vé Fansipan, tàu và điểm tham quan theo tuổi, chiều cao."
     },
     {
       "type": "p",
@@ -393,31 +393,15 @@
     },
     {
       "type": "h3",
-      "text": "📋 Chi tiết giá các gói"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Tiết kiệm – 9.690.000đ: Gói cơ bản – đủ dịch vụ chung",
-        "Tiêu chuẩn – 10.050.000đ: Thêm buffet trưa Fansipan (330.000đ).",
-        "Cao cấp – 10.270.000đ: Thêm tàu hỏa leo núi Mường Hoa khứ hồi (200.000đ)."
-      ]
+      "text": "Dịch vụ, giá trẻ em và phụ thu"
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Vé máy bay khứ hồi ngày thường; xe Biên Hòa/TP.HCM–sân bay và xe tuyến; khách sạn 3 sao 5 đêm; ăn theo lịch; vé Fansipan, Hạ Long, Tràng An, Bái Đính; HDV, bảo hiểm, khăn–nón–nước.."
+      "text": "<strong>Chưa bao gồm:</strong> VAT, hành lý ký gửi, chi phí cá nhân, đồ uống ngoài bữa, phụ thu phòng đơn. Gói 1–3 chưa bao gồm vé máy bay và vé tàu hỏa khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay hoặc ga tàu. Vé tàu hỏa Mường Hoa tính theo giá đơn vị khai thác và báo giá của gói."
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 11.350.000 – 11.550.000đ/khách · Xe 29 chỗ: 11.150.000 – 11.350.000đ/khách · Xe 45 chỗ: 10.950.000 – 11.150.000đ/khách (đã gồm vé máy bay). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> VAT, hành lý ký gửi, chi phí cá nhân, đồ uống ngoài bữa, phụ thu phòng đơn và chênh lệch vé bay theo ngày."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Trẻ em:</strong> 5–dưới 10 tuổi: 75% phần mặt đất; vé bay theo hãng; vé Fansipan, tàu và điểm tham quan theo tuổi, chiều cao."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay và vé tàu hỏa của bé tính theo quy định của hãng và gói đã chọn. Trẻ từ 5 đến dưới 10 tuổi tính 75% giá người lớn cho chương trình tham quan, ăn uống và lưu trú. Vé Fansipan, tàu và điểm tham quan theo tuổi, chiều cao."
     },
     {
       "type": "p",
@@ -428,5 +412,12 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "offer_terms": "Gói 1 Tiêu chuẩn, giá người lớn mỗi khách, chưa bao gồm vé máy bay hoặc vé tàu hỏa và chưa gồm VAT.",
+  "offer_package_prices": [
+    5890000,
+    6490000,
+    7390000
+  ],
+  "seo_title": "Tour Hà Nội – Hạ Long – Ninh Bình – Sapa 6 ngày 5 đêm – Fansipan từ Đồng Nai | Từ 5.890.000đ"
 }

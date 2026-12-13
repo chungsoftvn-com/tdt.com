@@ -4,6 +4,7 @@ import { getContent, getPartners } from '@/lib/content.js';
 import { richDoc } from '@/lib/rich.js';
 import BaseLayout from './BaseLayout.astro';
 import PageHero from './PageHero.astro';
+import RepresentativeCustomers from './RepresentativeCustomers.astro';
 
 interface Props {
   lang: string;
@@ -24,6 +25,9 @@ const partners = getPartners(lang);
     </section>
   )}
 
+  <div class="mx-auto max-w-5xl px-5 pt-10">
+    <RepresentativeCustomers />
+  </div>
   <section class="px-5 py-14 sm:py-16">
     <div class="mx-auto max-w-6xl">
       {partners.length === 0 ? (

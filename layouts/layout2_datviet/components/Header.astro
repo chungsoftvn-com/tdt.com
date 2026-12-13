@@ -121,7 +121,6 @@ const isActive = (url: string) => {
   return current === url || current.startsWith(url);
 };
 
-const tel = String(t.hotline || '').replace(/[^0-9+]/g, '');
 /**
  * Link mạng xã hội: `social_*` là URL thật; `footer_*` chỉ là NHÃN ("Facebook").
  * Kiểm tra phải bắt đầu bằng http(s) nếu không thì bỏ — tránh lỗi trước đây
@@ -151,7 +150,7 @@ const searchPlaceholder = t.header_search_placeholder;
   <div class="dv-topbar hidden lg:block">
     <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-1.5">
       <div class="flex items-center gap-3">
-        <span>{t.hotline_label}: <a class="font-bold" href={`tel:${tel}`}>{t.hotline}</a></span>
+        <a href="https://zalo.me/0902898726" data-cta="header" class="font-bold">Zalo TodayTourist 0902 898 726</a>
         <span class="dv-topbar-sep">|</span>
         <span>{t.email_label}: <a href={`mailto:${t.email}`}>{t.email}</a></span>
       </div>
@@ -277,7 +276,7 @@ const searchPlaceholder = t.header_search_placeholder;
   </div>
 
   {/* Menu mobile */}
-  <div data-mobile-menu class="dv-nav hidden px-5 pb-4 lg:hidden">
+  <div data-mobile-menu class="dv-nav hidden max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain px-5 pb-6 lg:hidden">
     <form action={href(lang, 'tim-tour')} method="get" class="flex pb-3 pt-3" role="search">
       <input
         type="search"

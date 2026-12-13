@@ -3,6 +3,7 @@
 // Page slugs come from the shared PAGE_SLUGS registry in src/lib/content.js.
 import { DEST_PAGES, LANGS, PAGE_SLUGS, getContent } from '@/lib/content.js';
 import { normalizeInternalLinks } from '@/lib/rich.js';
+import { LEGAL_PAGES } from '@/lib/december-site.js';
 import BaseLayout from '@/components/BaseLayout.astro';
 import AboutPage from '@/components/AboutPage.astro';
 import ToursPage from '@/components/ToursPage.astro';
@@ -19,7 +20,7 @@ import DestinationPage from '@/components/DestinationPage.astro';
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) =>
-    PAGE_SLUGS.map((page) => ({ params: { lang, page } })),
+    [...new Set([...PAGE_SLUGS, ...LEGAL_PAGES])].map((page) => ({ params: { lang, page } })),
   );
 }
 
@@ -64,6 +65,7 @@ const Rich = t && t.landing && t.landing.enabled === true ? ServiceLanding : Ric
     {page === 'to-chuc-gala-dinner' && <Rich lang={lang} page="to-chuc-gala-dinner" />}
     {page === 'tour-hoc-sinh' && <Rich lang={lang} page="tour-hoc-sinh" />}
     {page === 'chinh-sach-bao-mat' && <Rich lang={lang} page="chinh-sach-bao-mat" />}
+    {LEGAL_PAGES.includes(page) && <RichPage lang={lang} page={page} />}
     {DEST_PAGES.includes(page) && <DestinationPage lang={lang} page={page} />}
   </>
 )}

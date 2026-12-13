@@ -2,6 +2,7 @@
 import { getContent, getDestination, getDestinationForTour, getTour, getTours, href } from '@/lib/content.js';
 import { richDoc } from '@/lib/rich.js';
 import { tourLd } from '@/lib/seo.js';
+import { tourDetails, ZALO_URL, ZALO_LABEL } from '@/lib/december-site.js';
 import TourReviews from '@/features/reviews/TourReviews.astro';
 import { relatedItems } from '@/features/discovery/article-tools.js';
 import BaseLayout from './BaseLayout.astro';
@@ -34,19 +35,19 @@ const others = [
   ...relatedItems(tour, getTours(lang).filter((x) => !sameSlugs.has(x.slug)), 3),
 ].slice(0, 3);
 const destHref = dest ? href(lang, dest.slug) : '';
-const phoneHref = `tel:${c.hotline.replace(/[^0-9]/g, '')}`;
-const zaloHref = `https://zalo.me/${c.zalo.replace(/[^0-9]/g, '')}`;
+const zaloHref = ZALO_URL;
+const pricing = getContent('vi', `tours/${tour.slug}`);
 const bookLink = `${href(lang, 'dat-tour')}?tour=${encodeURIComponent(slug)}`;
 ---
 
 <BaseLayout
   lang={lang}
   title={tour.name}
-  seoTitle={tour.seoTitle}
+  seoTitle={pricing?.offer_package_prices ? pricing.seo_title : tour.seoTitle}
   description={tour.desc}
   image={tour.image}
   type="product"
-  jsonLd={[tourLd(lang, tour)]}
+  jsonLd={tourDetails(tourLd(lang, tour), pricing?.offer_terms, pricing?.offer_package_prices)}
 >
   <!-- Tour hero -->
   <section class="relative overflow-hidden bg-ink px-5 py-20 text-sand sm:py-28">
@@ -56,6 +57,9 @@ const bookLink = `${href(lang, 'dat-tour')}?tour=${encodeURIComponent(slug)}`;
         alt=""
         class="h-full w-full object-cover opacity-40"
         loading="eager"
+        fetchpriority="high"
+        width="1600"
+        height="900"
         decoding="async"
       />
       <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/40" />
@@ -82,18 +86,18 @@ const bookLink = `${href(lang, 'dat-tour')}?tour=${encodeURIComponent(slug)}`;
       <p class="mt-3 text-sm text-sand/90">Giá hiển thị là mức tham khảo; báo giá chính thức được xác nhận theo ngày đi, số khách, điểm đón và dịch vụ.</p>
       <div data-reveal style="--reveal-delay:0.18s" class="mt-8 flex flex-wrap items-center justify-center gap-3">
         <a
-          href={bookLink}
+          href={zaloHref}
+          data-cta="hero"
           class="inline-flex min-h-12 items-center gap-2 rounded-full bg-accent px-7 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97]"
         >
-          {c.cta_book}
+          {ZALO_LABEL}
           <Icon name="arrow-right" class="h-4 w-4" />
         </a>
         <a
-          href={phoneHref}
+          href={bookLink}
           class="inline-flex min-h-12 items-center gap-2 rounded-full border border-sand/40 px-7 py-3 text-sm font-semibold text-sand transition-colors hover:bg-sand hover:text-ink"
         >
-          <Icon name="phone" class="h-4 w-4" />
-          {c.cta_call}
+          {c.cta_book}
         </a>
       </div>
     </div>
@@ -158,15 +162,6 @@ const bookLink = `${href(lang, 'dat-tour')}?tour=${encodeURIComponent(slug)}`;
           <p class="mt-2 text-sm text-sand/80">{tour.name}</p>
           <ul class="mt-5 space-y-3 text-sm">
             <li class="flex items-start gap-2.5">
-              <Icon name="phone" class="mt-0.5 h-4 w-4 shrink-0 text-accent-pale" />
-              <span>
-                {c.hotline_label}:{' '}
-                <a href={phoneHref} class="font-semibold text-white hover:underline">
-                  {c.hotline}
-                </a>
-              </span>
-            </li>
-            <li class="flex items-start gap-2.5">
               <Icon name="zalo" class="mt-0.5 h-4 w-4 shrink-0 text-accent-pale" />
               <a href={zaloHref} target="_blank" rel="noopener noreferrer" class="hover:underline">
                 {c.zalo_label}: {c.zalo}
@@ -200,6 +195,7 @@ const bookLink = `${href(lang, 'dat-tour')}?tour=${encodeURIComponent(slug)}`;
     <div class="mx-auto max-w-6xl rounded-2xl border border-ink/10 bg-paper p-6">
       <h2 class="font-display text-2xl text-ink">{c.tour_terms_title}</h2>
       <div class="mt-3 text-sm leading-relaxed text-ink-soft" set:html={richDoc(c.tour_terms_body)} />
+      <p class="mt-3 text-sm"><a class="underline" href="/vi/chinh-sach-dat-coc-doi-huy-hoan-tien/">Chính sách đặt cọc, đổi, hủy và hoàn tiền</a></p>
     </div>
   </section>
 

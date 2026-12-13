@@ -1,21 +1,22 @@
 {
   "title": "Thuê xe 45 chỗ, giường nằm Biên Hòa – Đồng Nai, TP.HCM: thêm xe 29, 16 chỗ",
   "hero_kicker": "Cho thuê xe",
-  "hero_title": "Thuê xe 45 chỗ, giường nằm Biên Hòa – Đồng Nai, TP.HCM",
-  "hero_text": "Xe 45 chỗ và xe giường nằm đón tại Biên Hòa, TP.HCM đi Vũng Tàu, Phan Thiết, Đà Lạt, Nha Trang, miền Tây; có thêm xe 29 và 16 chỗ. Tư vấn lịch trình, báo giá nhanh: gọi 0913 787 647 hoặc Zalo 0902 898 726.",
+  "hero_title": "Thuê xe du lịch TP. Đồng Nai – xe 47 chỗ chính chủ, xe 16–45 chỗ và giường nằm",
+  "hero_text": "TodayTourist trực tiếp sở hữu và bố trí xe 47 chỗ Kim Long 99, Thaco Cruizer 120-47. Có thêm xe 16, 29, 45 chỗ và xe giường nằm theo nhu cầu đoàn.",
   "landing": {
     "enabled": true,
     "show_placeholders": false,
     "service": "thue-xe",
     "service_name": "Thuê xe",
     "kicker": "Cho thuê xe có tài xế",
-    "h1": "Thuê xe du lịch 16, 29, 45 chỗ & xe giường nằm",
+    "h1": "Thuê xe du lịch TP. Đồng Nai – xe 47 chỗ chính chủ, xe 16–45 chỗ và giường nằm",
     "area": "Biên Hòa – Đồng Nai – TP.HCM",
-    "lead": "Đi tour, đưa đón đoàn, công tác hoặc hành trình riêng? Gửi ngày đi, tuyến đường và số khách để TodayTourist tư vấn loại xe và báo giá phù hợp.",
+    "lead": "TodayTourist trực tiếp sở hữu và bố trí xe 47 chỗ Kim Long 99, Thaco Cruizer 120-47. Có thêm xe 16, 29, 45 chỗ và xe giường nằm theo nhu cầu đoàn.",
     "trust": [
       "Xe riêng theo đoàn, không ghép khách",
       "Có hợp đồng, báo giá rõ khoản gồm / chưa gồm",
-      "Đón tại Biên Hòa, TP. Đồng Nai và TP.HCM"
+      "Đón tại Biên Hòa, TP. Đồng Nai và TP.HCM",
+      "Xe 47 chỗ Kim Long 99 và Thaco Cruizer 120-47 đứng tên pháp nhân TodayTourist"
     ],
     "hero_image": "/content/vi/images/thue-xe-doi-xe-todaytourist.webp",
     "hero_alt": "Đội xe du lịch TodayTourist xếp hàng đón đoàn khách doanh nghiệp",
@@ -188,9 +189,22 @@
     "privacy_url": "/vi/chinh-sach-bao-mat/",
     "success_text": "Đã nhận yêu cầu. TodayTourist sẽ liên hệ lại theo số điện thoại anh/chị để lại.",
     "end_cta_title": "Nhận báo giá riêng cho đoàn",
-    "zalo_phone": "0902 898 726"
+    "zalo_phone": "0902 898 726",
+    "price_short": true
   },
   "content": [
+    {
+      "type": "h2",
+      "text": "Thuê xe 47 chỗ chính chủ tại TP. Đồng Nai"
+    },
+    {
+      "type": "p",
+      "text": "Kim Long 99 và Thaco Cruizer 120-47 là xe đời mới đứng tên CÔNG TY TNHH DU LỊCH NGÀY HÔM NAY. TodayTourist trực tiếp bố trí xe cho khách đặt hai dòng này, không qua trung gian."
+    },
+    {
+      "type": "p",
+      "text": "Giá thực tế theo điểm đón, ngày khởi hành, số ngày và loại xe. Gửi điểm đón, điểm trả, giờ dự kiến và số khách để kiểm tra phương án. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>. Xem <a href=\"/vi/about/\">hồ sơ pháp lý và đội xe TodayTourist</a>."
+    },
     {
       "type": "h2",
       "text": "Thuê xe du lịch 45 chỗ, giường nằm Biên Hòa – Đồng Nai, TP.HCM"
@@ -451,7 +465,36 @@
     },
     {
       "type": "h2",
+      "text": "Thuê xe cho tour biển, xe nối cảng và chương trình doanh nghiệp"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"/vi/tin-tuc/di-con-dao-qua-tran-de-xe-noi-tuyen-tau-va-thoi-gian-nghi/\">Xe nối cảng Trần Đề đi Côn Đảo</a>",
+        "<a href=\"/vi/tours/tour-phan-thiet-2n1d/\">Tour Phan Thiết – Mũi Né 2 ngày 1 đêm</a>",
+        "<a href=\"/vi/tours/tour-vung-tau-1-ngay/\">Tour Vũng Tàu 1 ngày</a>",
+        "<a href=\"/vi/tin-tuc/family-day-ngay-hoi-gia-dinh-danh-cho-doanh-nghiep/\">Family Day cho doanh nghiệp</a>"
+      ]
+    },
+    {
+      "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
+    },
+    {
+      "type": "h3",
+      "text": "Thuê xe 29 chỗ từ Biên Hòa đi Phan Thiết – Mũi Né 2N1Đ giá bao nhiêu?"
+    },
+    {
+      "type": "p",
+      "text": "Từ 7–8 triệu đồng/xe, khứ hồi từ Biên Hòa, chưa VAT, ăn nghỉ tài xế và phí bến bãi. Nhắn Zalo 0902 898 726 để nhận giá theo ngày và điểm đón."
+    },
+    {
+      "type": "h3",
+      "text": "Thuê xe 45 chỗ từ Biên Hòa đi Vũng Tàu 1 ngày giá bao nhiêu?"
+    },
+    {
+      "type": "p",
+      "text": "Từ 5,5–6 triệu đồng/xe, khứ hồi từ Biên Hòa, chưa VAT. Gồm xe, nhiên liệu, tài xế và cầu đường. Ăn nghỉ tài xế do đoàn lo hoặc tính thêm 500.000đ/ngày. Vé tham quan và phí bến bãi tính riêng."
     },
     {
       "type": "h3",

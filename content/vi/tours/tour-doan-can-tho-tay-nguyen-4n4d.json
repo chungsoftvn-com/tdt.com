@@ -1,13 +1,13 @@
 {
   "slug": "tour-doan-can-tho-tay-nguyen-4n4d",
-  "name": "Tour đoàn Tây Nguyên 4N4Đ từ Cần Thơ",
+  "name": "Tour đoàn Cần Thơ – Tây Nguyên 4 ngày 4 đêm",
   "region": "domestic",
   "region_name": "Tây Nguyên",
   "departure": "Cần Thơ",
   "duration": "4 ngày 4 đêm",
-  "price": "Liên hệ",
+  "price": "4.590.000đ/khách",
   "image": "tour-doan-can-tho-tay-nguyen-4n4d-v2.jpg",
-  "desc": "Tour đoàn Tây Nguyên 4N4Đ từ Cần Thơ. Liên tuyến Pleiku, Măng Đen, Buôn Ma Thuột và Tà Đùng với một đêm đi xe và ba đêm lưu trú. Liên hệ 0913 787 647.",
+  "desc": "Đi Pleiku, Măng Đen, Buôn Ma Thuột và Tà Đùng, gồm một đêm xe và ba đêm lưu trú. Giá từ 4.590.000đ/khách. Nhắn Zalo 0902 898 726.",
   "highlights": [
     "Biển Hồ Pleiku và Nhà thờ Gỗ Kon Tum",
     "Một buổi khám phá Măng Đen",
@@ -24,12 +24,20 @@
       "text": "📅 <strong>Thời gian:</strong> 4 ngày 4 đêm. Khởi hành theo ngày đoàn chọn."
     },
     {
+      "type": "p",
+      "text": "Giá tham khảo từ <strong>4.590.000đ/khách</strong>. Giá theo ngày đi, số khách, điểm đón và tiêu chuẩn dịch vụ được xác nhận bằng báo giá. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>"
+    },
+    {
       "type": "h3",
       "text": "🚍 ĐIỂM ĐÓN VÀ TRẢ KHÁCH"
     },
     {
       "type": "p",
       "text": "Đón và trả tại cổng đơn vị hoặc điểm hẹn ở khu vực trung tâm Cần Thơ. TodayTourist xác nhận địa chỉ và chỗ dừng phù hợp với loại xe của đoàn. Nếu xe không vào được cổng, hai bên thống nhất điểm đón gần nhất."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Báo giá xe theo vùng đón:</strong> Giá thực tế theo điểm đón, ngày khởi hành, loại xe và số điểm đón. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "p",
@@ -96,15 +104,17 @@
     {
       "type": "list",
       "items": [
-        "Giá tour: Liên hệ. Báo giá theo ngày đi, số khách, điểm đón và tiêu chuẩn dịch vụ.",
+        "Giá tour tham khảo từ 4.590.000đ/khách. Báo giá theo ngày đi, số khách, điểm đón và tiêu chuẩn dịch vụ.",
         "Xe, bữa ăn, vé, lưu trú nếu có và các hạng mục tổ chức riêng được xác nhận trong báo giá trước khi đặt.",
         "Chốt trước phương án xe và thời gian nghỉ trên chặng dài. Chặng Tà Đùng chỉ bố trí điểm ngắm hồ trên bờ trong chương trình dự kiến."
       ]
     },
     {
       "type": "p",
-      "text": "☎️ <strong>Tư vấn đoàn:</strong> Gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo 0902 898 726</a>. Gửi ngày đi, số khách, địa chỉ đón và giờ cần về để nhận báo giá."
+      "text": "☎️ <strong>Tư vấn đoàn:</strong> <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo 0902 898 726</a>. Gửi ngày đi, số khách, địa chỉ đón và giờ cần về để nhận báo giá."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour đoàn Cần Thơ – Tây Nguyên 4N4Đ | Từ 4.590.000đ",
+  "offer_terms": "Giá theo ngày đi, số khách, điểm đón và tiêu chuẩn dịch vụ được xác nhận bằng báo giá."
 }

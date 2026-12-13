@@ -1,13 +1,13 @@
 {
   "slug": "tour-nam-du-2n2d",
-  "name": "Tour Nam Du 2 Ngày 2 Đêm từ Đồng Nai – Đảo Củ Tron, Lặn Ngắm San Hô",
+  "name": "Tour Nam Du 2 ngày 2 đêm bằng xe giường nằm và tàu cao tốc",
   "region": "domestic",
   "region_name": "Biển đảo",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "2 ngày 2 đêm",
-  "price": "2.590.000đ/khách",
+  "price": "2.290.000đ/khách",
   "image": "tour-nam-du-2n2d-todaytourist.jpg",
-  "desc": "Tour Nam Du 2 ngày 2 đêm từ TP. Đồng Nai, đón tận nơi Biên Hòa: đảo Củ Tron, Hòn Mậu, BBQ hải sản. Giá 2.590.000đ. Hotline 0902 898 726.",
+  "desc": "Tour Nam Du 2 ngày 2 đêm bằng xe giường nằm và tàu cao tốc từ TP. Đồng Nai. Ba gói từ 2.290.000đ/khách. Nhắn Zalo 0902 898 726.",
   "highlights": [
     "Tắm biển Bãi Cây Mến – bãi biển đẹp nhất Nam Du",
     "Tàu tham quan Hòn Mậu – Hai Bờ Đập, lặn ngắm san hô",
@@ -19,20 +19,28 @@
   "itinerary": [],
   "content": [
     {
-      "type": "h3",
-      "text": "💰 Giá tour – chọn gói phù hợp"
+      "type": "h2",
+      "text": "Bảng giá tour Nam Du 2N2Đ theo tiêu chuẩn lưu trú"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>2.590.000đ/khách</strong>. Gói nào cũng có: Xe, tàu cao tốc Rạch Giá–Nam Du khứ hồi, 1 đêm lưu trú, xe máy, 2 sáng, 2 trưa, BBQ hải sản, tàu tham quan và lặn san hô, HDV, bảo hiểm, khăn, nón, nước.."
+      "text": "Giá áp dụng theo quy mô đoàn và ngày khởi hành. Mức thấp nhất từ <strong>2.290.000đ/khách</strong>."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>2.590.000đ</strong></div></td><td><div>Nam Du tiết kiệm</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>2.790.000đ</strong></div></td><td><div>BBQ hải sản nâng cấp</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>3.090.000đ</strong></div></td><td><div>Hải sản thượng hạng</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 2.740.000 – 3.020.000đ/khách<br>Xe 29 chỗ: 2.610.000 – 2.770.000đ/khách<br>Xe 45 chỗ: 2.590.000 – 2.660.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><caption>Giá tham khảo cho khách người lớn, chưa VAT</caption><thead><tr><th scope=\"col\">Gói tour</th><th scope=\"col\">Giá mỗi khách</th><th scope=\"col\">Lưu trú và dịch vụ</th></tr></thead><tbody><tr><th scope=\"row\">Gói 1 · Tiết kiệm</th><td>2.290.000đ</td><td>Nhà nghỉ máy lạnh, 4 khách/phòng. Tự túc bữa tối ngày về.</td></tr><tr><th scope=\"row\">Gói 2 · Tiêu chuẩn</th><td>2.590.000đ</td><td>Mini Hotel hoặc khách sạn 2 sao, 2–3 khách/phòng.</td></tr><tr><th scope=\"row\">Gói 3 · Nghỉ dưỡng</th><td>2.990.000đ</td><td>Khách sạn 3 sao hoặc resort sát biển, kèm cano theo gói xác nhận.</td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+      "text": "<strong>Đã bao gồm:</strong> Xe giường nằm chặng đường bộ, tàu cao tốc Rạch Giá – Nam Du khứ hồi, một đêm lưu trú trên đảo, xe máy tham quan theo lịch, 2 bữa sáng, 2 bữa trưa, BBQ đêm trên đảo, hướng dẫn viên, bảo hiểm, khăn, nón và nước."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Không bao gồm:</strong> VAT, tắm nước ngọt và chi tiêu cá nhân. Bữa tối ngày về tự túc với Gói Tiết kiệm. Với hai gói còn lại, kiểm tra báo giá nếu cần bố trí bữa tối ngày về."
+    },
+    {
+      "type": "p",
+      "text": "Xe riêng, đón ngoài tuyến hoặc nhiều điểm đón sẽ được báo theo điểm đón, ngày khởi hành và loại xe. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "h2",
@@ -40,7 +48,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Giá niêm yết:</strong> 2.590.000đ/khách. Giá áp dụng cho đoàn từ 20 khách ngoài dịp lễ, Tết. Khởi hành từ TP. Đồng Nai hoặc TP.HCM theo chương trình. Lịch dự kiến đón tối trước ngày tham quan, gồm một đêm trên xe và một đêm trên đảo. Vé tàu cao tốc khứ hồi Rạch Giá – Nam Du nằm trong chương trình."
+      "text": "Chương trình gồm một đêm trên xe, một đêm trên đảo và vé tàu cao tốc Rạch Giá – Nam Du khứ hồi. Chọn loại phòng theo bảng giá ở đầu trang."
     },
     {
       "type": "p",
@@ -48,7 +56,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Nam Du 2 ngày 2 đêm</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Tham quan Hòn Củ Tron, nghỉ một đêm trên đảo</div></td><td><div>2.590.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-hon-son-2n2d/\" target=\"_blank\" rel=\"noopener nofollow\">Hòn Sơn 2 ngày 2 đêm</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Chọn Hòn Sơn nếu điểm ưu tiên là Bãi Bàng</div></td><td><div>2.390.000đ/khách</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Nam Du 2 ngày 2 đêm</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Tham quan Hòn Củ Tron, nghỉ một đêm trên đảo</div></td><td><div>Từ 2.290.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-hon-son-2n2d/\" target=\"_blank\" rel=\"noopener nofollow\">Hòn Sơn 2 ngày 2 đêm</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Chọn Hòn Sơn nếu điểm ưu tiên là Bãi Bàng</div></td><td><div>2.390.000đ/khách</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -60,7 +68,7 @@
     },
     {
       "type": "p",
-      "text": "Hỏi giờ tập trung mới, chuyến tàu thay thế và cách xử lý dịch vụ nếu ảnh hưởng lịch về. Xem <a href=\"/vi/tin-tuc/ve-tau-nam-du/\" target=\"_blank\" rel=\"noopener nofollow\">lịch tham khảo Rạch Giá – Nam Du và Hòn Sơn</a> để chuẩn bị câu hỏi. Gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\">0913 787 647</a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
+      "text": "Hỏi giờ tập trung mới, chuyến tàu thay thế và cách xử lý dịch vụ nếu ảnh hưởng lịch về. Xem <a href=\"/vi/tin-tuc/ve-tau-nam-du/\" target=\"_blank\" rel=\"noopener nofollow\">lịch tham khảo Rạch Giá – Nam Du và Hòn Sơn</a> để chuẩn bị câu hỏi. <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Zalo TodayTourist 0902 898 726</a> để xác nhận lịch."
     },
     {
       "type": "p",
@@ -68,7 +76,7 @@
     },
     {
       "type": "p",
-      "text": "Một đêm ngủ trên xe, sáng ra đã lên tàu cao tốc ra quần đảo Nam Du. Hai ngày để tắm biển Bãi Cây Mến trong vắt, lặn ngắm san hô quanh Hòn Mậu, thưởng thức cháo Nhum ngay trên tàu và tự lái xe máy khám phá đảo Củ Tron."
+      "text": "Một đêm ngủ trên xe, sáng ra đã lên tàu cao tốc ra quần đảo Nam Du. Hai ngày để tắm biển Bãi Cây Mến trong vắt, lặn ngắm san hô quanh Hòn Mậu, thưởng thức cháo Nhum ngay trên tàu và tự lái xe máy khám phá đảo Củ Tron. Phương tiện tham quan hoặc cano tùy gói đã xác nhận."
     },
     {
       "type": "p",
@@ -76,15 +84,15 @@
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch đưa đón + tàu cao tốc khứ hồi Rạch Giá – Nam Du + xe máy tham quan đảo (2 người/xe)"
+      "text": "🚍 <strong>Phương tiện:</strong> xe giường nằm + tàu cao tốc khứ hồi Rạch Giá – Nam Du. Xe máy tham quan theo lịch trình."
     },
     {
       "type": "p",
-      "text": "🏨 <strong>Lưu trú:</strong> nhà nghỉ/khách sạn tại đảo Củ Tron"
+      "text": "🏨 <strong>Lưu trú:</strong> chọn tiêu chuẩn và số khách/phòng theo bảng gói."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – ghép đoàn hàng tuần, ghép từ 20 khách. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
+      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai hoặc TP.HCM. Ngày đi và điểm đón theo xác nhận. Nhóm nhỏ gửi số khách để nhận báo giá riêng."
     },
     {
       "type": "p",
@@ -190,7 +198,7 @@
     },
     {
       "type": "p",
-      "text": "🏠 <strong>Buổi chiều:</strong> Đoàn ra cảng, lên tàu cao tốc về lại Rạch Giá. Xe đưa đoàn khởi hành về lại TP. Đồng Nai / TP.HCM, dừng chân nghỉ ngơi tại khu vực Tiền Giang/Đồng Tháp (ăn tối tự túc)."
+      "text": "🏠 <strong>Buổi chiều:</strong> Đoàn ra cảng, lên tàu cao tốc về lại Rạch Giá. Xe đưa đoàn khởi hành về lại TP. Đồng Nai / TP.HCM, dừng chân nghỉ ngơi tại khu vực Tiền Giang/Đồng Tháp (bữa tối ngày về tự túc với Gói Tiết kiệm)."
     },
     {
       "type": "p",
@@ -262,7 +270,7 @@
     },
     {
       "type": "p",
-      "text": "✅ <strong>Tùy chọn</strong> xe giường nằm, tiêu chuẩn lưu trú, thực đơn hải sản"
+      "text": "✅ <strong>Tùy chọn:</strong> tiêu chuẩn lưu trú, thực đơn và dịch vụ trên đảo theo gói."
     },
     {
       "type": "p",
@@ -290,11 +298,11 @@
     },
     {
       "type": "p",
-      "text": "<strong>Bé dưới 5 tuổi có cần mua vé không?</strong>"
+      "text": "<strong>Giá trẻ em tính thế nào?</strong>"
     },
     {
       "type": "p",
-      "text": "Không bắt buộc. Bé ngồi cùng bố mẹ được miễn phí; nếu muốn bé có ghế riêng, phụ thu 50% giá người lớn. Tour có chặng xe đêm dài, công ty khuyên nên mua ghế riêng để bé và gia đình thoải mái hơn."
+      "text": "Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Vé tàu tính theo chính sách hãng tàu."
     },
     {
       "type": "p",
@@ -318,7 +326,7 @@
     },
     {
       "type": "p",
-      "text": "Đã gồm vé tàu cao tốc khứ hồi Rạch Giá – Nam Du và tàu tham quan Hòn Mậu – Hai Bờ Đập. Xem thêm <a href=\"/vi/tin-tuc/ve-tau-nam-du/\" target=\"_blank\" rel=\"noopener nofollow\">vé tàu Rạch Giá – Nam Du</a>."
+      "text": "Giá đã gồm vé tàu cao tốc khứ hồi Rạch Giá – Nam Du. Phương tiện cho chuyến tham quan đảo hoặc cano thực hiện theo gói xác nhận. Xem <a href=\"/vi/tin-tuc/ve-tau-nam-du/\">vé tàu Rạch Giá – Nam Du</a>."
     },
     {
       "type": "p",
@@ -365,32 +373,16 @@
       "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
     },
     {
+      "type": "h2",
+      "text": "Điều kiện giá, phụ thu và chính sách đặt dịch vụ"
+    },
+    {
       "type": "h3",
-      "text": "📋 Chi tiết giá các gói"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Tiết kiệm – 2.590.000đ/khách: Đầy đủ dịch vụ chung",
-        "Tiêu chuẩn – 2.790.000đ/khách: Nâng 2 bữa chính lên 200k/suất",
-        "Cao cấp – 3.090.000đ/khách: Nâng BBQ và 2 bữa chính lên 250k"
-      ]
+      "text": "Giá trẻ em và phụ thu"
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Xe, tàu cao tốc Rạch Giá–Nam Du khứ hồi, 1 đêm lưu trú, xe máy, 2 sáng, 2 trưa, BBQ hải sản, tàu tham quan và lặn san hô, HDV, bảo hiểm, khăn, nón, nước.."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 2.740.000 – 3.020.000đ/khách · Xe 29 chỗ: 2.610.000 – 2.770.000đ/khách · Xe 45 chỗ: 2.590.000 – 2.660.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> VAT, ăn tối dọc đường về, tắm nước ngọt, chi tiêu cá nhân.."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Trẻ em:</strong> 5–dưới 10 tuổi 75%; dưới 5 tuổi miễn phí ngồi chung, ghế riêng 50%; vé tàu theo hãng.."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Vé tàu tính theo chính sách hãng tàu."
     },
     {
       "type": "p",
@@ -398,8 +390,10 @@
     },
     {
       "type": "p",
-      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+      "text": "Xem <a href=\"/vi/chinh-sach-dat-coc-doi-huy-hoan-tien/\">chính sách đặt cọc, đổi, hủy và hoàn tiền</a>. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Nam Du 2N2Đ xe giường nằm và tàu cao tốc | Từ 2.290.000đ",
+  "offer_terms": "Giá từ 2.290.000đ/khách cho gói 1 · tiết kiệm, nhà nghỉ máy lạnh 4 khách/phòng, tự túc bữa tối ngày về. Giá theo ngày thường, đoàn từ 20 khách, chưa VAT. Xác nhận theo ngày khởi hành và điểm đón."
 }

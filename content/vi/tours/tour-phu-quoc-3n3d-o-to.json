@@ -1,38 +1,46 @@
 {
   "slug": "tour-phu-quoc-3n3d-o-to",
-  "name": "Tour Phú Quốc 3 Ngày 3 Đêm (Ô Tô – Tàu Cao Tốc) từ Đồng Nai – Bãi Sao, Nhà Tù Phú Quốc",
+  "name": "Tour Phú Quốc 3 ngày 3 đêm bằng xe giường nằm và tàu cao tốc",
   "region": "domestic",
   "region_name": "Biển đảo",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 3 đêm",
-  "price": "4.090.000đ/khách",
+  "price": "3.490.000đ/khách",
   "image": "đảo-ngọc-biển-xanh-phú-quốc-3.webp",
-  "desc": "Tour Phú Quốc 3 ngày 3 đêm bằng ô tô và tàu cao tốc từ Đồng Nai, đón tại Biên Hòa: Nhà tù Phú Quốc, Bãi Sao, câu cá trên tàu. Giá 4.290.000đ.",
+  "desc": "Tour Phú Quốc 3 ngày 3 đêm bằng xe giường nằm và tàu cao tốc từ TP. Đồng Nai. Ba gói từ 3.490.000đ/khách. Nhắn Zalo 0902 898 726.",
   "highlights": [
     "Tàu cao tốc từ Hà Tiên ra đảo ngọc Phú Quốc",
     "Tham quan cơ sở nuôi cấy ngọc trai, tìm hiểu quy trình tách ngọc",
     "Viếng Di tích lịch sử Nhà tù Phú Quốc",
     "Tắm biển Bãi Sao cát trắng, lên tàu câu cá giữa biển",
-    "Check-in Cầu Hôn, Sunset Town hoặc Cáp treo Hòn Thơm",
+    "Tùy chọn Sunset Town, Cầu Hôn hoặc cáp treo Hòn Thơm theo báo giá",
     "Mua sắm nước mắm Phú Quốc trứ danh"
   ],
   "itinerary": [],
   "content": [
     {
-      "type": "h3",
-      "text": "💰 Giá tour – chọn gói phù hợp"
+      "type": "h2",
+      "text": "Bảng giá tour Phú Quốc 3N3Đ theo tiêu chuẩn lưu trú"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>4.090.000đ/khách</strong>. Gói nào cũng có: Xe du lịch suốt tuyến; tàu cao tốc khứ hồi; 2 đêm khách sạn; 3 bữa sáng, 3 bữa trưa; HDV, bảo hiểm, tàu tham quan đảo, khăn-nón-nước.."
+      "text": "Giá áp dụng theo quy mô đoàn và ngày khởi hành. Mức thấp nhất từ <strong>3.490.000đ/khách</strong>."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>4.090.000đ/khách</div></td><td><div>Khám phá Phú Quốc</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>5.270.000đ/khách</div></td><td><div>Thỏa sức vui chơi</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>5.990.000đ/khách</div></td><td><div>VinWonders và Safari</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 4.550.000 – 5.020.000đ/khách<br>Xe 29 chỗ: 4.340.000 – 4.640.000đ/khách<br>Xe 45 chỗ: 4.290.000 – 4.470.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><caption>Giá tham khảo cho khách người lớn, chưa VAT</caption><thead><tr><th scope=\"col\">Gói tour</th><th scope=\"col\">Giá mỗi khách</th><th scope=\"col\">Lưu trú và dịch vụ</th></tr></thead><tbody><tr><th scope=\"row\">Gói 1 · Tiêu chuẩn</th><td>3.490.000đ</td><td>Khách sạn 2 sao, ghép 3–4 khách/phòng.</td></tr><tr><th scope=\"row\">Gói 2 · Nâng cao</th><td>4.090.000đ</td><td>Khách sạn 3 sao khu vực trung tâm.</td></tr><tr><th scope=\"row\">Gói 3 · Cao cấp</th><td>Từ 4.690.000đ</td><td>Khách sạn 4 sao hoặc phương án kèm vé vui chơi. Khách sạn và vé được ghi rõ trong báo giá từng chuyến.</td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+      "text": "<strong>Đã bao gồm:</strong> Xe giường nằm chặng đường bộ, tàu cao tốc Hà Tiên – Phú Quốc khứ hồi, xe tham quan theo lịch, 2 đêm lưu trú, 3 bữa sáng, 3 bữa trưa, hướng dẫn viên, bảo hiểm, tàu tham quan đảo, khăn, nón và nước."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Không bao gồm:</strong> Vé VinWonders, Safari, cáp treo Hòn Thơm và Cầu Hôn, VAT, phụ thu phòng đơn, 2 bữa tối tự túc và chi tiêu cá nhân. Chỉ tính vé của Gói Cao cấp vào giá khi tên vé được ghi rõ là đã bao gồm trong báo giá."
+    },
+    {
+      "type": "p",
+      "text": "Xe riêng, đón ngoài tuyến hoặc nhiều điểm đón sẽ được báo theo điểm đón, ngày khởi hành và loại xe. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "p",
@@ -48,15 +56,15 @@
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch đưa đón + tàu cao tốc khứ hồi Hà Tiên – Phú Quốc"
+      "text": "🚍 <strong>Phương tiện:</strong> xe giường nằm + tàu cao tốc khứ hồi Hà Tiên – Phú Quốc."
     },
     {
       "type": "p",
-      "text": "🏨 <strong>Lưu trú:</strong> khách sạn 3 sao tại Phú Quốc"
+      "text": "🏨 <strong>Lưu trú:</strong> chọn tiêu chuẩn và số khách/phòng theo bảng gói."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – ghép đoàn hàng tuần, ghép từ 20 khách. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
+      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai hoặc TP.HCM. Ngày đi và điểm đón theo xác nhận. Nhóm nhỏ gửi số khách để nhận báo giá riêng."
     },
     {
       "type": "p",
@@ -92,7 +100,7 @@
     },
     {
       "type": "p",
-      "text": "🚤 <strong>Buổi sáng:</strong> Đoàn làm thủ tục lên tàu cao tốc đi Phú Quốc (khoảng 2 giờ 15 phút). Đến nơi, xe đưa đoàn về khách sạn nhận phòng: nếu phòng đã sẵn sàng, HDV hỗ trợ nhận phòng sớm; nếu chưa đến giờ (sau 14h), quý khách gửi hành lý và nghỉ tại khu vực chung."
+      "text": "🚤 <strong>Buổi sáng:</strong> Đoàn làm thủ tục lên tàu cao tốc đi Phú Quốc. Giờ đi và thời gian di chuyển được xác nhận theo chuyến. Đến nơi, xe đưa đoàn về khách sạn nhận phòng: nếu phòng đã sẵn sàng, HDV hỗ trợ nhận phòng sớm; nếu chưa đến giờ (sau 14h), quý khách gửi hành lý và nghỉ tại khu vực chung."
     },
     {
       "type": "list",
@@ -158,7 +166,7 @@
     {
       "type": "list",
       "items": [
-        "Lựa chọn 1: Xe đưa đoàn đến Cáp treo Hòn Thơm – tuyến cáp treo vượt biển dài hàng đầu thế giới, vui chơi tại công viên nước Aquatopia. Buổi tối, đoàn trở về thị trấn Địa Trung Hải (Sunset Town) tham quan, check-in Cầu Hôn (Kiss Bridge), dạo chợ đêm Vui Fest, xem show nghệ thuật (tự túc phương tiện và ăn tối)",
+        "Lựa chọn 1: Xe đưa đoàn đến Cáp treo Hòn Thơm – tuyến cáp treo vượt biển dài hàng đầu thế giới, vui chơi tại công viên nước Aquatopia. Buổi tối, đoàn trở về thị trấn Địa Trung Hải (Sunset Town) tham quan, check-in Cầu Hôn (Kiss Bridge), dạo chợ đêm Vui Fest, xem show nghệ thuật (vé cáp treo, vé Cầu Hôn, show, phương tiện ngoài chương trình và bữa tối tự túc, trừ hạng mục đã xác nhận trong báo giá)",
         "Lựa chọn 2: Xe đưa đoàn về khách sạn nghỉ ngơi. Tự do tham quan Dinh Cậu, ăn tối tại chợ đêm Phú Quốc (tự túc phương tiện và ăn tối)"
       ]
     },
@@ -248,7 +256,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Tour Phú Quốc đi bằng phương tiện gì?</strong> Xe du lịch đến Hà Tiên, sau đó chuyển sang tàu cao tốc ra đảo (khoảng 2 giờ 15 phút)."
+      "text": "<strong>Tour Phú Quốc đi bằng phương tiện gì?</strong> Xe du lịch đến Hà Tiên, sau đó chuyển sang tàu cao tốc ra đảo. Giờ đi và thời gian di chuyển được xác nhận theo chuyến."
     },
     {
       "type": "p",
@@ -256,7 +264,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Bé dưới 5 tuổi có cần mua vé không?</strong> Không bắt buộc đối với ghế xe; vé tàu cao tốc áp dụng theo chính sách của hãng tàu."
+      "text": "<strong>Giá trẻ em tính thế nào?</strong> Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Vé tàu tính theo chính sách hãng tàu."
     },
     {
       "type": "p",
@@ -295,32 +303,16 @@
       "text": "👉 <strong>Tour ghép đoàn hàng tuần – nhắn Zalo 0902 898 726!</strong>"
     },
     {
+      "type": "h2",
+      "text": "Điều kiện giá, phụ thu và chính sách đặt dịch vụ"
+    },
+    {
       "type": "h3",
-      "text": "📋 Chi tiết giá các gói"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Tiết kiệm – 4.090.000đ/khách: Gói cơ bản, đầy đủ xe, tàu cao tốc, lưu trú và dịch vụ chung.",
-        "Tiêu chuẩn – 5.270.000đ/khách: Thêm vé VinWonders Phú Quốc, giá tham khảo 1.050.000đ/người lớn.",
-        "Cao cấp – 5.990.000đ/khách: Nâng vé VinWonders thành combo 2 ngày VinWonders và Safari, chênh lệch dịch vụ 650.000đ."
-      ]
+      "text": "Giá trẻ em và phụ thu"
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch suốt tuyến; tàu cao tốc khứ hồi; 2 đêm khách sạn; 3 bữa sáng, 3 bữa trưa; HDV, bảo hiểm, tàu tham quan đảo, khăn-nón-nước.."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 4.550.000 – 5.020.000đ/khách · Xe 29 chỗ: 4.340.000 – 4.640.000đ/khách · Xe 45 chỗ: 4.290.000 – 4.470.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> VAT; 2 bữa tối tự túc; vé vui chơi ngoài gói đã chọn; chi tiêu cá nhân."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Trẻ em:</strong> Trẻ 5–dưới 10 tuổi 75%; dưới 5 tuổi ngủ chung miễn phí phần dịch vụ đất, vé tàu tính theo quy định; từ 10 tuổi giá người lớn."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Vé tàu tính theo chính sách hãng tàu."
     },
     {
       "type": "p",
@@ -328,8 +320,10 @@
     },
     {
       "type": "p",
-      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+      "text": "Xem <a href=\"/vi/chinh-sach-dat-coc-doi-huy-hoan-tien/\">chính sách đặt cọc, đổi, hủy và hoàn tiền</a>. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Phú Quốc 3N3Đ xe giường nằm và tàu cao tốc | Từ 3.490.000đ",
+  "offer_terms": "Giá từ 3.490.000đ/khách cho gói 1 · tiêu chuẩn, khách sạn 2 sao ghép 3–4 khách/phòng. Giá theo ngày thường, đoàn từ 20 khách, chưa VAT. Xác nhận theo ngày khởi hành và điểm đón."
 }

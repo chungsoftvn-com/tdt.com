@@ -40,6 +40,7 @@ for (const file of files) {
     for (const name of ['src', 'data-src']) {
       const src = readAttr(match[0], name), source = localSource(src);
       if (source && !candidates.has(src)) candidates.set(src, { source });
+      if (source && name === 'data-src') candidates.get(src).carousel = true;
     }
   }
 }
@@ -52,7 +53,8 @@ async function worker() {
   while (queue.length) {
     const [src, item] = queue.shift();
     const bytes = await fs.readFile(item.source);
-    if (bytes.length < 60000) continue;
+    // Ảnh slide carousel (data-src) luôn có bản WebP, kể cả file nhỏ.
+    if (bytes.length < 60000 && !item.carousel) continue;
     let meta;
     try { meta = await sharp(bytes).metadata(); } catch { console.warn('[images] Invalid image retained:', src); continue; }
     if (!meta.width || meta.width < 480 || (meta.pages || 1) > 1) continue;
@@ -81,6 +83,34 @@ async function worker() {
   }
 }
 await Promise.all([worker(), worker(), worker()]);
+// CLS: gắn width/height theo kích thước thật cho ảnh nội dung còn thiếu, để trình duyệt giữ chỗ.
+const dimensions = new Map();
+function dimensionSource(src) {
+  if (src && /^https:\/\/(?:www\.)?todaytourist\.com\/content\/vi\/images\//i.test(src)) src = src.replace(/^https:\/\/(?:www\.)?todaytourist\.com/i, '');
+  if (!src || !src.startsWith('/content/vi/images/')) return null;
+  try {
+    const file = path.resolve(dist, '.' + decodeURIComponent(src.split(/[?#]/)[0].replace(/&amp;/g, '&')));
+    return file.startsWith(path.join(dist, 'content/vi/images') + path.sep) && /\.(?:jpe?g|png|webp|gif|avif)$/i.test(file) ? file : null;
+  } catch { return null; }
+}
+for (const file of files) {
+  const html = await fs.readFile(file, 'utf8');
+  for (const match of html.matchAll(tags)) {
+    if (!/^<img\b/i.test(match[0]) || (readAttr(match[0], 'width') && readAttr(match[0], 'height'))) continue;
+    const src = readAttr(match[0], 'src');
+    if (!dimensions.has(src)) dimensions.set(src, dimensionSource(src));
+  }
+}
+for (const [src, source] of dimensions) {
+  if (!source) { dimensions.delete(src); continue; }
+  try {
+    const meta = await sharp(source).metadata();
+    const swap = (meta.orientation || 1) >= 5;
+    const w = swap ? meta.height : meta.width, h = swap ? meta.width : meta.height;
+    if (w && h) dimensions.set(src, { w, h }); else dimensions.delete(src);
+  } catch { dimensions.delete(src); }
+}
+let sized = 0;
 let rewritten = 0;
 for (const file of files) {
   const html = await fs.readFile(file, 'utf8');
@@ -96,6 +126,11 @@ for (const file of files) {
       const sizes = readAttr(tag, 'sizes') ? '' : ' sizes="(max-width: 639px) calc(100vw - 40px), (max-width: 1023px) 100vw, 768px"';
       out = out.replace(/\s*\/?\s*>$/, ` srcset="${escape(srcset)}"${sizes}>`);
     }
+    const dim = dimensions.get(src);
+    if (dim && !(readAttr(tag, 'width') && readAttr(tag, 'height'))) {
+      out = out.replace(/\s(?:width|height)=["'][^"']*["']/gi, '').replace(/^<img\b/i, `<img width="${dim.w}" height="${dim.h}"`);
+      sized++;
+    }
     if (lazy?.variants) {
       const v = lazy.variants.find(v => v.width >= 768) || lazy.variants.at(-1);
       out = out.replace(/\sdata-src=["'][^"']*["']/i, ` data-src="${v.url}"`);
@@ -104,6 +139,6 @@ for (const file of files) {
   });
   if (next !== html) { await fs.writeFile(file, next); rewritten++; }
 }
-const report = { pages: rewritten, sources: [...candidates.values()].filter(v=>v.variants).length, variants: generated, originalBytes, mobileBytes };
+const report = { pages: rewritten, sized, sources: [...candidates.values()].filter(v=>v.variants).length, variants: generated, originalBytes, mobileBytes };
 await fs.writeFile(path.join(dist, 'responsive-image-report.json'), JSON.stringify(report));
 console.log('[responsive images]', JSON.stringify(report));

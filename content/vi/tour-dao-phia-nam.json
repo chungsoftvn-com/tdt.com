@@ -51,6 +51,10 @@
   "cta_label": "Gửi yêu cầu tư vấn tour đảo",
   "intro": [
     {
+      "type": "p",
+      "text": "So sánh <a href=\"/vi/tours/tour-phu-quoc-3n3d-o-to/\">tour Phú Quốc 3N3Đ bằng xe giường nằm và tàu cao tốc</a> từ 3.490.000đ/khách và <a href=\"/vi/tours/tour-nam-du-2n2d/\">tour Nam Du 2N2Đ bằng xe giường nằm và tàu cao tốc</a> từ 2.290.000đ/khách. Chọn hạng phòng và phương án tàu theo ngày đi."
+    },
+    {
       "type": "h2",
       "text": "Chọn điểm đến cho chuyến đi đảo"
     },

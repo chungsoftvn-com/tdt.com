@@ -5,9 +5,9 @@
   "region_name": "Miền Bắc",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 2 đêm",
-  "price": "8.690.000đ/khách",
+  "price": "Từ 3.990.000đ/khách",
   "image": "đêm-êm-giữa-vịnh-xanh-6.webp",
-  "desc": "Tour Hạ Long du thuyền ngủ đêm 3 ngày 2 đêm bay từ TP.HCM: chèo kayak, đảo Ti Tốp, BBQ hải sản. Giá 5.990.000đ (chưa gồm vé máy bay). Hotline 0902 898 726.",
+  "desc": "Từ 3.990.000đ/khách với Gói 1 Tiêu chuẩn, chưa gồm vé máy bay. Tour Hạ Long du thuyền ngủ đêm 3 ngày 2 đêm bay từ TP.HCM: chèo kayak, đảo Ti Tốp, BBQ hải sản. Hotline 0902 898 726.",
   "highlights": [
     "Bay thẳng từ TP.HCM ra Hà Nội, xe đón tận nơi Biên Hòa ra sân bay Tân Sơn Nhất",
     "Ngủ đêm trên du thuyền 4 sao giữa Vịnh Hạ Long, kỳ quan thiên nhiên thế giới",
@@ -20,19 +20,19 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Giá tour – chọn gói phù hợp"
+      "text": "Bảng giá 5 gói tour"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>8.690.000đ/khách</strong>. Gói nào cũng có: Vé máy bay khứ hồi ngày thường; xe Biên Hòa/TP.HCM–sân bay và xe tuyến; khách sạn 3 sao 1 đêm, du thuyền 4 sao 1 đêm; ăn theo lịch; vé vịnh; HDV, bảo hiểm, khăn–nón–nước.."
+      "text": "Gói nào cũng có: Xe Biên Hòa/TP.HCM–sân bay và xe tuyến; khách sạn theo gói 1 đêm, du thuyền 4 sao 1 đêm; ăn theo lịch; vé vịnh; HDV, bảo hiểm, khăn–nón–nước.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>8.690.000đ</div></td><td><div>Du thuyền Hạ Long</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>9.790.000đ</div></td><td><div>Du thuyền ngủ đêm 5 sao</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>10.820.000đ</div></td><td><div>Du thuyền ăn tối</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 10.400.000 – 10.600.000đ/khách<br>Xe 29 chỗ: 10.200.000 – 10.400.000đ/khách<br>Xe 45 chỗ: 10.000.000 – 10.200.000đ/khách (đã gồm vé máy bay)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><caption>Giá áp dụng cho người lớn</caption><thead><tr><th scope=\"col\">Lựa chọn</th><th scope=\"col\">Giá/khách</th><th scope=\"col\">Điều kiện vé</th></tr></thead><tbody><tr><th scope=\"row\"><strong>Gói 1 – Tiêu chuẩn</strong></th><td><strong>3.990.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 2 – Nâng cao</strong><br>Khách sạn 3 sao</th><td><strong>4.990.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 3 – Cao cấp</strong><br>Khách sạn 4 sao</th><td><strong>5.990.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 4 – Trọn gói kèm vé</strong></th><td><strong>Từ 6.990.000đ</strong></td><td>Trọn gói kèm vé (tham khảo)</td></tr><tr><th scope=\"row\"><strong>Gói 5 – Linh động / Đoàn riêng</strong></th><td><strong>Báo giá qua Zalo 0902 898 726</strong></td><td>Trọn gói kèm vé (tham khảo) theo yêu cầu</td></tr></tbody></table><p style=\"margin-top:12px\"><a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\" style=\"display:inline-block;background-color:#0054cc;color:#ffffff;padding:14px 16px;border-radius:8px;text-decoration:none;font-weight:700\">Nhắn Zalo TodayTourist 0902 898 726</a></p><p>Gửi ngày đi và số khách để TodayTourist kiểm tra giờ bay, giờ tàu và chốt vé theo giá hãng thực tế.</p>"
     },
     {
       "type": "p",
-      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+      "text": "Gói 1–3 chưa bao gồm vé. Với Gói 4–5, TodayTourist xác nhận chặng, giờ và giá vé theo hãng trước khi chốt. Tiêu chuẩn lưu trú theo gói đã chọn."
     },
     {
       "type": "p",
@@ -187,11 +187,11 @@
     },
     {
       "type": "p",
-      "text": "📌 Đặt cọc 30–50% khi đăng ký; riêng vé máy bay (tính riêng ngoài giá tour) và du thuyền xuất ngay khi có đủ thông tin do giới hạn số cabin, không hoàn không đổi theo quy định"
+      "text": "📌 Đặt cọc 30–50% khi đăng ký. Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay. Điều kiện xuất, đổi và hoàn vé theo quy định của hãng. Điều kiện giữ cabin theo xác nhận của đơn vị du thuyền."
     },
     {
       "type": "p",
-      "text": "📌 Giá vé máy bay và giá du thuyền biến động theo ngày, vé máy bay được tính riêng ngoài giá tour; giá tour có thể điều chỉnh theo thời điểm khởi hành, công ty báo giá cụ thể khi nhận đăng ký"
+      "text": "📌 Giá vé máy bay và giá du thuyền biến động theo ngày, vé máy bay tính riêng khi chọn Gói 1–3; giá tour có thể điều chỉnh theo thời điểm khởi hành, công ty báo giá cụ thể khi nhận đăng ký"
     },
     {
       "type": "p",
@@ -231,7 +231,7 @@
     },
     {
       "type": "p",
-      "text": "✅ <strong>Tùy chọn phương tiện:</strong> máy bay, tàu hỏa hoặc xe giường nằm theo ngân sách và thời gian của đoàn"
+      "text": "✅ <strong>Tùy chọn phương tiện:</strong> máy bay, tàu hỏa hoặc xe giường nằm theo ngân sách và thời gian của đoàn. Nếu chọn phương án này, vé máy bay hoặc vé tàu hỏa tính riêng theo giá hãng."
     },
     {
       "type": "p",
@@ -267,7 +267,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Bé dưới 5 tuổi đi tour thế nào?</strong> Giá theo chính sách hãng bay và du thuyền cộng phụ thu mặt đất, quý khách liên hệ để được báo giá chính xác theo độ tuổi của bé."
+      "text": "<strong>Giá trẻ em tính thế nào?</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Giá của bé còn tùy loại cabin, khách sạn và dịch vụ sử dụng. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -307,31 +307,15 @@
     },
     {
       "type": "h3",
-      "text": "📋 Chi tiết giá các gói"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Tiết kiệm – 8.690.000đ: Gói cơ bản – đủ dịch vụ chung",
-        "Tiêu chuẩn – 9.790.000đ: Nâng du thuyền ngủ đêm từ 4 sao lên 5 sao.",
-        "Cao cấp – 10.820.000đ: Thêm trải nghiệm du thuyền ăn tối Hạ Long (930.000đ)."
-      ]
+      "text": "Dịch vụ, giá trẻ em và phụ thu"
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Vé máy bay khứ hồi ngày thường; xe Biên Hòa/TP.HCM–sân bay và xe tuyến; khách sạn 3 sao 1 đêm, du thuyền 4 sao 1 đêm; ăn theo lịch; vé vịnh; HDV, bảo hiểm, khăn–nón–nước.."
+      "text": "<strong>Chưa bao gồm:</strong> VAT, hành lý ký gửi, chi phí cá nhân, đồ uống ngoài bữa, phụ thu cabin đơn. Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 10.400.000 – 10.600.000đ/khách · Xe 29 chỗ: 10.200.000 – 10.400.000đ/khách · Xe 45 chỗ: 10.000.000 – 10.200.000đ/khách (đã gồm vé máy bay). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> VAT, hành lý ký gửi, chi phí cá nhân, đồ uống ngoài bữa, phụ thu cabin đơn và chênh lệch vé bay theo ngày."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Trẻ em:</strong> 5–dưới 10 tuổi: tính theo chính sách tàu và khách sạn; vé bay theo hãng; trẻ nhỏ báo riêng về cabin."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Giá của bé còn tùy loại cabin, khách sạn và dịch vụ sử dụng. Nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
     },
     {
       "type": "p",
@@ -342,5 +326,12 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "offer_terms": "Gói 1 Tiêu chuẩn, giá người lớn mỗi khách, chưa bao gồm vé máy bay hoặc vé tàu hỏa và chưa gồm VAT.",
+  "offer_package_prices": [
+    3990000,
+    4990000,
+    5990000
+  ],
+  "seo_title": "Tour Hạ Long Du Thuyền Ngủ Đêm 3 ngày 2 đêm – Du thuyền 4 sao từ Đồng Nai | Từ 3.990.000đ"
 }

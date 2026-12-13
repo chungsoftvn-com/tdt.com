@@ -160,7 +160,8 @@
         "Đảo Khỉ có nguy hiểm không? Khỉ khá dạn người nhưng có thể giật đồ. Quý khách giữ chặt tư trang, kính, điện thoại, không mang thức ăn ra ngoài, nghe hướng dẫn viên nhắc nhở.",
         "Tour đón khách ở đâu? Xe đón tận nơi trong nội ô trung tâm Biên Hòa. Khách ở dọc tuyến đường được đón ngay trên đường.",
         "Nước biển Cần Giờ có sạch không? Nước biển Cần Giờ có màu phù sa đặc trưng của vùng cửa sông, không trong xanh như biển miền Trung. Biển ở đây hợp với thư giãn, hóng mát và ăn hải sản.",
-        "Công ty có xuất hóa đơn VAT không? Có. Giá tour chưa bao gồm VAT, quý khách cần hóa đơn vui lòng báo khi đăng ký."
+        "Công ty có xuất hóa đơn VAT không? Có. Giá tour chưa bao gồm VAT, quý khách cần hóa đơn vui lòng báo khi đăng ký.",
+        "Giá trẻ em tính thế nào? Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Vé tại điểm tham quan áp dụng chính sách độ tuổi của từng điểm."
       ]
     },
     {
@@ -201,7 +202,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Trẻ em:</strong> Dưới 6 tuổi miễn phí vé điểm; 6–11 tuổi tính theo chính sách vé điểm; ghế xe theo quy định."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Vé tại điểm tham quan áp dụng chính sách độ tuổi của từng điểm."
     },
     {
       "type": "p",

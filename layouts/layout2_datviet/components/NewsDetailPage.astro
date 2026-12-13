@@ -3,6 +3,8 @@ import { getContent, getDestinationForNews, getNews, getNewsItem, href } from '@
 import { newsLd } from '@/lib/seo.js';
 import { relatedItems } from '@/features/discovery/article-tools.js';
 import BaseLayout from './BaseLayout.astro';
+import HandoffCover from './HandoffCover.astro';
+import RepresentativeCustomers from './RepresentativeCustomers.astro';
 import NewsCard from './NewsCard.astro';
 import RichContent from './RichContent.astro';
 import QuickAnswer from './QuickAnswer.astro';
@@ -22,6 +24,13 @@ const listUrl = href(lang, 'tin-tuc');
 const others = relatedItems(item, getNews(lang));
 // Công thức phân cấp (V201/V209): bài cẩm nang luôn trỏ link về trang điểm đến (C3).
 const dest = getDestinationForNews(lang, slug);
+const showCustomerExperience = [
+  'team-building-bai-bien-chon-khong-gian-va-lich-cho-doanh-nghiep',
+  'to-chuc-team-building-cho-doanh-nghiep-tai-dong-nai-va-tp-hcm',
+  'hoi-nghi-ket-hop-nghi-bien-lap-chuong-trinh-mice-vung-tau-ho-tram',
+  'mice-phu-quoc-ket-hop-hoi-nghi-nghi-duong-va-su-kien-cong-ty',
+  'family-day-ngay-hoi-gia-dinh-danh-cho-doanh-nghiep',
+].includes(slug);
 
 // Markdown-lite + escape (an toàn XSS) cho body do admin nhập.
 function esc(s: string): string {
@@ -81,12 +90,14 @@ function renderBody(body: string): string {
   <!-- Body -->
   <section class="px-5 py-14 sm:py-16">
     <article class="mx-auto max-w-3xl">
+    <HandoffCover lang={lang} page={`tin-tuc/${slug}`} />
       {item.quick_answer && <QuickAnswer answer={item.quick_answer} zalo={c.zalo} />}
       {item.content.length > 0 ? (
         <RichContent content={item.content} tourContact={!String(item.category || "").startsWith("Vé máy bay")} />
       ) : (
         <div class="news-body" set:html={renderBody(item.body)} />
       )}
+      {showCustomerExperience && <div class="mt-10"><RepresentativeCustomers /></div>}
       {
         dest && (
           <aside class="mt-10 rounded-2xl border border-sea/30 bg-paper p-6 text-center">

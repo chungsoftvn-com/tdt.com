@@ -3,7 +3,7 @@
   "title": "Tổ chức Family Day cho doanh nghiệp: chương trình và dự toán",
   "category": "Sự kiện & Teambuilding",
   "image": "family-day-ngay-hoi-gia-dinh-danh-cho-doanh-nghiep-v2.jpg",
-  "summary": "Tổ chức Family Day – ngày hội gia đình cho công ty tại Đồng Nai, TP.HCM: kịch bản mẫu, trò chơi cho cả trẻ em, MC, hậu cần và dự toán. Nhận báo giá qua Zalo 0902 898 726.",
+  "summary": "Kịch bản Family Day cho doanh nghiệp tại TP. Đồng Nai: hoạt động cho trẻ và người lớn, bảng nhóm chi phí, phương án mưa. Zalo 0902 898 726.",
   "body": "",
   "published_at": "2026-10-16",
   "content": [
@@ -70,6 +70,46 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Lịch nên có khoảng nghỉ, thời gian dùng bữa và hướng dẫn điểm tập trung. Địa điểm cần được xem xét theo không gian sinh hoạt, khu vực nghỉ và cách di chuyển. Báo giá nên tách phần hoạt động, ăn uống, vận chuyển và các khoản tính theo độ tuổi nếu áp dụng. Chương trình kết hợp tour cần xác nhận lịch đón, danh sách từng xe và đầu mối xử lý thay đổi.</span>"
+    },
+    {
+      "type": "h2",
+      "text": "Kịch bản Family Day mẫu nửa ngày"
+    },
+    {
+      "type": "html",
+      "html": "<p>Lịch dưới đây minh họa chương trình buổi sáng. Có thể đổi khung giờ, độ dài trò chơi và cách chia nhóm theo mặt bằng, số gia đình và độ tuổi của trẻ.</p>"
+    },
+    {
+      "type": "html",
+      "html": "<table>\n<thead>\n<tr class=\"header\">\n<th>Giờ mẫu</th>\n<th>Hoạt động</th>\n<th>Bố trí tại chỗ</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>08:00–08:30</td>\n<td>Đón gia đình, nhận thẻ và chụp ảnh</td>\n<td>Kiểm danh theo gia đình, thông báo khu nghỉ, nhà vệ sinh và đầu mối hỗ trợ</td>\n</tr>\n<tr class=\"even\">\n<td>08:30–08:45</td>\n<td>Khai mạc và khởi động</td>\n<td>MC phổ biến lịch, giới thiệu các khu hoạt động và phương án khi trời mưa</td>\n</tr>\n<tr class=\"odd\">\n<td>08:45–09:35</td>\n<td>Trạm hoạt động gia đình</td>\n<td>Xếp hình đồng đội, thử thách phối hợp nhẹ, góc tô màu có người lớn đi cùng</td>\n</tr>\n<tr class=\"even\">\n<td>09:35–09:55</td>\n<td>Nghỉ, nước uống và ăn nhẹ</td>\n<td>Chừa lối đi cho xe đẩy, bố trí chỗ ngồi cho trẻ nhỏ và người lớn tuổi</td>\n</tr>\n<tr class=\"odd\">\n<td>09:55–10:30</td>\n<td>Thử thách chung và trao quà</td>\n<td>Chia lượt theo quy mô, có hoạt động ít vận động cho người muốn tham gia nhẹ</td>\n</tr>\n<tr class=\"even\">\n<td>10:30–11:00</td>\n<td>Chụp ảnh, tổng kết và trả đoàn</td>\n<td>Kiểm danh trước khi rời điểm tổ chức, thông báo xe nếu có</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "type": "h2",
+      "text": "Bảng nhóm chi phí Family Day"
+    },
+    {
+      "type": "html",
+      "html": "<table>\n<thead>\n<tr class=\"header\">\n<th>Nhóm chi phí</th>\n<th>Cách tính</th>\n<th>Điểm cần chốt</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>Mặt bằng</td>\n<td>Theo địa điểm, buổi hoặc số người</td>\n<td>Khu có mái che, điện, nhà vệ sinh, bãi xe, thời gian dựng và tháo</td>\n</tr>\n<tr class=\"even\">\n<td>Kịch bản và nhân sự</td>\n<td>Theo buổi, số trạm và quy mô</td>\n<td>MC, điều phối, phụ trách trạm, đầu mối y tế</td>\n</tr>\n<tr class=\"odd\">\n<td>Thiết bị và đạo cụ</td>\n<td>Theo danh mục và quy mô</td>\n<td>Âm thanh, backdrop, đạo cụ trò chơi, bàn ghế, vật tư dự phòng</td>\n</tr>\n<tr class=\"even\">\n<td>Ăn uống và quà</td>\n<td>Theo người hoặc gia đình</td>\n<td>Nước, ăn nhẹ, suất ăn trẻ em, yêu cầu dị ứng, quà và giải thưởng</td>\n</tr>\n<tr class=\"odd\">\n<td>Vận chuyển và ghi hình</td>\n<td>Theo xe/tuyến hoặc gói ghi hình</td>\n<td>Điểm đón, số xe, thời lượng quay chụp, quyền sử dụng ảnh</td>\n</tr>\n<tr class=\"even\">\n<td>Phương án thời tiết</td>\n<td>Theo dịch vụ giữ chỗ và thời điểm chuyển</td>\n<td>Chi phí chuyển vào trong nhà, đổi lịch, tăng ca hoặc phát sinh ngoài phạm vi</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "type": "html",
+      "html": "<p>Gửi ngày tổ chức, số người lớn và trẻ em, địa điểm dự kiến cùng ngân sách để TodayTourist lên kịch bản và báo giá theo từng nhóm chi phí.</p>"
+    },
+    {
+      "type": "html",
+      "html": "<p><a href=\"https://zalo.me/0902898726\">Nhắn Zalo TodayTourist 0902 898 726 để nhận dự toán Family Day</a></p>"
+    },
+    {
+      "type": "h2",
+      "text": "Kết hợp Family Day, Team Building và Gala Dinner"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"/vi/to-chuc-team-building/\">Tổ chức Team Building cho doanh nghiệp</a>",
+        "<a href=\"/vi/tin-tuc/hoi-nghi-ket-hop-nghi-bien-lap-chuong-trinh-mice-vung-tau-ho-tram/\">Gợi ý chương trình MICE ở Vũng Tàu – Hồ Tràm</a>",
+        "<a href=\"/vi/cho-thue-xe/\">Thuê xe riêng cho ngày hội doanh nghiệp</a>"
+      ]
     },
     {
       "type": "h2",
@@ -145,5 +185,6 @@
         "label": "Thuê xe 16–45 chỗ"
       }
     ]
-  }
+  },
+  "seo_title": "Tổ chức Family Day cho doanh nghiệp tại TP. Đồng Nai | TodayTourist"
 }

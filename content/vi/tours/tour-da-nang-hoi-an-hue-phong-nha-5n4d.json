@@ -5,9 +5,9 @@
   "region_name": "Miền Trung",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "5 ngày 4 đêm",
-  "price": "8.590.000đ/khách",
+  "price": "Từ 4.890.000đ/khách",
   "image": "hành-trình-kỳ-quan-miền-trung-2.webp",
-  "desc": "Tour Đà Nẵng – Hội An – Huế – Phong Nha 5 ngày 4 đêm bay từ TP.HCM: Bà Nà Hills, Đại Nội Huế, động Phong Nha. Giá 5.890.000đ (chưa gồm vé máy bay).",
+  "desc": "Từ 4.890.000đ/khách với Gói 1 Tiêu chuẩn, chưa gồm vé máy bay. Tour Đà Nẵng – Hội An – Huế – Phong Nha 5 ngày 4 đêm bay từ TP.HCM: Bà Nà Hills, Đại Nội Huế, động Phong Nha.",
   "highlights": [
     "Bay từ TP.HCM đi Đà Nẵng, bay về từ Đồng Hới, xe đón tận nơi Biên Hòa ra sân bay Tân Sơn Nhất",
     "Tham quan Ngũ Hành Sơn, dạo phố cổ Hội An và thả hoa đăng trên sông Hoài về đêm",
@@ -20,19 +20,19 @@
   "content": [
     {
       "type": "h3",
-      "text": "💰 Giá tour – chọn gói phù hợp"
+      "text": "Bảng giá 5 gói tour"
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>8.590.000đ/khách</strong>. Gói nào cũng có: Vé bay 2 chặng ngày thường TP.HCM–Đà Nẵng/Đồng Hới–TP.HCM; xe sân bay và xe tuyến; khách sạn 3 sao 4 đêm; ăn theo lịch; vé Bà Nà, Phong Nha; HDV, bảo hiểm, khăn–nón–nước.."
+      "text": "Gói nào cũng có: Xe sân bay và xe tuyến; khách sạn theo gói 4 đêm; ăn theo lịch; vé Bà Nà, Phong Nha; HDV, bảo hiểm, khăn–nón–nước.."
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>8.590.000đ</div></td><td><div>Khám phá miền Trung</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>9.250.000đ</div></td><td><div>Show Ký Ức Hội An</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>9.550.000đ</div></td><td><div>Động Thiên Đường</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 10.250.000 – 10.500.000đ/khách<br>Xe 29 chỗ: 10.050.000 – 10.250.000đ/khách<br>Xe 45 chỗ: 9.850.000 – 10.050.000đ/khách (đã gồm vé máy bay)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><caption>Giá áp dụng cho người lớn</caption><thead><tr><th scope=\"col\">Lựa chọn</th><th scope=\"col\">Giá/khách</th><th scope=\"col\">Điều kiện vé</th></tr></thead><tbody><tr><th scope=\"row\"><strong>Gói 1 – Tiêu chuẩn</strong></th><td><strong>4.890.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 2 – Nâng cao</strong><br>Khách sạn 3 sao</th><td><strong>5.390.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 3 – Cao cấp</strong><br>Khách sạn 4 sao</th><td><strong>6.190.000đ</strong></td><td>Chưa bao gồm vé máy bay / vé tàu hỏa</td></tr><tr><th scope=\"row\"><strong>Gói 4 – Trọn gói kèm vé</strong></th><td><strong>Từ 6.890.000đ</strong></td><td>Trọn gói kèm vé (tham khảo)</td></tr><tr><th scope=\"row\"><strong>Gói 5 – Linh động / Đoàn riêng</strong></th><td><strong>Báo giá qua Zalo 0902 898 726</strong></td><td>Trọn gói kèm vé (tham khảo) theo yêu cầu</td></tr></tbody></table><p style=\"margin-top:12px\"><a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\" style=\"display:inline-block;background-color:#0054cc;color:#ffffff;padding:14px 16px;border-radius:8px;text-decoration:none;font-weight:700\">Nhắn Zalo TodayTourist 0902 898 726</a></p><p>Gửi ngày đi và số khách để TodayTourist kiểm tra giờ bay, giờ tàu và chốt vé theo giá hãng thực tế.</p>"
     },
     {
       "type": "p",
-      "text": "<em>Chi tiết từng gói, giá trẻ em và phụ thu xem ở mục \"Chi tiết giá các gói\" cuối trang.</em>"
+      "text": "Gói 1–3 chưa bao gồm vé. Với Gói 4–5, TodayTourist xác nhận chặng, giờ và giá vé theo hãng trước khi chốt. Tiêu chuẩn lưu trú theo gói đã chọn."
     },
     {
       "type": "p",
@@ -250,11 +250,11 @@
     },
     {
       "type": "p",
-      "text": "📌 Đặt cọc 30–50% khi đăng ký; riêng vé máy bay (tính riêng ngoài giá tour) xuất ngay khi có đủ thông tin (tour bay hai chiều khác sân bay), không hoàn không đổi theo quy định hãng"
+      "text": "📌 Đặt cọc 30–50% khi đăng ký. Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay. Điều kiện xuất, đổi và hoàn vé theo quy định của hãng."
     },
     {
       "type": "p",
-      "text": "📌 Giá vé máy bay biến động theo ngày bay và được tính riêng ngoài giá tour; giá tour có thể điều chỉnh theo thời điểm khởi hành, công ty báo giá cụ thể khi nhận đăng ký"
+      "text": "📌 Giá vé máy bay biến động theo ngày bay và tính riêng khi chọn Gói 1–3; giá tour có thể điều chỉnh theo thời điểm khởi hành, công ty báo giá cụ thể khi nhận đăng ký"
     },
     {
       "type": "p",
@@ -298,7 +298,7 @@
     },
     {
       "type": "p",
-      "text": "✅ <strong>Tùy chọn phương tiện:</strong> máy bay, tàu hỏa hoặc xe giường nằm theo ngân sách và thời gian của đoàn"
+      "text": "✅ <strong>Tùy chọn phương tiện:</strong> máy bay, tàu hỏa hoặc xe giường nằm theo ngân sách và thời gian của đoàn. Nếu chọn phương án này, vé máy bay hoặc vé tàu hỏa tính riêng theo giá hãng."
     },
     {
       "type": "p",
@@ -326,7 +326,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Giá tour đã gồm vé máy bay chưa?</strong> Chưa. Giá tour chưa gồm vé máy bay TP.HCM – Đà Nẵng và Đồng Hới – TP.HCM; vé tính riêng theo hãng bay, giờ bay và thời điểm đặt, Today Tourist báo giá vé cụ thể khi khách chốt ngày đi. Hành lý ký gửi vượt mức theo quy định hãng là chi phí tự túc."
+      "text": "<strong>Giá tour tính thế nào với vé máy bay?</strong> Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay. Hành lý ký gửi theo điều kiện vé."
     },
     {
       "type": "p",
@@ -338,7 +338,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Bé dưới 5 tuổi đi tour thế nào?</strong> Giá theo chính sách hãng bay cộng phụ thu mặt đất, quý khách liên hệ để được báo giá chính xác theo độ tuổi của bé."
+      "text": "<strong>Giá trẻ em tính thế nào?</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Trẻ từ 5 đến dưới 10 tuổi tính 75% giá người lớn cho chương trình tham quan, ăn uống và lưu trú. Vé show và hang động theo tuổi, chiều cao."
     },
     {
       "type": "p",
@@ -378,31 +378,15 @@
     },
     {
       "type": "h3",
-      "text": "📋 Chi tiết giá các gói"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Tiết kiệm – 8.590.000đ: Gói cơ bản – đủ dịch vụ chung",
-        "Tiêu chuẩn – 9.250.000đ: Thêm show Ký Ức Hội An hạng ECO (600.000đ).",
-        "Cao cấp – 9.550.000đ: Thêm vé Động Thiên Đường và xe điện (270.000đ)."
-      ]
+      "text": "Dịch vụ, giá trẻ em và phụ thu"
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Vé bay 2 chặng ngày thường TP.HCM–Đà Nẵng/Đồng Hới–TP.HCM; xe sân bay và xe tuyến; khách sạn 3 sao 4 đêm; ăn theo lịch; vé Bà Nà, Phong Nha; HDV, bảo hiểm, khăn–nón–nước.."
+      "text": "<strong>Chưa bao gồm:</strong> VAT, hành lý ký gửi, chi phí cá nhân, đồ uống ngoài bữa, phụ thu phòng đơn. Gói 1–3 chưa bao gồm vé máy bay khứ hồi. Quý khách chủ động đặt vé theo lịch trình phù hợp hoặc nhờ TodayTourist hỗ trợ xuất vé theo giá hãng qua Zalo 0902 898 726 để được đón đúng giờ tại sân bay."
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 10.250.000 – 10.500.000đ/khách · Xe 29 chỗ: 10.050.000 – 10.250.000đ/khách · Xe 45 chỗ: 9.850.000 – 10.050.000đ/khách (đã gồm vé máy bay). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Chưa bao gồm:</strong> VAT, hành lý ký gửi, chi phí cá nhân, đồ uống ngoài bữa, phụ thu phòng đơn và chênh lệch vé bay theo ngày."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Trẻ em:</strong> 5–dưới 10 tuổi: 75% phần mặt đất; vé bay theo hãng; vé show và hang động theo tuổi, chiều cao."
+      "text": "<strong>Trẻ em:</strong> Giá trẻ em áp dụng cho chương trình tham quan, ăn uống và lưu trú; vé máy bay của bé tính theo quy định của hãng và gói đã chọn. Trẻ từ 5 đến dưới 10 tuổi tính 75% giá người lớn cho chương trình tham quan, ăn uống và lưu trú. Vé show và hang động theo tuổi, chiều cao."
     },
     {
       "type": "p",
@@ -413,5 +397,12 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "offer_terms": "Gói 1 Tiêu chuẩn, giá người lớn mỗi khách, chưa bao gồm vé máy bay hoặc vé tàu hỏa và chưa gồm VAT.",
+  "offer_package_prices": [
+    4890000,
+    5390000,
+    6190000
+  ],
+  "seo_title": "Tour Đà Nẵng – Hội An – Huế – Phong Nha 5 ngày 4 đêm – Bà Nà Hills từ Đồng Nai | Từ 4.890.000đ"
 }

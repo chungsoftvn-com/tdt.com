@@ -3,7 +3,7 @@
   "title": "MICE Phú Quốc: kết hợp hội nghị, nghỉ dưỡng và sự kiện công ty",
   "category": "Tour Phú Quốc – Tư vấn đoàn",
   "image": "anh-bia-pq-b2-6-v2.jpg",
-  "summary": "Chuyến hội nghị tại Phú Quốc phải đáp ứng mục tiêu làm việc trước khi thêm hoạt động nghỉ dưỡng.",
+  "summary": "Lập lịch hội nghị, nghỉ dưỡng và Gala Dinner cho đoàn MICE Phú Quốc. Tra phương án xe, tàu và lưu trú qua Zalo 0902 898 726.",
   "body": "",
   "published_at": "2026-10-16",
   "content": [
@@ -38,6 +38,19 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Báo rõ phòng họp, giờ setup, thiết bị, tea break, bữa ăn, phòng ngủ và sự kiện tối. Hỏi điều kiện thay đổi số khách, gia hạn giờ hoặc chuyển phòng. Một số resort có dịch vụ hội nghị, nhưng năng lực và tình trạng ngày đi phải được kiểm tra. Không dùng tên cơ sở để cam kết dịch vụ chưa giữ chỗ.</span>"
+    },
+    {
+      "type": "h2",
+      "text": "Tham khảo dịch vụ và chương trình theo đoàn"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"/vi/doi-tac/\">Khách hàng TodayTourist đã phục vụ</a>",
+        "<a href=\"/vi/tin-tuc/family-day-ngay-hoi-gia-dinh-danh-cho-doanh-nghiep/\">Kịch bản Family Day cho doanh nghiệp</a>",
+        "<a href=\"/vi/to-chuc-team-building/\">Tổ chức Team Building theo quy mô đoàn</a>",
+        "<a href=\"/vi/tours/tour-phu-quoc-3n3d-o-to/\">Tour Phú Quốc 3N3Đ bằng xe giường nằm và tàu cao tốc</a>"
+      ]
     },
     {
       "type": "h2",
@@ -104,5 +117,6 @@
       "text": "<span style=\"font-size:16px;color:#374151\">📍 <strong>Công ty TNHH Du lịch Ngày Hôm Nay (Today Tourist)</strong><br>🏠 Số 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.</span>"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tổ chức MICE Phú Quốc | Hội nghị và nghỉ dưỡng doanh nghiệp"
 }

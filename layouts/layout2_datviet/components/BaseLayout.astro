@@ -1,8 +1,10 @@
 ---
 import '@/styles/global.css';
+import '@/styles/opensans.css';
 // Theme riêng của layout2 — nạp SAU global.css để ghi đè token (xem styles/theme.css).
 import '@/styles/theme.css';
 import { getContent } from '@/lib/content.js';
+import { agencyDetails, pageDetails, ZALO_LABEL, ZALO_URL } from '@/lib/december-site.js';
 import {
   DEFAULT_OG_IMAGE,
   LANGS,
@@ -17,7 +19,6 @@ import {
   travelAgencyLd,
   websiteLd,
   viOnlyRootSlug,
-  xDefaultPath,
 } from '@/lib/seo.js';
 import Header from './Header.astro';
 import Footer from './Footer.astro';
@@ -79,10 +80,10 @@ const canonical = absUrl(canonicalPath(pathname));
 // Trang công cụ (đồng bộ nội dung) + biến thể ?__sync=1 không được index.
 const isSync = Astro.url.searchParams.get('__sync') === '1';
 const isHidden = noindex || isSync || isNoindexPath(pathname);
-const robots = isHidden ? 'noindex, follow' : 'index, follow';
+const robots = isHidden ? 'noindex, follow' : 'index, follow, max-image-preview:large';
 
 // Các bản ngôn ngữ THỰC SỰ tồn tại (trang VI-only ở cấp gốc không có bản /en/).
-const altLinks = alternates(pathname);
+const altLinks = alternates(pathname).filter((a) => a.lang.startsWith('vi'));
 const OG_LOCALES = { vi: 'vi_VN', en: 'en_US' };
 const ogLocale = OG_LOCALES[lang] ?? 'vi_VN';
 // Trang VI-only ở cấp gốc không có bản dịch nào khác → không quảng bá locale thừa.
@@ -111,11 +112,16 @@ const ogImage = ogImageName ? absUrl(imageUrl(ogImageName)) : absUrl(DEFAULT_OG_
 // Ảnh mặc định và og_image trong social-preview.json đều chuẩn 1200×630.
 const ogImageAlt = pickStr(socialEntry.og_image_alt) || ogTitle;
 const hasCustomImage = Boolean(image);
+const isHandoffImage = String(ogImageName || '').includes('tt-20261214-');
+const showMobileTourCta = /^\/vi\/tours\/(?!khu-vuc\/)[^/]+\/$/.test(pathname);
 
 const crumbs = isHidden ? [] : breadcrumbs(lang, pathname, title || '');
-const graph = [travelAgencyLd(lang), websiteLd(lang), breadcrumbLd(crumbs), ...jsonLd].filter(
-  Boolean,
-);
+const website = websiteLd(lang);
+const crumbGraph = breadcrumbLd(crumbs);
+const webpage = pageDetails({ canonical, title: fullTitle, description: desc,
+  webSite: website, breadcrumb: crumbGraph, image: ogImageName ? ogImage : undefined, firstNode: jsonLd.find(Boolean) });
+const graph = [agencyDetails(travelAgencyLd(lang)), website, crumbGraph, webpage, ...jsonLd].filter(Boolean);
+
 ---
 
 <!doctype html>
@@ -133,8 +139,7 @@ const graph = [travelAgencyLd(lang), websiteLd(lang), breadcrumbLd(crumbs), ...j
       !isHidden && (
         <>
           <link rel="canonical" href={canonical} />
-          {altLinks.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href} />)}
-          <link rel="alternate" hreflang="x-default" href={absUrl(xDefaultPath(pathname))} />
+          {altLinks.map((a) => <link rel="alternate" hreflang="vi-VN" href={a.href} />)}
         </>
       )
     }
@@ -145,29 +150,8 @@ const graph = [travelAgencyLd(lang), websiteLd(lang), breadcrumbLd(crumbs), ...j
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    {pathname === '/' || pathname === `/${lang}/` ? (
-      <>
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap"
-          media="print"
-          onload="this.media='all'"
-        />
-        <noscript>
-          <link
-            rel="stylesheet"
-            href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap"
-          />
-        </noscript>
-      </>
-    ) : (
-      <link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap"
-      />
-    )}
+    <link rel="preload" href="/fonts/opensans/opensans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/opensans/opensans-vietnamese.woff2" as="font" type="font/woff2" crossorigin />
     <meta name="theme-color" content="#2f3093" />
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
@@ -181,10 +165,10 @@ const graph = [travelAgencyLd(lang), websiteLd(lang), breadcrumbLd(crumbs), ...j
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:alt" content={ogImageAlt} />
     {
-      !hasCustomImage && (
+      (isHandoffImage || !hasCustomImage) && (
         <>
-          <meta property="og:image:width" content="1200" />
-          <meta property="og:image:height" content="630" />
+          <meta property="og:image:width" content={isHandoffImage ? 1600 : 1200} />
+          <meta property="og:image:height" content={isHandoffImage ? 900 : 630} />
         </>
       )
     }
@@ -204,12 +188,12 @@ const graph = [travelAgencyLd(lang), websiteLd(lang), breadcrumbLd(crumbs), ...j
     {
       !pathname.startsWith('/admin') && (
         <>
-          <script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RE7QFZYFN2');var _gl=0;function _lg(){if(_gl)return;_gl=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-RE7QFZYFN2';document.head.appendChild(s);}window.addEventListener('load',function(){setTimeout(_lg,1500);});['scroll','pointerdown','keydown','touchstart'].forEach(function(ev){window.addEventListener(ev,_lg,{once:true,passive:true});});document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';var t=h.indexOf('tel:')===0?'call_click':(h.indexOf('zalo.me')>-1||h.indexOf('zalo')>-1&&h.indexOf('http')===0)?'zalo_click':h.indexOf('mailto:')===0?'email_click':'';if(t)gtag('event',t,{link_url:h,page_path:location.pathname});});`} />
+          <script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RE7QFZYFN2');var _gl=0;function _lg(){if(_gl)return;_gl=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-RE7QFZYFN2';document.head.appendChild(s);}window.addEventListener('load',function(){setTimeout(_lg,1500);});['scroll','pointerdown','keydown','touchstart'].forEach(function(ev){window.addEventListener(ev,_lg,{once:true,passive:true});});document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';var t=h.indexOf('tel:')===0?'call_click':(h.indexOf('zalo.me')>-1||h.indexOf('zalo')>-1&&h.indexOf('http')===0)?'zalo_click':h.indexOf('mailto:')===0?'email_click':'';if(t)gtag('event',t,{link_url:t==='email_click'?undefined:h,page_path:location.pathname,cta_location:(a.closest('[data-cta]')||{}).dataset?.cta||'body',page_type:location.pathname.startsWith('/vi/cho-thue-xe')?'vehicle':location.pathname.startsWith('/vi/tours/')?'tour':'page'});});`} />
         </>
       )
     }
   </head>
-  <body class="flex min-h-dvh flex-col bg-sand text-ink antialiased">
+  <body class:list={["flex min-h-dvh flex-col bg-sand text-ink antialiased", showMobileTourCta && "pb-[calc(4.25rem+env(safe-area-inset-bottom))] sm:pb-0"]}>
     <a
       href="#main"
       class="sr-only z-[100] rounded-full bg-ink px-4 py-2 text-sand focus:not-sr-only focus:absolute focus:left-4 focus:top-4"
@@ -233,7 +217,7 @@ const graph = [travelAgencyLd(lang), websiteLd(lang), breadcrumbLd(crumbs), ...j
     </button>
 
     <!-- Nút nổi: chỉ đường Google Maps + chat Zalo (thói quen người dùng du lịch) -->
-    <div class="dv-sticky-actions">
+    <div class:list={["dv-sticky-actions", (showMobileTourCta || pathname === "/vi/cho-thue-xe/") && "tt-hide-tour-fab"]}>
       <a
         class="dv-fab-maps"
         href={mapHref}
@@ -247,9 +231,9 @@ const graph = [travelAgencyLd(lang), websiteLd(lang), breadcrumbLd(crumbs), ...j
       </a>
       <a
         class="dv-fab-chat"
-        href={/^https?:/i.test(String(t.zalo || ''))
-          ? String(t.zalo)
-          : `https://zalo.me/${String(t.zalo || t.hotline || '').replace(/[^0-9]/g, '')}`}
+        href={ZALO_URL}
+        data-cta="floating"
+        aria-label={ZALO_LABEL}
         target="_blank"
         rel="noopener noreferrer"
         title={t.zalo_label}
@@ -260,6 +244,12 @@ const graph = [travelAgencyLd(lang), websiteLd(lang), breadcrumbLd(crumbs), ...j
       </a>
     </div>
 
+    {showMobileTourCta && (
+      <nav aria-label="Tư vấn tour" class="fixed inset-x-0 bottom-0 z-40 border-t border-ink/10 bg-paper p-2 sm:hidden"
+        style="padding-bottom:max(0.5rem,env(safe-area-inset-bottom))">
+        <a href={ZALO_URL} data-cta="sticky_bottom" class="mx-auto flex min-h-12 max-w-lg items-center justify-center rounded-xl bg-[#0054cc] px-3 text-center text-sm font-bold text-white">{ZALO_LABEL}</a>
+      </nav>
+    )}
     <script>
       const backToTop = document.querySelector<HTMLButtonElement>('[data-back-to-top]');
       if (backToTop) {
@@ -323,4 +313,8 @@ const graph = [travelAgencyLd(lang), websiteLd(lang), breadcrumbLd(crumbs), ...j
   .dv-back-to-top[hidden] { display: none; }
   .dv-back-to-top:hover { background: var(--color-accent-deep); }
   .dv-back-to-top:focus-visible { outline: 3px solid var(--color-gold); outline-offset: 3px; }
+</style>
+
+<style is:global>
+@media (max-width: 639px) { .tt-hide-tour-fab { display: none !important; } }
 </style>

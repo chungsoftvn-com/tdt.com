@@ -1,0 +1,31 @@
+---
+const servedGroups = [
+  ['Hưng Nghiệp Formosa', 2570],
+  ['Sanlim KCN Sông Mây', 4000],
+  ['Thép Posco VST', 900],
+  ['Điện tử TopBand', 1300],
+  ['GVECA', 900],
+  ['TOWOA', 1000],
+  ['Song Ngữ & ĐH Lạc Hồng', 1200],
+] as const;
+
+const otherCustomers = [
+  'Vinamilk', 'Bệnh viện ĐK Đồng Nai', 'Hoàn Mỹ Đồng Nai',
+  'IGC School', 'VNPT', 'Nam Long',
+];
+
+const number = new Intl.NumberFormat('vi-VN');
+---
+<section class="rounded-2xl border border-ink/15 bg-paper p-5 sm:p-7">
+  <h2 class="font-display text-2xl text-ink">Khách hàng tiêu biểu TodayTourist đã phục vụ</h2>
+  <p class="mt-2 text-sm text-ink-soft">Quy mô khách ghi nhận trong Hồ sơ năng lực TodayTourist.</p>
+  <dl class="mt-4 grid gap-x-6 gap-y-3 sm:grid-cols-2">
+    {servedGroups.map(([name, guests]) => (
+      <div class="border-b border-ink/10 pb-2">
+        <dt class="font-semibold">{name}</dt>
+        <dd class="text-sm text-ink-soft">{number.format(guests)} khách</dd>
+      </div>
+    ))}
+  </dl>
+  <p class="mt-4 text-sm text-ink-soft">{otherCustomers.join(', ')}.</p>
+</section>

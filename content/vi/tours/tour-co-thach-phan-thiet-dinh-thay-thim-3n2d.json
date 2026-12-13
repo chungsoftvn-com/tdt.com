@@ -1,13 +1,13 @@
 {
   "slug": "tour-co-thach-phan-thiet-dinh-thay-thim-3n2d",
-  "name": "Tour Cổ Thạch – Phan Thiết – Dinh Thầy Thím 3 Ngày 2 Đêm từ Đồng Nai – Bãi Đá Bảy Màu, Bàu Trắng",
+  "name": "Tour Cổ Thạch – Phan Thiết 3 ngày 2 đêm",
   "region": "domestic",
   "region_name": "Nam Trung Bộ",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 2 đêm",
   "price": "2.790.000đ/khách",
   "image": "sắc-đá-cổ-thạch-dinh-thầy-thím.webp",
-  "desc": "Tour Cổ Thạch – Phan Thiết – Dinh Thầy Thím 3 ngày 2 đêm từ Đồng Nai, đón Biên Hòa, TP.HCM: chùa Cổ Thạch, vườn nho, Bàu Trắng. Giá 2.890.000đ.",
+  "desc": "Tham quan Cổ Thạch, Dinh Thầy Thím, Phan Thiết và Bàu Trắng. Giá từ 2.790.000đ/khách. Nhắn Zalo 0902 898 726.",
   "highlights": [
     "Viếng Dinh Thầy Thím La Gi, di tích quốc gia gắn với truyền thuyết Thầy Thím",
     "Thăm Chùa Cổ Thạch, cổ tự nằm trong hang đá sát biển, dạo Bãi Đá Bảy Màu",
@@ -312,7 +312,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Bé dưới 5 tuổi có cần mua vé không?</strong> Không bắt buộc. Bé ngồi cùng bố mẹ được miễn phí; nếu muốn bé có ghế riêng, phụ thu 50% giá người lớn."
+      "text": "<strong>Giá trẻ em tính thế nào?</strong> Trẻ 5 đến dưới 10 tuổi tính 75% giá người lớn. Trẻ dưới 5 tuổi ngủ và ngồi cùng bố mẹ được miễn phí chương trình tham quan, ăn uống và lưu trú, có ghế riêng tính 50% giá người lớn. Từ 10 tuổi tính giá người lớn."
     },
     {
       "type": "p",
@@ -376,7 +376,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Trẻ em:</strong> Trẻ 5–dưới 10 tuổi 75%; dưới 5 tuổi ngủ chung miễn phí phần dịch vụ đất; từ 10 tuổi giá người lớn."
+      "text": "<strong>Trẻ em:</strong> Trẻ 5 đến dưới 10 tuổi tính 75% giá người lớn. Trẻ dưới 5 tuổi ngủ và ngồi cùng bố mẹ được miễn phí chương trình tham quan, ăn uống và lưu trú, có ghế riêng tính 50% giá người lớn. Từ 10 tuổi tính giá người lớn."
     },
     {
       "type": "p",
@@ -385,7 +385,12 @@
     {
       "type": "p",
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo Mr Anh Văn <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+    },
+    {
+      "type": "p",
+      "text": "Xem thêm <a href=\"/vi/tours/tour-co-thach-dinh-thay-thim-2n1d/\">Tour Cổ Thạch – Dinh Thầy Thím 2 ngày 1 đêm</a>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Cổ Thạch – Phan Thiết 3N2Đ | Từ 2.790.000đ"
 }
