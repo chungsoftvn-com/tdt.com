@@ -3,7 +3,7 @@
  * Header (theme layout2 — "DatViet")
  * 3 tầng: thanh trên (hotline/email/social) → logo + ô tìm kiếm
  * → thanh menu xanh có mega menu (gom tour theo khu vực, tự sinh từ dữ liệu tour).
- * Menu 1 hàng: item nào tràn thì tự gom vào nút "•••" (giống layout1).
+ * Menu 1 hàng: mọi mục hiển thị trực tiếp (V251 bỏ nút "Thêm ▾").
  * Hotline chỉ xuất hiện 1 lần (thanh trên cùng) — không lặp lại ở tầng logo.
  */
 import { getContent, getDestinations, getTours, href, slugifyVi } from '@/lib/content.js';
@@ -57,7 +57,7 @@ const navItems: NavItem[] = [
           name: r.name,
           url: href(lang, `tours/khu-vuc/${r.slug}`),
           count: r.count,
-        }))],
+        })), { name: 'Tour đặc biệt', url: `${href(lang, 'tours')}?region=special`, count: tours.filter((x) => x.region === 'special').length }],
       },
       ...(destinations.length
         ? [
@@ -89,7 +89,6 @@ const navItems: NavItem[] = [
       },
     ],
   },
-  { label: 'Tour đặc biệt', url: `${href(lang, 'tours')}?region=special` },
   { label: 'Tour Tết 2027', url: href(lang, 'tour-tet-2027') },
   // Trang ĐẶT TOUR / TÌM TOUR không còn là mục menu (2026-10): khách xem tour rồi
   // bấm CTA "Đặt tour" ở cuối thanh menu, còn 2 chỗ trước đây dành cho Thuê xe &
@@ -253,22 +252,6 @@ const searchPlaceholder = t.header_search_placeholder;
               </li>
             ))
           }
-          <li data-nav-more-item class="relative shrink-0">
-            <button
-              type="button"
-              data-nav-more
-              aria-label={t.nav_more_label}
-              aria-expanded="false"
-              class="tt-hidden block px-3 py-3 text-sm font-bold tracking-widest text-white"
-            >
-              Thêm ▾
-            </button>
-            <div
-              data-nav-more-menu
-              class="tt-hidden absolute right-0 top-full z-50 w-60 rounded-b-lg border border-black/10 bg-white p-2 shadow-[var(--shadow-lift-2)]"
-            >
-            </div>
-          </li>
         </ul>
       </nav>
 
@@ -338,63 +321,5 @@ const searchPlaceholder = t.header_search_placeholder;
       iconClose?.classList.add('hidden');
     }),
   );
-
-  // Menu 1 hàng: item tràn -> gom vào nút "•••".
-  const navList = document.querySelector('[data-nav-list]');
-  const moreItem = document.querySelector('[data-nav-more-item]');
-  const moreBtn = document.querySelector('[data-nav-more]');
-  const moreMenu = document.querySelector('[data-nav-more-menu]');
-
-  function layoutNav() {
-    if (!navList || !moreBtn || !moreMenu || !moreItem) return;
-    const lis = Array.from(navList.children).filter((li) => li !== moreItem) as HTMLElement[];
-    lis.forEach((li) => li.classList.remove('tt-hidden'));
-    moreBtn.classList.add('tt-hidden');
-    moreMenu.classList.add('tt-hidden');
-    moreMenu.innerHTML = '';
-    moreBtn.setAttribute('aria-expanded', 'false');
-    const avail = navList.clientWidth - 90;
-    let used = 0;
-    const hidden: HTMLElement[] = [];
-    for (const li of lis) {
-      used += li.offsetWidth;
-      if (used > avail) {
-        hidden.push(li);
-        li.classList.add('tt-hidden');
-      }
-    }
-    if (hidden.length) {
-      moreBtn.classList.remove('tt-hidden');
-      hidden.forEach((li) => {
-        const a = li.querySelector('a');
-        if (!a) return;
-        const clone = a.cloneNode(true) as HTMLAnchorElement;
-        clone.className = 'block rounded px-3 py-2 text-sm font-semibold uppercase text-ink';
-        clone.addEventListener('click', () => {
-          moreMenu.classList.add('tt-hidden');
-          moreBtn.setAttribute('aria-expanded', 'false');
-        });
-        moreMenu.appendChild(clone);
-      });
-    }
-  }
-
-  moreBtn?.addEventListener('click', () => {
-    const hidden = moreMenu.classList.toggle('tt-hidden');
-    moreBtn.setAttribute('aria-expanded', String(!hidden));
-  });
-  document.addEventListener('click', (e) => {
-    if (moreItem && !moreItem.contains(e.target as Node)) {
-      moreMenu?.classList.add('tt-hidden');
-      moreBtn.setAttribute('aria-expanded', 'false');
-    }
-  });
-  window.addEventListener('resize', layoutNav);
-  layoutNav();
 </script>
 
-<style>
-  .tt-hidden {
-    display: none !important;
-  }
-</style>

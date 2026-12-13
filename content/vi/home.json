@@ -186,52 +186,76 @@
   ],
   "hero_slides": [
     {
-      "image": "news/hanh-trinh-quy-nhon-phu-yen-4n3d-06-06-1.jpg",
-      "alt": "Đoàn khách TodayTourist trong hành trình Quy Nhơn – Phú Yên"
+      "image": "hanh-trinh-co-01-doan-hue-da-nang.webp",
+      "alt": "Đoàn khách TodayTourist cùng băng rôn trong hành trình Huế – Đà Nẵng – Phú Yên"
     },
     {
-      "image": "news/hanh-trinh-phan-thiet-2n1d-08-08-1.jpg",
-      "alt": "Hành trình Phan Thiết cùng TodayTourist"
+      "image": "hanh-trinh-co-02-dong-thien-cung.webp",
+      "alt": "Đoàn khách cùng cờ TodayTourist tại động Thiên Cung"
     },
     {
-      "image": "news/hanh-trinh-quy-nhon-phu-yen-4n3d-05-27-1.jpg",
-      "alt": "Đoàn khách TodayTourist chụp ảnh cùng banner tại Eo Gió"
+      "image": "hanh-trinh-co-03-doi-cat-mui-ne.webp",
+      "alt": "Đoàn khách tại đồi cát bay Mũi Né"
     },
     {
-      "image": "news/hanh-trinh-ninh-chu-vinh-hy-06-21-1.jpg",
-      "alt": "Hành trình Ninh Chữ – Vĩnh Hy cùng TodayTourist"
+      "image": "hanh-trinh-co-04-teambuilding-bien.webp",
+      "alt": "Đoàn team building trên bãi biển cùng TodayTourist"
     },
     {
-      "image": "news/hanh-trinh-binh-hung-2n2d-07-26-1.jpg",
-      "alt": "Hành trình Bình Hưng cùng TodayTourist"
+      "image": "hanh-trinh-co-05-ganh-da-dia.webp",
+      "alt": "Đoàn khách tham quan Gành Đá Đĩa, Phú Yên"
     },
     {
-      "image": "news/hanh-trinh-da-lat-3n3d-05-31-1.jpg",
-      "alt": "Hành trình Đà Lạt cùng TodayTourist"
+      "image": "hanh-trinh-co-06-doan-cuu-chien-binh.webp",
+      "alt": "Đoàn khách cùng lá cờ lưu niệm trong chuyến đi biển"
     },
     {
-      "image": "news/hanh-trinh-phan-thiet-2n2d-07-20-1.jpg",
-      "alt": "Đoàn khách TodayTourist cùng banner trong hành trình Phan Thiết"
+      "image": "hanh-trinh-co-07-xe-du-lich-dem.webp",
+      "alt": "Xe du lịch gắn bảng TodayTourist đón đoàn buổi tối"
     },
     {
-      "image": "news/hanh-trinh-kham-pha-mien-tay-can-tho-soc-trang-bac-lieu-ca-m-06-07-1.jpg",
-      "alt": "Hành trình khám phá miền Tây cùng TodayTourist"
+      "image": "hanh-trinh-co-08-mango-beach.webp",
+      "alt": "Đoàn khách check-in Mango Beach"
     },
     {
-      "image": "news/hanh-trinh-happy-farm-06-25-3.jpg",
-      "alt": "Đoàn học sinh cùng cờ hướng dẫn TodayTourist tại Happy Farm"
+      "image": "hanh-trinh-co-09-lua-trai-cong-chieng.webp",
+      "alt": "Đoàn khách cùng cờ TodayTourist tại đêm lửa trại cồng chiêng"
     },
     {
-      "image": "news/hanh-trinh-hoc-tap-trai-nghiem-07-15-3.jpg",
-      "alt": "Hành trình học tập trải nghiệm cùng TodayTourist"
+      "image": "hanh-trinh-co-10-vinpearl-harbour.webp",
+      "alt": "Đoàn khách cùng cờ TodayTourist tại Vinpearl Harbour"
     },
     {
-      "image": "news/hanh-trinh-vung-tau-2n1d-06-28-1.jpg",
-      "alt": "Hành trình Vũng Tàu cùng TodayTourist"
+      "image": "hanh-trinh-co-11-can-nha-mau-tim.webp",
+      "alt": "Đoàn khách check-in Căn Nhà Màu Tím"
     },
     {
-      "image": "news/together-we-win-03-18-1.jpg",
-      "alt": "Hoạt động gắn kết tập thể cùng TodayTourist"
+      "image": "hanh-trinh-co-12-ngo-mon-hue.webp",
+      "alt": "Đoàn khách chụp ảnh trước Ngọ Môn, Huế"
+    },
+    {
+      "image": "hanh-trinh-co-13-bau-trang.webp",
+      "alt": "Đoàn khách tại Bàu Trắng"
+    },
+    {
+      "image": "hanh-trinh-co-14-xuong-rung-tram.webp",
+      "alt": "Đoàn khách đi xuồng trong rừng tràm"
+    },
+    {
+      "image": "hanh-trinh-co-15-gala-bien.webp",
+      "alt": "Đoàn khách khuấy động chương trình team building bên biển"
+    },
+    {
+      "image": "hanh-trinh-co-16-xe-du-lich-doi-moi.webp",
+      "alt": "Xe du lịch đời mới phục vụ khách đoàn"
+    },
+    {
+      "image": "hanh-trinh-co-17-doan-tuong-dai.webp",
+      "alt": "Đoàn khách chụp ảnh lưu niệm tại khu tượng đài Bác Hồ"
+    },
+    {
+      "image": "hanh-trinh-co-18-co-todaytourist-bien.webp",
+      "alt": "Du khách cùng cờ TodayTourist tại quảng trường biển"
     }
   ],
   "home_custom_custom-danh-gia-google": "<h2 style=\"text-align:center\"><strong><span style=\"color:#1b5e20\">Khách hàng nói gì về TodayTourist</span></strong></h2><p style=\"text-align:center\"><strong>4,9/5 ★</strong> từ hơn 50 đánh giá thật của khách hàng trên Google Maps</p><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Các hoạt động diễn ra theo đúng lịch trình, thủ tục check in nhận phòng nhanh chóng, hướng dẫn viên nhiệt tình chu đáo, MC sự kiện chuyên nghiệp.”</p><p style=\"margin:0\"><strong>Hang Tran</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Tổ chức rất chuyên nghiệp, chu đáo. Đặc biệt cảm ơn bạn Hướng dẫn viên luôn vui vẻ, nhiệt tình hỗ trợ mọi người trong suốt chuyến đi.”</p><p style=\"margin:0\"><strong>Chu San</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Lịch trình rõ ràng và hợp lý. Xe đưa đón đúng giờ, hướng dẫn viên thân thiện và am hiểu địa phương. Các bữa ăn được chuẩn bị chu đáo với hải sản tươi ngon.”</p><p style=\"margin:0\"><strong>trinh nguyễn</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Mình thích cách công ty chăm sóc khách hàng, đặc biệt là gia đình có trẻ em. Nhân viên nhiệt tình, lịch sự và xử lý các vấn đề phát sinh khá nhanh.”</p><p style=\"margin:0\"><strong>CT Life</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Dịch vụ rất tốt, nhân viên nhiệt tình, lịch trình rõ ràng và tổ chức chuyên nghiệp. Hướng dẫn viên vui vẻ, hỗ trợ tận tình.”</p><p style=\"margin:0\"><strong>Thao Nguyen</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><div style=\"background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 12px 0\"><p style=\"margin:0 0 6px 0\"><span style=\"color:#f5a623\">★★★★★</span></p><p style=\"margin:0 0 8px 0\">“Một trải nghiệm tuyệt vời mà công ty Today mang lại cho công ty trong chuyến Phan Thiết. Cám ơn đội ngũ Today.”</p><p style=\"margin:0\"><strong>Giải Trí</strong> <span style=\"color:#6b7280\">– đánh giá trên Google Maps</span></p></div><p style=\"text-align:center\"><a href=\"https://maps.google.com/?cid=6810984257940566331\" target=\"_blank\" rel=\"noopener\">Xem tất cả đánh giá trên Google Maps →</a></p>"

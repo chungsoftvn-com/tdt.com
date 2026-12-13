@@ -141,9 +141,10 @@ with sync_playwright() as p:
     # ---------- T8: Click gọi / Zalo vẫn đo bằng sự kiện cũ ----------
     c = ctx(True); pg = c.new_page(); pg.goto(BASE)
     pg.evaluate("document.querySelectorAll('a[href^=\"tel:\"],a[href*=\"zalo.me\"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()))")
-    pg.locator('.lp-sticky a[href^="tel:"]').evaluate('e => e.click()'); pg.locator('.lp-sticky a[href*="zalo.me"]').evaluate('e => e.click()')
+    # Thanh nổi mobile chỉ còn Zalo + Báo giá (từ 13/12): đo cuộc gọi trên nút Gọi trong thân trang.
+    pg.locator('main a[href^="tel:"]').first.evaluate('e => e.click()'); pg.locator('.lp-sticky a[href*="zalo.me"]').evaluate('e => e.click()')
     names = pg.evaluate("(window.dataLayer||[]).map(a=>Array.from(a||[])).filter(a=>a[0]==='event').map(a=>a[1])")
-    check('T8 Thanh nổi mobile: Gọi → call_click, Zalo → zalo_click', 'call_click' in names and 'zalo_click' in names, ','.join(names))
+    check('T8 Mobile: nút Gọi trong trang → call_click, Zalo thanh nổi → zalo_click', 'call_click' in names and 'zalo_click' in names, ','.join(names))
     c.close()
     browser.close()
 
