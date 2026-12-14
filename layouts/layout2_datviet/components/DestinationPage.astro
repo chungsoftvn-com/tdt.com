@@ -17,6 +17,7 @@
  */
 import { getContent, getDestination, href } from '@/lib/content.js';
 import { absUrl } from '@/lib/seo.js';
+import { ZALO_LABEL, ZALO_URL } from '@/lib/december-site.js';
 import BaseLayout from './BaseLayout.astro';
 import HandoffCover from './HandoffCover.astro';
 import PageHero from './PageHero.astro';
@@ -36,6 +37,7 @@ if (!d) {
 }
 const c = getContent(lang, 'common');
 const pageUrl = href(lang, page);
+const isTet = lang === 'vi' && page === 'tour-tet-2027';
 const compareSlugs = Array.isArray(d.comparison_tours) ? d.comparison_tours : [];
 const compareTours = compareSlugs
   .map((slug: string) => d.tours.find((tour) => tour.slug === slug))
@@ -64,7 +66,15 @@ const itemListLd = d.tours.length
   description={d.hero_text}
   jsonLd={itemListLd ? [itemListLd] : []}
 >
-  <PageHero kicker={d.hero_kicker} title={d.hero_title} text={d.hero_text} />
+  <PageHero kicker={d.hero_kicker} title={d.hero_title} text={d.hero_text} compact={isTet}>
+    {isTet && (
+      <div class="mt-5 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:justify-center">
+        <a href={ZALO_URL} data-cta="tet_hero" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 items-center justify-center rounded-full bg-[#0054cc] px-6 py-3 text-base font-bold text-white hover:brightness-110">{ZALO_LABEL}</a>
+        <a href="tel:0913787647" data-cta="tet_hero" class="inline-flex min-h-12 items-center justify-center rounded-full border border-ink/20 bg-paper px-6 py-3 text-sm font-semibold text-ink hover:border-sea hover:text-sea">Gọi Hotline 0913 787 647</a>
+        <a href="#danh-sach-tour" class="inline-flex min-h-12 items-center justify-center px-3 py-3 text-sm font-semibold text-sea underline underline-offset-4">Xem {d.tours.length} hành trình</a>
+      </div>
+    )}
+  </PageHero>
     <HandoffCover lang={lang} page={page} />
 
   {
@@ -117,7 +127,7 @@ const itemListLd = d.tours.length
     )
   }
 
-  <section id="danh-sach-tour" class="px-5 py-14 sm:py-16">
+  <section id="danh-sach-tour" class="scroll-mt-24 px-5 py-14 sm:py-16">
     <div class="mx-auto max-w-6xl">
       {
         lang === 'vi' && page === 'tour-phan-thiet' && (
@@ -170,6 +180,11 @@ const itemListLd = d.tours.length
               <div class="mt-8">
                 <ToursGrid lang={lang} tours={g.tours} />
               </div>
+              {isTet && (
+                <p class="mt-6 text-center">
+                  <a href={ZALO_URL} data-cta="tet_group" target="_blank" rel="noopener noreferrer" aria-label={`Nhắn Zalo tư vấn: ${g.heading}`} class="inline-flex min-h-11 items-center justify-center rounded-full border border-[#0054cc] bg-paper px-6 py-2.5 text-sm font-semibold text-[#0054cc] hover:bg-[#0054cc] hover:text-white">Nhắn Zalo tư vấn</a>
+                </p>
+              )}
             </div>
           ))
         ) : (
