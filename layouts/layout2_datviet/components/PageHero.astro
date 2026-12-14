@@ -5,9 +5,11 @@ interface Props {
   kicker?: string;
   title: string;
   text?: string;
+  /** Trang cần CTA ngay màn hình đầu: thu gọn đệm trên/dưới. */
+  compact?: boolean;
 }
 
-const { kicker, title, text } = Astro.props;
+const { kicker, title, text, compact = false } = Astro.props;
 ---
 
 <section class="relative overflow-hidden bg-sand-deep">
@@ -15,7 +17,7 @@ const { kicker, title, text } = Astro.props;
     <div class="absolute left-1/4 top-0 h-64 w-64 rounded-full bg-sea/10 blur-3xl" />
     <div class="absolute bottom-0 right-1/4 h-64 w-64 rounded-full bg-accent/10 blur-3xl" />
   </div>
-  <div class="relative mx-auto max-w-3xl px-5 py-16 text-center sm:py-20">
+  <div class:list={['relative mx-auto max-w-3xl px-5 text-center', compact ? 'py-8 sm:py-12' : 'py-16 sm:py-20']}>
     {kicker && (
       <p data-reveal class="font-hand text-2xl text-accent-deep sm:text-3xl">{kicker}</p>
     )}
@@ -25,6 +27,7 @@ const { kicker, title, text } = Astro.props;
     {text && (
       <div data-reveal style="--reveal-delay:0.12s" class="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-ink-soft" set:html={richText(text)} />
     )}
+    <slot />
   </div>
   <span class="wave-edge text-sand" aria-hidden="true">
     <svg viewBox="0 0 1200 40" preserveAspectRatio="none">
