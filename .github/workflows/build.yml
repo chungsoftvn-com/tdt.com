@@ -79,6 +79,10 @@ jobs:
         working-directory: site
         run: node scripts/optimize-responsive-images.mjs
 
+      - name: Nhúng CSS cho trang bán hàng chính (giảm LCP mobile)
+        working-directory: site
+        run: node scripts/inline-critical-css.mjs
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
