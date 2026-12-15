@@ -52,11 +52,11 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Đà Lạt 3 ngày 3 đêm</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Khởi hành tối hôm trước, một đêm trên xe</div></td><td><div>3.360.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-da-lat-3n2d/\" target=\"_blank\" rel=\"noopener nofollow\">Đà Lạt 3 ngày 2 đêm</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Khởi hành buổi sáng ngày đầu, hai đêm khách sạn</div></td><td><div>2.990.000đ/khách</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Đà Lạt 3 ngày 3 đêm</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Khởi hành tối hôm trước, một đêm trên xe</div></td><td><div>3.360.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-da-lat-3n2d/\">Đà Lạt 3 ngày 2 đêm</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Khởi hành buổi sáng ngày đầu, hai đêm khách sạn</div></td><td><div>2.990.000đ/khách</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "<a href=\"/vi/tour-da-lat/#so-sanh-tour\" target=\"_blank\" rel=\"noopener nofollow\">Xem các chuyến Đà Lạt khác</a>."
+      "text": "<a href=\"/vi/tour-da-lat/#so-sanh-tour\">Xem các chuyến Đà Lạt khác</a>."
     },
     {
       "type": "h3",

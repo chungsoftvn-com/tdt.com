@@ -48,11 +48,11 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Quy Nhơn – Phú Yên 4 ngày 4 đêm</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Chọn khi có đủ thời gian cho cả hai chặng</div></td><td><div>4.990.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-quy-nhon-3n3d/\" target=\"_blank\" rel=\"noopener nofollow\">Quy Nhơn 3 ngày 3 đêm</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Tập trung Quy Nhơn với Kỳ Co và Eo Gió theo chương trình</div></td><td><div>3.890.000đ/khách</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Quy Nhơn – Phú Yên 4 ngày 4 đêm</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Chọn khi có đủ thời gian cho cả hai chặng</div></td><td><div>4.990.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-quy-nhon-3n3d/\">Quy Nhơn 3 ngày 3 đêm</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Tập trung Quy Nhơn với Kỳ Co và Eo Gió theo chương trình</div></td><td><div>3.890.000đ/khách</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "<a href=\"/vi/tour-quy-nhon/#so-sanh-tour\" target=\"_blank\" rel=\"noopener nofollow\">So sánh tour Quy Nhơn và Phú Yên</a>."
+      "text": "<a href=\"/vi/tour-quy-nhon/#so-sanh-tour\">So sánh tour Quy Nhơn và Phú Yên</a>."
     },
     {
       "type": "h3",

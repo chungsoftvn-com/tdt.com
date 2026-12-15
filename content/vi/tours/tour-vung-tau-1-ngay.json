@@ -56,11 +56,11 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Vũng Tàu 1 ngày</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Song Vĩnh và Vũng Tàu</div></td><td><div>690.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-vung-tau-ho-may-dao-long-son-1-ngay/\" target=\"_blank\" rel=\"noopener nofollow\">Hồ Mây – đảo Long Sơn 1 ngày</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Chọn nếu muốn kết hợp Hồ Mây và Long Sơn</div></td><td><div>1.190.000đ/khách</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khu vực khởi hành</div></th><th><div>Chọn theo lịch và nhu cầu</div></th><th><div>Giá theo chương trình</div></th></tr></thead><tbody><tr><th><div>Vũng Tàu 1 ngày</div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Song Vĩnh và Vũng Tàu</div></td><td><div>690.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-vung-tau-ho-may-dao-long-son-1-ngay/\">Hồ Mây – đảo Long Sơn 1 ngày</a></div></th><td><div>TP. Đồng Nai / TP.HCM</div></td><td><div>Chọn nếu muốn kết hợp Hồ Mây và Long Sơn</div></td><td><div>1.190.000đ/khách</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "<a href=\"/vi/tour-vung-tau/#so-sanh-tour\" target=\"_blank\" rel=\"noopener nofollow\">Xem các lựa chọn Vũng Tàu, Long Hải và Hồ Tràm</a>."
+      "text": "<a href=\"/vi/tour-vung-tau/#so-sanh-tour\">Xem các lựa chọn Vũng Tàu, Long Hải và Hồ Tràm</a>."
     },
     {
       "type": "h3",
@@ -324,7 +324,7 @@
     },
     {
       "type": "p",
-      "text": "Tham khảo thêm <a href=\"/vi/tours/tour-vung-tau-2n1d/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u>tour Vũng Tàu 2 ngày 1 đêm</u></strong></a> nếu đoàn muốn nghỉ qua đêm; xem <a href=\"/vi/to-chuc-team-building/\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u>dịch vụ team building</u></strong></a> khi cần bổ sung hoạt động tập thể."
+      "text": "Tham khảo thêm <a href=\"/vi/tours/tour-vung-tau-2n1d/\"><strong><u>tour Vũng Tàu 2 ngày 1 đêm</u></strong></a> nếu đoàn muốn nghỉ qua đêm; xem <a href=\"/vi/to-chuc-team-building/\"><strong><u>dịch vụ team building</u></strong></a> khi cần bổ sung hoạt động tập thể."
     },
     {
       "type": "h3",
