@@ -7,7 +7,7 @@
   "duration": "2 ngày 1 đêm",
   "price": "1.610.000đ/khách",
   "image": "18.jpg",
-  "desc": "Tour Vũng Tàu 2 ngày 1 đêm từ TP. Đồng Nai, đón Biên Hòa, TP.HCM: Bãi Sau, Tháp Tam Thắng, Tượng Chúa Kitô Vua. Giá 1.610.000đ. Hotline 0913 787 647.",
+  "desc": "Tour Vũng Tàu 2 ngày 1 đêm từ Đồng Nai, TP.HCM. 3 gói: 1.610.000đ · 1.730.000đ · 2.180.000đ/khách, chưa VAT. Zalo 0902 898 726.",
   "highlights": [
     "Check-in Giáo xứ Song Vĩnh kiến trúc Gothic",
     "Viếng Thích Ca Phật Đài trên sườn núi Lớn",
@@ -229,6 +229,14 @@
     },
     {
       "type": "p",
+      "text": "<strong>Tour Vũng Tàu 2 ngày 1 đêm giá bao nhiêu?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ 1.610.000đ/khách. Ba gói: Tiết kiệm 1.610.000đ, Tiêu chuẩn 1.730.000đ, Cao cấp 2.180.000đ; giá người lớn, ngày thường, đoàn từ 20 khách, chưa VAT. Xe riêng, lễ, Tết báo giá theo ngày đi."
+    },
+    {
+      "type": "p",
       "text": "<strong>Tour Vũng Tàu 2 ngày 1 đêm đón khách ở đâu?</strong>"
     },
     {
@@ -328,5 +336,22 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Tour Vũng Tàu 2 ngày 1 đêm: Bãi Sau, Tháp Tam Thắng, Tượng Chúa Kitô Vua, 1 đêm khách sạn. Giá từ 1.610.000đ/khách (Tiết kiệm 1.610.000đ · Tiêu chuẩn 1.730.000đ · Cao cấp 2.180.000đ), người lớn, ngày thường, đoàn từ 20 khách, chưa VAT. Đón tại TP. Đồng Nai và TP.HCM, điểm đón cụ thể xác nhận khi đặt.",
+    "links": [
+      {
+        "href": "/vi/tour-vung-tau/",
+        "label": "Xem tất cả tour Vũng Tàu – Long Hải – Hồ Tràm"
+      },
+      {
+        "href": "/vi/tours/tour-vung-tau-1-ngay/",
+        "label": "Tour Vũng Tàu 1 ngày"
+      },
+      {
+        "href": "/vi/tours/tour-ho-coc-ho-tram-2n1d/",
+        "label": "Tour Hồ Cốc – Hồ Tràm 2 ngày 1 đêm"
+      }
+    ]
+  }
 }

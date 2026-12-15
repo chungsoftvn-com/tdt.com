@@ -3,7 +3,7 @@
   "title": "Du lịch Vũng Tàu từ TP.HCM, Đồng Nai: tổng hợp tour 1 ngày, Hồ Mây – Long Sơn, 2N1Đ",
   "category": "Tour Vũng Tàu – Tư vấn đoàn",
   "image": "",
-  "summary": "Tổng hợp tour Vũng Tàu 1 ngày 690.000đ, Hồ Mây – Long Sơn 1.190.000đ, 2N1Đ 1.610.000đ. Xe đón Biên Hòa, TP.HCM. Hotline 0913 787 647.",
+  "summary": "Tổng hợp tour Vũng Tàu 1 ngày từ 690.000đ (3 gói, chưa VAT), Hồ Mây – Long Sơn từ 1.190.000đ, 2N1Đ từ 1.610.000đ. Xe đón TP. Đồng Nai, TP.HCM. Hotline 0913 787 647.",
   "body": "",
   "published_at": "2026-11-05",
   "content": [
@@ -28,8 +28,20 @@
       "text": "<span style=\"font-size:16px;color:#374151\">👉 <a href=\"/vi/tours/tour-vung-tau-2n1d/\"><strong>Tour Vũng Tàu 2 ngày 1 đêm</strong></a> – 1.610.000đ/khách: Bãi Sau, Tượng Chúa Kitô Vua, Tháp Tam Thắng về đêm, có đêm nghỉ lại.</span>"
     },
     {
+      "type": "h3",
+      "text": "<strong>Tour Vũng Tàu 1 ngày có 3 gói, từ 690.000đ/khách</strong>"
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th>Gói tour Vũng Tàu 1 ngày</th><th>Giá/khách</th><th>Điểm khác</th></tr></thead><tbody><tr><td><strong>Tiết kiệm</strong></td><td>690.000đ</td><td>Gói cơ bản: tham quan theo lịch trình, bữa trưa set menu 150.000đ/khách</td></tr><tr><td><strong>Tiêu chuẩn</strong></td><td>790.000đ</td><td>Chênh +100.000đ so với Tiết kiệm: nâng thực đơn và dịch vụ kèm theo</td></tr><tr><td><strong>Cao cấp</strong></td><td>1.090.000đ</td><td>Chênh +300.000đ so với Tiêu chuẩn: mức nâng cấp cao nhất về thực đơn và dịch vụ kèm theo</td></tr></tbody></table>"
+    },
+    {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Giá trên là giá niêm yết trên website, có thể thay đổi theo mùa và số lượng khách. Liên hệ hotline để nhận báo giá đúng ngày đi.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá người lớn, ngày thường, đoàn từ 20 khách, <strong>chưa VAT</strong>. Hạng mục cụ thể của từng gói được gửi kèm báo giá; giá theo ngày đi có thể thay đổi vào lễ, Tết. Xem <a href=\"/vi/tour-vung-tau/\"><strong>trang tổng hợp tour Vũng Tàu – Long Hải – Hồ Tràm</strong></a> để so sánh với Long Hải và Hồ Tràm.</span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Tất cả tour biển gần Đồng Nai nằm ở <a href=\"/vi/tour-vung-tau/\"><strong>trang tổng hợp tour Vũng Tàu – Long Hải – Hồ Tràm</strong></a>.</span>"
     },
     {
       "type": "h2",
@@ -65,7 +77,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Tour 1 ngày 690.000đ/khách, tour Hồ Mây – Long Sơn 1 ngày 1.190.000đ/khách, tour 2 ngày 1 đêm 1.610.000đ/khách (giá niêm yết trên website).</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Tour Vũng Tàu 1 ngày từ 690.000đ/khách với 3 gói: Tiết kiệm 690.000đ, Tiêu chuẩn 790.000đ, Cao cấp 1.090.000đ (giá người lớn, ngày thường, đoàn từ 20 khách, chưa VAT). Tour Hồ Mây – Long Sơn 1 ngày từ 1.190.000đ/khách, tour 2 ngày 1 đêm từ 1.610.000đ/khách (giá niêm yết trên website).</span>"
     },
     {
       "type": "h3",
@@ -82,6 +94,14 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Có. Xem <a href=\"/vi/tin-tuc/tour-vung-tau-cho-cong-ty-tu-yeu-cau-den-chuong-trinh-doan/\">tour Vũng Tàu cho công ty: từ yêu cầu đến chương trình đoàn</a> hoặc liên hệ để thiết kế riêng.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong>Giá tour Vũng Tàu đã gồm VAT chưa?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Chưa. Giá niêm yết là giá người lớn, ngày thường, chưa VAT. Đoàn cần hóa đơn VAT vui lòng báo khi đăng ký để TodayTourist cộng thuế theo quy định.</span>"
     },
     {
       "type": "h3",
@@ -105,7 +125,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Giá và chương trình lấy từ các trang tour trên todaytourist.com, đối chiếu ngày 05/11/2026.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá và chương trình lấy từ các trang tour trên todaytourist.com, đối chiếu ngày 15/12/2026.</span>"
     }
   ],
   "hidden": false

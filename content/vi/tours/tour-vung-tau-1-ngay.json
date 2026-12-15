@@ -7,7 +7,7 @@
   "duration": "1 ngày",
   "price": "690.000đ/khách",
   "image": "25.jpg",
-  "desc": "Tour Vũng Tàu 1 ngày: Bãi Sau, Tháp Tam Thắng và Thích Ca Phật Đài. Giá từ 690.000đ/khách từ TP. Đồng Nai. Zalo 0902 898 726.",
+  "desc": "Tour Vũng Tàu 1 ngày từ TP. Đồng Nai, đón cả TP.HCM. 3 gói: 690.000đ · 790.000đ · 1.090.000đ/khách, chưa VAT. Zalo 0902 898 726.",
   "highlights": [
     "Check-in Giáo xứ Song Vĩnh kiến trúc Gothic",
     "Chụp ảnh cùng những cánh buồm Tháp Tam Thắng",
@@ -28,7 +28,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><th scope=\"row\">Tiết kiệm</th><td>690.000đ</td><td>Tham quan theo lịch trình cơ bản</td></tr><tr><th scope=\"row\">Tiêu chuẩn</th><td>790.000đ</td><td>Chương trình theo gói Tiêu chuẩn</td></tr><tr><th scope=\"row\">Cao cấp</th><td>1.090.000đ</td><td>Chương trình theo gói Cao cấp</td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 1.020.000 – 1.140.000đ/khách<br>Xe 29 chỗ: 980.000 – 1.040.000đ/khách<br>Xe 45 chỗ: 970.000 – 1.010.000đ/khách<br><em>Có xe 16–47 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><th scope=\"row\">Tiết kiệm</th><td>690.000đ</td><td>Gói cơ bản: tham quan theo lịch trình, bữa trưa set menu 150.000đ/khách</td></tr><tr><th scope=\"row\">Tiêu chuẩn</th><td>790.000đ</td><td>Chênh +100.000đ so với Tiết kiệm: nâng thực đơn và dịch vụ kèm theo; hạng mục cụ thể gửi kèm báo giá</td></tr><tr><th scope=\"row\">Cao cấp</th><td>1.090.000đ</td><td>Chênh +300.000đ so với Tiêu chuẩn: mức nâng cấp cao nhất về thực đơn và dịch vụ kèm theo; hạng mục cụ thể gửi kèm báo giá</td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 1.020.000 – 1.140.000đ/khách<br>Xe 29 chỗ: 980.000 – 1.040.000đ/khách<br>Xe 45 chỗ: 970.000 – 1.010.000đ/khách<br><em>Có xe 16–47 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -36,7 +36,7 @@
     },
     {
       "type": "p",
-      "text": "Gói Tiết kiệm áp dụng đoàn từ 20 khách ngày thường, chưa VAT. Đoàn 10–19 khách báo giá riêng."
+      "text": "Giá người lớn, ngày thường, áp dụng cho cả 3 gói với đoàn từ 20 khách, chưa VAT. Đoàn 10–19 khách báo giá riêng."
     },
     {
       "type": "p",
@@ -288,7 +288,7 @@
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>690.000đ/khách</strong> (gói Tiết kiệm, người lớn, ngày thường). Xem bảng giá các gói ở đầu trang để chọn gói phù hợp; giá lễ, Tết báo theo ngày đi."
+      "text": "Giá từ 690.000đ/khách. Ba gói: Tiết kiệm 690.000đ, Tiêu chuẩn 790.000đ, Cao cấp 1.090.000đ; giá người lớn, ngày thường, đoàn từ 20 khách, chưa VAT. Xe riêng, lễ, Tết báo giá theo ngày đi."
     },
     {
       "type": "p",
@@ -365,9 +365,9 @@
     {
       "type": "list",
       "items": [
-        "Tiết kiệm – 690.000đ/khách: Tham quan theo lịch trình cơ bản.",
-        "Tiêu chuẩn – 790.000đ/khách: Chương trình theo gói Tiêu chuẩn.",
-        "Cao cấp – 1.090.000đ/khách: Chương trình theo gói Cao cấp."
+        "Tiết kiệm – 690.000đ/khách: gói cơ bản, tham quan theo lịch trình, bữa trưa set menu 150.000đ/khách.",
+        "Tiêu chuẩn – 790.000đ/khách: chênh +100.000đ so với Tiết kiệm, nâng thực đơn và dịch vụ kèm theo; hạng mục cụ thể gửi kèm báo giá.",
+        "Cao cấp – 1.090.000đ/khách: chênh +300.000đ so với Tiêu chuẩn, mức nâng cấp cao nhất về thực đơn và dịch vụ kèm theo; hạng mục cụ thể gửi kèm báo giá."
       ]
     },
     {
@@ -397,5 +397,22 @@
   ],
   "hidden": false,
   "seo_title": "Tour Vũng Tàu 1 ngày từ TP. Đồng Nai | Từ 690.000đ",
-  "offer_terms": "Gói Tiết kiệm áp dụng đoàn từ 20 khách ngày thường, chưa VAT. Đoàn 10–19 khách báo giá riêng."
+  "offer_terms": "Gói Tiết kiệm áp dụng đoàn từ 20 khách ngày thường, chưa VAT. Đoàn 10–19 khách báo giá riêng.",
+  "quick_answer": {
+    "summary": "Tour Vũng Tàu 1 ngày từ TP. Đồng Nai: Giáo xứ Song Vĩnh, Tháp Tam Thắng, Bãi Sau, Thích Ca Phật Đài; đi sáng sớm, về tối cùng ngày. Giá từ 690.000đ/khách (Tiết kiệm 690.000đ · Tiêu chuẩn 790.000đ · Cao cấp 1.090.000đ), người lớn, ngày thường, đoàn từ 20 khách, chưa VAT. Đón tại TP. Đồng Nai và TP.HCM, điểm đón cụ thể xác nhận khi đặt.",
+    "links": [
+      {
+        "href": "/vi/tour-vung-tau/",
+        "label": "Xem tất cả tour Vũng Tàu – Long Hải – Hồ Tràm"
+      },
+      {
+        "href": "/vi/tours/tour-vung-tau-2n1d/",
+        "label": "Tour Vũng Tàu 2 ngày 1 đêm"
+      },
+      {
+        "href": "/vi/tours/tour-vung-tau-ho-may-dao-long-son-1-ngay/",
+        "label": "Tour Vũng Tàu – Hồ Mây – Long Sơn 1 ngày"
+      }
+    ]
+  }
 }
