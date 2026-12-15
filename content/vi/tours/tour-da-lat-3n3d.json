@@ -28,7 +28,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>3.360.000đ</div></td><td><div>Đà Lạt trọn tuyến</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>3.640.000đ</div></td><td><div>Thung Lũng Tình Yêu</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>3.910.000đ</div></td><td><div>Cầu kính và buffet</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: Tham khảo 3.800.000–4.040.000đ/khách<br>Xe 29 chỗ: 3.770.000–4.090.000đ/khách<br>Xe 45 chỗ: 3.770.000–3.950.000đ/khách (nhóm 10–25 khách)<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>3.360.000đ</div></td><td><div>Đà Lạt trọn tuyến</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>3.640.000đ</div></td><td><div>Thung Lũng Tình Yêu</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>3.910.000đ</div></td><td><div>Cầu kính và buffet</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: Tham khảo 3.800.000–4.040.000đ/khách<br>Xe 29 chỗ: 3.770.000–4.090.000đ/khách<br>Xe 45 chỗ: 3.770.000–3.950.000đ/khách (nhóm 10–25 khách)<br><em>Có xe 16–47 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -378,7 +378,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: Tham khảo 3.800.000–4.040.000đ/khách · Xe 29 chỗ: 3.770.000–4.090.000đ/khách · Xe 45 chỗ: 3.770.000–3.950.000đ/khách (nhóm 10–25 khách). Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: Tham khảo 3.800.000–4.040.000đ/khách · Xe 29 chỗ: 3.770.000–4.090.000đ/khách · Xe 45 chỗ: 3.770.000–3.950.000đ/khách (nhóm 10–25 khách). Công ty có xe 16–47 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
     },
     {
       "type": "p",
