@@ -26,7 +26,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>790.000đ/khách</div></td><td><div>Khám phá Đồng Tháp</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>870.000đ/khách</div></td><td><div>Thêm Gáo Giồng</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>950.000đ/khách</div></td><td><div>Đặc sản miền Tây</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 870.000 – 1.040.000đ/khách<br>Xe 29 chỗ: 810.000 – 910.000đ/khách<br>Xe 45 chỗ: 790.000 – 850.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>790.000đ/khách</div></td><td><div>Khám phá Đồng Tháp</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>870.000đ/khách</div></td><td><div>Thêm Gáo Giồng</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>950.000đ/khách</div></td><td><div>Đặc sản miền Tây</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 870.000 – 1.040.000đ/khách<br>Xe 29 chỗ: 810.000 – 910.000đ/khách<br>Xe 45 chỗ: 790.000 – 850.000đ/khách<br><em>Có xe 16–47 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -272,7 +272,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 870.000 – 1.040.000đ/khách · Xe 29 chỗ: 810.000 – 910.000đ/khách · Xe 45 chỗ: 790.000 – 850.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 870.000 – 1.040.000đ/khách · Xe 29 chỗ: 810.000 – 910.000đ/khách · Xe 45 chỗ: 790.000 – 850.000đ/khách. Công ty có xe 16–47 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
     },
     {
       "type": "p",

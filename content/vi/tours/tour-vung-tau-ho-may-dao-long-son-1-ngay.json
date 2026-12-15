@@ -28,7 +28,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>1.190.000đ</div></td><td><div>Khám phá Vũng Tàu</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>1.600.000đ</div></td><td><div>Trọn gói Hồ Mây</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>1.820.000đ</div></td><td><div>Show Hồ Mây tối T7</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 1.750.000 – 1.900.000đ/khách<br>Xe 29 chỗ: 1.680.000 – 1.780.000đ/khách<br>Xe 45 chỗ: 1.620.000 – 1.700.000đ/khách<br><em>Có xe 4–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>1.190.000đ</div></td><td><div>Khám phá Vũng Tàu</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>1.600.000đ</div></td><td><div>Trọn gói Hồ Mây</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>1.820.000đ</div></td><td><div>Show Hồ Mây tối T7</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 1.750.000 – 1.900.000đ/khách<br>Xe 29 chỗ: 1.680.000 – 1.780.000đ/khách<br>Xe 45 chỗ: 1.620.000 – 1.700.000đ/khách<br><em>Có xe 16–47 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -209,7 +209,7 @@
     },
     {
       "type": "p",
-      "text": "✅ <strong>Tùy chọn phương tiện:</strong> xe du lịch từ 4 đến 45 chỗ theo số lượng khách của đoàn"
+      "text": "✅ <strong>Tùy chọn phương tiện:</strong> xe du lịch từ 16 đến 47 chỗ theo số lượng khách của đoàn"
     },
     {
       "type": "p",
@@ -297,7 +297,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 1.750.000 – 1.900.000đ/khách · Xe 29 chỗ: 1.680.000 – 1.780.000đ/khách · Xe 45 chỗ: 1.620.000 – 1.700.000đ/khách. Công ty có xe 4–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 1.750.000 – 1.900.000đ/khách · Xe 29 chỗ: 1.680.000 – 1.780.000đ/khách · Xe 45 chỗ: 1.620.000 – 1.700.000đ/khách. Công ty có xe 16–47 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
     },
     {
       "type": "p",
