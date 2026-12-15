@@ -22,8 +22,10 @@ interface Block {
 interface Props {
   content?: Block[];
   tourContact?: boolean;
+  /** Tour Tết: tô nổi lịch trình theo ngày và xếp ảnh liền nhau thành lưới 2 cột. */
+  dayPlan?: boolean;
 }
-const { content = [], tourContact = false } = Astro.props;
+const { content = [], tourContact = false, dayPlan = false } = Astro.props;
 const sourceBlocks = Array.isArray(content) ? content : [];
 const { blocks, toc } = articleContents(tourContact ? withoutLegacyTourContact(sourceBlocks) : sourceBlocks);
 
@@ -245,6 +247,29 @@ const richHtml = (html) =>
       },
     }),
   );
+
+const figure = (b: Block) => {
+  const attr = (v?: string) => String(v || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+  return richHtml('<figure><img src="' + attr(b.src) + '" alt="' + attr(b.alt) + '" loading="lazy"></figure>');
+};
+
+// Đánh dấu các khối thuộc lịch trình (từ tiêu đề "NGÀY n"/"ĐÊM KHỞI HÀNH" tới tiêu đề khác) và gom ảnh liền nhau.
+type Row = Block & { inDay?: boolean; photos?: Block[] };
+const rows: Row[] = [];
+let inDay = false;
+for (const b of blocks as Block[]) {
+  if (!b) continue;
+  if (dayPlan && (b.type === 'h2' || b.type === 'h3')) {
+    inDay = /(ngày\s*\d|đêm khởi hành)/iu.test(String(b.text || '').normalize('NFC'));
+  }
+  const last = rows[rows.length - 1];
+  if (inDay && b.type === 'img') {
+    if (last?.photos) last.photos.push(b);
+    else rows.push({ type: 'gallery', photos: [b] });
+    continue;
+  }
+  rows.push({ ...b, inDay });
+}
 ---
 
 {faqJson && <script is:inline type="application/ld+json" set:html={faqJson} />}
@@ -252,22 +277,25 @@ const richHtml = (html) =>
 <div class="rich-content">
   {toc.length >= 3 && <details class="reading-toc"><summary>Mục lục bài viết</summary><nav aria-label="Mục lục bài viết"><ol>{toc.map(entry => <li class:list={{'reading-sub': entry.level === 'h3'}}><a href={'#' + entry.id} set:html={entry.label} /></li>)}</ol></nav></details>}
   {
-    blocks.map((b) => {
-      if (!b) return null;
+    rows.map((b) => {
       switch (b.type) {
+        case 'gallery':
+          return (
+            <div class="day-photos">
+              {(b.photos || []).map((p) => <div class="day-photo" set:html={figure(p)} />)}
+            </div>
+          );
         case 'p':
           return <p class="rich-p" data-cta={String(b.text || '').includes('data-cta="price_table"') ? 'price_table' : undefined} set:html={rich(b.text)} />;
         case 'h2':
           return <h2 id={b.id} class="rich-h2" set:html={rich(b.text)} />;
         case 'h3':
-          return <h3 id={b.id} class:list={["rich-h3", {"reading-day": /^ngày\s*\d/iu.test(String(b.text || '').replace(/<[^>]*>/g, ''))}]} set:html={rich(b.text)} />;
+          return <h3 id={b.id} class:list={["rich-h3", {"day-title": b.inDay, "reading-day": /^ngày\s*\d/iu.test(String(b.text || '').replace(/<[^>]*>/g, ''))}]} set:html={rich(b.text)} />;
         case 'img':
-          return (
-            <div class="rich-html" set:html={richHtml('<figure><img src="' + String(b.src || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;') + '" alt="' + String(b.alt || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;') + '" loading="lazy"></figure>')} />
-          );
+          return <div class="rich-html" set:html={figure(b)} />;
         case 'list':
           return (
-            <ul class="rich-ul">
+            <ul class:list={["rich-ul", {"day-list": b.inDay}]}>
               {(b.items || []).map((it) => (
                 <li class="rich-li" set:html={rich(it)} />
               ))}
@@ -389,4 +417,14 @@ const richHtml = (html) =>
     padding: 0.5rem 0.75rem;
     margin: 1.75rem 0 0.75rem;
   }
+
+  /* V254 — Lịch trình tour Tết: tiêu đề ngày xanh navy, địa danh đỏ đô, dòng thoáng, ảnh 2 cột. */
+  .rich-h3.day-title { color: #23266e; border-left: 4px solid #7b2437; padding-left: .85rem; line-height: 1.5; }
+  .day-list .rich-li { margin: .7rem 0; line-height: 1.85; }
+  .day-list .rich-li :global(:is(strong, b)) { color: #7b2437; font-weight: 700; }
+  .day-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin: 1rem 0 1.25rem; }
+  .day-photo:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .day-photo :global(figure) { margin: 0; }
+  .day-photo :global(img) { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; border-radius: .75rem; }
+  @media (min-width: 640px) { .day-photos { gap: .75rem; } }
 </style>

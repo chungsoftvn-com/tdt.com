@@ -852,3 +852,6 @@ h1, h2, h3 { font-family: var(--font-display); }
   main table.tt-stack tr > :is(:first-child, [colspan]) { grid-column: 1 / -1; }
   main table.tt-stack [data-label]::before { content: attr(data-label); display: block; font-size: 0.75rem; font-weight: 600; color: var(--color-sea-deep); }
 }
+
+/* V254 — Nút tròn nổi nhường chỗ cho nút Zalo/Hotline trên điện thoại. */
+.tt-fab-dodge { visibility: hidden; pointer-events: none; }
