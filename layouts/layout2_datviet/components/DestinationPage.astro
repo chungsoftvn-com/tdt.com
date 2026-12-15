@@ -82,6 +82,17 @@ const itemListLd = d.tours.length
       <section class="px-5 pt-14 sm:pt-16">
         <div data-reveal class="mx-auto max-w-3xl">
           <RichContent content={d.intro} />
+          {isTet && d.intro_cta && (
+            <div class="mt-8 rounded-2xl border border-ink/15 bg-paper p-5 text-center sm:p-6">
+              <h2 class="text-xl font-semibold text-ink">{d.intro_cta.title}</h2>
+              <p class="mt-3 text-base text-ink">{d.intro_cta.text}</p>
+              <p class="mt-3 text-sm text-ink">Zalo tư vấn: <a class="underline" href={ZALO_URL} data-cta="tet_intro" target="_blank" rel="noopener noreferrer">0902 898 726</a> | Hotline: <a class="underline" href="tel:0913787647" data-cta="tet_intro">0913 787 647</a></p>
+              <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:justify-center">
+                <a href={href(lang, 'dat-tour')} data-cta="tet_intro" class="inline-flex min-h-12 items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-bold text-white hover:opacity-90">{d.intro_cta.primary}</a>
+                <a href={ZALO_URL} data-cta="tet_intro" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 items-center justify-center rounded-full border border-[#0054cc] px-6 py-3 text-sm font-semibold text-[#0054cc]">{d.intro_cta.secondary}</a>
+              </div>
+            </div>
+          )}
         </div>
       </section>
     )

@@ -32,8 +32,8 @@ const label = (k) => t[k] || k;
   <section class="px-5 py-6 sm:py-12">
     <div class="mx-auto max-w-4xl rounded-2xl bg-paper p-6 shadow-[var(--shadow-lift-1)] sm:p-8">
       <form id="booking-form" class="grid gap-4 sm:grid-cols-2">
-        <h2 class="font-display text-xl text-ink sm:col-span-2">Yêu cầu tư vấn nhanh</h2>
-        <p class="text-sm text-ink-soft sm:col-span-2">Chỉ bắt buộc họ tên và số điện thoại. Các thông tin khác giúp TodayTourist tư vấn sát nhu cầu; đây là yêu cầu tư vấn, chưa phải xác nhận đặt dịch vụ.</p>
+        <h2 class="font-display text-xl text-ink sm:col-span-2">{t.form_title}</h2>
+        <p class="text-sm text-ink-soft sm:col-span-2">{t.form_intro}</p>
 <div>
           <label for="bk-name" class="mb-1 block text-sm font-medium text-ink-soft">{label('name')}</label>
           <input id="bk-name" name="name" type="text" required class="w-full rounded-xl border border-ink/15 bg-sand px-3 py-2.5 text-base text-ink outline-none focus:border-sea" />
@@ -143,6 +143,12 @@ const label = (k) => t[k] || k;
           </p>
         </div>
       </form>
+      <div class="mt-6 rounded-xl border border-ink/15 bg-sand p-4 text-sm leading-relaxed text-ink">
+        <p class="font-semibold">CÔNG TY TNHH DU LỊCH NGÀY HÔM NAY (TodayTourist)</p>
+        <p>80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai</p>
+        <p>Zalo tư vấn: <a class="underline" href={ZALO_URL} target="_blank" rel="noopener noreferrer">0902 898 726</a> | Hotline: <a class="underline" href="tel:0913787647">0913 787 647</a></p>
+        <p>Email: <a class="underline" href="mailto:info@todaytourist.com">info@todaytourist.com</a></p>
+      </div>
       <p class="mt-4 text-sm text-ink-soft">Cần tư vấn trực tiếp? <a href="https://zalo.me/0902898726" target="_blank" rel="noopener noreferrer" class="font-semibold text-sea underline">Nhắn Zalo TodayTourist 0902 898 726</a> hoặc <a href="tel:0913787647" class="font-semibold text-sea underline">gọi Hotline đặt tour 0913 787 647</a>.</p>
     </div>
   </section>

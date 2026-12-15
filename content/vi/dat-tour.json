@@ -11,7 +11,7 @@
   "departure_date": "Ngày khởi hành mong muốn",
   "guests": "Số khách",
   "note": "Ghi chú",
-  "submit": "Gửi yêu cầu đặt tour",
+  "submit": "GỬI YÊU CẦU TƯ VẤN",
   "success": "Đã gửi yêu cầu. TodayTourist sẽ liên hệ lại sớm nhất.",
   "body_html": "<p>Gửi yêu cầu đặt tour với thông tin cụ thể – TodayTourist sẽ liên hệ lại sớm nhất để xác nhận và tư vấn.</p>",
   "sec_tour": "Thông tin tour",
@@ -31,5 +31,7 @@
   "em_be": "Em bé (0-4 tuổi)",
   "dia_chi": "Địa chỉ",
   "yeu_cau_khac": "Yêu cầu khác",
-  "choose": "— Chọn —"
+  "choose": "— Chọn —",
+  "form_title": "Nhận tư vấn & báo giá du lịch theo yêu cầu",
+  "form_intro": "Quý khách vui lòng để lại thông tin và nhu cầu chuyến đi. Đội ngũ TodayTourist sẽ liên hệ tư vấn lịch trình, dịch vụ và chi phí phù hợp. Gửi yêu cầu không đồng nghĩa với xác nhận đặt tour."
 }

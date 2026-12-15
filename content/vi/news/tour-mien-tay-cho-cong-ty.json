@@ -3,7 +3,7 @@
   "title": "Tour Miền Tây cho doanh nghiệp: chọn lịch 1 ngày hay 2 ngày 1 đêm",
   "category": "Tour Miền Tây – Tư vấn đoàn",
   "image": "anh-bia-tour-mien-tay-cho-cong-ty-v2.jpg",
-  "summary": "Tour Miền Tây cho công ty từ Đồng Nai, TP.HCM: chọn Mỹ Tho – Bến Tre 1 ngày hoặc Cần Thơ 2N1Đ. Tư vấn lịch trình, điểm đón và dịch vụ đoàn.",
+  "summary": "Tổ chức tour Miền Tây cho doanh nghiệp từ Đồng Nai, TP.HCM. Thiết kế lịch trình theo số khách, ngân sách; tư vấn xe đoàn và báo giá riêng.",
   "body": "",
   "published_at": "2026-10-19",
   "content": [
@@ -101,19 +101,11 @@
     },
     {
       "type": "h2",
-      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Tư vấn chương trình cùng TodayTourist</span></strong>"
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Nhận phương án tour Miền Tây dành riêng cho doanh nghiệp</span></strong>"
     },
     {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Bạn đang cân nhắc tour miền Tây cho công ty? Gửi TodayTourist ngày đi, số người, điểm đón và những dịch vụ muốn có. TodayTourist tư vấn tuyến, phương tiện, bữa ăn, lưu trú và hoạt động theo mục tiêu đoàn; lịch và giá cần được xác nhận trước khi đặt.</span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Hotline đặt tour: 0913 787 647</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Zalo: 0902.898.726 (Today Tourist)</span></u></strong></a></span>"
+      "type": "html",
+      "html": "<p>Quý doanh nghiệp chỉ cần cung cấp số lượng khách, ngày đi dự kiến, điểm đón và ngân sách. TodayTourist sẽ tư vấn chương trình phù hợp, bố trí xe 16 chỗ, 29 chỗ, 45–47 chỗ hoặc xe giường nằm theo nhu cầu thực tế.</p>\n<p><a href=\"https://zalo.me/0902898726\">Zalo tư vấn: 0902 898 726</a> | <a href=\"tel:0913787647\">Hotline: 0913 787 647</a></p>\n<p><a href=\"/vi/dat-tour/\" style=\"display:inline-block;margin:4px 0;padding:12px 24px;border-radius:999px;border:2px solid #1b5e20;font-weight:700;text-decoration:none;background-color:#1b5e20;color:#ffffff\">NHẬN BÁO GIÁ TOUR DOANH NGHIỆP</a> <a href=\"https://zalo.me/0902898726\" style=\"display:inline-block;margin:4px 0;padding:12px 24px;border-radius:999px;border:2px solid #1b5e20;font-weight:700;text-decoration:none;background-color:#ffffff;color:#1b5e20\">TƯ VẤN QUA ZALO</a></p>"
     },
     {
       "type": "p",
@@ -162,7 +154,7 @@
   ],
   "hidden": false,
   "quick_answer": {
-    "summary": "Đang lên kế hoạch du lịch cho công ty? Với đoàn xuất phát từ Đồng Nai hoặc TP.HCM, TodayTourist gợi ý hai lựa chọn theo quỹ thời gian: Mỹ Tho – Bến Tre (Cồn Phụng) đi về trong ngày hoặc Mỹ Tho – Bến Tre – Cần Thơ 2 ngày 1 đêm. Anh/chị gửi ngày dự kiến, số khách và điểm đón để được tư vấn chương trình, phương tiện và báo giá theo nhu cầu thực tế. Các hoạt động Team Building, Gala Dinner được xác định riêng theo yêu cầu và báo giá.",
+    "summary": "Doanh nghiệp đang tìm chương trình du lịch Miền Tây cho nhân viên, công đoàn hoặc khách hàng? TodayTourist thiết kế tour đoàn riêng từ Đồng Nai và TP.HCM, linh hoạt lịch trình, phương tiện, ăn uống và các hoạt động gắn kết tập thể theo ngân sách doanh nghiệp.",
     "links": [
       {
         "href": "/vi/tours/tour-con-phung-ben-tre-1-ngay/",
@@ -177,5 +169,6 @@
         "label": "Tổ chức team building"
       }
     ]
-  }
+  },
+  "seo_title": "Tour Miền Tây doanh nghiệp | Báo giá đoàn riêng"
 }

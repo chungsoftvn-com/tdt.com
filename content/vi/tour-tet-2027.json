@@ -7,7 +7,7 @@
   "intro": [
     {
       "type": "p",
-      "text": "Mùng 1 Tết Đinh Mùi rơi vào thứ Bảy 06/02/2027. Các tour Tết của TodayTourist đi xe, đón khách tại Biên Hòa (TP. Đồng Nai) và dọc tuyến, có hướng dẫn viên đi cùng đoàn. Chọn nhanh theo kiểu chuyến đi bên dưới: đi biển, lên cao nguyên, du xuân Miền Tây hay đi về trong ngày."
+      "text": "Tết Đinh Mùi 2027 là dịp để cả gia đình cùng nghỉ ngơi, du xuân và lưu giữ những kỷ niệm đầu năm. Nếu đang lên kế hoạch đi du lịch từ Đồng Nai hoặc TP.HCM, quý khách nên chọn tour sớm để chủ động ngày khởi hành, phương tiện và phương án lưu trú phù hợp. TodayTourist tư vấn đa dạng hành trình nghỉ dưỡng, khám phá, du xuân trong ngày và tour nhiều ngày dành cho gia đình, nhóm bạn và đoàn riêng."
     }
   ],
   "groups": [
@@ -383,5 +383,11 @@
       "type": "p",
       "text": "CÔNG TY TNHH DU LỊCH NGÀY HÔM NAY (TODAYTOURIST)<br>Địa chỉ: Số 80 Đặng Nguyên, Khu phố 29, Phường Long Bình, TP. Đồng Nai<br>Zalo TodayTourist: 0902 898 726<br>Hotline đặt tour: 0913 787 647<br>Email: info@todaytourist.com"
     }
-  ]
+  ],
+  "intro_cta": {
+    "title": "Gia đình mình dự định du xuân ở đâu?",
+    "text": "Hãy gửi số lượng người lớn, trẻ em, ngày đi dự kiến và điểm đến mong muốn. TodayTourist sẽ kiểm tra lịch khởi hành, tình trạng chỗ và tư vấn chi phí phù hợp.",
+    "primary": "KIỂM TRA LỊCH KHỞI HÀNH & CHỖ TRỐNG",
+    "secondary": "TƯ VẤN TOUR RIÊNG CHO GIA ĐÌNH"
+  }
 }

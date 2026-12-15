@@ -37,8 +37,8 @@
     "description": "Khách hàng tiêu biểu TodayTourist đã phục vụ tại TP. Đồng Nai và các chương trình tour đoàn, Family Day, Team Building và MICE."
   },
   "dat-tour": {
-    "title": "Đặt tour du lịch – Tư vấn & báo giá · TodayTourist",
-    "description": "Gửi yêu cầu đặt tour cho TodayTourist theo điểm đến, thời gian và số lượng khách. Tư vấn chương trình cho khách lẻ, gia đình, nhóm và doanh nghiệp: 0902 898 726."
+    "title": "Đặt tour du lịch & nhận báo giá | TodayTourist",
+    "description": "Gửi yêu cầu đặt tour, thuê xe hoặc tổ chức du lịch đoàn tại Đồng Nai, TP.HCM. TodayTourist tư vấn lịch trình và báo giá theo nhu cầu."
   },
   "tim-tour": {
     "title": "Tìm tour du lịch theo điểm đến · TodayTourist",
@@ -2237,8 +2237,8 @@
     "description": ""
   },
   "tin-tuc/tour-mien-tay-cho-cong-ty": {
-    "title": "Tour Miền Tây cho doanh nghiệp: chọn lịch 1 ngày hay 2 ngày 1 đêm",
-    "description": "Tour Miền Tây cho công ty từ Đồng Nai, TP.HCM: chọn Mỹ Tho – Bến Tre 1 ngày hoặc Cần Thơ 2N1Đ. Tư vấn lịch trình, điểm đón và dịch vụ đoàn."
+    "title": "Tour Miền Tây doanh nghiệp | Báo giá đoàn riêng",
+    "description": "Tổ chức tour Miền Tây cho doanh nghiệp từ Đồng Nai, TP.HCM. Thiết kế lịch trình theo số khách, ngân sách; tư vấn xe đoàn và báo giá riêng."
   },
   "tin-tuc/tour-mien-tay-cho-nguoi-lon-tuoi": {
     "title": "Tour Miền Tây cho người lớn tuổi: chọn lịch ít chặng và dễ nghỉ",
@@ -3297,8 +3297,8 @@
     "description": ""
   },
   "tour-tet-2027": {
-    "title": "Tour Tết 2027 từ Biên Hòa, Đồng Nai, TP.HCM – Đà Lạt, Phan Thiết, Châu Đốc, Bảo Lộc",
-    "description": "Tour Tết 2027 từ Biên Hòa, Đồng Nai, TP.HCM khởi hành mùng 2: Đà Lạt, Phan Thiết – Mũi Né, Châu Đốc, 10 cảnh chùa Bảo Lộc. Tết Dương 01–03/01. Zalo 0902 898 726."
+    "title": "Tour Tết 2027 từ Đồng Nai, TP.HCM | TodayTourist",
+    "description": "Khám phá tour Tết 2027 từ Đồng Nai, TP.HCM: Đà Lạt, Phan Thiết, Nha Trang, Miền Tây. Liên hệ sớm để chọn lịch trình phù hợp cho gia đình."
   },
   "tin-tuc/that-lac-hanh-ly-san-bay-tan-son-nhat": {
     "title": "Hành lý thất lạc ở sân bay Tân Sơn Nhất: quầy báo mất, PIR và khiếu nại",
