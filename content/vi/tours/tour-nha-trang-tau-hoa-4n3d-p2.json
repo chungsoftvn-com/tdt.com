@@ -1,13 +1,13 @@
 {
   "slug": "tour-nha-trang-tau-hoa-4n3d-p2",
-  "name": "Tour Nha Trang Tàu Hỏa 3 Ngày 3 Đêm từ Đồng Nai, Biên Hòa – Hai Đêm Tàu, Một Đêm Khách Sạn",
+  "name": "Tour Nha Trang Tàu Hỏa 3 Ngày 3 Đêm từ Ga Biên Hòa – Tàu SNT2/SNT1, 2 Đêm Tàu + 1 Đêm Khách Sạn 3 Sao",
   "region": "domestic",
   "region_name": "Nam Trung Bộ",
   "departure": "Ga Biên Hòa – TP. Đồng Nai",
   "duration": "3 ngày 3 đêm",
   "price": "1.920.000đ/khách (chưa gồm vé tàu)",
   "image": "tour-nha-trang-tau-hoa-4n3d-p2-v2.jpg",
-  "desc": "Tour Nha Trang tàu hỏa 3 ngày 3 đêm từ ga Biên Hòa: đi tàu SNT2, về SNT1, Tháp Bà Ponagar, Hòn Chồng, Viện Hải dương học. Giá 1.920.000đ chưa gồm vé tàu. Hotline 0913 787 647.",
+  "desc": "Tour Nha Trang 3N3Đ đi tàu SNT2, về SNT1 từ ga Biên Hòa: 2 đêm tàu + 1 đêm khách sạn 3 sao. Giá dịch vụ 1.920.000đ/khách, chưa gồm vé tàu. Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647.",
   "highlights": [
     "Đón trả tại ga Biên Hòa, đi tàu SNT2 và về tàu SNT1",
     "Tham quan Tháp Bà Ponagar, cụm tháp Chăm cổ bên sông Cái",
@@ -44,7 +44,7 @@
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Zalo TodayTourist – 0902 898 726"
+      "text": "📞 <strong>Tư vấn:</strong> Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647"
     },
     {
       "type": "p",
@@ -183,6 +183,18 @@
     },
     {
       "type": "h3",
+      "text": "🧾 BA PHƯƠNG ÁN ĐẶT TOUR"
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th>Phương án</th><th>Giá</th><th>Điểm khác</th></tr></thead><tbody><tr><td><strong>Tự đặt vé</strong></td><td>Giá dịch vụ 1.920.000đ/khách + vé tàu tự mua</td><td>Quý khách tự mua vé tàu SNT2/SNT1 đúng ngày đi; TodayTourist lo xe, khách sạn 3 sao, ăn uống, tham quan, HDV</td></tr><tr><td><strong>Hỗ trợ vé</strong></td><td>Giá dịch vụ 1.920.000đ/khách + vé tàu báo riêng</td><td>TodayTourist tư vấn chọn toa và hỗ trợ đặt vé theo hạng chỗ tại thời điểm đặt</td></tr><tr><td><strong>Đoàn riêng</strong></td><td>Báo giá riêng</td><td>Từ 10 khách: tùy chỉnh giờ tàu, hạng chỗ, khách sạn, thực đơn; kết hợp Team Building, Gala</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Giá dịch vụ 1.920.000đ/khách là giá người lớn, chưa gồm vé tàu, chưa VAT; không áp dụng dịp Lễ – Tết."
+    },
+    {
+      "type": "h3",
       "text": "✅ GIÁ TOUR BAO GỒM"
     },
     {
@@ -311,7 +323,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Nhận báo giá đoàn: Zalo TodayTourist – 0902 898 726"
+      "text": "📞 Nhận báo giá đoàn: Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647"
     },
     {
       "type": "h3",
@@ -323,7 +335,23 @@
     },
     {
       "type": "p",
-      "text": "Khởi hành buổi tối nên số ngày bằng số đêm: 02 đêm trên tàu và 01 đêm khách sạn tại Nha Trang, với trọn hai ngày tham quan và nghỉ biển."
+      "text": "Khởi hành buổi tối nên số ngày bằng số đêm: 02 đêm trên tàu (đi tàu SNT2, về tàu SNT1) và 01 đêm khách sạn 3 sao tại Nha Trang, với trọn hai ngày tham quan và nghỉ biển."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Giá 1.920.000đ đã gồm vé tàu chưa?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Chưa. Giá dịch vụ 1.920.000đ/khách chưa gồm vé tàu; vé tàu báo riêng theo hạng chỗ (ghế ngồi hoặc giường nằm) và giá tại thời điểm đặt. Giá chưa bao gồm VAT."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Có những phương án đặt vé tàu nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Ba phương án: (1) tự đặt vé tàu rồi đăng ký dịch vụ tour; (2) TodayTourist hỗ trợ tư vấn chọn toa và đặt vé, vé báo riêng; (3) đoàn riêng, tùy chỉnh giờ tàu, hạng chỗ, khách sạn và thực đơn theo báo giá riêng."
     },
     {
       "type": "p",
@@ -332,14 +360,6 @@
     {
       "type": "p",
       "text": "Đoàn gửi hành lý trên xe, ăn trưa, tham quan Viện Hải dương học và mua sắm. Nhu cầu phòng nghỉ ban ngày hoặc tắm tráng trước khi lên tàu được báo giá riêng."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Giá tour đã gồm vé tàu chưa?</strong>"
-    },
-    {
-      "type": "p",
-      "text": "Giá niêm yết chưa gồm vé tàu. Vé tàu báo riêng theo hạng chỗ và giá tại thời điểm đặt."
     },
     {
       "type": "h3",
@@ -370,5 +390,22 @@
       "text": "🌐 todaytourist.com"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Tour Nha Trang 3 ngày 3 đêm đi tàu hỏa từ ga Biên Hòa (TP. Đồng Nai): đi tàu SNT2, về tàu SNT1, 2 đêm trên tàu + 1 đêm khách sạn 3 sao, tham quan Tháp Bà Ponagar, Hòn Chồng, Viện Hải dương học. Giá dịch vụ 1.920.000đ/khách, CHƯA GỒM VÉ TÀU (vé tàu báo riêng theo hạng chỗ), chưa VAT; ghép đoàn từ 20 khách theo lịch tàu.",
+    "links": [
+      {
+        "href": "/vi/tin-tuc/lich-tau-snt-nha-trang/",
+        "label": "Lịch tàu SNT1, SNT2 Biên Hòa – Nha Trang"
+      },
+      {
+        "href": "/vi/tin-tuc/lich-trinh-tour-tau-hoa-nha-trang/",
+        "label": "Lịch trình chi tiết tour tàu hỏa Nha Trang 3N3Đ"
+      },
+      {
+        "href": "/vi/tours/tour-nha-trang-bien-dao-3n2d/",
+        "label": "Tour Nha Trang 3 ngày 2 đêm đường bay"
+      }
+    ]
+  }
 }

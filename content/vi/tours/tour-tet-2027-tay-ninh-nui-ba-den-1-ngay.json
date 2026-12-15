@@ -52,8 +52,8 @@
     {
       "type": "list",
       "items": [
-        "<strong>Sáng mùng 1 – 5:</strong> Người lớn (từ 1m4) 1.290.000đ",
-        "<strong>Sáng mùng 6 – 15:</strong> Người lớn (từ 1m4) 1.250.000đ",
+        "Xe ghế ngả – <strong>Sáng mùng 1 – 5:</strong> Người lớn (từ 1m4) 1.290.000đ",
+        "Xe ghế ngả – <strong>Sáng mùng 6 – 15:</strong> Người lớn (từ 1m4) 1.250.000đ",
         "Giá chưa bao gồm VAT."
       ]
     },
@@ -144,6 +144,42 @@
     },
     {
       "type": "h3",
+      "text": "❓ CÂU HỎI THƯỜNG GẶP"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Tour Tết 2027 Tây Ninh – Núi Bà Đen 1 ngày giá bao nhiêu?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ 1.250.000đ/khách. Bảng giá theo ngày khởi hành: Xe ghế ngả – Sáng mùng 1 – 5: Người lớn (từ 1m4) 1.290.000đ; Xe ghế ngả – Sáng mùng 6 – 15: Người lớn (từ 1m4) 1.250.000đ. Giá chưa bao gồm VAT."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Tour Tết Tây Ninh – Núi Bà Đen 1 ngày khởi hành ngày nào, đi bằng phương tiện gì?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Khởi hành: Sáng mùng 1–15 Tết (06–20/02/2027). Phương tiện: Xe du lịch ghế ngả, máy lạnh."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Giá tour trẻ em tính thế nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Từ 1m4 trở lên – 100%: Tiêu chuẩn như người lớn. Từ 1m đến dưới 1m4 – 80%: 01 ghế ngồi trên xe, suất ăn, vé cáp treo và vé tham quan theo tiêu chuẩn trẻ em. Dưới 1m – 200.000đ/trẻ: Phụ thu 01 ghế ngồi trên xe; các dịch vụ khác gia đình tự lo cho bé."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Đặt tour Tết 2027 như thế nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ trước khi đăng ký."
+    },
+    {
+      "type": "h3",
       "text": "🔗 XEM THÊM"
     },
     {
@@ -155,7 +191,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist: <strong>0902 898 726</strong> | Hotline: <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false

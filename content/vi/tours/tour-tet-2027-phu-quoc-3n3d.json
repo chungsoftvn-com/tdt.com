@@ -52,8 +52,8 @@
     {
       "type": "list",
       "items": [
-        "<strong>Tối mùng 1, 2, 3, 4:</strong> Khách sạn 2 sao 3.550.000đ",
-        "<strong>Tối mùng 6:</strong> Khách sạn 2 sao 3.350.000đ",
+        "Xe ghế ngả – <strong>Tối mùng 1, 2, 3, 4:</strong> Khách sạn 2 sao 3.550.000đ",
+        "Xe ghế ngả – <strong>Tối mùng 6:</strong> Khách sạn 2 sao 3.350.000đ",
         "Giá chưa bao gồm VAT."
       ]
     },
@@ -196,6 +196,42 @@
     },
     {
       "type": "h3",
+      "text": "❓ CÂU HỎI THƯỜNG GẶP"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Tour Tết 2027 Phú Quốc 3N3Đ giá bao nhiêu?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ 3.350.000đ/khách. Bảng giá theo ngày khởi hành: Xe ghế ngả – Tối mùng 1, 2, 3, 4: Khách sạn 2 sao 3.550.000đ; Xe ghế ngả – Tối mùng 6: Khách sạn 2 sao 3.350.000đ. Giá chưa bao gồm VAT."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Tour Tết Phú Quốc 3N3Đ khởi hành ngày nào, đi bằng phương tiện gì?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Khởi hành: Tối mùng 1, 2, 3, 4 và mùng 6 Tết. Phương tiện: Xe ghế ngả đời mới và tàu cao tốc Hà Tiên – Phú Quốc."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Giá tour trẻ em tính thế nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Từ 10 tuổi trở lên – 100%: Tiêu chuẩn như người lớn. Từ 05 đến 09 tuổi – 75%: 01 ghế ngồi trên xe, suất ăn, vé tham quan; không có suất ngủ riêng – bé ngủ chung với gia đình. Dưới 05 tuổi – 500.000đ/trẻ: 01 ghế ngồi trên xe; không bao gồm suất ăn, vé tham quan, không có suất ngủ riêng – bé ngủ chung với gia đình."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Đặt tour Tết 2027 như thế nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ trước khi đăng ký."
+    },
+    {
+      "type": "h3",
       "text": "🔗 XEM THÊM"
     },
     {
@@ -207,7 +243,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist: <strong>0902 898 726</strong> | Hotline: <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false
