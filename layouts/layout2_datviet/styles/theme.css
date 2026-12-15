@@ -844,7 +844,7 @@ h1, h2, h3 { font-family: var(--font-display); }
 @media (max-width: 640px) {
   main table { width: 100% !important; min-width: 0 !important; font-size: 0.875rem !important; }
   main table :is(th, td) { min-width: 0 !important; padding: 0.45rem 0.4rem !important; overflow-wrap: break-word; white-space: normal !important; }
-  main table.tt-stack, main table.tt-stack :is(caption, tbody, tfoot, tr, th, td) { display: block; width: 100% !important; }
+  main table.tt-stack, main table.tt-stack :is(caption:not(.sr-only), tbody, tfoot, tr, th, td) { display: block; width: 100% !important; }
   main table.tt-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   main table.tt-stack tr { margin-bottom: 0.75rem; border: 1px solid #bcdcec; border-radius: 0.6rem; overflow: hidden; background: #fff; }
   main table.tt-stack :is(th, td) { border: 0 !important; border-top: 1px solid #e5eef4 !important; text-align: left !important; }
