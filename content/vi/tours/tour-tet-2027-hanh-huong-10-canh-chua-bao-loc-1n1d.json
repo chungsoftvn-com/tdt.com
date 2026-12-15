@@ -7,7 +7,7 @@
   "duration": "1 ngày 1 đêm",
   "price": "990.000đ/khách",
   "image": "tour-hanh-huong-10-canh-chua-bao-loc-1n1d-cover.jpg",
-  "desc": "Tour Tết hành hương 10 cảnh chùa Bảo Lộc 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết. Giá 990.000đ, cọc 30%. Zalo 0902 898 726.",
+  "desc": "Tour Tết hành hương Bảo Lộc 1N1Đ, 10 cảnh chùa. Khởi hành tối mùng 1–4, Linh Quy Pháp Ấn, Chùa Di Đà, Tu viện Bát Nhã, giá 990.000đ.",
   "highlights": [
     "Linh Quy Pháp Ấn – săn mây bình minh",
     "Chùa Di Đà (Đăng Đừng)",
@@ -19,27 +19,31 @@
   "content": [
     {
       "type": "p",
-      "text": "🌸 <strong>HÀNH HƯƠNG THẬP CẢNH TỰ BẢO LỘC</strong> – chương trình du xuân lễ chùa Tết Nguyên Đán Đinh Mùi 2027."
+      "text": "Hành hương đầu năm tại Bảo Lộc với chương trình tham quan 10 cảnh chùa trong 1 ngày 1 đêm. Nổi bật là Linh Quy Pháp Ấn với khung cảnh bình minh và biển mây, Chùa Di Đà giữa đồi chè, Tu viện Bát Nhã, Chùa Trà và nhiều ngôi cổ tự đặc sắc. Khởi hành tối mùng 1, 2, 3, 4 Tết 2027. Giá tham khảo 990.000đ/khách."
+    },
+    {
+      "type": "h3",
+      "text": "⚡ TÓM TẮT NHANH"
     },
     {
       "type": "p",
-      "text": "Đầu năm lên cao nguyên Bảo Lộc lễ 10 ngôi chùa giữa đồi chè: đón bình minh, săn mây ở Linh Quy Pháp Ấn, viếng chùa Di Đà, Tu viện Bát Nhã, Chùa Trà… Đi đêm, về trong ngày, phù hợp gia đình có ông bà, cha mẹ. <strong>TodayTourist</strong> trân trọng gửi Quý khách chương trình hành hương Bảo Lộc 1 ngày 1 đêm, khởi hành <strong>tối mùng 1 đến mùng 4 Tết</strong>."
+      "text": "🗓 <strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4 Tết (06–09/02/2027)."
     },
     {
       "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 1 ngày 1 đêm (nghỉ đêm trên xe)"
+      "text": "🚌 <strong>Phương tiện:</strong> Xe du lịch ghế ngả đời mới."
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch ghế ngả đời mới"
+      "text": "📍 <strong>Điểm đón:</strong> TP. Đồng Nai (Biên Hòa, Ngã tư Amata), dọc tuyến; TP.HCM theo điểm hẹn xác nhận."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4 Tết (06/02 – 09/02/2027) – đón khách tại TP. Đồng Nai (Biên Hòa, Ngã 4 Amata) và dọc tuyến."
+      "text": "✨ <strong>Điểm nhấn chính:</strong> 10 cảnh chùa, Linh Quy Pháp Ấn, Chùa Di Đà, Tu viện Bát Nhã, Chùa Trà."
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<strong>Giá tham khảo:</strong> 990.000đ/khách."
     },
     {
       "type": "h3",
@@ -49,7 +53,7 @@
       "type": "list",
       "items": [
         "<strong>Giá tour / khách:</strong> Người lớn (từ 10 tuổi) 990.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -66,27 +70,33 @@
     },
     {
       "type": "h3",
-      "text": "🌸 ĐÊM 01: BIÊN HÒA – BẢO LỘC (Nghỉ đêm trên xe)"
+      "text": "🌸 ĐÊM KHỞI HÀNH: BIÊN HÒA – BẢO LỘC (Nghỉ đêm trên xe)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>Tối – ĐÓN KHÁCH – KHỞI HÀNH ĐI BẢO LỘC:</strong> Xe và HDV đón Quý khách, khởi hành lên Bảo Lộc. Quý khách nghỉ ngơi trên xe."
+      "type": "list",
+      "items": [
+        "Đón khách, khởi hành lên cao nguyên Bảo Lộc."
+      ]
     },
     {
       "type": "h3",
-      "text": "🌸 NGÀY 01: HÀNH HƯƠNG 10 CẢNH CHÙA BẢO LỘC – BIÊN HÒA (Ăn sáng, trưa)"
+      "text": "🌸 NGÀY 01: HÀNH HƯƠNG 10 CẢNH CHÙA – BIÊN HÒA (Ăn sáng, trưa)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>04h30 – LINH QUY PHÁP ẤN:</strong> Đến Bảo Lộc, viếng <strong>Linh Quy Pháp Ấn</strong> trên ngọn đồi cao giữa rừng thông, vườn chè – đón bình minh, săn mây sớm. <em>(Xe ôm lên chùa: tự túc.)</em> Tiếp tục viếng <strong>chùa Niết Bàn</strong>, <strong>Thiền viện Linh Sơn</strong> và <strong>chùa Phổ Hiền (chùa Đá Đen)</strong> xây bằng đá suối Đại Bình."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – ĂN SÁNG – LỄ CHÙA:</strong> Dùng điểm tâm, viếng <strong>chùa Hoa Nghiêm</strong> bên hồ, <strong>chùa Di Đà (Đăng Đừng)</strong> giữa đồi chè, <strong>Tu viện Bát Nhã</strong> và <strong>Chùa Trà</strong> nhìn xuống hồ Nam Phương."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>12h00 – ĂN TRƯA – VỀ ĐỒNG NAI:</strong> Ăn trưa tại Bảo Lộc, trên đường về viếng <strong>chùa Phước Huệ</strong> gần 80 năm tuổi và <strong>chùa Đại Giác</strong> trên núi Đại Lào. Dự kiến chiều tối đoàn về TP.HCM và các điểm đón tại Đồng Nai. HDV chia tay và hẹn gặp lại Quý khách!"
+      "type": "list",
+      "items": [
+        "<strong>04h30 – Linh Quy Pháp Ấn:</strong> Đón bình minh, săn mây trên ngọn đồi giữa rừng thông và đồi chè (xe ôm lên chùa tự túc).",
+        "Viếng <strong>Chùa Niết Bàn</strong>, <strong>Thiền viện Linh Sơn</strong> và <strong>Chùa Phổ Hiền (Chùa Đá Đen)</strong>.",
+        "Dùng bữa sáng.",
+        "Tiếp tục hành hương:",
+        "– <strong>Chùa Hoa Nghiêm</strong> bên hồ.",
+        "– <strong>Chùa Di Đà (Đăng Đừng)</strong> giữa đồi chè.",
+        "– <strong>Tu viện Bát Nhã</strong> với không gian thanh tịnh.",
+        "– <strong>Chùa Trà</strong> nhìn xuống hồ Nam Phương.",
+        "<strong>12h00 – Ăn trưa tại Bảo Lộc.</strong>",
+        "Trên đường về tiếp tục viếng <strong>Chùa Phước Huệ</strong> và <strong>Chùa Đại Giác</strong>.",
+        "Khởi hành về Đồng Nai, kết thúc hành trình."
+      ]
     },
     {
       "type": "p",
@@ -157,7 +167,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false,

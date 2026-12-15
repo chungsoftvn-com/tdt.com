@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "1 ngày",
   "price": "1.250.000đ/khách",
-  "image": "tour-tet-2027-tay-ninh-nui-ba-den-1-ngay-v2.jpg",
-  "desc": "Tour Tết Núi Bà Đen Tây Ninh 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 1 đến mùng 15 Tết. Giá từ 1.250.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-tay-ninh-nui-ba-den-1-ngay-cover.webp",
+  "desc": "Tour Tết Tây Ninh – Núi Bà Đen 1 ngày từ Đồng Nai, Biên Hòa, TP.HCM. Khởi hành mùng 1–15, cáp treo Vân Sơn, buffet trưa, từ 1.250.000đ.",
   "highlights": [
     "Chùa Gò Kén",
     "Tòa Thánh Tây Ninh",
@@ -19,27 +19,31 @@
   "content": [
     {
       "type": "p",
-      "text": "🌸 <strong>TÂY NINH – NÚI BÀ ĐEN – ĐỈNH VÂN SƠN</strong> – chương trình du xuân Tết Nguyên Đán Đinh Mùi 2027."
+      "text": "Du xuân Tây Ninh – Núi Bà Đen 1 ngày, khởi hành từ mùng 1 đến mùng 15 Tết Đinh Mùi 2027. Hành trình kết hợp viếng Chùa Gò Kén, tham quan Tòa Thánh Tây Ninh, trải nghiệm cáp treo Vân Sơn lên đỉnh núi và thưởng thức buffet Năm Châu giữa không gian mây trời. Xe du lịch đời mới, HDV suốt tuyến, giá tham khảo từ 1.250.000đ/khách."
+    },
+    {
+      "type": "h3",
+      "text": "⚡ TÓM TẮT NHANH"
     },
     {
       "type": "p",
-      "text": "Đầu năm lên “nóc nhà Nam Bộ”: chỉ khoảng 8 phút cáp treo là chạm mây trên đỉnh Núi Bà Đen, dâng hương cầu an rồi thưởng thức buffet giữa mây trời. <strong>TodayTourist</strong> trân trọng gửi Quý khách chương trình du xuân Tây Ninh 1 ngày, khởi hành <strong>sáng mùng 1 đến mùng 15 Tết</strong> – đã bao gồm vé cáp treo Vân Sơn khứ hồi và buffet trưa."
+      "text": "🗓 <strong>Khởi hành:</strong> Sáng mùng 1–15 Tết (06–20/02/2027)."
     },
     {
       "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 1 ngày"
+      "text": "🚌 <strong>Phương tiện:</strong> Xe du lịch ghế ngả, máy lạnh."
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch ghế ngả, máy lạnh"
+      "text": "📍 <strong>Điểm đón:</strong> TP. Đồng Nai (Biên Hòa), dọc tuyến; TP.HCM theo điểm hẹn xác nhận."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> Sáng mùng 1 đến mùng 15 Tết (06/02 – 20/02/2027) – đón khách tại TP. Đồng Nai (Biên Hòa) và dọc tuyến."
+      "text": "✨ <strong>Điểm nhấn chính:</strong> Chùa Gò Kén, Tòa Thánh, cáp treo Vân Sơn, buffet Năm Châu."
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<strong>Giá tham khảo:</strong> Từ 1.250.000đ/khách. Mùng 1–5 có mức giá riêng."
     },
     {
       "type": "h3",
@@ -50,7 +54,7 @@
       "items": [
         "<strong>Sáng mùng 1 – 5:</strong> Người lớn (từ 1m4) 1.290.000đ",
         "<strong>Sáng mùng 6 – 15:</strong> Người lớn (từ 1m4) 1.250.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -70,34 +74,17 @@
       "text": "🌸 NGÀY 01: BIÊN HÒA – CHÙA GÒ KÉN – TÒA THÁNH – NÚI BÀ ĐEN – BIÊN HÒA (Ăn sáng, trưa buffet)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>Sáng sớm – ĐÓN KHÁCH – KHỞI HÀNH ĐI TÂY NINH:</strong> Xe và HDV TodayTourist đón Quý khách, khởi hành du xuân. Nón du lịch, nước suối, khăn lạnh được phục vụ trên xe. Trên đường, HDV giới thiệu Củ Chi – vùng đất thép thành đồng, Trảng Bàng…"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Sáng – ĐIỂM TÂM BÁNH CANH TRẢNG BÀNG:</strong> Đoàn dùng điểm tâm với đặc sản <strong>bánh canh Trảng Bàng</strong> (hoặc hủ tiếu) + cà phê/nước ngọt/trà đá."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>08h30 – CHÙA GÒ KÉN – TÒA THÁNH TÂY NINH:</strong> <strong>Chùa Gò Kén</strong> trăm tuổi giữa cánh đồng lúa, với tượng Phật Quán Thế Âm lớn bậc nhất miền Đông Nam Bộ. Tham quan <strong>Tòa Thánh Cao Đài Tây Ninh</strong> – công trình tôn giáo kết hợp kiến trúc của nhiều nền văn minh."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Tiếp theo – NÚI BÀ ĐEN – CÁP TREO VÂN SƠN:</strong> Đoàn đến <strong>Khu du lịch Núi Bà Đen</strong>, nghe sự tích Bà Đen và đi <strong>cáp treo Vân Sơn khứ hồi</strong> (đã bao gồm) – chỉ khoảng 8 phút để lên đỉnh núi cao 986m, “nóc nhà Nam Bộ”."
-    },
-    {
       "type": "list",
       "items": [
-        "Tùy chọn cáp treo Chùa Hang lên chùa Bà (tự túc): đặt trước ngày khởi hành 150.000đ/khách; mua sau khi lên xe 250.000đ/khách."
+        "Khởi hành từ Đồng Nai, HDV giới thiệu các địa danh trên tuyến.",
+        "Dùng điểm tâm với <strong>bánh canh Trảng Bàng</strong> hoặc hủ tiếu.",
+        "<strong>Chùa Gò Kén:</strong> Viếng ngôi chùa cổ nổi tiếng, check-in tượng Phật Quan Thế Âm.",
+        "<strong>Tòa Thánh Tây Ninh:</strong> Khám phá công trình kiến trúc tôn giáo độc đáo của đạo Cao Đài.",
+        "<strong>Khu du lịch Núi Bà Đen:</strong> Trải nghiệm <strong>cáp treo Vân Sơn khứ hồi</strong>, chinh phục đỉnh núi cao 986m.",
+        "Thưởng thức <strong>buffet Năm Châu hơn 80 món</strong> tại khu vực đỉnh Vân Sơn.",
+        "Tự chọn cáp treo Chùa Hang nếu có nhu cầu (chi phí tự túc).",
+        "Mua <strong>đặc sản Tây Ninh</strong> làm quà, khởi hành về Đồng Nai."
       ]
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Trưa – BUFFET NĂM CHÂU – ĐỈNH VÂN SƠN:</strong> Dùng bữa trưa <strong>buffet Năm Châu</strong> với hơn 80 món kết hợp ẩm thực Việt Nam và Á – Âu ngay trên đỉnh núi."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>16h00 – MUA ĐẶC SẢN – VỀ ĐỒNG NAI:</strong> Đoàn xuống cáp, ghé mua đặc sản Tây Ninh làm quà. Dự kiến buổi tối về đến các điểm đón tại Đồng Nai. HDV chia tay và hẹn gặp lại Quý khách!"
     },
     {
       "type": "p",
@@ -168,7 +155,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false

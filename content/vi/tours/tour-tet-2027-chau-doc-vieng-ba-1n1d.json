@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "1 ngày 1 đêm",
   "price": "1.050.000đ/khách",
-  "image": "tour-tet-2027-chau-doc-vieng-ba-1n1d-v2.jpg",
-  "desc": "Tour Tết Châu Đốc Viếng Bà 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết, mùng 9 – 13 Tết. Giá từ 1.050.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-chau-doc-vieng-ba-1n1d-cover.webp",
+  "desc": "Tour Tết Châu Đốc 1N1Đ từ Đồng Nai, Biên Hòa, TP.HCM. Khởi hành tối mùng 1–4 và mùng 9–13, viếng Bà, Núi Cấm, từ 1.050.000đ.",
   "highlights": [
     "Miếu Bà Chúa Xứ Núi Sam",
     "Tây An Cổ Tự",
@@ -19,27 +19,31 @@
   "content": [
     {
       "type": "p",
-      "text": "🌸 <strong>CHÂU ĐỐC – VIẾNG BÀ ĐẦU XUÂN</strong> – chương trình du xuân Tết Nguyên Đán Đinh Mùi 2027."
+      "text": "Hành hương Châu Đốc đầu năm với chương trình 1 ngày 1 đêm, khởi hành tối mùng 1, 2, 3, 4 và mùng 9 đến mùng 13 Tết. Viếng Miếu Bà Chúa Xứ Núi Sam, Tây An Cổ Tự, Lăng Thoại Ngọc Hầu, thưởng thức đặc sản vùng Bảy Núi và khám phá Núi Cấm. Xe du lịch đời mới, HDV đồng hành suốt tuyến, giá tham khảo 1.050.000đ/khách."
+    },
+    {
+      "type": "h3",
+      "text": "⚡ TÓM TẮT NHANH"
     },
     {
       "type": "p",
-      "text": "Đầu năm về vùng Bảy Núi viếng Bà Chúa Xứ, cầu cho gia đạo bình an, công việc hanh thông; ghé chùa Bánh Xèo, chợ biên giới Tịnh Biên và lên Núi Cấm bằng cáp treo. <strong>TodayTourist</strong> trân trọng gửi Quý khách chương trình hành hương Châu Đốc 1 ngày 1 đêm, khởi hành <strong>tối mùng 1 đến mùng 4 và tối mùng 9 đến mùng 13 Tết</strong>."
+      "text": "🗓 <strong>Khởi hành:</strong> Tối mùng 1–4 và mùng 9–13 Tết."
     },
     {
       "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 1 ngày 1 đêm"
+      "text": "🚌 <strong>Phương tiện:</strong> Xe giường nằm; xe ghế ngả vào tối mùng 3, 4."
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe giường nằm (xe ghế ngả vào tối mùng 3, 4)"
+      "text": "📍 <strong>Điểm đón:</strong> TP. Đồng Nai (Biên Hòa), dọc tuyến; TP.HCM theo điểm hẹn xác nhận."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4 Tết (06/02 – 09/02/2027) và tối mùng 9 – 13 Tết (14/02 – 18/02/2027) – đón khách tại TP. Đồng Nai (Biên Hòa) và dọc tuyến."
+      "text": "✨ <strong>Điểm nhấn chính:</strong> Miếu Bà Chúa Xứ, Tây An Cổ Tự, Chùa Bánh Xèo, Núi Cấm, Chùa Tà Pạ."
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<strong>Giá tham khảo:</strong> 1.050.000đ/khách."
     },
     {
       "type": "h3",
@@ -49,7 +53,7 @@
       "type": "list",
       "items": [
         "<strong>Giá tour / khách:</strong> Người lớn (từ 10 tuổi) 1.050.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -66,47 +70,42 @@
     },
     {
       "type": "h3",
-      "text": "🌸 ĐÊM 01: BIÊN HÒA – CHÂU ĐỐC (Nghỉ đêm trên xe)"
+      "text": "🌸 ĐÊM KHỞI HÀNH: BIÊN HÒA – CHÂU ĐỐC (Nghỉ đêm trên xe)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>Tối – ĐÓN KHÁCH – KHỞI HÀNH ĐI CHÂU ĐỐC:</strong> Xe và HDV TodayTourist đón Quý khách, khởi hành du xuân. Nón du lịch, nước suối, khăn lạnh được phục vụ trên xe. Quý khách nghỉ ngơi trên xe."
+      "type": "list",
+      "items": [
+        "Đón khách, khởi hành đi Châu Đốc."
+      ]
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790417230561-0.jpg",
+      "alt": "Miếu Bà Chúa Xứ Núi Sam, Châu Đốc"
     },
     {
       "type": "h3",
-      "text": "🌸 NGÀY 01: MIẾU BÀ – CHÙA BÁNH XÈO – CHỢ TỊNH BIÊN – NÚI CẤM – CHÙA TÀ PẠ – BIÊN HÒA (Ăn sáng buffet, trưa)"
+      "text": "🌸 NGÀY 01: MIẾU BÀ – TÂY AN CỔ TỰ – CHÙA BÁNH XÈO – TỊNH BIÊN – NÚI CẤM – TÀ PẠ (Ăn sáng buffet, trưa)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>04h00 – VIẾNG BÀ CHÚA XỨ NÚI SAM:</strong> Đến Châu Đốc, đoàn nghỉ ngơi, vệ sinh cá nhân rồi viếng <strong>Miếu Bà Chúa Xứ Núi Sam</strong> – nơi người khắp nơi tìm về cầu bình an, làm ăn thuận lợi mỗi dịp đầu năm. Tham quan <strong>Tây An Cổ Tự</strong> (di tích kiến trúc nghệ thuật cấp quốc gia) và <strong>Lăng Thoại Ngọc Hầu</strong> xây năm 1822."
+      "type": "list",
+      "items": [
+        "<strong>Miếu Bà Chúa Xứ Núi Sam:</strong> Viếng Bà, cầu bình an và may mắn đầu năm.",
+        "<strong>Tây An Cổ Tự:</strong> Khám phá ngôi chùa có kiến trúc độc đáo.",
+        "<strong>Lăng Thoại Ngọc Hầu:</strong> Tìm hiểu lịch sử khai phá vùng đất An Giang.",
+        "Dùng bữa sáng buffet theo chương trình.",
+        "<strong>Thiền viện Đông Lai – Chùa Bánh Xèo:</strong> Tìm hiểu nét văn hóa ẩm thực đặc biệt với bánh xèo đãi khách thập phương.",
+        "<strong>Chợ Tịnh Biên:</strong> Mua sắm đặc sản và hàng hóa vùng biên giới.",
+        "Dùng bữa trưa với <strong>đặc sản vùng Bảy Núi</strong>.",
+        "<strong>Núi Cấm:</strong> Trải nghiệm cáp treo, viếng chùa Vạn Linh, chùa Phật Lớn và ngắm hồ Thủy Liêm (vé cáp treo, vé tham quan tự túc).",
+        "<strong>Chùa Tà Pạ:</strong> Tham quan ngôi chùa Khmer nổi bật trên núi ở Tri Tôn.",
+        "Khởi hành về Đồng Nai."
+      ]
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>06h30 – ĂN SÁNG BUFFET:</strong> Đoàn dùng điểm tâm buffet."
-    },
-    {
-      "type": "p",
-      "text": "<em>Mùa cao điểm có thể đổi sang bữa sáng tô + ly.</em>"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>07h30 – CHÙA BÁNH XÈO – CHỢ TỊNH BIÊN:</strong> <strong>Thiền viện Đông Lai (chùa Bánh Xèo)</strong> nổi tiếng với truyền thống làm bánh xèo đãi khách thập phương. Mua sắm tại <strong>chợ Tịnh Biên</strong> – khu chợ đầu mối vùng biên giới Việt Nam – Campuchia."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>12h00 – ĂN TRƯA ĐẶC SẢN VÙNG BẢY NÚI:</strong> Dùng cơm trưa với các món đặc trưng của vùng Bảy Núi An Giang."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>13h00 – CHINH PHỤC NÚI CẤM:</strong> Lên <strong>Núi Cấm</strong> bằng cáp treo, viếng chùa Vạn Linh, chùa Phật Lớn với tượng Phật Di Lặc cao 32m, ngắm cảnh hồ Thủy Liêm."
-    },
-    {
-      "type": "p",
-      "text": "<em>Vé cáp treo, vé tham quan và xe tham quan các điểm trên núi: chi phí tự túc.</em>"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>14h30 – CHÙA TÀ PẠ – VỀ ĐỒNG NAI:</strong> Trên đường về ghé <strong>chùa Tà Pạ</strong> – ngôi chùa Khmer trên núi độc đáo ở Tri Tôn. Dự kiến khuya đoàn về đến các điểm đón tại Đồng Nai. HDV chia tay và hẹn gặp lại Quý khách!"
+      "type": "img",
+      "src": "/content/vi/images/pasted-1791367544573-0.jpg",
+      "alt": "Tây An Cổ Tự, Núi Sam Châu Đốc"
     },
     {
       "type": "p",
@@ -178,7 +177,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false

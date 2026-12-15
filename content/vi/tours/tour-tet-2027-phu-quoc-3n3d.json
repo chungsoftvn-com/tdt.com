@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "3 ngày 3 đêm",
   "price": "3.350.000đ/khách",
-  "image": "tour-tet-2027-phu-quoc-3n3d-v2.jpg",
-  "desc": "Tour Tết Phú Quốc 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết, mùng 6 Tết. Giá từ 3.350.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-phu-quoc-3n3d-cover.webp",
+  "desc": "Tour Tết Phú Quốc 3N3Đ từ Đồng Nai, Biên Hòa, TP.HCM. Khởi hành tối mùng 1–4 và mùng 6, Grand World, Bãi Sao, giá từ 3.350.000đ.",
   "highlights": [
     "Làng chài Hàm Ninh",
     "Grand World",
@@ -19,27 +19,31 @@
   "content": [
     {
       "type": "p",
-      "text": "🌸 <strong>PHÚ QUỐC – ĐẢO NGỌC TRỜI XANH</strong> – chương trình du xuân Tết Nguyên Đán Đinh Mùi 2027."
+      "text": "Đón xuân tại đảo Ngọc Phú Quốc với hành trình 3 ngày 3 đêm khám phá biển xanh, làng chài, khu vui chơi và những công trình biểu tượng. Trải nghiệm tàu cao tốc Hà Tiên – Phú Quốc, Làng chài Hàm Ninh, Grand World, câu cá – lặn ngắm san hô và Bãi Sao. Khởi hành tối mùng 1, 2, 3, 4 và mùng 6 Tết, giá tham khảo từ 3.350.000đ/khách."
+    },
+    {
+      "type": "h3",
+      "text": "⚡ TÓM TẮT NHANH"
     },
     {
       "type": "p",
-      "text": "Năm mới ra đảo ngọc: chiều dạo làng chài Hàm Ninh, tối lạc vào “thành phố không ngủ” Grand World, hôm sau lên tàu câu cá, lặn ngắm san hô rồi thả mình trên cát trắng Bãi Sao. <strong>TodayTourist</strong> trân trọng gửi Quý khách chương trình du xuân Phú Quốc 3 ngày 3 đêm, khởi hành <strong>tối mùng 1 đến mùng 4 và tối mùng 6 Tết</strong>."
+      "text": "🗓 <strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4 và mùng 6 Tết."
     },
     {
       "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 3 ngày 3 đêm"
+      "text": "🚌 <strong>Phương tiện:</strong> Xe ghế ngả đời mới và tàu cao tốc Hà Tiên – Phú Quốc."
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch ghế ngả và tàu cao tốc Hà Tiên – Phú Quốc"
+      "text": "📍 <strong>Điểm đón:</strong> TP. Đồng Nai (Biên Hòa), các điểm dọc tuyến; TP.HCM theo điểm hẹn xác nhận."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4 Tết (06/02 – 09/02/2027) và tối mùng 6 Tết (11/02/2027) – đón khách tại TP. Đồng Nai (Biên Hòa) và dọc tuyến."
+      "text": "✨ <strong>Điểm nhấn chính:</strong> Grand World, Làng chài Hàm Ninh, câu cá – lặn ngắm san hô, Bãi Sao, Sunset Town."
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<strong>Giá tham khảo:</strong> Từ 3.350.000đ/khách."
     },
     {
       "type": "h3",
@@ -50,7 +54,7 @@
       "items": [
         "<strong>Tối mùng 1, 2, 3, 4:</strong> Khách sạn 2 sao 3.550.000đ",
         "<strong>Tối mùng 6:</strong> Khách sạn 2 sao 3.350.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -67,102 +71,69 @@
     },
     {
       "type": "h3",
-      "text": "🌸 ĐÊM 01: BIÊN HÒA – HÀ TIÊN (Nghỉ đêm trên xe)"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>22h00 – ĐÓN KHÁCH – KHỞI HÀNH ĐI HÀ TIÊN:</strong> Xe và HDV TodayTourist đón Quý khách, khởi hành du xuân. Nón du lịch, nước suối, khăn lạnh được phục vụ trên xe. Quý khách nghỉ ngơi trên xe."
-    },
-    {
-      "type": "h3",
-      "text": "🌸 NGÀY 01: HÀ TIÊN – PHÚ QUỐC – LÀNG CHÀI HÀM NINH – GRAND WORLD (Ăn sáng, trưa, tối)"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>09h00 – HÀ TIÊN – TÀU CAO TỐC RA ĐẢO:</strong> Đến Hà Tiên, đoàn dùng điểm tâm rồi lên tàu cao tốc ra đảo Phú Quốc."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>10h30 – ĂN TRƯA – NHẬN PHÒNG:</strong> Đến Phú Quốc, đoàn dùng cơm trưa tại nhà hàng; 14h00 về khách sạn nhận phòng nghỉ ngơi."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>15h00 – LÀNG CHÀI HÀM NINH – RƯỢU SIM:</strong> <strong>Làng chài Hàm Ninh</strong> hoang sơ, yên bình – nơi cung cấp nguồn hải sản chính của đảo. Ghé cơ sở sản xuất <strong>rượu và mật sim</strong> – món quà thiên nhiên của Đảo Ngọc."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>17h30 – ĂN TỐI – GRAND WORLD PHÚ QUỐC:</strong> Dùng bữa tối, sau đó tham quan <strong>Grand World Phú Quốc</strong> – “thành phố không ngủ”:"
+      "text": "🌸 ĐÊM KHỞI HÀNH: BIÊN HÒA – HÀ TIÊN (Nghỉ đêm trên xe)"
     },
     {
       "type": "list",
       "items": [
-        "Dạo sông Venice trên thuyền gondola, cổng chào Shanghai, bảo tàng gấu Teddy",
-        "Công viên Urban Park và công trình tre lớn nhất Việt Nam",
-        "Màn trình diễn thực cảnh Tinh hoa Việt Nam, lễ hội âm thanh tại Quảng trường Biển",
-        "<strong>Hoặc lựa chọn:</strong> vui chơi <strong>VinWonders</strong> / <strong>Vinpearl Safari</strong> (giá tham khảo: VinWonders 1.050.000đ; Safari 950.000đ; combo 1.700.000đ/người lớn; tự túc phương tiện về khách sạn)"
+        "Đón khách, khởi hành đi Hà Tiên."
       ]
     },
     {
-      "type": "p",
-      "text": "<em>Vé trò chơi, show và vé VinWonders/Safari: chi phí tự túc.</em>"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>20h00 – VỀ KHÁCH SẠN – CHỢ ĐÊM DINH CẬU:</strong> Xe đón đoàn về khách sạn; Quý khách tự do dạo chợ đêm Dinh Cậu. Nghỉ đêm tại Phú Quốc."
-    },
-    {
       "type": "h3",
-      "text": "🌸 NGÀY 02: NGỌC TRAI – CÂU CÁ, LẶN NGẮM SAN HÔ – BÃI SAO – THỊ TRẤN HOÀNG HÔN (Ăn sáng, trưa – tối tự túc)"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – ĂN SÁNG:</strong> Đoàn dùng điểm tâm tại khách sạn."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>08h00 – NGỌC TRAI – CÂU CÁ, LẶN NGẮM SAN HÔ:</strong> Tham quan cơ sở nuôi cấy <strong>ngọc trai</strong>, xem quy trình lấy ngọc. Lên tàu <strong>câu cá và lặn ngắm san hô</strong> với đầy đủ trang thiết bị."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>11h30 – ĂN TRƯA TRÊN TÀU:</strong> Thưởng thức bữa trưa trên tàu cùng “chiến lợi phẩm” vừa câu được, sau đó trở về đất liền."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Chiều – BÃI SAO – NHÀ TÙ PHÚ QUỐC – NHÀ THÙNG NƯỚC MẮM:</strong> <strong>Bãi Sao</strong> – một trong những bãi biển đẹp nhất đảo với cát trắng mịn. Tham quan <strong>di tích Nhà tù Phú Quốc</strong> và nhà thùng nước mắm truyền thống."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Tối – THỊ TRẤN HOÀNG HÔN – CHỢ ĐÊM VUI FEST:</strong> Khám phá chợ đêm <strong>Vui Fest</strong> tại <strong>Thị trấn Hoàng Hôn – Sunset Town</strong> ở Nam đảo. <strong>Ăn tối tự túc.</strong>"
+      "text": "🌸 NGÀY 01: HÀ TIÊN – PHÚ QUỐC – HÀM NINH – GRAND WORLD (Ăn sáng, trưa, tối)"
     },
     {
       "type": "list",
       "items": [
-        "Show <strong>Symphony of the Sea</strong> (âm nhạc – ánh sáng – nước – pháo hoa) khoảng 19h30 – 20h05, vé tự túc."
+        "Dùng điểm tâm tại Hà Tiên, lên <strong>tàu cao tốc ra đảo Phú Quốc</strong>.",
+        "Dùng bữa trưa, nhận phòng khách sạn.",
+        "<strong>Làng chài Hàm Ninh:</strong> Khám phá làng chài truyền thống, ngắm cảnh biển và trải nghiệm không khí bình yên.",
+        "Tham quan cơ sở sản xuất <strong>rượu sim, mật sim Phú Quốc</strong>.",
+        "<strong>Grand World – Thành phố không ngủ:</strong> Khám phá sông Venice, cổng Shanghai, bảo tàng gấu Teddy, công viên Urban Park và công trình tre.",
+        "Tự chọn xem các chương trình biểu diễn hoặc vui chơi VinWonders, Safari (chi phí tự túc).",
+        "Tự do khám phá chợ đêm Dinh Cậu."
       ]
     },
     {
-      "type": "p",
-      "text": "<em>20h30 xe đưa đoàn về khách sạn nghỉ ngơi.</em>"
+      "type": "h3",
+      "text": "🌸 NGÀY 02: NGỌC TRAI – CÂU CÁ – LẶN NGẮM SAN HÔ – BÃI SAO – SUNSET TOWN (Ăn sáng, trưa – tối tự túc)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tham quan cơ sở nuôi cấy <strong>ngọc trai Phú Quốc</strong>.",
+        "Trải nghiệm <strong>câu cá, lặn ngắm san hô</strong> trên biển.",
+        "Thưởng thức bữa trưa trên tàu theo chương trình.",
+        "<strong>Bãi Sao:</strong> Tắm biển, chụp ảnh trên bãi cát trắng.",
+        "<strong>Nhà tù Phú Quốc:</strong> Tham quan di tích lịch sử.",
+        "<strong>Nhà thùng nước mắm:</strong> Tìm hiểu nghề làm nước mắm truyền thống.",
+        "<strong>Thị trấn Hoàng Hôn – Sunset Town:</strong> Khám phá kiến trúc Địa Trung Hải và chợ đêm Vui Fest.",
+        "Có thể lựa chọn xem show Symphony of the Sea (vé tự túc)."
+      ]
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790846593676-0.jpg",
+      "alt": "Cơ sở nuôi cấy ngọc trai Phú Quốc"
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790846593677-1.jpg",
+      "alt": "Bãi Sao, Phú Quốc"
     },
     {
       "type": "h3",
       "text": "🌸 NGÀY 03: PHÚ QUỐC – HÀ TIÊN – BIÊN HÒA (Ăn sáng, trưa)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – ĂN SÁNG – TRẢ PHÒNG:</strong> Đoàn dùng buffet sáng tại khách sạn, làm thủ tục trả phòng."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>08h30 – TÀU CAO TỐC VỀ HÀ TIÊN:</strong> Xe đưa đoàn ra bến tàu, khởi hành về Hà Tiên."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>12h00 – ĂN TRƯA TẠI HÀ TIÊN:</strong> Đoàn dùng cơm trưa tại nhà hàng, sau đó khởi hành về."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Tối – VỀ ĐẾN ĐỒNG NAI:</strong> Dự kiến tối muộn đoàn về đến các điểm đón tại Đồng Nai. HDV chia tay và hẹn gặp lại Quý khách!"
+      "type": "list",
+      "items": [
+        "Dùng buffet sáng, trả phòng khách sạn.",
+        "Ra bến tàu, lên <strong>tàu cao tốc trở về Hà Tiên</strong>.",
+        "Dùng bữa trưa tại nhà hàng.",
+        "Khởi hành về Đồng Nai, kết thúc chuyến du xuân."
+      ]
     },
     {
       "type": "p",
@@ -236,7 +207,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false

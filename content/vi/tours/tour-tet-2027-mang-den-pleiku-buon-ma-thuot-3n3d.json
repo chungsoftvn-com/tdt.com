@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "3 ngày 3 đêm",
   "price": "3.290.000đ/khách",
-  "image": "tour-tet-2027-mang-den-pleiku-buon-ma-thuot-3n3d-v2.jpg",
-  "desc": "Tour Tết Tây Nguyên Măng Đen 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết. Giá từ 3.290.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-mang-den-pleiku-buon-ma-thuot-3n3d-cover.webp",
+  "desc": "Tour Tết Tây Nguyên 3N3Đ: Măng Đen, Pleiku, Buôn Ma Thuột. Khởi hành tối mùng 1–4, xe đời mới, HDV suốt tuyến, từ 3.290.000đ.",
   "highlights": [
     "Măng Đen",
     "Đức Mẹ Măng Đen",
@@ -19,27 +19,31 @@
   "content": [
     {
       "type": "p",
-      "text": "🌸 <strong>TÂY NGUYÊN – THEO DẤU SỬ THI</strong> – chương trình du xuân Tết Nguyên Đán Đinh Mùi 2027."
+      "text": "Khám phá đại ngàn Tây Nguyên trong hành trình 3 ngày 3 đêm qua Măng Đen, Pleiku và Buôn Ma Thuột. Check-in rừng thông, thác Pa Sỹ, Nhà thờ Gỗ Kon Tum, Chùa Minh Thành, khu du lịch Kotam và thác Dray Sáp. Thưởng thức đặc sản cơm lam, gà nướng giữa không gian cao nguyên. Khởi hành tối mùng 1, 2, 3, 4 Tết, giá tham khảo 3.290.000đ/khách."
+    },
+    {
+      "type": "h3",
+      "text": "⚡ TÓM TẮT NHANH"
     },
     {
       "type": "p",
-      "text": "Tết này lên với đại ngàn: rừng thông Măng Đen mát lạnh, nhà thờ Gỗ trăm tuổi, con đường thông lãng mạn của Pleiku và thác Dray Sáp tung bọt trắng xóa. <strong>TodayTourist</strong> trân trọng gửi Quý khách chương trình du xuân Tây Nguyên 3 ngày 3 đêm, khởi hành <strong>tối mùng 1 đến mùng 4 Tết</strong>."
+      "text": "🗓 <strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4 Tết (06–09/02/2027)."
     },
     {
       "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 3 ngày 3 đêm"
+      "text": "🚌 <strong>Phương tiện:</strong> Xe du lịch đời mới, ghế ngả."
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch ghế ngả, máy lạnh, phục vụ suốt tuyến"
+      "text": "📍 <strong>Điểm đón:</strong> TP. Đồng Nai (Biên Hòa), dọc tuyến; TP.HCM theo điểm hẹn xác nhận."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4 Tết (06/02 – 09/02/2027) – đón khách tại TP. Đồng Nai (Biên Hòa) và dọc tuyến."
+      "text": "✨ <strong>Điểm nhấn chính:</strong> Măng Đen, Thác Pa Sỹ, Nhà thờ Gỗ, Chùa Minh Thành, Kotam, Dray Sáp."
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<strong>Giá tham khảo:</strong> 3.290.000đ/khách (khách sạn 3 sao)."
     },
     {
       "type": "h3",
@@ -49,7 +53,7 @@
       "type": "list",
       "items": [
         "<strong>Giá tour / khách:</strong> Khách sạn 3 sao 3.290.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -66,91 +70,63 @@
     },
     {
       "type": "h3",
-      "text": "🌸 ĐÊM 01: BIÊN HÒA – KON TUM (Nghỉ đêm trên xe)"
+      "text": "🌸 ĐÊM KHỞI HÀNH: BIÊN HÒA – KON TUM – MĂNG ĐEN (Nghỉ đêm trên xe)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>17h00 – ĐÓN KHÁCH – KHỞI HÀNH ĐI TÂY NGUYÊN:</strong> Xe và HDV TodayTourist đón Quý khách, khởi hành theo Quốc lộ 14 đi Kon Tum – Măng Đen, qua Sóc Bom Bo, Bù Đăng và đường Hồ Chí Minh. Quý khách nghỉ đêm trên xe."
+      "type": "list",
+      "items": [
+        "Đón khách, khởi hành theo Quốc lộ 14 và đường Hồ Chí Minh."
+      ]
     },
     {
       "type": "h3",
       "text": "🌸 NGÀY 01: MĂNG ĐEN – ĐỨC MẸ MĂNG ĐEN – THÁC PA SỸ – NHÀ THỜ GỖ – PLEIKU (Ăn sáng, trưa, tối)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>06h00 – ĐIỂM TÂM – LÊN MĂNG ĐEN:</strong> Dùng điểm tâm, đoàn lên <strong>Măng Đen</strong> – nơi được mệnh danh “Đà Lạt thứ hai” với rừng thông, khí hậu mát mẻ quanh năm và nhiều hồ, thác đẹp."
+      "type": "list",
+      "items": [
+        "Dùng điểm tâm, khám phá <strong>Măng Đen</strong> với khí hậu mát mẻ, rừng thông và cảnh quan cao nguyên.",
+        "<strong>Đức Mẹ Măng Đen:</strong> Viếng tượng Đức Mẹ, điểm hành hương nổi tiếng của Kon Tum.",
+        "<strong>Thác Pa Sỹ:</strong> Ngắm dòng thác trắng giữa rừng nguyên sinh.",
+        "Dùng bữa trưa tại Măng Đen.",
+        "<strong>Nhà thờ Gỗ Kon Tum:</strong> Tham quan công trình kiến trúc gỗ hơn 100 năm tuổi.",
+        "<strong>Cầu treo Kon Klor:</strong> Check-in cây cầu bắc qua sông Đắk Bla.",
+        "Về Pleiku nhận phòng, dùng bữa tối."
+      ]
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>08h00 – ĐỨC MẸ MĂNG ĐEN:</strong> Viếng <strong>tượng Đức Mẹ Măng Đen</strong> (Đức Mẹ cụt tay) – di tích gần nửa thế kỷ, nay là điểm hành hương nổi tiếng của Kon Tum."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>09h30 – THÁC PA SỸ:</strong> Xuyên qua rừng nguyên sinh và vườn tượng gỗ, đoàn đến <strong>thác Pa Sỹ</strong> – dòng nước trắng xóa đổ xuống thung lũng giữa đại ngàn xanh."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Trưa – ĂN TRƯA:</strong> Dùng cơm trưa tại nhà hàng ở Măng Đen."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>14h00 – NHÀ THỜ GỖ KON TUM – CẦU TREO KON KLOR:</strong> <strong>Nhà thờ Gỗ Kon Tum</strong> hơn 100 năm tuổi, làm bằng gỗ cà chít, kết hợp phong cách Roman với kiến trúc nhà sàn Ba Na (xây dựng 1913–1918). Đoàn tiếp tục đến <strong>cầu treo Kon Klor</strong> bắc qua sông Đắk Bla."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>15h30 – VỀ PLEIKU:</strong> Về Pleiku nhận phòng khách sạn nghỉ ngơi."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>18h00 – ĂN TỐI:</strong> Dùng bữa tối tại nhà hàng, tự do khám phá phố núi Pleiku về đêm."
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790909473258-0.jpg",
+      "alt": "Thác Pa Sỹ, Măng Đen"
     },
     {
       "type": "h3",
-      "text": "🌸 NGÀY 02: HÀNG THÔNG TRĂM TUỔI – CHÙA MINH THÀNH – BUÔN MA THUỘT – KOTAM (Ăn sáng, trưa, tối)"
+      "text": "🌸 NGÀY 02: PLEIKU – CHÙA MINH THÀNH – BUÔN MA THUỘT – KOTAM (Ăn sáng, trưa, tối)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – ĂN SÁNG – TRẢ PHÒNG:</strong> Đoàn dùng điểm tâm tại khách sạn, làm thủ tục trả phòng."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Sáng – HÀNG THÔNG TRĂM TUỔI – CHÙA MINH THÀNH:</strong> Check-in <strong>hàng thông trăm tuổi</strong> – “con đường Hàn Quốc” lãng mạn của Pleiku. Viếng <strong>chùa Minh Thành</strong> mang phong cách kiến trúc Nhật Bản – Trung Hoa với mái chóp uốn cong, tượng gỗ chạm khắc tinh xảo – nơi lý tưởng để cầu an đầu năm."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>09h00 – VỀ BUÔN MA THUỘT:</strong> Đoàn di chuyển về TP. Buôn Ma Thuột."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>12h30 – ĂN TRƯA – NHẬN PHÒNG:</strong> Dùng bữa trưa tại nhà hàng, nhận phòng khách sạn nghỉ ngơi."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>15h00 – KHU DU LỊCH KOTAM:</strong> <strong>Khu du lịch sinh thái Kotam</strong> giữa lòng phố núi: vườn hoa nhiều màu sắc, nhà chòi gỗ, nhà sàn, nhà rông đậm chất Tây Nguyên."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>17h00 – TIỆC ĐẶC SẢN TÂY NGUYÊN:</strong> Thưởng thức <strong>cơm lam, gà nướng và rau rừng</strong> giữa không gian cao nguyên lúc hoàng hôn. Nghỉ đêm tại Buôn Ma Thuột."
+      "type": "list",
+      "items": [
+        "Dùng điểm tâm, trả phòng.",
+        "<strong>Hàng thông trăm tuổi:</strong> Check-in con đường thông nổi tiếng của Pleiku.",
+        "<strong>Chùa Minh Thành:</strong> Chiêm ngưỡng kiến trúc Phật giáo độc đáo, cầu an đầu năm.",
+        "Di chuyển về Buôn Ma Thuột, dùng bữa trưa.",
+        "<strong>Khu du lịch sinh thái Kotam:</strong> Khám phá nhà sàn, nhà rông, vườn hoa và không gian văn hóa Tây Nguyên.",
+        "Thưởng thức <strong>cơm lam, gà nướng, rau rừng</strong> trong bữa tối."
+      ]
     },
     {
       "type": "h3",
       "text": "🌸 NGÀY 03: CHÙA KHẢI ĐOAN – THÁC DRAY SÁP – BIÊN HÒA (Ăn sáng, trưa)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – ĂN SÁNG – TRẢ PHÒNG:</strong> Đoàn dùng điểm tâm tại khách sạn, làm thủ tục trả phòng."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>08h00 – CHÙA KHẢI ĐOAN – THÁC DRAY SÁP:</strong> Viếng <strong>chùa Sắc tứ Khải Đoan</strong> – ngôi chùa do Đoan Huy Hoàng thái hậu cho xây dựng, Nam Phương Hoàng hậu trực tiếp lo việc thi công. Đoàn tiếp tục đến <strong>thác Dray Sáp</strong> – thắng cảnh quốc gia rộng gần 100m; trong tiếng Ê Đê, Dray Sáp nghĩa là “thác khói”."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>12h00 – ĂN TRƯA:</strong> Đoàn dừng chân dùng bữa trưa tại nhà hàng."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>13h30 – VỀ ĐẾN ĐỒNG NAI:</strong> Đoàn tiếp tục hành trình, dự kiến buổi tối về đến các điểm đón tại Đồng Nai. HDV chia tay và hẹn gặp lại Quý khách!"
+      "type": "list",
+      "items": [
+        "Dùng điểm tâm, trả phòng.",
+        "<strong>Chùa Sắc tứ Khải Đoan:</strong> Tham quan ngôi chùa nổi tiếng của Buôn Ma Thuột.",
+        "<strong>Thác Dray Sáp:</strong> Khám phá thắng cảnh thiên nhiên giữa đại ngàn.",
+        "Dùng bữa trưa tại nhà hàng.",
+        "Khởi hành về Đồng Nai."
+      ]
     },
     {
       "type": "p",
@@ -223,7 +199,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false

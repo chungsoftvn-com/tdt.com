@@ -38,6 +38,13 @@ const destHref = dest ? href(lang, dest.slug) : '';
 const zaloHref = ZALO_URL;
 const pricing = getContent('vi', `tours/${tour.slug}`);
 const bookLink = `${href(lang, 'dat-tour')}?tour=${encodeURIComponent(slug)}`;
+
+// Nhãn "TẾT 2027" trên ảnh bìa: lấy lịch khởi hành từ dòng 🗓 của khối Tóm tắt nhanh.
+const isTet = String(tour.slug || '').startsWith('tour-tet-2027-');
+const tetDates = isTet
+  ? (tour.content || []).map((b) => String(b?.text || '')).find((t) => t.startsWith('🗓'))
+      ?.split('</strong>')[1]?.replace(/\s*\([^)]*\)/g, '').replace(/\.\s*$/, '').trim()
+  : '';
 ---
 
 <BaseLayout
@@ -117,7 +124,7 @@ const bookLink = `${href(lang, 'dat-tour')}?tour=${encodeURIComponent(slug)}`;
         {tour.quickAnswer && (
           <QuickAnswer answer={tour.quickAnswer} zalo={c.zalo} price={tour.price} duration={tour.duration} />
         )}
-        <div data-reveal class="overflow-hidden rounded-2xl shadow-[var(--shadow-lift-1)]">
+        <div data-reveal class="relative overflow-hidden rounded-2xl shadow-[var(--shadow-lift-1)]">
           <img
             src={tour.image ? `/content/vi/images/${tour.image}` : '/content/vi/images/placeholder-tour.svg'}
             alt={tour.name}
@@ -125,16 +132,25 @@ const bookLink = `${href(lang, 'dat-tour')}?tour=${encodeURIComponent(slug)}`;
             decoding="async"
             width="900"
             height="506"
-            class="aspect-[16/9] w-full object-cover"
+            class={isTet ? 'h-auto w-full' : 'aspect-[16/9] w-full object-cover'}
           />
+          {isTet && (
+            <div class="pointer-events-none absolute bottom-2 left-2 max-w-[calc(100%-1rem)] rounded-lg bg-ink/80 px-2.5 py-1.5 text-white sm:bottom-4 sm:left-4 sm:px-4 sm:py-2.5">
+              <span class="block text-xs font-bold tracking-wide text-accent-pale sm:text-base">TẾT 2027</span>
+              {tetDates && <span class="block text-[11px] leading-snug sm:text-sm">Khởi hành: {tetDates}</span>}
+            </div>
+          )}
         </div>
 
-        <div data-reveal class="mt-8">
-          <p class="text-lg leading-relaxed text-ink-soft">{tour.desc}</p>
-        </div>
+        {/* Tour Tết: phần mở đầu là Sapo + Tóm tắt nhanh trong content; desc chỉ làm Meta Description. */}
+        {!isTet && (
+          <div data-reveal class="mt-8">
+            <p class="text-lg leading-relaxed text-ink-soft">{tour.desc}</p>
+          </div>
+        )}
 
         {
-          tour.highlights.length > 0 && (
+          !isTet && tour.highlights.length > 0 && (
             <div data-reveal class="mt-10">
               <h2 class="font-display text-2xl text-ink">{tour.name}</h2>
               <ul class="mt-5 grid gap-3 sm:grid-cols-2">
