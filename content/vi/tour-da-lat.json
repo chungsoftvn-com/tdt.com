@@ -29,8 +29,9 @@
     {
       "id": "chu-de",
       "heading": "Tour Đà Lạt theo chủ đề",
-      "text": "Đi riêng cho cặp đôi, nhóm bạn hoặc người cần nghỉ chậm; giá báo theo yêu cầu.",
+      "text": "Đi riêng cho cặp đôi, nhóm bạn, người độc thân (tour ghép đôi) hoặc người cần nghỉ chậm.",
       "tour_slugs": [
+        "tour-da-lat-ghep-doi-4n3d",
         "tour-da-lat-trang-mat-3n2d",
         "tour-chua-lanh-bao-loc-da-lat-3n2d",
         "tour-lgbt-da-lat-3n2d"
@@ -86,17 +87,31 @@
     },
     {
       "type": "p",
+      "text": "<strong>Trả lời nhanh:</strong> TodayTourist có tour Đà Lạt 2 ngày 2 đêm từ 2.490.000đ/khách, 3 ngày 2 đêm từ 2.990.000đ/khách, 3 ngày 3 đêm từ 3.360.000đ/khách, 4 ngày 3 đêm từ 4.110.000đ/khách, liên tuyến Đà Lạt – Nha Trang 3 ngày 3 đêm từ 4.360.000đ/khách và tour ghép đôi 4 ngày 3 đêm 4.490.000đ/khách. Giá niêm yết áp dụng cho đoàn từ 20 khách vào ngày thường, chưa gồm VAT; lễ, Tết báo theo ngày đi. <strong>Đêm trên xe:</strong> tour 2 ngày 2 đêm và 3 ngày 3 đêm khởi hành khoảng 22h00 (1 đêm trên xe); tour 3 ngày 2 đêm và 4 ngày 3 đêm khởi hành sáng, toàn bộ đêm ngủ khách sạn. <strong>Điểm đón tại TP. Đồng Nai:</strong> 80 Đặng Nguyên (KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata; <strong>tại TP.HCM:</strong> Ngã tư Hàng Xanh, khu vực Suối Tiên. Đặt tour: Nhắn Zalo TodayTourist 0902 898 726 · Hotline: 0913 787 647."
+    },
+    {
+      "type": "p",
       "text": "Đà Lạt là điểm đến cao nguyên quen thuộc của khách Đồng Nai và TP.HCM cho chuyến 2–4 ngày. Trang này gom toàn bộ tour Đà Lạt của TodayTourist để anh chị so sánh số ngày, lịch trình và mức giá, rồi bấm vào từng tour để xem chi tiết."
     },
     {
       "type": "list",
       "items": [
-        "<strong>Ngắn ngày:</strong> <a href=\"/vi/tours/tour-da-lat-2n2d/\">tour Đà Lạt 2 ngày 2 đêm</a> – Fresh Garden, Langbiang, Ohayo, giá từ 2.490.000đ/khách.",
-        "<strong>Phổ biến nhất:</strong> <a href=\"/vi/tours/tour-da-lat-3n2d/\">tour Đà Lạt 3 ngày 2 đêm</a> – đồi chè Cầu Đất, ga Trại Mát, Mê Linh Coffee Garden, giá từ 2.990.000đ/khách.",
-        "<strong>Săn mây:</strong> <a href=\"/vi/tours/tour-da-lat-3n3d/\">tour Đà Lạt 3 ngày 3 đêm</a> – săn mây Cầu Đất, thác Datanla, Thiền viện Trúc Lâm, giá từ 3.360.000đ/khách.",
-        "<strong>Nghỉ dài:</strong> <a href=\"/vi/tours/tour-da-lat-4n3d/\">tour Đà Lạt 4 ngày 3 đêm</a>, giá từ 4.110.000đ/khách.",
-        "<strong>Kết hợp biển:</strong> <a href=\"/vi/tours/tour-da-lat-nha-trang-3n3d/\">Đà Lạt – Nha Trang 3 ngày 3 đêm</a> hoặc <a href=\"/vi/tours/tour-da-lat-nha-trang-4n3d/\">4 ngày 3 đêm</a>."
+        "<strong>Đi đêm, ngắn ngày:</strong> <a href=\"/vi/tours/tour-da-lat-2n2d/\">tour Đà Lạt 2 ngày 2 đêm</a> – 1 đêm xe, 1 đêm khách sạn, Fresh Garden, Langbiang, Ohayo, giá từ 2.490.000đ/khách.",
+        "<strong>Khởi hành sáng, không ngủ xe:</strong> <a href=\"/vi/tours/tour-da-lat-3n2d/\">tour Đà Lạt 3 ngày 2 đêm</a> – 2 đêm khách sạn, đồi chè Cầu Đất, ga Trại Mát, giá từ 2.990.000đ/khách.",
+        "<strong>Săn mây:</strong> <a href=\"/vi/tours/tour-da-lat-3n3d/\">tour Đà Lạt 3 ngày 3 đêm</a> – 1 đêm xe + 2 đêm khách sạn, săn mây Cầu Đất, thác Datanla, Thiền viện Trúc Lâm, giá từ 3.360.000đ/khách.",
+        "<strong>Nghỉ dài:</strong> <a href=\"/vi/tours/tour-da-lat-4n3d/\">tour Đà Lạt 4 ngày 3 đêm</a> – 3 đêm khách sạn, giá từ 4.110.000đ/khách.",
+        "<strong>Kết hợp biển:</strong> <a href=\"/vi/tours/tour-da-lat-nha-trang-3n3d/\">Đà Lạt – Nha Trang 3 ngày 3 đêm</a> hoặc <a href=\"/vi/tours/tour-da-lat-nha-trang-4n3d/\">4 ngày 3 đêm</a>.",
+        "<strong>Dành cho người độc thân:</strong> <a href=\"/vi/tours/tour-da-lat-ghep-doi-4n3d/\">tour ghép đôi Đà Lạt 4 ngày 3 đêm</a> – mỗi tuần 10 nam + 10 nữ, 25–45 tuổi, 4.490.000đ/khách.",
+        "<strong>Hành hương Bảo Lộc:</strong> <a href=\"/vi/tours/tour-hanh-huong-10-canh-chua-bao-loc-1n1d/\">tour 10 cảnh chùa Bảo Lộc 1 ngày 1 đêm</a> – đi đêm, không nghỉ khách sạn, từ 890.000đ/khách."
       ]
+    },
+    {
+      "type": "h3",
+      "text": "Bảng so sánh số đêm trên xe và số đêm khách sạn"
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Khởi hành</div></th><th><div>Đêm trên xe</div></th><th><div>Đêm khách sạn</div></th><th><div>Giá từ (đoàn từ 20 khách)</div></th></tr></thead><tbody><tr><th><div><a href=\"/vi/tours/tour-da-lat-2n2d/\">Đà Lạt 2 ngày 2 đêm</a></div></th><td><div>Khoảng 22h00</div></td><td><div>1</div></td><td><div>1</div></td><td><div>2.490.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-da-lat-3n2d/\">Đà Lạt 3 ngày 2 đêm</a></div></th><td><div>Khoảng 05h00 sáng</div></td><td><div>0</div></td><td><div>2</div></td><td><div>2.990.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-da-lat-3n3d/\">Đà Lạt 3 ngày 3 đêm</a></div></th><td><div>Khoảng 22h00</div></td><td><div>1</div></td><td><div>2</div></td><td><div>3.360.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-da-lat-4n3d/\">Đà Lạt 4 ngày 3 đêm</a></div></th><td><div>Khoảng 05h00 sáng</div></td><td><div>0</div></td><td><div>3</div></td><td><div>4.110.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-da-lat-nha-trang-3n3d/\">Đà Lạt – Nha Trang 3 ngày 3 đêm</a></div></th><td><div>Khoảng 22h00</div></td><td><div>1</div></td><td><div>2</div></td><td><div>4.360.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-da-lat-ghep-doi-4n3d/\">Ghép đôi Đà Lạt 4 ngày 3 đêm (độc thân 25–45 tuổi)</a></div></th><td><div>Khoảng 05h00 sáng</div></td><td><div>0</div></td><td><div>3</div></td><td><div>4.490.000đ/khách</div></td></tr></tbody></table>"
     }
   ],
   "comparison_heading": "So sánh tour Đà Lạt theo số ngày và số đêm",
@@ -181,6 +196,22 @@
     {
       "type": "p",
       "text": "Tour 3 ngày 2 đêm có 2 đêm nghỉ khách sạn tại Đà Lạt. Tour 3 ngày 3 đêm thường đi xe đêm để sáng sớm có mặt ở Đà Lạt, hợp với khách muốn săn mây Cầu Đất. Anh chị xem lịch trình từng tour để chọn nhịp đi phù hợp với gia đình, người lớn tuổi hoặc trẻ nhỏ."
+    },
+    {
+      "type": "h3",
+      "text": "Tour Đà Lạt 2 ngày 2 đêm khác 3 ngày 2 đêm ở điểm nào?"
+    },
+    {
+      "type": "p",
+      "text": "Tour <a href=\"/vi/tours/tour-da-lat-2n2d/\">2 ngày 2 đêm</a> khởi hành khoảng 22h00, ngủ 1 đêm trên xe và 1 đêm khách sạn, gọn và tiết kiệm hơn (từ 2.490.000đ/khách). Tour <a href=\"/vi/tours/tour-da-lat-3n2d/\">3 ngày 2 đêm</a> khởi hành khoảng 05h00 sáng, không ngủ xe, nghỉ 2 đêm khách sạn (từ 2.990.000đ/khách)."
+    },
+    {
+      "type": "h3",
+      "text": "Tour ghép đôi Đà Lạt dành cho ai?"
+    },
+    {
+      "type": "p",
+      "text": "<a href=\"/vi/tours/tour-da-lat-ghep-doi-4n3d/\">Tour ghép đôi Đà Lạt 4 ngày 3 đêm</a> dành cho người độc thân hoặc đã ly hôn từ 25 đến 45 tuổi, mỗi tuần một đoàn khoảng 20 khách (10 nam + 10 nữ), giá 4.490.000đ/khách, nam nữ ở phòng riêng."
     },
     {
       "type": "h3",

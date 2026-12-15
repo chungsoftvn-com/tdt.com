@@ -47,6 +47,12 @@ async function fileToDataUrl(file) {
   }
 }
 
+/** Link nội bộ: bắt đầu bằng "/" (không phải "//") hoặc trỏ về todaytourist.com. */
+function isInternalHref(href) {
+  const h = String(href || '').trim();
+  return (h.startsWith('/') && !h.startsWith('//')) || /^https?:\/\/(www\.)?todaytourist\.com(\/|$|\?|#)/i.test(h);
+}
+
 /* ---------------- escape / sanitize ---------------- */
 
 function esc(s) {
@@ -157,7 +163,8 @@ function sanitizeInline(html) {
         [...node.attributes].forEach((a) => node.removeAttribute(a.name));
         if (href && !/^\s*javascript:/i.test(href)) {
           node.setAttribute('href', href);
-          if (!/^#/.test(href)) {
+          // Link nội bộ cùng website: không gắn target/rel để Google theo dõi trọn vẹn.
+          if (!/^#/.test(href) && !isInternalHref(href)) {
             node.setAttribute('target', '_blank');
             node.setAttribute('rel', 'noopener nofollow');
           }
@@ -260,8 +267,13 @@ export function sanitizeRichHtml(html) {
       }
     });
     if (tag === 'A' && node.getAttribute('href') && !/^#/.test(node.getAttribute('href'))) {
-      node.setAttribute('target', '_blank');
-      node.setAttribute('rel', 'noopener nofollow');
+      if (isInternalHref(node.getAttribute('href'))) {
+        node.removeAttribute('target');
+        node.removeAttribute('rel');
+      } else {
+        node.setAttribute('target', '_blank');
+        node.setAttribute('rel', 'noopener nofollow');
+      }
     }
     [...node.children].forEach(sanitizeNode);
   };

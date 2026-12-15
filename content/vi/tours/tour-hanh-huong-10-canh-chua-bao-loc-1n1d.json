@@ -1,13 +1,13 @@
 {
   "slug": "tour-hanh-huong-10-canh-chua-bao-loc-1n1d",
-  "name": "Tour Hành Hương 10 Cảnh Chùa Bảo Lộc 1 Ngày 1 Đêm từ Đồng Nai – Linh Quy Pháp Ấn, Bát Nhã, Chùa Trà",
+  "name": "Tour Hành Hương 10 Cảnh Chùa Bảo Lộc 1 Ngày 1 Đêm (Đi Đêm, Không Nghỉ Khách Sạn) từ Đồng Nai – Linh Quy Pháp Ấn, Bát Nhã, Chùa Trà",
   "region": "domestic",
   "region_name": "Tây Nguyên",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "1 ngày 1 đêm",
   "price": "890.000đ/khách",
   "image": "tour-hanh-huong-10-canh-chua-bao-loc-1n1d-cover.jpg",
-  "desc": "Hành hương 10 cảnh chùa Bảo Lộc 1 ngày 1 đêm từ TP. Đồng Nai, đón tại Biên Hòa: Linh Quy Pháp Ấn, Tu viện Bát Nhã, Chùa Trà. Giá 890.000đ. Hotline 0913 787 647.",
+  "desc": "Hành hương 10 cảnh chùa Bảo Lộc 1N1Đ đi đêm, không nghỉ khách sạn, về trong ngày. Từ 890.000đ/khách. Zalo TodayTourist 0902 898 726.",
   "highlights": [
     "Đón bình minh, biển mây tại Chùa Linh Quy Pháp Ấn",
     "Chiêm bái Tu viện Bát Nhã giữa rừng thông, Chùa Di Đà",
@@ -251,5 +251,18 @@
       "text": "👉 <strong>Tour ghép đoàn hằng tuần – nhắn Zalo 0902 898 726!</strong>"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Tour hành hương 10 cảnh chùa Bảo Lộc 1 ngày 1 đêm có giá từ 890.000đ/khách (ghép đoàn từ 20 khách, chưa gồm VAT). Khởi hành khoảng 22h00 tối, đêm đi nghỉ trên xe, không nghỉ khách sạn; chiêm bái 10 cảnh chùa Bảo Lộc trong ngày và về đến Biên Hòa khoảng 20h30–21h30. Điểm đón tại TP. Đồng Nai: 80 Đặng Nguyên (KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata; tại TP.HCM: Ngã tư Hàng Xanh, khu vực Suối Tiên.",
+    "links": [
+      {
+        "href": "/vi/tours/tour-chua-lanh-bao-loc-da-lat-3n2d/",
+        "label": "Muốn nghỉ khách sạn? Xem Chữa Lành Bảo Lộc – Đà Lạt 3 ngày 2 đêm"
+      },
+      {
+        "href": "/vi/tour-da-lat/",
+        "label": "Đi tiếp Đà Lạt? So sánh các tour Đà Lạt"
+      }
+    ]
+  }
 }

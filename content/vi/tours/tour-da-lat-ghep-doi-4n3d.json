@@ -7,7 +7,7 @@
   "duration": "4 ngày 3 đêm",
   "price": "4.490.000đ/khách",
   "image": "tour-da-lat-ghep-doi-4n3d-cover.jpg",
-  "desc": "Tour ghép đôi Đà Lạt 4 ngày 3 đêm từ TP. Đồng Nai, Biên Hòa cho người độc thân: 10 nam + 10 nữ mỗi tuần. Giá 4.490.000đ. Hotline 0913 787 647.",
+  "desc": "Tour ghép đôi Đà Lạt 4N3Đ cho người độc thân 25–45 tuổi: mỗi tuần 10 nam + 10 nữ, đi ban ngày, 3 đêm khách sạn. 4.490.000đ/khách. Zalo 0902 898 726.",
   "highlights": [
     "Mỗi tuần một đoàn nhỏ 10 nam + 10 nữ, chọn ngẫu nhiên từ danh sách đăng ký",
     "Nam – nữ ở phòng riêng, khách sạn 3 sao, mỗi buổi chỉ một điểm tham quan",
@@ -318,7 +318,7 @@
     },
     {
       "type": "p",
-      "text": "📌 Đặt cọc 30–50% khi đăng ký, thanh toán trước ngày khởi hành"
+      "text": "📌 Mức thanh toán, điều kiện hủy và đổi ngày được TodayTourist xác nhận khi chốt ngày đi"
     },
     {
       "type": "p",
@@ -350,7 +350,7 @@
     },
     {
       "type": "h3",
-      "text": "🏢 ĐI ĐOÀN RIÊNG – DOANH NGHIỆP, TRƯỜNG HỌC, CƠ QUAN?"
+      "text": "🏢 ĐI ĐOÀN RIÊNG – CƠ QUAN, TRƯỜNG HỌC, HỘI NHÓM?"
     },
     {
       "type": "p",
@@ -358,7 +358,7 @@
     },
     {
       "type": "p",
-      "text": "✅ <strong>Teambuilding, gala dinner:</strong> chương trình theo chủ đề doanh nghiệp, MC, âm thanh, ánh sáng, hoạt náo viên"
+      "text": "✅ <strong>Teambuilding, gala dinner:</strong> chương trình theo chủ đề của đơn vị, MC, âm thanh, ánh sáng, hoạt náo viên"
     },
     {
       "type": "p",
@@ -449,5 +449,22 @@
       "html": "<p style=\"text-align:center\"><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdAJK0Uk0IfTyHGnsBLDoLgegsxy1ET2d1xzpcfkJ5nIvbLmQ/viewform\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#d62828;color:#fff;font-weight:700;padding:12px 28px;border-radius:999px;text-decoration:none\">💞 ĐĂNG KÝ THAM GIA TOUR GHÉP ĐÔI</a></p>"
     }
   ],
-  "hidden": true
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Tour ghép đôi Đà Lạt 4 ngày 3 đêm có giá 4.490.000đ/khách, dành cho khách độc thân hoặc đã ly hôn từ 25 đến 45 tuổi; mỗi tuần một đoàn khoảng 20 khách (10 nam + 10 nữ), không nhận phòng đơn, giá chưa gồm VAT và không áp dụng dịp Lễ – Tết. Đi ban ngày (khởi hành khoảng 05h00), nghỉ 3 đêm khách sạn 3 sao, không ngủ xe, nam nữ ở phòng riêng 2–4 khách cùng giới. Tập kết tại TP. Đồng Nai: 80 Đặng Nguyên (KP 29, P. Long Bình); khách ở TP.HCM hoặc dọc tuyến báo điểm đón khi đăng ký.",
+    "links": [
+      {
+        "href": "/vi/tour-da-lat/",
+        "label": "So sánh tất cả tour Đà Lạt"
+      },
+      {
+        "href": "/vi/tours/tour-da-lat-4n3d/",
+        "label": "Đi gia đình, nhóm bạn? Xem Đà Lạt 4 ngày 3 đêm"
+      },
+      {
+        "href": "/vi/tours/tour-da-lat-3n2d/",
+        "label": "Chuyến ngắn hơn: Đà Lạt 3 ngày 2 đêm"
+      }
+    ]
+  }
 }

@@ -1,13 +1,13 @@
 {
   "slug": "tour-da-lat-nha-trang-3n3d",
-  "name": "Tour Đà Lạt – Nha Trang 3 Ngày 3 Đêm từ Đồng Nai – Fresh Garden, Langbiang, VinWonders",
+  "name": "Tour Liên Tuyến Đà Lạt – Nha Trang 3 Ngày 3 Đêm từ Đồng Nai – Fresh Garden, Langbiang, VinWonders",
   "region": "domestic",
   "region_name": "Liên tuyến",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 3 đêm",
   "price": "4.360.000đ/khách",
   "image": "từ-ngàn-thông-đến-biển-xanh-4.webp",
-  "desc": "Tour Đà Lạt – Nha Trang 3 ngày 3 đêm từ TP. Đồng Nai, đón tận nơi Biên Hòa: Fresh Garden, Langbiang Land, VinWonders. Giá 4.360.000đ. Hotline 0913 787 647.",
+  "desc": "Tour liên tuyến Đà Lạt – Nha Trang 3N3Đ: 1 đêm xe, 2 đêm khách sạn, Langbiang, VinWonders. Từ 4.360.000đ/khách. Zalo TodayTourist 0902 898 726.",
   "highlights": [
     "Check-in Fresh Garden, vườn hoa khổng lồ và cối xay gió giữa Đà Lạt",
     "Dạo Quảng trường Lâm Viên bên hồ Xuân Hương, khám phá chợ đêm Đà Lạt",
@@ -374,5 +374,22 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Tour liên tuyến Đà Lạt – Nha Trang 3 ngày 3 đêm có giá từ 4.360.000đ/khách (gói Tiết kiệm, đoàn từ 20 khách ngày thường, chưa gồm VAT; lễ, Tết báo theo ngày đi). Khởi hành khoảng 22h00, nghỉ 1 đêm trên xe và 2 đêm khách sạn 3 sao tại Đà Lạt và Nha Trang, có VinWonders Nha Trang; về đến điểm tập kết khoảng 20h30–21h00 ngày thứ ba. Điểm đón tại TP. Đồng Nai: 80 Đặng Nguyên (KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata; tại TP.HCM: Ngã tư Hàng Xanh, khu vực Suối Tiên.",
+    "links": [
+      {
+        "href": "/vi/tour-da-lat/",
+        "label": "So sánh tất cả tour Đà Lạt"
+      },
+      {
+        "href": "/vi/tours/tour-da-lat-3n3d/",
+        "label": "Chỉ đi Đà Lạt? Xem Đà Lạt 3 ngày 3 đêm"
+      },
+      {
+        "href": "/vi/tours/tour-da-lat-3n2d/",
+        "label": "Không đi đêm? Xem Đà Lạt 3 ngày 2 đêm"
+      }
+    ]
+  }
 }

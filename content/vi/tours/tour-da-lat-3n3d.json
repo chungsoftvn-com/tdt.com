@@ -1,13 +1,13 @@
 {
   "slug": "tour-da-lat-3n3d",
-  "name": "Tour Đà Lạt 3 Ngày 3 Đêm từ Đồng Nai – Săn Mây Cầu Đất, Thác Datanla, Thiền Viện Trúc Lâm",
+  "name": "Tour Đà Lạt 3 Ngày 3 Đêm từ Đồng Nai – Đi Đêm, Săn Mây Cầu Đất, Thác Datanla, Thiền Viện Trúc Lâm",
   "region": "domestic",
   "region_name": "Tây Nguyên",
   "departure": "TP. Đồng Nai / TP.HCM",
   "duration": "3 ngày 3 đêm",
   "price": "3.360.000đ/khách",
   "image": "hồ-xuân-hương-và-miền-hoa-3.webp",
-  "desc": "Tour Đà Lạt 3 ngày 3 đêm từ TP. Đồng Nai, đón tận nơi Biên Hòa: săn mây Cầu Đất, thác Datanla, Trúc Lâm. Giá 3.360.000đ. Hotline 0913 787 647. Giá tour chưa bao gồm vé tàu hỏa Đà Lạt – Trại Mát.",
+  "desc": "Tour Đà Lạt 3N3Đ đi tối: 1 đêm xe, 2 đêm khách sạn, săn mây Cầu Đất, thác Datanla, Trúc Lâm. Từ 3.360.000đ/khách. Zalo TodayTourist 0902 898 726.",
   "highlights": [
     "Đến Đà Lạt rạng sáng, lên thẳng đồi chè Cầu Đất đón bình minh và săn biển mây (tùy thời tiết)",
     "Dạo giữa những luống chè xanh ở độ cao khoảng 1.650 m, chụp ảnh bình minh trên đồi",
@@ -398,5 +398,22 @@
     }
   ],
   "hidden": false,
-  "offer_terms": "Giá tour chưa bao gồm vé tàu hỏa Đà Lạt – Trại Mát (tự chọn)."
+  "offer_terms": "Giá tour chưa bao gồm vé tàu hỏa Đà Lạt – Trại Mát (tự chọn).",
+  "quick_answer": {
+    "summary": "Tour Đà Lạt 3 ngày 3 đêm có giá từ 3.360.000đ/khách (gói Tiết kiệm, đoàn từ 20 khách ngày thường, chưa gồm VAT; lễ, Tết báo theo ngày đi). Khởi hành khoảng 22h00 tối hôm trước: 1 đêm trên xe và 2 đêm khách sạn 3 sao, có trọn ngày đầu ở Đà Lạt để săn mây, đồi chè Cầu Đất; về đến điểm tập kết khoảng 18h30 ngày thứ ba. Điểm đón tại TP. Đồng Nai: 80 Đặng Nguyên (KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata; tại TP.HCM: Ngã tư Hàng Xanh, khu vực Suối Tiên.",
+    "links": [
+      {
+        "href": "/vi/tour-da-lat/",
+        "label": "So sánh tất cả tour Đà Lạt"
+      },
+      {
+        "href": "/vi/tours/tour-da-lat-3n2d/",
+        "label": "Không muốn ngủ xe? Xem Đà Lạt 3 ngày 2 đêm"
+      },
+      {
+        "href": "/vi/tours/tour-da-lat-4n3d/",
+        "label": "Muốn thong thả hơn? Xem Đà Lạt 4 ngày 3 đêm"
+      }
+    ]
+  }
 }
