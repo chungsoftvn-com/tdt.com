@@ -7,7 +7,7 @@
   "duration": "1 ngày",
   "price": "890.000đ/khách",
   "image": "tour-nui-ba-den-tay-ninh-1-ngay-v2.jpg",
-  "desc": "Tour Tây Ninh – Núi Bà Đen 1 ngày từ Đồng Nai, giá từ 890.000đ. Chọn gói Tiết kiệm, Tiêu chuẩn (cáp Vân Sơn + buffet), Trọn gói (đủ tuyến cáp) hoặc Xe riêng.",
+  "desc": "Tour Tây Ninh – Núi Bà Đen 1 ngày từ TP. Đồng Nai, TP.HCM: 3 gói 890.000đ (không cáp) · 1.290.000đ (cáp Vân Sơn + buffet) · 1.440.000đ (đủ tuyến cáp), chưa VAT. Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647.",
   "highlights": [
     "Giá từ 890.000đ/khách – 4 gói rõ ràng, chọn theo nhu cầu",
     "Gói Tiêu chuẩn: cáp treo lên đỉnh Vân Sơn + buffet trưa trên núi",
@@ -118,6 +118,42 @@
     },
     {
       "type": "h3",
+      "text": "❓ CÂU HỎI THƯỜNG GẶP"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Tour Tây Ninh – Núi Bà Đen 1 ngày giá bao nhiêu?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Giá trước Tết từ 890.000đ/khách: Tiết kiệm 890.000đ, Tiêu chuẩn 1.290.000đ, Trọn gói 1.440.000đ. Mùng 1–5 Tết 2027 (dự kiến): 990.000đ, 1.390.000đ, 1.540.000đ. Giá người lớn, chưa bao gồm VAT."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói nào có cáp treo và buffet?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Gói Tiết kiệm không gồm cáp treo, ăn trưa tự túc. Gói Tiêu chuẩn gồm cáp treo lên đỉnh Vân Sơn khứ hồi và buffet trưa trên đỉnh núi. Gói Trọn gói thêm cáp Chùa Hang viếng chùa Bà và cáp Tâm An (khi tuyến hoạt động). Khách gói Tiêu chuẩn muốn viếng chùa Bà thêm cáp Chùa Hang 200.000đ/khách."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Tour Tây Ninh khởi hành lúc mấy giờ, đón ở đâu?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Xe đón khoảng 04h30 – 05h00 tại TP. Đồng Nai (khu vực Biên Hòa) và TP.HCM theo điểm hẹn đã xác nhận, về đến nơi khoảng 19h00 – 20h00. Chạy quanh năm."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Giá trẻ em tính thế nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Giá trẻ em tính theo độ tuổi và dịch vụ từng gói. Gửi thêm chiều cao của bé để TodayTourist kiểm tra vé cáp treo; nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
+    },
+    {
+      "type": "h3",
       "text": "📞 Đặt tour Tây Ninh – Núi Bà Đen"
     },
     {
@@ -125,5 +161,18 @@
       "text": "Zalo TodayTourist: <strong>0902 898 726</strong> · Hotline: <strong>0913 787 647</strong><br>TodayTourist – Cùng bạn đi khắp năm châu."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Tour Tây Ninh – Núi Bà Đen 1 ngày từ TP. Đồng Nai và TP.HCM: bánh canh Trảng Bàng, chùa Gò Kén, Tòa Thánh Cao Đài, Núi Bà Đen. Giá trước Tết: Tiết kiệm 890.000đ (không gồm cáp treo, ăn trưa tự túc) · Tiêu chuẩn 1.290.000đ (cáp Vân Sơn khứ hồi + buffet trưa trên đỉnh) · Trọn gói 1.440.000đ (thêm cáp Chùa Hang và cáp Tâm An khi tuyến hoạt động); Xe riêng báo giá theo số khách. Giá người lớn, chưa VAT; mùng 1–5 Tết 2027 dự kiến 990.000đ / 1.390.000đ / 1.540.000đ.",
+    "links": [
+      {
+        "href": "/vi/tours/tour-tet-2027-tay-ninh-nui-ba-den-1-ngay/",
+        "label": "Tour Tết 2027 Tây Ninh – Núi Bà Đen"
+      },
+      {
+        "href": "/vi/tin-tuc/thue-xe-di-tay-ninh-nui-ba-den-toa-thanh-va-lich-trinh-rieng/",
+        "label": "Thuê xe đi Núi Bà Đen, Tòa Thánh Tây Ninh"
+      }
+    ]
+  }
 }

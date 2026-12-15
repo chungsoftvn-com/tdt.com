@@ -1,9 +1,9 @@
 {
   "slug": "ve-tau-nam-du",
-  "title": "Vé tàu Rạch Giá đi Nam Du, Hòn Sơn và Hòn Tre",
+  "title": "Vé Tàu Nam Du: Giá 1 Chiều, Khứ Hồi Rạch Giá – Nam Du, Hòn Sơn, Hòn Tre",
   "category": "Tour Nam Du – Hòn Sơn – Tư vấn đoàn",
   "image": "ve-tau-nam-du-v2.jpg",
-  "summary": "Phân biệt ba tuyến Rạch Giá đi Nam Du, Hòn Sơn và Hòn Tre. Tra lịch theo ngày và giá từng chiều. Nhắn Zalo TodayTourist 0902 898 726 · Hotline: 0913 787 647.",
+  "summary": "Giá vé tàu Rạch Giá đi Nam Du từ 245.455đ, Hòn Sơn từ 157.091đ, Hòn Tre từ 78.545đ (một chiều), cách phân biệt 3 đảo và đi từ TP. Đồng Nai xuống Rạch Giá. Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647.",
   "body": "",
   "published_at": "2026-10-19",
   "content": [
@@ -21,7 +21,11 @@
     },
     {
       "type": "html",
-      "html": "<table>\n<thead>\n<tr class=\"header\">\n<th>Tuyến</th>\n<th>Bến cập</th>\n<th style=\"text-align: right;\">Giá tham khảo một chiều</th>\n<th>Nguồn lịch và giá</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>Rạch Giá – Nam Du</td>\n<td>Cảng Nam Du, Hòn Củ Tron (Hòn Lớn)</td>\n<td style=\"text-align: right;\">Từ 245.455đ</td>\n<td><a href=\"https://online.superdong.com.vn/Home/ScheduleBoat\">Lịch khung Superdong</a>, <a href=\"https://veve.vn/khoi-hanh-tu/cang-rach-gia/\">giá đại lý</a></td>\n</tr>\n<tr class=\"even\">\n<td>Rạch Giá – Hòn Sơn</td>\n<td>Bến Bãi Nhà, Hòn Sơn (Lại Sơn)</td>\n<td style=\"text-align: right;\">Từ 157.091đ</td>\n<td><a href=\"https://online.superdong.com.vn/Home/ScheduleBoat\">Lịch khung Superdong</a>, <a href=\"https://veve.vn/khoi-hanh-tu/cang-rach-gia/\">giá đại lý</a></td>\n</tr>\n<tr class=\"odd\">\n<td>Rạch Giá – Hòn Tre</td>\n<td>Cầu cảng Hòn Tre</td>\n<td style=\"text-align: right;\">Từ 78.545đ</td>\n<td><a href=\"https://ferry.com.vn/product/ve-tau-rach-gia-hon-tre/\">Lịch và vé tham khảo của đại lý</a>, <a href=\"https://www.baolau.com/vi/s/rach-gia/hon-tre/boat\">đối chiếu Baolau</a></td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<thead>\n<tr class=\"header\">\n<th>Tuyến</th>\n<th>Bến cập</th>\n<th style=\"text-align: right;\">Giá tham khảo một chiều</th>\n<th style=\"text-align: right;\">Khứ hồi (2 chiều, ước tính)</th>\n<th>Nguồn lịch và giá</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>Rạch Giá – Nam Du</td>\n<td>Cảng Nam Du, Hòn Củ Tron (Hòn Lớn)</td>\n<td style=\"text-align: right;\">Từ 245.455đ</td>\n<td style=\"text-align: right;\">Từ 490.910đ</td>\n<td><a href=\"https://online.superdong.com.vn/Home/ScheduleBoat\">Lịch khung Superdong</a>, <a href=\"https://veve.vn/khoi-hanh-tu/cang-rach-gia/\">giá đại lý</a></td>\n</tr>\n<tr class=\"even\">\n<td>Rạch Giá – Hòn Sơn</td>\n<td>Bến Bãi Nhà, Hòn Sơn (Lại Sơn)</td>\n<td style=\"text-align: right;\">Từ 157.091đ</td>\n<td style=\"text-align: right;\">Từ 314.182đ</td>\n<td><a href=\"https://online.superdong.com.vn/Home/ScheduleBoat\">Lịch khung Superdong</a>, <a href=\"https://veve.vn/khoi-hanh-tu/cang-rach-gia/\">giá đại lý</a></td>\n</tr>\n<tr class=\"odd\">\n<td>Rạch Giá – Hòn Tre</td>\n<td>Cầu cảng Hòn Tre</td>\n<td style=\"text-align: right;\">Từ 78.545đ</td>\n<td style=\"text-align: right;\">Từ 157.090đ</td>\n<td><a href=\"https://ferry.com.vn/product/ve-tau-rach-gia-hon-tre/\">Lịch và vé tham khảo của đại lý</a>, <a href=\"https://www.baolau.com/vi/s/rach-gia/hon-tre/boat\">đối chiếu Baolau</a></td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "type": "p",
+      "text": "Khứ hồi là phép nhân đôi giá một chiều để dự trù; giá thực tế từng chiều có thể khác theo ngày, hãng và khoản phí trên vé. <strong>Phân biệt nhanh:</strong> Nam Du (cập Hòn Lớn – Củ Tron) là cụm đảo có homestay và bãi tắm; Hòn Sơn (cập Bãi Nhà) là đảo riêng, yên tĩnh hơn; Hòn Tre là đảo gần bờ nhất, chuyến ngắn, giá thấp nhất. Ba điểm đến khác nhau, không mua vé điểm này để đi điểm kia."
     },
     {
       "type": "h3",
@@ -66,6 +70,10 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Khách từ Biên Hòa, Đồng Nai, TP.HCM thường đi xe đêm để kịp chuyến tàu sáng. TodayTourist bố trí xe đưa đón khớp giờ tàu cho đoàn – xem <a href=\"/vi/tin-tuc/xe-di-nam-du/\">xe đi Nam Du</a> và <a href=\"/vi/tours/tour-nam-du-2n2d/\">tour Nam Du 2 ngày 2 đêm</a> đã gồm vé tàu khứ hồi theo chương trình.</span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Từ TP. Đồng Nai, xe đêm đi Rạch Giá (An Giang) khoảng 6–8 giờ tùy giờ đón và điểm dừng; đây là thời gian để dự trù, không phải giờ chạy cố định. Nên khởi hành tối hôm trước để có mặt tại bến Rạch Giá trước giờ tàu sáng, xuống tàu cập Hòn Lớn rồi nhận phòng. Muốn trọn gói xe, vé tàu và homestay, chọn <a href=\"/vi/tours/tour-nam-du-2n2d/\"><strong>tour Nam Du 2N2Đ từ TP. Đồng Nai</strong></a> (từ 2.290.000đ/khách).</span>"
     },
     {
       "type": "h2",
@@ -129,5 +137,5 @@
     }
   ],
   "hidden": false,
-  "seo_title": "Vé tàu Rạch Giá đi Nam Du, Hòn Sơn và Hòn Tre"
+  "seo_title": "Vé Tàu Nam Du: Giá 1 Chiều, Khứ Hồi Rạch Giá – Nam Du, Hòn Sơn, Hòn Tre"
 }

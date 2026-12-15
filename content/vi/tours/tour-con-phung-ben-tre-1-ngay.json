@@ -7,7 +7,7 @@
   "duration": "1 ngày",
   "price": "750.000đ/khách",
   "image": "21.jpg",
-  "desc": "Đi tàu sông Tiền, chèo xuồng ba lá, tham quan Cồn Phụng và chùa Vĩnh Tràng. Tour ghép khởi hành khi đủ từ 10 khách. Giá từ 750.000đ/khách. Nhắn Zalo 0902 898 726.",
+  "desc": "Tour Cồn Phụng – Cù Lao Thới Sơn 1 ngày từ TP. Đồng Nai, TP.HCM: tàu sông Tiền, xuồng ba lá, chùa Vĩnh Tràng. 3 gói 750.000đ – 840.000đ – 890.000đ, ghép từ 10 khách, chưa VAT. Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647.",
   "highlights": [
     "Du ngoạn sông Tiền, ngắm cầu Rạch Miễu và bốn cồn Tứ Linh",
     "Ghé cù lao Thới Sơn, thưởng thức trái cây và trà mật ong chanh",
@@ -44,7 +44,7 @@
     },
     {
       "type": "p",
-      "text": "Xe du lịch TodayTourist đưa đón tận nơi trong nội ô trung tâm Biên Hòa (TP. Đồng Nai), đón quý khách về điểm tập kết tại trụ sở công ty (80 Đặng Nguyên, KP 29, P. Long Bình) trước khi khởi hành."
+      "text": "Xe du lịch TodayTourist đưa đón tận nơi trong nội ô trung tâm Biên Hòa (TP. Đồng Nai), đón quý khách về điểm tập kết tại trụ sở công ty (Số 80 Đặng Nguyên, Khu phố 29, Phường Long Bình, TP. Đồng Nai) trước khi khởi hành."
     },
     {
       "type": "p",
@@ -197,7 +197,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Nhận báo giá đoàn: <strong>Zalo TodayTourist – 0902 898 726</strong>"
+      "text": "📞 Nhận báo giá đoàn: <strong>Zalo TodayTourist: 0902 898 726</strong>"
     },
     {
       "type": "h3",
@@ -205,11 +205,19 @@
     },
     {
       "type": "p",
-      "text": "<strong>Tour Cồn Phụng khởi hành lúc mấy giờ?</strong>"
+      "text": "<strong>Tour Cồn Phụng – Cù Lao Thới Sơn 1 ngày giá bao nhiêu?</strong>"
     },
     {
       "type": "p",
-      "text": "Dự kiến 05h00 sáng, đoàn ăn sáng trên đường và về đến điểm tập kết khoảng 18h00 cùng ngày."
+      "text": "Giá từ 750.000đ/khách. Ba gói: Tiết kiệm 750.000đ, Tiêu chuẩn 840.000đ (nâng bữa trưa set menu Cồn Phụng), Cao cấp 890.000đ (thực đơn hải sản cao cấp). Giá người lớn, ngày thường, chưa VAT."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Tour Cồn Phụng khởi hành lúc mấy giờ, ghép từ bao nhiêu khách?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Dự kiến 05h00 sáng tại TP. Đồng Nai và TP.HCM, về đến điểm tập kết khoảng 18h00. Tour ghép khởi hành khi đủ từ 10 khách; nhắn Zalo để kiểm tra ngày đi và chỗ trống."
     },
     {
       "type": "p",
@@ -217,31 +225,15 @@
     },
     {
       "type": "p",
-      "text": "Được. Tour trong ngày, các điểm tham quan đi bộ nhẹ nhàng, phù hợp cho gia đình nhiều thế hệ."
+      "text": "Được. Tour trong ngày, các điểm tham quan đi bộ nhẹ nhàng, phù hợp gia đình nhiều thế hệ. Tàu và xuồng phụ thuộc thời tiết, khi cần công ty điều chỉnh phương án phù hợp."
     },
     {
       "type": "p",
-      "text": "<strong>Có mua đặc sản mang về được không?</strong>"
+      "text": "<strong>Giá trẻ em và hóa đơn VAT tính thế nào?</strong>"
     },
     {
       "type": "p",
-      "text": "Có. Xe dừng chân để quý khách mua kẹo dừa, mứt dừa, bánh phồng, bánh tráng; chi phí mua sắm tự túc."
-    },
-    {
-      "type": "p",
-      "text": "<strong>Giá trẻ em tính thế nào?</strong>"
-    },
-    {
-      "type": "p",
-      "text": "Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé"
-    },
-    {
-      "type": "p",
-      "text": "<strong>Công ty có xuất hóa đơn VAT không?</strong>"
-    },
-    {
-      "type": "p",
-      "text": "Có. Giá tour chưa bao gồm VAT, quý khách cần hóa đơn vui lòng báo khi đăng ký."
+      "text": "Giá trẻ em tính theo độ tuổi và dịch vụ từng gói; nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé. Giá chưa bao gồm VAT, cần hóa đơn vui lòng báo khi đăng ký."
     },
     {
       "type": "h3",
@@ -253,7 +245,7 @@
     },
     {
       "type": "p",
-      "text": "📍 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai"
+      "text": "📍 Số 80 Đặng Nguyên, Khu phố 29, Phường Long Bình, TP. Đồng Nai"
     },
     {
       "type": "p",
@@ -313,6 +305,19 @@
     }
   ],
   "hidden": false,
-  "seo_title": "Tour Cồn Phụng – Bến Tre 1 ngày | Từ 750.000đ",
-  "offer_terms": "Gói Tiết kiệm ngày thường, ghép khi đủ từ 10 khách, chưa VAT. Đoàn riêng báo giá theo yêu cầu."
+  "seo_title": "Tour Cồn Phụng – Cù Lao Thới Sơn 1 Ngày từ Đồng Nai | 750.000đ",
+  "offer_terms": "Gói Tiết kiệm ngày thường, ghép khi đủ từ 10 khách, chưa VAT. Đoàn riêng báo giá theo yêu cầu.",
+  "quick_answer": {
+    "summary": "Tour Cồn Phụng – Cù Lao Thới Sơn 1 ngày từ TP. Đồng Nai và TP.HCM: đi Mỹ Tho, tàu du ngoạn sông Tiền, chèo xuồng ba lá, Cồn Phụng (Đạo Dừa), lò kẹo dừa, chùa Vĩnh Tràng, về lại điểm tập kết khoảng 18h00. Ba gói 750.000đ (Tiết kiệm) · 840.000đ (Tiêu chuẩn) · 890.000đ (Cao cấp) cho người lớn, ngày thường, chưa VAT; tour ghép khởi hành khi đủ từ 10 khách.",
+    "links": [
+      {
+        "href": "/vi/tin-tuc/tour-con-phung/",
+        "label": "Tour Cồn Phụng Bến Tre: đọc rõ vé và trải nghiệm"
+      },
+      {
+        "href": "/vi/tin-tuc/thue-xe-di-ben-tre-con-phung/",
+        "label": "Thuê xe đi Bến Tre – Cồn Phụng"
+      }
+    ]
+  }
 }
