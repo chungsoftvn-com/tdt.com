@@ -7,7 +7,7 @@
   "duration": "1 ngày",
   "price": "790.000đ/khách",
   "image": "đồng-tháp-về-đất-sen-hồng-1.webp",
-  "desc": "Tour Đồng Tháp 1 ngày từ Đồng Nai, đón tại Biên Hòa: Khu di tích Nguyễn Sinh Sắc, Xẻo Quýt, Thiền viện Trúc Lâm Chánh Giác. Giá 790.000đ.",
+  "desc": "Tour Đồng Tháp 1 ngày từ TP. Đồng Nai, TP.HCM: Xẻo Quýt, khu di tích Nguyễn Sinh Sắc, Thiền viện Trúc Lâm Chánh Giác. 3 gói 790.000đ · 870.000đ · 950.000đ/khách, chưa VAT. Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647.",
   "highlights": [
     "Tham quan Khu di tích Nguyễn Sinh Sắc tại Cao Lãnh",
     "Xuồng ba lá len lỏi rừng tràm Xẻo Quýt",
@@ -86,7 +86,7 @@
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Zalo TodayTourist – 0902 898 726"
+      "text": "📞 <strong>Tư vấn:</strong> Zalo TodayTourist: 0902 898 726"
     },
     {
       "type": "h3",
@@ -94,7 +94,7 @@
     },
     {
       "type": "p",
-      "text": "Xe du lịch TodayTourist đưa đón tận nơi trong nội ô trung tâm Biên Hòa (TP. Đồng Nai), đón quý khách về điểm tập kết tại trụ sở công ty (80 Đặng Nguyên, KP 29, P. Long Bình) trước khi khởi hành."
+      "text": "Xe du lịch TodayTourist đưa đón tận nơi trong nội ô trung tâm Biên Hòa (TP. Đồng Nai), đón quý khách về điểm tập kết tại trụ sở công ty (Số 80 Đặng Nguyên, Khu phố 29, Phường Long Bình, TP. Đồng Nai) trước khi khởi hành."
     },
     {
       "type": "p",
@@ -200,7 +200,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Nhận báo giá đoàn: <strong>Zalo TodayTourist – 0902 898 726</strong>"
+      "text": "📞 Nhận báo giá đoàn: <strong>Zalo TodayTourist: 0902 898 726</strong>"
     },
     {
       "type": "h3",
@@ -208,19 +208,35 @@
     },
     {
       "type": "p",
-      "text": "<strong>Tour Đồng Tháp đón khách ở đâu?</strong> Xe đón tận nơi trong nội ô trung tâm Biên Hòa."
+      "text": "<strong>Tour Đồng Tháp 1 ngày giá bao nhiêu?</strong>"
     },
     {
       "type": "p",
-      "text": "<strong>Ngồi xuồng ba lá ở Xẻo Quýt có an toàn không?</strong> Có, xuồng luôn có áo phao và người chèo kinh nghiệm."
+      "text": "Giá từ 790.000đ/khách. Ba gói: Tiết kiệm 790.000đ, Tiêu chuẩn 870.000đ (thêm tham quan Gáo Giồng), Cao cấp 950.000đ (thêm đặc sản cá lóc nướng trui). Giá người lớn, ngày thường, đoàn từ 20 khách, chưa VAT."
     },
     {
       "type": "p",
-      "text": "<strong>Giá trẻ em tính thế nào?</strong> Trẻ 5 đến dưới 10 tuổi tính 75% giá người lớn. Trẻ dưới 5 tuổi ngồi cùng bố mẹ được miễn phí, có ghế riêng tính 50% giá người lớn. Từ 10 tuổi tính giá người lớn."
+      "text": "<strong>Tour Đồng Tháp đón khách ở đâu, đi những điểm nào?</strong>"
     },
     {
       "type": "p",
-      "text": "<strong>Công ty có xuất hóa đơn VAT không?</strong> Có, giá chưa bao gồm VAT."
+      "text": "Xe đón tận nơi tại Biên Hòa (TP. Đồng Nai) và TP.HCM, dự kiến 04h00. Tham quan khu di tích Nguyễn Sinh Sắc, Xẻo Quýt (xuồng ba lá), Thiền viện Trúc Lâm Chánh Giác rồi về, dự kiến 18h30."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Ngồi xuồng ba lá ở Xẻo Quýt có an toàn không, người lớn tuổi đi được không?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Xuồng có áo phao và người chèo kinh nghiệm. Đoàn có người lớn tuổi nên báo trước số khách cần hỗ trợ lên xuống xuồng để TodayTourist bố trí phù hợp."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Giá trẻ em và hóa đơn VAT tính thế nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Trẻ 5 đến dưới 10 tuổi tính 75% giá người lớn; dưới 5 tuổi ngồi cùng bố mẹ miễn phí, có ghế riêng tính 50%; từ 10 tuổi tính giá người lớn. Giá chưa bao gồm VAT, cần hóa đơn vui lòng báo khi đăng ký."
     },
     {
       "type": "h3",
@@ -232,7 +248,7 @@
     },
     {
       "type": "p",
-      "text": "📍 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai"
+      "text": "📍 Số 80 Đặng Nguyên, Khu phố 29, Phường Long Bình, TP. Đồng Nai"
     },
     {
       "type": "p",
@@ -291,5 +307,18 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "Tour Đồng Tháp 1 ngày từ TP. Đồng Nai và TP.HCM, đón khoảng 04h00, về lại điểm tập kết khoảng 18h30: khu di tích Nguyễn Sinh Sắc (Cao Lãnh), ngồi xuồng ba lá trong rừng tràm Xẻo Quýt, Thiền viện Trúc Lâm Chánh Giác trên đường về. Ba gói: Tiết kiệm 790.000đ (đủ xe, ăn sáng, ăn trưa, tham quan) · Tiêu chuẩn 870.000đ (thêm Gáo Giồng) · Cao cấp 950.000đ (thêm đặc sản cá lóc nướng trui). Giá người lớn, chưa VAT, đoàn từ 20 khách, không áp dụng lễ Tết.",
+    "links": [
+      {
+        "href": "/vi/tours/tour-lang-hoa-sa-dec-1-ngay/",
+        "label": "Tour Làng Hoa Sa Đéc 1 ngày"
+      },
+      {
+        "href": "/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/",
+        "label": "Tour Tiền Giang – Cần Thơ 2 ngày 1 đêm"
+      }
+    ]
+  }
 }
