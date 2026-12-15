@@ -7,7 +7,7 @@
   "duration": "2 ngày 1 đêm",
   "price": "1.390.000đ/khách (chưa gồm vé tàu)",
   "image": "tour-phan-thiet-tau-hoa-2n1d-p2-v2.jpg",
-  "desc": "Tour Phan Thiết tàu hỏa 2 ngày 1 đêm từ ga Biên Hòa: đi tàu SPT2, về tàu SPT1, nghỉ biển Mũi Né, Bàu Trắng. Giá 1.390.000đ chưa gồm vé tàu. Hotline 0913 787 647.",
+  "desc": "Tour Phan Thiết 2N1Đ đi tàu SPT2, về tàu SPT1 từ Ga Biên Hòa, không đi xe đường dài. Từ 1.390.000đ/khách, chưa gồm vé tàu. Zalo TodayTourist 0902 898 726.",
   "highlights": [
     "Đi và về bằng tàu hỏa ban ngày, đón trả tại ga Biên Hòa",
     "Ghé Silk Road Mũi Né, điểm check-in ven biển",
@@ -48,7 +48,7 @@
     },
     {
       "type": "p",
-      "text": "🏢 Đoàn riêng, gia đình, cơ quan, doanh nghiệp, trường học, đoàn thể có nhu cầu thiết kế chương trình theo yêu cầu — kết hợp Team Building, Gala Dinner, đốt lửa trại hoặc tham quan học tập cho học sinh – sinh viên"
+      "text": "🏢 Đoàn riêng, gia đình, cơ quan, trường học, đoàn thể có nhu cầu thiết kế chương trình theo yêu cầu — kết hợp Team Building, Gala Dinner, đốt lửa trại hoặc tham quan học tập cho học sinh – sinh viên"
     },
     {
       "type": "h3",
@@ -227,7 +227,7 @@
     },
     {
       "type": "p",
-      "text": "📌 Đặt cọc 30–50% khi đăng ký, thanh toán trước ngày khởi hành"
+      "text": "📌 Mức thanh toán, điều kiện hủy và đổi ngày được TodayTourist xác nhận khi chốt ngày đi"
     },
     {
       "type": "p",
@@ -267,7 +267,7 @@
     },
     {
       "type": "h3",
-      "text": "🏢 ĐI ĐOÀN RIÊNG – GIA ĐÌNH, CƠ QUAN, DOANH NGHIỆP, TRƯỜNG HỌC"
+      "text": "🏢 ĐI ĐOÀN RIÊNG – GIA ĐÌNH, CƠ QUAN, TRƯỜNG HỌC"
     },
     {
       "type": "p",
@@ -346,5 +346,6 @@
       "text": "🌐 todaytourist.com"
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "seo_title": "Tour Phan Thiết tàu hỏa 2N1Đ: đi tàu, về tàu từ Ga Biên Hòa"
 }

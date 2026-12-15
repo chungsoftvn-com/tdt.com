@@ -56,7 +56,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Lịch trình</div></th><th><div>Giá niêm yết</div></th></tr></thead><tbody><tr><th><div>2 ngày 1 đêm · Ô tô</div></th><td><div>Bikini Beach, Bàu Trắng, nghỉ một đêm</div></td><td><div>1.990.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-phan-thiet-1-ngay/\" target=\"_blank\" rel=\"noopener nofollow\">1 ngày · Ô tô</a></div></th><td><div>Hòn Rơm, đi về trong ngày</div></td><td><div>850.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p1/\" target=\"_blank\" rel=\"noopener nofollow\">2 ngày 1 đêm · Tàu hỏa</a></div></th><td><div>Tập trung tại ga Biên Hòa</div></td><td><div>1.890.000đ/khách (chưa gồm vé tàu)</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Lịch trình</div></th><th><div>Giá niêm yết</div></th></tr></thead><tbody><tr><th><div>2 ngày 1 đêm · Ô tô (tour này)</div></th><td><div>Bikini Beach, Bàu Trắng, nghỉ một đêm tại Mũi Né</div></td><td><div>từ 1.690.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-phan-thiet-1-ngay/\">1 ngày · Ô tô</a></div></th><td><div>Hòn Rơm, đi về trong ngày</div></td><td><div>từ 850.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-phan-thiet-3n2d/\">3 ngày 2 đêm · Ô tô</a></div></th><td><div>Thêm Suối Tiên, Lâu Đài Rượu Vang</div></td><td><div>từ 2.890.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p1/\">2 ngày 1 đêm · Đi tàu, về xe</a></div></th><td><div>Tập trung tại Ga Biên Hòa, tàu SPT2 chặng đi</div></td><td><div>từ 1.890.000đ/khách (chưa gồm vé tàu)</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p2/\">2 ngày 1 đêm · Đi tàu, về tàu</a></div></th><td><div>Tập trung tại Ga Biên Hòa, tàu SPT2 đi, SPT1 về</div></td><td><div>từ 1.390.000đ/khách (chưa gồm vé tàu)</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -216,7 +216,7 @@
     },
     {
       "type": "p",
-      "text": "📌 Đặt cọc 30–50% khi đăng ký, thanh toán trước ngày khởi hành"
+      "text": "📌 Mức thanh toán, điều kiện hủy và đổi ngày được TodayTourist xác nhận khi chốt ngày đi"
     },
     {
       "type": "p",
@@ -240,7 +240,7 @@
     },
     {
       "type": "h3",
-      "text": "🏢 ĐI ĐOÀN RIÊNG – DOANH NGHIỆP, TRƯỜNG HỌC, CƠ QUAN?"
+      "text": "🏢 ĐI ĐOÀN RIÊNG – CƠ QUAN, TRƯỜNG HỌC, HỘI NHÓM?"
     },
     {
       "type": "p",
@@ -248,7 +248,7 @@
     },
     {
       "type": "p",
-      "text": "✅ <strong>Teambuilding trên bãi biển Mũi Né:</strong> chương trình theo chủ đề và thông điệp của doanh nghiệp"
+      "text": "✅ <strong>Teambuilding trên bãi biển Mũi Né:</strong> chương trình theo chủ đề và thông điệp của đơn vị"
     },
     {
       "type": "p",
@@ -296,7 +296,7 @@
     },
     {
       "type": "p",
-      "text": "Xe đón tận nơi trong nội ô trung tâm Biên Hòa. Khách ở dọc tuyến đường đi Phan Thiết được đón ngay trên đường."
+      "text": "Tại TP. Đồng Nai: trụ sở TodayTourist (80 Đặng Nguyên, KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata hoặc đón tận nơi trong nội ô Biên Hòa. Tại TP.HCM: Ngã tư Hàng Xanh và khu vực Suối Tiên (Xa lộ Hà Nội). Khách ở dọc tuyến được đón trên đường, vui lòng báo điểm đón khi đặt tour. Đi tàu hỏa thì tập trung tại Ga Biên Hòa."
     },
     {
       "type": "p",
@@ -304,7 +304,23 @@
     },
     {
       "type": "p",
-      "text": "Ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
+      "text": "Giá niêm yết áp dụng cho đoàn từ 20 khách vào ngày thường; ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm ít khách hơn liên hệ để được tư vấn báo giá riêng."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Nên đi Phan Thiết 1 ngày hay 2 ngày 1 đêm?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Muốn tắm biển nhanh và về trong ngày thì chọn <a href=\"/vi/tours/tour-phan-thiet-1-ngay/\">tour 1 ngày</a> (từ 850.000đ/khách), nhưng thời gian trên đường chiếm gần hết ngày. Tour 2 ngày 1 đêm này (từ 1.690.000đ/khách) có đêm nghỉ gần biển, kịp ngắm bình minh Bàu Trắng nên thoải mái hơn. Có người lớn tuổi hoặc trẻ nhỏ, muốn thêm Suối Tiên và Lâu Đài Rượu Vang thì xem <a href=\"/vi/tours/tour-phan-thiet-3n2d/\">tour 3 ngày 2 đêm</a>. Xem bảng so sánh tại <a href=\"/vi/tour-phan-thiet/\">trang tour Phan Thiết</a>."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Đi tàu SPT từ Ga Biên Hòa đến Phan Thiết như thế nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Đoàn tập trung tại Ga Biên Hòa trước giờ tàu khoảng 60 phút, đi tàu SPT2 (đến Ga Biên Hòa 07:31, rời 07:34, tới Ga Phan Thiết khoảng 10:42), xe TodayTourist đón tại Ga Phan Thiết. Chặng về chọn đi xe (<a href=\"/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p1/\">đi tàu – về xe</a>) hoặc đi tàu SPT1 (<a href=\"/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p2/\">đi tàu – về tàu</a>). Giờ tàu là giờ tham khảo, xác nhận theo vé khi chốt đoàn; cách tra giờ xem tại bài <a href=\"/vi/tin-tuc/lich-tau-spt-phan-thiet/\">lịch tàu SPT1, SPT2 Biên Hòa – Phan Thiết</a>."
     },
     {
       "type": "p",
@@ -409,5 +425,22 @@
   ],
   "hidden": false,
   "seo_title": "Tour Phan Thiết 2N1Đ – Mũi Né, Bàu Trắng | Từ 1.690.000đ",
-  "offer_terms": "Gói Tiết kiệm, đoàn từ 20 khách ngày thường, chưa VAT. Lịch và điểm đón xác nhận theo ngày."
+  "offer_terms": "Gói Tiết kiệm, đoàn từ 20 khách ngày thường, chưa VAT. Lịch và điểm đón xác nhận theo ngày.",
+  "quick_answer": {
+    "summary": "Tour Phan Thiết – Mũi Né 2 ngày 1 đêm từ TP. Đồng Nai có giá từ 1.690.000đ/khách (gói Tiết kiệm, áp dụng cho đoàn từ 20 khách vào ngày thường, chưa gồm VAT; lễ, Tết báo theo ngày đi). Đi xe du lịch khứ hồi, nghỉ 1 đêm khách sạn/resort 3 sao ở Mũi Né, có Bikini Beach, đồi cát Bàu Trắng và chùa Thiện Quang. Điểm đón tại TP. Đồng Nai: 80 Đặng Nguyên (KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata; tại TP.HCM: Ngã tư Hàng Xanh, khu vực Suối Tiên.",
+    "links": [
+      {
+        "href": "/vi/tour-phan-thiet/",
+        "label": "So sánh tất cả tour Phan Thiết"
+      },
+      {
+        "href": "/vi/tours/tour-phan-thiet-1-ngay/",
+        "label": "Chỉ có 1 ngày? Xem tour đi về trong ngày"
+      },
+      {
+        "href": "/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p1/",
+        "label": "Đi tàu từ Ga Biên Hòa"
+      }
+    ]
+  }
 }
