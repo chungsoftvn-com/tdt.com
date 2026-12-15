@@ -820,3 +820,35 @@ h1, h2, h3 { font-family: var(--font-display); }
   .dv-nav-item > a { padding-left: .5rem; padding-right: .5rem; font-size: .78rem; }
 }
 [data-nav-list] > li > a { display: flex; align-items: center; min-height: 2.75rem; }
+
+/* V250 — Menu mobile: phủ từ dưới header tới đáy màn hình, tự cuộn riêng. */
+.dv-mobile-menu {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  padding-bottom: calc(3rem + env(safe-area-inset-bottom));
+}
+@media (max-width: 1023px) {
+  html.tt-menu-open { overflow: hidden; }
+  html.tt-menu-open :is(.dv-sticky-actions, .dv-support, .dv-back-to-top, .lp-sticky, nav[aria-label="Tư vấn tour"]) { display: none !important; }
+}
+
+/* V251 — Mobile: bảng co vừa màn hình; bảng từ 4 cột xếp thành thẻ (class .tt-stack gắn ở BaseLayout). */
+.rich-content :is(p, li, h2, h3) { overflow-wrap: break-word; }
+.rich-content a { overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  main table { width: 100% !important; min-width: 0 !important; font-size: 0.875rem !important; }
+  main table :is(th, td) { min-width: 0 !important; padding: 0.45rem 0.4rem !important; overflow-wrap: break-word; white-space: normal !important; }
+  main table.tt-stack, main table.tt-stack :is(caption:not(.sr-only), tbody, tfoot, th, td) { display: block; width: 100% !important; }
+  main table.tt-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  main table.tt-stack tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin-bottom: 0.75rem; border: 1px solid #bcdcec; border-radius: 0.6rem; overflow: hidden; background: #fff; }
+  main table.tt-stack :is(th, td) { border: 0 !important; border-top: 1px solid #e5eef4 !important; text-align: left !important; }
+  main table.tt-stack tr > :first-child { border-top: 0 !important; background: var(--color-sea-pale); font-weight: 700; }
+  main table.tt-stack tr > :is(:first-child, [colspan]) { grid-column: 1 / -1; }
+  main table.tt-stack [data-label]::before { content: attr(data-label); display: block; font-size: 0.75rem; font-weight: 600; color: var(--color-sea-deep); }
+}

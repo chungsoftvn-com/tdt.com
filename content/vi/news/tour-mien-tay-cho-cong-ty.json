@@ -1,9 +1,9 @@
 {
   "slug": "tour-mien-tay-cho-cong-ty",
-  "title": "Tour Miền Tây cho doanh nghiệp: chọn lịch 1 ngày hay 2 ngày 1 đêm",
+  "title": "Tour Miền Tây cho công ty: chọn lịch 1 ngày hay 2 ngày 1 đêm",
   "category": "Tour Miền Tây – Tư vấn đoàn",
   "image": "anh-bia-tour-mien-tay-cho-cong-ty-v2.jpg",
-  "summary": "Tổ chức tour Miền Tây cho doanh nghiệp từ Đồng Nai, TP.HCM. Thiết kế lịch trình theo số khách, ngân sách; tư vấn xe đoàn và báo giá riêng.",
+  "summary": "Tổ chức tour Miền Tây cho công ty từ Đồng Nai, TP.HCM. Thiết kế lịch trình theo số khách, ngân sách; tư vấn xe đoàn và báo giá riêng.",
   "body": "",
   "published_at": "2026-10-19",
   "content": [
@@ -33,7 +33,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Tour Miền Tây cho doanh nghiệp nên bắt đầu từ số ngày nghỉ và mục tiêu chuyến đi.</strong> Đoàn muốn tham quan, ăn trưa và về trong ngày có thể cân nhắc Mỹ Tho–Bến Tre; đoàn cần thêm một đêm nghỉ và tiệc giao lưu có thể tham khảo tuyến Cần Thơ. TodayTourist tiếp nhận yêu cầu từ công ty tại Đồng Nai, tư vấn tuyến và báo giá theo điểm đón, số người và dịch vụ được xác nhận."
+      "text": "<strong>Tour Miền Tây cho công ty nên bắt đầu từ số ngày nghỉ và mục tiêu chuyến đi.</strong> Đoàn muốn tham quan, ăn trưa và về trong ngày có thể cân nhắc Mỹ Tho–Bến Tre; đoàn cần thêm một đêm nghỉ và tiệc giao lưu có thể tham khảo tuyến Cần Thơ. TodayTourist tiếp nhận yêu cầu từ công ty tại Đồng Nai, tư vấn tuyến và báo giá theo điểm đón, số người và dịch vụ được xác nhận."
     },
     {
       "type": "h2",
@@ -154,7 +154,7 @@
   ],
   "hidden": false,
   "quick_answer": {
-    "summary": "Doanh nghiệp đang tìm chương trình du lịch Miền Tây cho nhân viên, công đoàn hoặc khách hàng? TodayTourist thiết kế tour đoàn riêng từ Đồng Nai và TP.HCM, linh hoạt lịch trình, phương tiện, ăn uống và các hoạt động gắn kết tập thể theo ngân sách doanh nghiệp.",
+    "summary": "Đang tìm Tour Miền Tây cho công ty, công đoàn hoặc khách hàng? TodayTourist thiết kế tour đoàn riêng từ Đồng Nai và TP.HCM, linh hoạt lịch trình, phương tiện, ăn uống và các hoạt động gắn kết tập thể theo ngân sách doanh nghiệp.",
     "links": [
       {
         "href": "/vi/tours/tour-con-phung-ben-tre-1-ngay/",
@@ -170,5 +170,5 @@
       }
     ]
   },
-  "seo_title": "Tour Miền Tây doanh nghiệp | Báo giá đoàn riêng"
+  "seo_title": "Tour Miền Tây cho công ty | Báo giá đoàn riêng"
 }

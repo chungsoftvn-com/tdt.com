@@ -166,7 +166,7 @@ const searchPlaceholder = t.header_search_placeholder;
   </div>
 
   {/* Tầng 2 — logo + tìm kiếm */}
-  <div class="border-b border-black/5 bg-white">
+  <div data-header-row class="border-b border-black/5 bg-white">
     <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
       <a href={href(lang)} class="flex shrink-0 items-center gap-2.5" aria-label={t.brand_name}>
         <img
@@ -259,7 +259,7 @@ const searchPlaceholder = t.header_search_placeholder;
   </div>
 
   {/* Menu mobile */}
-  <div data-mobile-menu class="dv-nav hidden max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain px-5 pb-6 lg:hidden">
+  <div data-mobile-menu class="dv-nav dv-mobile-menu hidden px-5 lg:hidden">
     <form action={href(lang, 'tim-tour')} method="get" class="flex pb-3 pt-3" role="search">
       <input
         type="search"
@@ -308,18 +308,25 @@ const searchPlaceholder = t.header_search_placeholder;
   const menu = document.querySelector('[data-mobile-menu]');
   const iconOpen = document.querySelector('[data-menu-icon-open]');
   const iconClose = document.querySelector('[data-menu-icon-close]');
-  toggle?.addEventListener('click', () => {
-    const hidden = menu?.classList.toggle('hidden');
-    iconOpen?.classList.toggle('hidden', !hidden);
-    iconClose?.classList.toggle('hidden', hidden);
-    toggle.setAttribute('aria-expanded', String(!hidden));
+  const row = document.querySelector('[data-header-row]');
+  const placeMenu = () => {
+    if (menu && row) (menu as HTMLElement).style.top = `${Math.max(0, row.getBoundingClientRect().bottom)}px`;
+  };
+  const setOpen = (open: boolean) => {
+    if (open) placeMenu();
+    menu?.classList.toggle('hidden', !open);
+    // Khoá cuộn trang phía sau + ẩn nút nổi để không đè lên mục cuối menu.
+    document.documentElement.classList.toggle('tt-menu-open', open);
+    iconOpen?.classList.toggle('hidden', open);
+    iconClose?.classList.toggle('hidden', !open);
+    toggle?.setAttribute('aria-expanded', String(open));
+  };
+  toggle?.addEventListener('click', () => setOpen(Boolean(menu?.classList.contains('hidden'))));
+  menu?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+  window.addEventListener('resize', () => {
+    if (window.matchMedia('(min-width: 1024px)').matches) setOpen(false);
+    else if (!menu?.classList.contains('hidden')) placeMenu();
   });
-  menu?.querySelectorAll('a').forEach((a) =>
-    a.addEventListener('click', () => {
-      menu.classList.add('hidden');
-      iconOpen?.classList.remove('hidden');
-      iconClose?.classList.add('hidden');
-    }),
-  );
+  window.addEventListener('pageshow', (e) => { if (e.persisted) setOpen(false); });
 </script>
 
