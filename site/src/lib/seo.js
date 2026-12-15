@@ -341,7 +341,7 @@ export function travelAgencyLd(lang) {
         closes: '17:00',
       },
     ],
-    priceRange: '650.000 - 80.500.000 VND',
+    priceRange: '590.000 - 80.500.000 VND',
     sameAs: social.length ? social : undefined,
     ...(tel || c.email
       ? {
