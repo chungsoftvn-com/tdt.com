@@ -262,6 +262,28 @@ const graph = [agencyDetails(travelAgencyLd(lang)), website, crumbGraph, webpage
           window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
         });
       }
+      // V251: bảng từ 4 cột → gắn nhãn cột cho từng ô để xếp thành thẻ trên mobile.
+      document.querySelectorAll<HTMLTableElement>('main table').forEach((table) => {
+        const head = table.tHead?.rows[0] ?? table.rows[0];
+        if (!head || !head.querySelector('th')) return;
+        const labels: string[] = [];
+        Array.from(head.cells).forEach((c) => {
+          for (let i = 0; i < c.colSpan; i++) labels.push((c.textContent || '').trim());
+        });
+        if (labels.length < 4) return;
+        if (!table.tHead) {
+          const thead = table.createTHead();
+          thead.appendChild(head);
+        }
+        table.classList.add('tt-stack');
+        Array.from(table.rows).forEach((row) => {
+          let col = 0;
+          Array.from(row.cells).forEach((cell) => {
+            if (row.parentElement !== table.tHead && col > 0 && cell.colSpan === 1) cell.dataset.label = labels[col] || '';
+            col += cell.colSpan;
+          });
+        });
+      });
       // Tiny, dependency-free scroll-reveal.
       const apply = () => {
         const els = document.querySelectorAll('[data-reveal]:not(.is-revealed)');

@@ -104,7 +104,7 @@ const body = bodyFor('contact', t);
     if (!name || !phone) return;
 
     // Mở app mail của khách, điền sẵn nội dung gửi về email nhận
-    const to = t.info_email || 'lesangtravel@gmail.com';
+    const to = t.info_email || 'info@todaytourist.com';
     const subject = `[TodayTourist] ${t.form_title} - ${name}`;
     const body = [
       `${t.form_name}: ${name}`,
