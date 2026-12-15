@@ -1,37 +1,36 @@
 {
   "title": "Thuê xe 45 chỗ, giường nằm Biên Hòa – Đồng Nai, TP.HCM: thêm xe 29, 16 chỗ",
   "hero_kicker": "Cho thuê xe",
-  "hero_title": "Thuê xe du lịch TP. Đồng Nai – xe 47 chỗ chính chủ, xe 16–45 chỗ và giường nằm",
-  "hero_text": "TodayTourist trực tiếp sở hữu và bố trí xe 47 chỗ Kim Long 99, Thaco Cruizer 120-47. Có thêm xe 16, 29, 45 chỗ và xe giường nằm theo nhu cầu đoàn.",
+  "hero_title": "Thuê xe du lịch TP. Đồng Nai – xe 16–47 chỗ và giường nằm",
+  "hero_text": "Xe 16–47 chỗ và xe giường nằm chạy riêng theo đoàn, đón tại Biên Hòa, TP. Đồng Nai và TP.HCM.",
   "landing": {
     "enabled": true,
     "show_placeholders": false,
     "service": "thue-xe",
     "service_name": "Thuê xe",
     "kicker": "Cho thuê xe có tài xế",
-    "h1": "Thuê xe du lịch TP. Đồng Nai – xe 47 chỗ chính chủ, xe 16–45 chỗ và giường nằm",
+    "h1": "Thuê xe du lịch TP. Đồng Nai – xe 16–47 chỗ và giường nằm",
     "area": "Biên Hòa – Đồng Nai – TP.HCM",
-    "lead": "TodayTourist trực tiếp sở hữu và bố trí xe 47 chỗ Kim Long 99, Thaco Cruizer 120-47. Có thêm xe 16, 29, 45 chỗ và xe giường nằm theo nhu cầu đoàn.",
+    "lead": "Xe 16–47 chỗ và xe giường nằm chạy riêng theo đoàn, đón tại Biên Hòa, TP. Đồng Nai và TP.HCM.",
     "trust": [
       "Xe riêng theo đoàn, không ghép khách",
       "Có hợp đồng, báo giá rõ khoản gồm / chưa gồm",
-      "Đón tại Biên Hòa, TP. Đồng Nai và TP.HCM",
-      "Xe 47 chỗ Kim Long 99 và Thaco Cruizer 120-47 đứng tên pháp nhân TodayTourist"
+      "Đón tại Biên Hòa, TP. Đồng Nai và TP.HCM"
     ],
     "hero_image": "/content/vi/images/thue-xe-doi-xe-todaytourist.webp",
     "hero_alt": "Đội xe du lịch TodayTourist xếp hàng đón đoàn khách doanh nghiệp",
     "cta_label": "Nhận báo giá thuê xe",
     "hotline": "0913 787 647",
     "zalo_url": "https://zalo.me/0902898726",
-    "options_title": "Chọn loại xe phù hợp đoàn",
-    "options_intro": "Chưa chắc chọn xe nào? Gửi số khách và hành lý, TodayTourist tư vấn loại xe phù hợp.",
+    "options_title": "ĐA DẠNG CÁC DÒNG XE DU LỊCH ĐỜI MỚI ĐÁP ỨNG MỌI NHU CẦU ĐOÀN",
+    "options_intro": "TodayTourist bố trí đầy đủ các phân khúc xe từ 16 chỗ đến 45–47 chỗ và xe giường nằm, phù hợp cho đoàn công ty, trường học, gia đình đi du lịch, hành hương, cưới hỏi hoặc đưa đón sự kiện từ TP. Đồng Nai, Biên Hòa và TP.HCM:",
     "options": [
       {
         "id": "45-cho",
         "anchor": "xe-45-cho",
-        "name": "Xe 45 chỗ",
-        "fit": "Đoàn đông, doanh nghiệp, trường học",
-        "desc": "Cho doanh nghiệp, trường học, hội đoàn đi tham quan, team building, hội nghị.",
+        "name": "Xe 45–47 chỗ",
+        "fit": "Đoàn đông, công ty, trường học, hành hương",
+        "desc": "Không gian rộng rãi, ghế ngả êm, hầm hành lý lớn, điều hòa công suất cao, trang bị micro và màn hình giải trí phục vụ sinh hoạt đoàn suốt tuyến.",
         "cta": "Báo giá xe 45 chỗ",
         "photos": [
           {
@@ -54,14 +53,15 @@
             "alt": "Ghế hướng dẫn viên và trưởng đoàn trên xe 45 chỗ",
             "caption": "Xe 45 chỗ – ghế HDV, trưởng đoàn"
           }
-        ]
+        ],
+        "models": "Hyundai Universe, KIA Granbird, Thaco Cruizer / Thaco Bluesky, Kim Long 99..."
       },
       {
         "id": "giuong-nam",
         "anchor": "xe-giuong-nam",
         "name": "Xe giường nằm",
-        "fit": "Hành trình đường dài",
-        "desc": "Cho chặng liên tỉnh dài, đi đêm hoặc đoàn cần nghỉ ngơi trên xe.",
+        "fit": "Tuyến đường dài, đi đêm, lễ chùa, du lịch liên tỉnh",
+        "desc": "Giường nằm bọc da êm ái, rèm che riêng tư, cổng sạc USB, đèn đọc sách và điều hòa mát đều, giúp cả đoàn nghỉ ngơi thoải mái khi di chuyển ban đêm.",
         "cta": "Báo giá xe giường nằm",
         "photos": [
           {
@@ -74,14 +74,15 @@
             "alt": "Xe giường nằm VIP Limousine chuẩn bị xuất phát ban đêm",
             "caption": "Xe giường nằm – khởi hành đêm"
           }
-        ]
+        ],
+        "models": "Xe giường nằm 34–40–44 giường (Hyundai Universe, Thaco Mobihome, Kim Long...) và dòng Limousine giường phòng riêng tư (22–24 phòng tùy tuyến)."
       },
       {
         "id": "29-cho",
         "anchor": "xe-29-cho",
-        "name": "Xe 29 chỗ",
-        "fit": "Đoàn vừa",
-        "desc": "Cho đoàn công ty, hội nhóm, gia đình đông người đi tham quan trong ngày hoặc nhiều ngày.",
+        "name": "Xe 29–35 chỗ",
+        "fit": "Đoàn vừa, nhóm phòng ban, gia đình lớn",
+        "desc": "Vận hành linh hoạt cả cung đường đồng bằng lẫn đèo dốc (Đà Lạt, Bảo Lộc, Tây Nguyên), ghế ngồi thoải mái, khoang hành lý gọn gàng.",
         "cta": "Báo giá xe 29 chỗ",
         "photos": [
           {
@@ -89,14 +90,15 @@
             "alt": "Xe 29 chỗ TodayTourist – ngoại thất",
             "caption": "Xe 29 chỗ"
           }
-        ]
+        ],
+        "models": "Thaco Town / Thaco Garden / Thaco Meadow, Samco Felix / Samco Allergo, Hyundai County..."
       },
       {
         "id": "16-cho",
         "anchor": "xe-16-cho",
         "name": "Xe 16 chỗ",
-        "fit": "Nhóm nhỏ, gia đình, công tác",
-        "desc": "Gọn cho gia đình nhiều thế hệ, nhóm bạn, đoàn công tác hoặc đưa đón sân bay.",
+        "fit": "Nhóm nhỏ, gia đình, đưa đón sân bay – công tác",
+        "desc": "Trần cao thoáng, ghế ngồi rộng rãi, di chuyển nhanh gọn, đón trả linh hoạt nhiều điểm hẹn tại TP. Đồng Nai và TP.HCM.",
         "cta": "Báo giá xe 16 chỗ",
         "photos": [
           {
@@ -119,7 +121,8 @@
             "alt": "Nội thất xe 16 chỗ có đèn trần LED",
             "caption": "Xe 16 chỗ – nội thất đèn LED"
           }
-        ]
+        ],
+        "models": "Hyundai Solati và Ford Transit đời mới."
       }
     ],
     "option_unknown": "Chưa biết – nhờ tư vấn",
@@ -195,15 +198,11 @@
   "content": [
     {
       "type": "h2",
-      "text": "Thuê xe 47 chỗ chính chủ tại TP. Đồng Nai"
+      "text": "Thuê xe du lịch có tài xế tại TP. Đồng Nai"
     },
     {
       "type": "p",
-      "text": "Kim Long 99 và Thaco Cruizer 120-47 là xe đời mới đứng tên CÔNG TY TNHH DU LỊCH NGÀY HÔM NAY. TodayTourist trực tiếp bố trí xe cho khách đặt hai dòng này, không qua trung gian."
-    },
-    {
-      "type": "p",
-      "text": "Giá thực tế theo điểm đón, ngày khởi hành, số ngày và loại xe. Gửi điểm đón, điểm trả, giờ dự kiến và số khách để kiểm tra phương án. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a>. Xem <a href=\"/vi/about/\">hồ sơ pháp lý và đội xe TodayTourist</a>."
+      "text": "Giá thực tế theo điểm đón, ngày khởi hành, số ngày và loại xe. Gửi điểm đón, điểm trả, giờ dự kiến và số khách để kiểm tra phương án. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a> · <a href=\"tel:0913787647\">Hotline: 0913 787 647</a>. Xem <a href=\"/vi/about/\">hồ sơ pháp lý và đội xe TodayTourist</a>."
     },
     {
       "type": "h2",
@@ -271,7 +270,7 @@
     },
     {
       "type": "p",
-      "text": "Báo giá cần ghi rõ xe chỉ đưa đón hay theo đoàn tham quan, số đêm lưu xe, phần ăn nghỉ tài xế, bến bãi và VAT. Tham khảo <a href=\"/vi/tin-tuc/thue-nguyen-xe-giuong-nam-cho-khach-doan/\">cách thuê nguyên xe giường nằm cho khách đoàn</a> hoặc <a href=\"https://zalo.me/0902898726\">gửi lịch trình qua Zalo TodayTourist</a> để xác nhận phương án."
+      "text": "Báo giá cần ghi rõ xe chỉ đưa đón hay theo đoàn tham quan, số đêm lưu xe, phần ăn nghỉ tài xế, bến bãi và VAT. Tham khảo <a href=\"/vi/tin-tuc/thue-nguyen-xe-giuong-nam-cho-khach-doan/\">cách thuê nguyên xe giường nằm cho khách đoàn</a> hoặc <a href=\"https://zalo.me/0902898726\">gửi lịch trình qua Zalo TodayTourist</a> (<a href=\"tel:0913787647\">Hotline: 0913 787 647</a>) để xác nhận phương án."
     },
     {
       "type": "h2",
@@ -355,7 +354,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Số ghế xe 45 chỗ:</strong> Xe 45 chỗ khách (47 chỗ đăng kiểm: 45 ghế khách + 1 tài + 1 phụ xe), áp dụng cho đội xe chính chủ Kim Long 99 và Thaco Cruizer 120-47."
+      "text": "<strong>Số ghế xe 45 chỗ:</strong> Xe 45 chỗ khách (47 chỗ đăng kiểm: 45 ghế khách + 1 tài + 1 phụ xe), áp dụng cho các dòng xe 45–47 chỗ."
     },
     {
       "type": "p",
@@ -453,7 +452,7 @@
     },
     {
       "type": "p",
-      "text": "TodayTourist giới thiệu hệ thống xe sở hữu và liên kết, được bảo dưỡng, kiểm tra kỹ thuật định kỳ; xe có máy lạnh, nội thất sạch sẽ và tài xế có kinh nghiệm tuyến điểm. Tiện nghi và yêu cầu riêng về ghế ngả hoặc giường nằm được thống nhất theo phương án xe của đoàn."
+      "text": "Xe được bảo dưỡng, kiểm tra kỹ thuật định kỳ; có máy lạnh, nội thất sạch sẽ và tài xế có kinh nghiệm tuyến điểm. Tiện nghi và yêu cầu riêng về ghế ngả hoặc giường nằm được thống nhất theo phương án xe của đoàn."
     },
     {
       "type": "h2",
@@ -494,7 +493,7 @@
     },
     {
       "type": "p",
-      "text": "Từ 7–8 triệu đồng/xe, khứ hồi từ Biên Hòa, chưa VAT, ăn nghỉ tài xế và phí bến bãi. Nhắn Zalo 0902 898 726 để nhận giá theo ngày và điểm đón."
+      "text": "Từ 7–8 triệu đồng/xe, khứ hồi từ Biên Hòa, chưa VAT, ăn nghỉ tài xế và phí bến bãi. Nhắn Zalo TodayTourist 0902 898 726 · Hotline: 0913 787 647 để nhận giá theo ngày và điểm đón."
     },
     {
       "type": "h3",
@@ -590,7 +589,7 @@
     },
     {
       "type": "p",
-      "text": "Gửi ngày đi – về, số khách, điểm đón trả và lịch trình dự kiến qua số 0913 787 647 hoặc nhắn Zalo TodayTourist 0902 898 726. Sau khi thống nhất báo giá, hai bên ký hợp đồng, đặt cọc 30%; phần còn lại thanh toán trong 07 ngày sau chuyến đi."
+      "text": "Gửi ngày đi – về, số khách, điểm đón trả và lịch trình dự kiến qua Zalo TodayTourist 0902 898 726 · Hotline: 0913 787 647. Sau khi thống nhất báo giá, hai bên ký hợp đồng, đặt cọc 30%; phần còn lại thanh toán trong 07 ngày sau chuyến đi."
     },
     {
       "type": "h2",
@@ -602,15 +601,14 @@
     },
     {
       "type": "p",
-      "text": "<strong>Liên hệ báo giá theo lịch trình:</strong> gọi <a href=\"tel:0913787647\"><strong>0913 787 647</strong></a> hoặc nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener\"><strong>Zalo TodayTourist 0902 898 726</strong></a>."
+      "text": "<strong>Liên hệ báo giá theo lịch trình:</strong> nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener\"><strong>Zalo TodayTourist 0902 898 726</strong></a> · <a href=\"tel:0913787647\"><strong>Hotline: 0913 787 647</strong></a>."
     },
     {
       "type": "list",
       "items": [
         "<strong>Đơn vị:</strong> Công ty TNHH Du lịch Ngày Hôm Nay (TodayTourist).",
         "<strong>Địa chỉ:</strong> 80 Đặng Nguyên, KP 29, P. Long Bình, TP. Đồng Nai.",
-        "<strong>Zalo TodayTourist:</strong> <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener\">0902 898 726</a>.",
-        "<strong>Gọi tư vấn:</strong> <a href=\"tel:0913787647\">0913 787 647</a>.",
+        "<strong>Zalo TodayTourist:</strong> <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener\">0902 898 726</a> · <a href=\"tel:0913787647\">Hotline: 0913 787 647</a>.",
         "<strong>Email:</strong> <a href=\"mailto:info@todaytourist.com\">info@todaytourist.com</a>.",
         "<strong>Website:</strong> <a href=\"https://todaytourist.com/vi/\">todaytourist.com</a>."
       ]

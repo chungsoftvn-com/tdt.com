@@ -135,8 +135,8 @@ const tel = hotline.replace(/[^\d+]/g, '');
 
   {(tel || zaloUrl) && (
     <div class="mt-4 grid grid-cols-2 gap-3 text-sm">
-      {tel && <a href={`tel:${tel}`} class="inline-flex min-h-12 items-center justify-center rounded-full border-2 border-sea px-4 font-semibold text-sea-deep">Gọi {hotline}</a>}
-      {zaloUrl && <a href={zaloUrl} target="_blank" rel="noopener" class="inline-flex min-h-12 items-center justify-center rounded-full border-2 border-sea px-4 font-semibold text-sea-deep">Chat Zalo</a>}
+      {zaloUrl && <a href={zaloUrl} target="_blank" rel="noopener" class="inline-flex min-h-12 items-center justify-center rounded-full border-2 border-sea px-4 font-semibold text-sea-deep">Nhắn Zalo</a>}
+      {tel && <a href={`tel:${tel}`} class="inline-flex min-h-12 items-center justify-center rounded-full border-2 border-sea px-4 font-semibold text-sea-deep"><span class="text-center">Hotline: <span class="whitespace-nowrap">{hotline}</span></span></a>}
     </div>
   )}
 </div>

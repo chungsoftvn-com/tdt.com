@@ -3,7 +3,7 @@ import '@/styles/global.css';
 // Theme riêng của layout2 — nạp SAU global.css để ghi đè token (xem styles/theme.css).
 import '@/styles/theme.css';
 import { getContent } from '@/lib/content.js';
-import { agencyDetails, pageDetails, ZALO_LABEL, ZALO_URL } from '@/lib/december-site.js';
+import { agencyDetails, pageDetails, ZALO_LABEL, ZALO_URL, HOTLINE_LABEL, HOTLINE_URL } from '@/lib/december-site.js';
 import {
   DEFAULT_OG_IMAGE,
   LANGS,
@@ -243,12 +243,20 @@ const graph = [agencyDetails(travelAgencyLd(lang)), website, crumbGraph, webpage
           <path d="M12 3C6.9 3 2.75 6.4 2.75 10.6c0 2.37 1.3 4.5 3.36 5.9-.13 1.1-.63 2.5-1.6 3.6 1.9-.2 3.3-.9 4.2-1.5.98.28 2.1.44 3.29.44 5.1 0 9.25-3.4 9.25-7.6S17.1 3 12 3Z" />
         </svg>
       </a>
+      <a class="dv-fab-chat" href={HOTLINE_URL} data-cta="floating" aria-label={HOTLINE_LABEL} title={HOTLINE_LABEL}>
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+          <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z" />
+        </svg>
+      </a>
     </div>
 
     {showMobileTourCta && (
       <nav aria-label="Tư vấn tour" class="fixed inset-x-0 bottom-0 z-40 border-t border-ink/10 bg-paper p-2 sm:hidden"
         style="padding-bottom:max(0.5rem,env(safe-area-inset-bottom))">
-        <a href={ZALO_URL} data-cta="sticky_bottom" class="mx-auto flex min-h-12 max-w-lg items-center justify-center rounded-xl bg-[#0054cc] px-3 text-center text-sm font-bold text-white">{ZALO_LABEL}</a>
+        <div class="mx-auto grid max-w-lg grid-cols-2 gap-2">
+          <a href={ZALO_URL} data-cta="sticky_bottom" class="flex min-h-12 items-center justify-center rounded-xl bg-[#0054cc] px-2 text-center text-xs font-bold leading-tight text-white">{ZALO_LABEL}</a>
+          <a href={HOTLINE_URL} data-cta="sticky_bottom" class="flex min-h-12 items-center justify-center rounded-xl bg-sea-deep px-2 text-center text-xs font-bold leading-tight text-white">{HOTLINE_LABEL}</a>
+        </div>
       </nav>
     )}
     <script>

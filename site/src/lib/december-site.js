@@ -1,5 +1,7 @@
 export const ZALO_URL = 'https://zalo.me/0902898726';
 export const ZALO_LABEL = 'Nhắn Zalo TodayTourist 0902 898 726';
+export const HOTLINE_URL = 'tel:0913787647';
+export const HOTLINE_LABEL = 'Hotline: 0913 787 647';
 export const LEGAL_NAME = 'CÔNG TY TNHH DU LỊCH NGÀY HÔM NAY';
 export const TAX_ID = '3603906706';
 export const OFFICE_ADDRESS = 'Số 80 Đặng Nguyên, KP29, Phường Long Bình, TP. Đồng Nai';
