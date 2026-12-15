@@ -57,13 +57,6 @@ const socials = [
 ---
 
 <footer class="dv-footer mt-10">
-  <div class="dv-footer-contact mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-5">
-    <div><h2 class="text-base font-bold sm:text-lg">Chuyến đi đáng nhớ bắt đầu từ một cuộc trò chuyện</h2><p class="mt-2">Chia sẻ ngày đi, số khách và ngân sách — TodayTourist cùng bạn lên lịch trình.</p></div>
-    <div class="flex flex-wrap gap-3">
-      <a href="https://zalo.me/0902898726" target="_blank" rel="noopener noreferrer" class="dv-btn dv-btn-outline dv-footer-zalo">Nhắn Zalo TodayTourist 0902 898 726</a>
-      <a href="tel:0913787647" class="dv-btn dv-btn-outline dv-footer-zalo">Hotline: 0913 787 647</a>
-    </div>
-  </div>
   <div class="dv-footer-grid mx-auto grid max-w-6xl gap-6 px-5 py-6 sm:grid-cols-2 lg:grid-cols-4">
     <!-- Cột 1: thương hiệu + pháp lý -->
     <div class="lg:row-span-2">
@@ -184,11 +177,8 @@ const socials = [
   .dv-footer .text-sea-deep { color: var(--color-sea-deep); }
   .dv-footer h3 { color: var(--color-sea-deep); font-size: .875rem; margin-bottom: .6rem; }
   .dv-footer a:hover { color: var(--color-sea); }
-  .dv-footer-contact { border-bottom: 1px solid #e5e7eb; }
-  .dv-footer-contact .dv-btn { color: var(--color-sea-deep); }
   .dv-footer .dv-copyright { background: var(--color-sand); color: var(--color-ink-soft); font-size: .8rem; }
   .dv-footer li a { display: inline-block; padding-block: .1rem; }
-  .dv-footer-contact .dv-btn:hover { color: white; }
 
   .dv-footer { border-top: 4px solid var(--color-gold); }
   .dv-footer-grid { padding-top: 2rem; padding-bottom: 2rem; gap: 2rem; }
@@ -197,23 +187,16 @@ const socials = [
   .dv-footer-grid li { line-height: 1.7; }
   .dv-footer-grid a { overflow-wrap: anywhere; }
   .dv-footer-grid li a { padding-block: .25rem; color: var(--color-ink); }
-  .dv-footer-contact { background: var(--color-sea-pale); border-radius: 0 0 12px 12px; gap: 1rem; }
-  .dv-footer-contact h2 { color: var(--color-sea-deep); line-height: 1.4; }
-  .dv-footer-contact p { color: var(--color-ink); }
   .dv-footer-grid .text-ink-soft { color: #475569; }
   .dv-footer-grid a:focus-visible { outline: 3px solid var(--color-sea-soft); outline-offset: 3px; }
   @media (max-width: 639px) {
     .dv-footer-grid { gap: 1.5rem; padding-right: 4.5rem; }
     .dv-footer-grid > div + div { padding-top: 1rem; border-top: 1px solid #e2e8f0; }
-    .dv-footer-contact { margin-inline: .75rem; padding-inline: 1rem; }
-    .dv-footer-contact .dv-btn { width: 100%; white-space: nowrap; justify-content: center; text-align: center; padding-inline: .25rem; font-size: .75rem; }
   }
 
 
   .dv-footer .dv-footer-social { color: #fff; border-radius: .5rem; border: 1px solid rgb(255 255 255 / .15); }
   .dv-footer .dv-footer-social:hover { color: #fff; text-decoration: none; filter: brightness(.88); }
-  .dv-footer-contact .dv-footer-zalo { background: var(--color-gold); border-color: var(--color-gold); color: var(--color-sea-deep); }
-  .dv-footer-contact .dv-footer-zalo:hover { background: var(--color-gold-deep); border-color: var(--color-gold-deep); color: var(--color-sea-deep); }
   .dv-footer-address { display: flex; flex-wrap: wrap; column-gap: 1.5rem; row-gap: .25rem; color: var(--color-ink); }
   .dv-footer-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .85rem; }
   .dv-footer a.dv-footer-action { min-height: 44px; justify-content: center; padding: .6rem 1.1rem; font-size: .875rem; text-transform: none; white-space: nowrap; }
