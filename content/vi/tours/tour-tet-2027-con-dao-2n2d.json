@@ -7,7 +7,7 @@
   "duration": "2 ngày 2 đêm",
   "price": "3.090.000đ/khách",
   "image": "tour-tet-2027-con-dao-2n2d-hero.jpg",
-  "desc": "Tour Tết Côn Đảo 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM: xe giường nằm + tàu cao tốc Trần Đề, đi tối mùng 2, 3, 4 Tết. Giá từ 3.090.000đ. Zalo 0902 898 726.",
+  "desc": "Tour Tết Côn Đảo 2N2Đ từ Đồng Nai, Biên Hòa, TP.HCM. Khởi hành tối mùng 2–4, xe du lịch và tàu cao tốc, viếng Hàng Dương, giá từ 3.090.000đ.",
   "highlights": [
     "Nghĩa trang Hàng Dương – mộ cô Võ Thị Sáu",
     "Vân Sơn Tự (chùa Núi Một)",
@@ -19,27 +19,31 @@
   "content": [
     {
       "type": "p",
-      "text": "🌸 <strong>CÔN ĐẢO HUYỀN THOẠI</strong> – chương trình du xuân Tết Nguyên Đán Đinh Mùi 2027."
+      "text": "Hành trình du xuân Côn Đảo 2 ngày 2 đêm kết hợp tham quan di tích lịch sử, viếng Nghĩa trang Hàng Dương và khám phá những bãi biển nổi tiếng của đảo. Chương trình khởi hành tối mùng 2, 3, 4 Tết, kết hợp xe du lịch và tàu cao tốc Trần Đề – Côn Đảo. Giá tham khảo từ 3.090.000đ/khách."
+    },
+    {
+      "type": "h3",
+      "text": "⚡ TÓM TẮT NHANH"
     },
     {
       "type": "p",
-      "text": "Đầu năm ra Côn Đảo viếng Nghĩa trang Hàng Dương, thắp hương mộ cô Võ Thị Sáu, viếng Miếu Bà Phi Yến và tắm biển bãi Đầm Trầu. Đi xe giường nằm xuống cảng Trần Đề (Sóc Trăng), tàu cao tốc khoảng 2,5 giờ ra đảo. <strong>TodayTourist</strong> trân trọng gửi Quý khách chương trình Côn Đảo 2 ngày 2 đêm, khởi hành <strong>tối mùng 2, 3, 4 Tết</strong>."
+      "text": "🗓 <strong>Khởi hành:</strong> Tối mùng 2, 3, 4 Tết (07–09/02/2027)."
     },
     {
       "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 2 ngày 2 đêm (1 đêm trên xe, 1 đêm khách sạn trên đảo)"
+      "text": "🚌 <strong>Phương tiện:</strong> Xe giường nằm hoặc ghế ngả theo ngày, tàu cao tốc khứ hồi."
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe giường nằm (tối mùng 2, 3) hoặc xe ghế ngả (tối mùng 4) + tàu cao tốc khứ hồi Trần Đề – Côn Đảo"
+      "text": "📍 <strong>Điểm đón:</strong> TP. Đồng Nai (Biên Hòa), các điểm dọc tuyến; TP.HCM theo điểm hẹn xác nhận."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> Tối mùng 2, 3, 4 Tết (07/02 – 09/02/2027) – đón khách tại TP. Đồng Nai (Biên Hòa) và dọc tuyến."
+      "text": "✨ <strong>Điểm nhấn chính:</strong> Nghĩa trang Hàng Dương, Vân Sơn Tự, Miếu Bà Phi Yến, Bãi Đầm Trầu."
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<strong>Giá tham khảo:</strong> Từ 3.090.000đ/khách."
     },
     {
       "type": "h3",
@@ -68,23 +72,29 @@
     },
     {
       "type": "h3",
-      "text": "🌸 ĐÊM 01: BIÊN HÒA – SÓC TRĂNG (Nghỉ đêm trên xe)"
+      "text": "🌸 ĐÊM KHỞI HÀNH: BIÊN HÒA – TRẦN ĐỀ (Nghỉ đêm trên xe)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>Tối – ĐÓN KHÁCH – KHỞI HÀNH ĐI SÓC TRĂNG:</strong> Xe và HDV đón Quý khách, khởi hành đi cảng Trần Đề. Quý khách nghỉ ngơi trên xe."
+      "type": "list",
+      "items": [
+        "Đón khách, khởi hành đi cảng Trần Đề, Sóc Trăng."
+      ]
     },
     {
       "type": "h3",
-      "text": "🌸 NGÀY 01: TRẦN ĐỀ – CÔN ĐẢO – VÂN SƠN TỰ – AN SƠN MIẾU – BÃI ĐẦM TRẦU – NGHĨA TRANG HÀNG DƯƠNG (Ăn sáng, trưa, tối)"
+      "text": "🌸 NGÀY 01: TRẦN ĐỀ – CÔN ĐẢO – VÂN SƠN TỰ – MIẾU BÀ PHI YẾN – ĐẦM TRẦU – HÀNG DƯƠNG (Ăn sáng, trưa, tối)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>Sáng – SÓC TRĂNG – TÀU RA ĐẢO:</strong> Dùng điểm tâm tại Sóc Trăng, ra cảng Trần Đề lên tàu cao tốc đi Côn Đảo (khoảng 2,5 giờ). Khoảng 08h00 – 10h00 (tùy giờ tàu) tàu cập cảng Bến Đầm, xe đón đoàn về thị trấn Côn Sơn ăn trưa. Trên đường ngắm bãi Nhát, Đỉnh Tình Yêu, Mũi Cá Mập."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>14h00 – THAM QUAN:</strong> <strong>Vân Sơn Tự (chùa Núi Một)</strong> – ngôi chùa do tù nhân trại Phú Hải xây dựng những năm 1960, nhìn toàn cảnh thị trấn; <strong>An Sơn Miếu (Miếu Bà Phi Yến)</strong> và Miếu Hoàng tử Cải; tắm biển, ngắm hoàng hôn ở <strong>bãi Đầm Trầu</strong>."
+      "type": "list",
+      "items": [
+        "Dùng điểm tâm tại Sóc Trăng, lên <strong>tàu cao tốc Trần Đề – Côn Đảo</strong>.",
+        "Trên đường về thị trấn ngắm <strong>Bãi Nhát, Đỉnh Tình Yêu và Mũi Cá Mập</strong>.",
+        "<strong>Vân Sơn Tự (chùa Núi Một):</strong> Viếng chùa, ngắm toàn cảnh thị trấn Côn Sơn.",
+        "<strong>An Sơn Miếu – Miếu Bà Phi Yến:</strong> Tìm hiểu tín ngưỡng và câu chuyện lịch sử địa phương.",
+        "<strong>Bãi Đầm Trầu:</strong> Tắm biển, thư giãn và chụp ảnh.",
+        "<strong>Nghĩa trang Hàng Dương:</strong> Viếng đài tưởng niệm và mộ nữ anh hùng Võ Thị Sáu.",
+        "Dùng bữa tối với các món hải sản."
+      ]
     },
     {
       "type": "img",
@@ -102,34 +112,29 @@
       "alt": "Bãi Đầm Trầu, Côn Đảo"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>Chiều tối – NGHĨA TRANG HÀNG DƯƠNG:</strong> Viếng đài tưởng niệm, các phần mộ liệt sĩ và mộ cô Võ Thị Sáu. Ăn tối thực đơn hải sản, tự do dạo phố biển Côn Đảo."
-    },
-    {
       "type": "img",
       "src": "/content/vi/images/pasted-1790353668122-3.jpg",
       "alt": "Nghĩa trang Hàng Dương, Côn Đảo"
     },
     {
       "type": "h3",
-      "text": "🌸 NGÀY 02: BẢO TÀNG CÔN ĐẢO – TRẠI PHÚ HẢI – CHUỒNG CỌP – TRẦN ĐỀ – BIÊN HÒA (Ăn sáng, trưa)"
+      "text": "🌸 NGÀY 02: BẢO TÀNG CÔN ĐẢO – TRẠI PHÚ HẢI – CHUỒNG CỌP – BIÊN HÒA (Ăn sáng, trưa)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – KHÁM PHÁ DI TÍCH:</strong> <strong>Bảo tàng Côn Đảo</strong>, <strong>Trại Phú Hải</strong> (khu biệt giam, khu đập đá Côn Lôn), <strong>Chuồng cọp kiểu Pháp</strong> (trại Phú Tường) và <strong>Chuồng cọp kiểu Mỹ</strong> (trại Phú Bình). Mua đặc sản Côn Đảo."
+      "type": "list",
+      "items": [
+        "<strong>Bảo tàng Côn Đảo:</strong> Tìm hiểu lịch sử hình thành và những câu chuyện về vùng đất anh hùng.",
+        "<strong>Trại Phú Hải:</strong> Tham quan di tích nhà tù lịch sử.",
+        "<strong>Chuồng cọp kiểu Pháp và kiểu Mỹ:</strong> Khám phá hệ thống di tích nhà tù Côn Đảo.",
+        "Mua đặc sản địa phương.",
+        "Dùng bữa trưa, ra cảng Bến Đầm lên tàu trở về Trần Đề.",
+        "Xe đưa đoàn về các điểm đón tại Đồng Nai."
+      ]
     },
     {
       "type": "img",
       "src": "/content/vi/images/pasted-1790353668122-4.jpg",
       "alt": "Chuồng Cọp, nhà tù Côn Đảo"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>10h00 – TRẢ PHÒNG – VỀ ĐẤT LIỀN:</strong> Ăn trưa, ra cảng Bến Đầm lên tàu về Trần Đề, xe đưa đoàn về. Dự kiến tối đến TP.HCM, sau đó về các điểm đón tại Đồng Nai. HDV chia tay và hẹn gặp lại Quý khách!"
-    },
-    {
-      "type": "p",
-      "text": "<em>Giờ tàu do hãng tàu quyết định; thứ tự các điểm tham quan có thể thay đổi theo thực tế nhưng vẫn đảm bảo đầy đủ các điểm trong chương trình.</em>"
     },
     {
       "type": "h3",
@@ -198,7 +203,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false,

@@ -7,7 +7,7 @@
   "duration": "2 ngày 1 đêm",
   "price": "2.150.000đ/khách",
   "image": "tour-tet-2027-phan-thiet-mui-ne-2n1d-cover.webp",
-  "desc": "Tour Tết Phan Thiết Mũi Né 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4, 5, 6 Tết. Giá từ 2.150.000đ. Zalo 0902 898 726.",
+  "desc": "Tour Tết Phan Thiết – Mũi Né 2N1Đ từ Đồng Nai, Biên Hòa, TP.HCM. Khởi hành sáng mùng 2–6, xe đời mới, HDV suốt tuyến, giá từ 2.150.000đ.",
   "highlights": [
     "Bikini Beach",
     "NovaWorld Phan Thiết",
@@ -19,27 +19,31 @@
   "content": [
     {
       "type": "p",
-      "text": "🌸 <strong>PHAN THIẾT – MŨI NÉ: THIÊN ĐƯỜNG NGHỈ DƯỠNG</strong> – chương trình du xuân Tết Nguyên Đán Đinh Mùi 2027."
+      "text": "Du xuân biển Phan Thiết – Mũi Né 2 ngày 1 đêm, khởi hành sáng mùng 2, 3, 4, 5 và 6 Tết 2027. Hành trình kết hợp check-in Bikini Beach, vui chơi tại Luna Beach, nghỉ dưỡng resort sát biển và trải nghiệm xe Jeep khám phá đồi cát Bàu Trắng. Xe du lịch đời mới, HDV theo đoàn suốt tuyến, giá tham khảo từ 2.150.000đ/khách."
+    },
+    {
+      "type": "h3",
+      "text": "⚡ TÓM TẮT NHANH"
     },
     {
       "type": "p",
-      "text": "Năm mới, cả nhà mình cùng ra biển: sáng check-in Bikini Beach rực rỡ, chiều vui chơi ở Luna Beach, hôm sau lướt xe Jeep trên đồi cát Bàu Trắng. <strong>TodayTourist</strong> trân trọng gửi Quý khách chương trình du xuân Phan Thiết – Mũi Né 2 ngày 1 đêm, khởi hành <strong>sáng mùng 2 đến mùng 6 Tết</strong> – nghỉ resort sát biển, nhẹ nhàng mà trọn vẹn."
+      "text": "🗓 <strong>Khởi hành:</strong> Sáng mùng 2–6 Tết (07–11/02/2027)."
     },
     {
       "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 2 ngày 1 đêm"
+      "text": "🚌 <strong>Phương tiện:</strong> Xe du lịch đời mới, ghế ngả, máy lạnh."
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch ghế ngả, máy lạnh, phục vụ suốt tuyến"
+      "text": "📍 <strong>Điểm đón:</strong> TP. Đồng Nai (Biên Hòa), các điểm dọc tuyến; TP.HCM theo điểm hẹn xác nhận."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> Sáng mùng 2, 3, 4, 5, 6 Tết (07/02 – 11/02/2027) – đón khách tại TP. Đồng Nai (Biên Hòa) và dọc tuyến."
+      "text": "✨ <strong>Điểm nhấn chính:</strong> Bikini Beach, Luna Beach, Bàu Trắng, xe Jeep, resort sát biển."
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<strong>Giá tham khảo:</strong> Từ 2.150.000đ/khách (resort 3 sao); resort 4 sao từ 2.490.000đ."
     },
     {
       "type": "h3",
@@ -69,16 +73,15 @@
       "text": "🌸 NGÀY 01: BIÊN HÒA – BIKINI BEACH – NOVAWORLD – LUNA BEACH – MŨI NÉ (Ăn sáng, trưa, tối)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>05h30 – ĐÓN KHÁCH – KHỞI HÀNH DU XUÂN:</strong> Xe và HDV TodayTourist đón Quý khách, khởi hành du xuân. Nón du lịch, nước suối, khăn lạnh được phục vụ trên xe."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – ĐIỂM TÂM SÁNG TRÊN TUYẾN:</strong> Đoàn dùng điểm tâm tại nhà hàng (01 tô + 01 ly), sau đó tiếp tục hành trình về Phan Thiết."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>09h00 – BIKINI BEACH – NOVAWORLD PHAN THIẾT:</strong> <strong>Bikini Beach</strong> là tọa độ check-in mới với biểu tượng khổng lồ, cánh cửa đỏ, cổng Cầu Vồng, nhà gỗ và khung ảnh NovaWorld Phan Thiết. Quý khách có thể chọn vào 1–2 công viên trong quần thể NovaWorld theo sở thích (giá tham khảo người lớn / trẻ em 1m–1m4):"
+      "type": "list",
+      "items": [
+        "Khởi hành từ Đồng Nai, dừng dùng điểm tâm trên tuyến.",
+        "<strong>Bikini Beach – NovaWorld Phan Thiết:</strong> Check-in biểu tượng khổng lồ, cổng Cầu Vồng và không gian biển hiện đại.",
+        "Tự chọn vui chơi tại các công viên trong quần thể NovaWorld (vé tự túc).",
+        "Dùng bữa trưa, nhận phòng resort tại Mũi Né.",
+        "<strong>Luna Beach:</strong> Khám phá không gian check-in, hồ bơi và các trò chơi giải trí.",
+        "Dùng bữa tối, tự do khám phá Mũi Né về đêm."
+      ]
     },
     {
       "type": "img",
@@ -86,50 +89,20 @@
       "alt": "Bikini Beach, Phan Thiết"
     },
     {
-      "type": "list",
-      "items": [
-        "Wonderland Water Park: 370.000đ / 280.000đ",
-        "Circus Land, Dino Park, Wonder Hill: 125.000đ / 95.000đ mỗi công viên",
-        "Safari Cafe: 160.000đ / 120.000đ; combo 2 công viên khô bất kỳ: 230.000đ / 175.000đ"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "<em>Vé các công viên tự túc theo sở thích.</em>"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Trưa – ĂN TRƯA – NHẬN PHÒNG RESORT:</strong> Đoàn dùng cơm trưa tại nhà hàng, về Mũi Né nhận phòng resort (giờ nhận phòng 14h00, có thể sớm hơn nếu resort đã dọn phòng)."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Chiều – LUNA BEACH – TỌA ĐỘ SỐNG ẢO:</strong> <strong>Luna Beach</strong> có hàng trăm góc chụp ảnh được chăm chút tỉ mỉ cùng nhiều trò chơi: trượt cầu vồng, đường trượt nước, hồ bơi bọt tuyết, phim 7D, cầu ánh sáng…"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Vé combo kèm nước pha: 150.000đ (người lớn) / 120.000đ (trẻ em); combo kèm nước suối: 130.000đ / 100.000đ."
-      ]
-    },
-    {
-      "type": "p",
-      "text": "<em>Vé Luna Beach tự túc. Quý khách không đi có thể ở lại resort tắm biển, nghỉ ngơi.</em>"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>18h00 – ĂN TỐI – MŨI NÉ VỀ ĐÊM:</strong> Đoàn dùng bữa tối tại nhà hàng, sau đó tự do dạo Mũi Né về đêm. Nghỉ đêm tại resort."
-    },
-    {
       "type": "h3",
       "text": "🌸 NGÀY 02: MŨI NÉ – BÀU TRẮNG – LÂU ĐÀI RƯỢU VANG – BIÊN HÒA (Ăn sáng, trưa)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – ĂN SÁNG TẠI RESORT:</strong> Quý khách dùng điểm tâm buffet tại resort."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>08h00 – BÀU TRẮNG – CHINH PHỤC ĐỒI CÁT BẰNG XE JEEP:</strong> <strong>Bàu Trắng</strong> là sự kết hợp độc đáo giữa đồi cát trắng mịn trải dài và hồ nước xanh biếc, xa xa là rặng phi lao xào xạc trong gió. Đoàn trải nghiệm <strong>xe Jeep/xe địa hình khám phá đồi cát</strong> (6–8 khách/xe) – đã bao gồm vé."
+      "type": "list",
+      "items": [
+        "Dùng buffet sáng tại resort, làm thủ tục trả phòng.",
+        "<strong>Bàu Trắng:</strong> Ngắm hồ nước xanh giữa những đồi cát trắng rộng lớn.",
+        "Trải nghiệm <strong>xe Jeep/xe địa hình khám phá đồi cát</strong> (đã bao gồm theo chương trình).",
+        "Dùng bữa trưa tại nhà hàng.",
+        "<strong>Lâu Đài Rượu Vang:</strong> Tham quan công trình kiến trúc phong cách châu Âu (vé tự túc).",
+        "Check-in <strong>Rặng dừa Hàm Tiến</strong>, <strong>Bãi Đá Ông Địa</strong>.",
+        "Mua đặc sản <strong>mực một nắng, nước mắm nhĩ, thanh long Phan Thiết</strong> làm quà."
+      ]
     },
     {
       "type": "img",
@@ -137,25 +110,9 @@
       "alt": "Đồi cát Bàu Trắng, Mũi Né"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>10h00 – TRẢ PHÒNG RESORT:</strong> Đoàn về resort làm thủ tục trả phòng."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Trưa – ĂN TRƯA:</strong> Đoàn dùng cơm trưa tại nhà hàng."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Chiều – LÂU ĐÀI RƯỢU VANG – RẶNG DỪA HÀM TIẾN:</strong> <strong>Lâu Đài Rượu Vang</strong> trong khu Sea Links mang kiến trúc lộng lẫy kiểu châu Âu thời Trung Cổ, là một trong những hầm rượu vang lớn của Việt Nam (vé vào cổng tự túc). Đoàn check-in <strong>Rặng dừa Hàm Tiến</strong>, <strong>Bãi Đá Ông Địa</strong> và ghé mua đặc sản Phan Thiết: mực một nắng, nước mắm nhĩ, thanh long ruột trắng, ruột đỏ…"
-    },
-    {
       "type": "img",
       "src": "/content/vi/images/pasted-1791530664477-0.jpg",
       "alt": "Lâu đài Rượu Vang, Mũi Né"
-    },
-    {
-      "type": "p",
-      "text": "<em>Xe đưa đoàn về lại các điểm đón tại Đồng Nai. HDV chia tay và hẹn gặp lại Quý khách trong những hành trình tiếp theo!</em>"
     },
     {
       "type": "p",
@@ -227,7 +184,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false

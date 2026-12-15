@@ -7,7 +7,7 @@
   "duration": "2 ngày 1 đêm",
   "price": "1.950.000đ/khách",
   "image": "tour-tet-2027-mien-tay-my-tho-ben-tre-can-tho-2n1d-cover.webp",
-  "desc": "Tour Tết Miền Tây 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4 Tết. Giá từ 1.950.000đ. Zalo 0902 898 726.",
+  "desc": "Tour Tết Miền Tây 2N1Đ: Mỹ Tho, Bến Tre, Cần Thơ. Khởi hành sáng mùng 2–4, xuồng ba lá, đờn ca tài tử, chợ nổi Cái Răng, từ 1.950.000đ.",
   "highlights": [
     "Chùa Vĩnh Tràng",
     "Sông Tiền, cù lao Long Lân Quy Phụng",
@@ -19,27 +19,31 @@
   "content": [
     {
       "type": "p",
-      "text": "🌸 <strong>MIỀN TÂY SÔNG NƯỚC</strong> – chương trình du xuân Tết Nguyên Đán Đinh Mùi 2027."
+      "text": "Du xuân miền sông nước Mỹ Tho – Bến Tre – Cần Thơ 2 ngày 1 đêm, khởi hành sáng mùng 2, 3, 4 Tết 2027. Trải nghiệm xuồng ba lá len rạch dừa nước, thưởng thức trái cây miệt vườn, nghe đờn ca tài tử, tham quan Cồn Phụng, ăn tối trên du thuyền Ninh Kiều và khám phá chợ nổi Cái Răng. Giá tham khảo từ 1.950.000đ/khách."
+    },
+    {
+      "type": "h3",
+      "text": "⚡ TÓM TẮT NHANH"
     },
     {
       "type": "p",
-      "text": "Du xuân miệt vườn: ngồi xuồng ba lá len rạch dừa, nghe đờn ca tài tử, ăn tối trên du thuyền bến Ninh Kiều và dậy sớm đi chợ nổi Cái Răng những ngày đầu năm. <strong>TodayTourist</strong> trân trọng gửi Quý khách chương trình du xuân Miền Tây 2 ngày 1 đêm, khởi hành <strong>sáng mùng 2, 3, 4 Tết</strong>. Mỗi Quý khách được tặng <strong>01 khăn rằn và 01 trái dừa</strong>."
+      "text": "🗓 <strong>Khởi hành:</strong> Sáng mùng 2, 3, 4 Tết (07–09/02/2027)."
     },
     {
       "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 2 ngày 1 đêm"
+      "text": "🚌 <strong>Phương tiện:</strong> Xe du lịch đời mới, máy lạnh."
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch đời mới, máy lạnh, phục vụ suốt tuyến"
+      "text": "📍 <strong>Điểm đón:</strong> TP. Đồng Nai (Biên Hòa), dọc tuyến; TP.HCM theo điểm hẹn xác nhận."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> Sáng mùng 2, 3, 4 Tết (07/02 – 09/02/2027) – đón khách tại TP. Đồng Nai (Biên Hòa) và dọc tuyến."
+      "text": "✨ <strong>Điểm nhấn chính:</strong> Chùa Vĩnh Tràng, Cồn Phụng, xuồng ba lá, du thuyền Ninh Kiều, chợ nổi Cái Răng."
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<strong>Giá tham khảo:</strong> Từ 1.950.000đ/khách (khách sạn 3 sao)."
     },
     {
       "type": "h3",
@@ -69,12 +73,21 @@
       "text": "🌸 NGÀY 01: BIÊN HÒA – MỸ THO – BẾN TRE – CẦN THƠ (Ăn trưa, tối)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>Sáng sớm – ĐÓN KHÁCH – KHỞI HÀNH ĐI MỸ THO:</strong> Xe và HDV TodayTourist đón Quý khách, khởi hành du xuân. Nón du lịch, nước suối, khăn lạnh được phục vụ trên xe."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Sáng – ĂN SÁNG – CHÙA VĨNH TRÀNG:</strong> Đến Mỹ Tho, đoàn dừng chân ăn sáng (<strong>tự túc</strong>), sau đó chiêm bái <strong>chùa Vĩnh Tràng</strong> – một trong những ngôi chùa cổ nổi tiếng nhất miền Tây, di tích cấp quốc gia từ năm 1984."
+      "type": "list",
+      "items": [
+        "Khởi hành đi Mỹ Tho, dừng dùng bữa sáng tự túc.",
+        "<strong>Chùa Vĩnh Tràng:</strong> Chiêm ngưỡng kiến trúc Phật giáo kết hợp Á – Âu độc đáo.",
+        "<strong>Du ngoạn sông Tiền:</strong> Ngắm bốn cù lao Long – Lân – Quy – Phụng.",
+        "Trải nghiệm:",
+        "– Tham quan trại ong, thưởng thức trà mật ong.",
+        "– Xem làm <strong>kẹo dừa Bến Tre</strong>.",
+        "– Thưởng thức trái cây theo mùa, nghe <strong>đờn ca tài tử</strong>.",
+        "– Trải nghiệm <strong>xe ngựa</strong> và <strong>xuồng ba lá</strong> len rạch dừa nước.",
+        "– Thưởng thức <strong>dừa Bến Tre</strong> theo chương trình.",
+        "<strong>Cồn Phụng:</strong> Tham quan di tích Đạo Dừa và dùng bữa trưa.",
+        "Di chuyển về Cần Thơ, nhận phòng.",
+        "<strong>Du thuyền Ninh Kiều:</strong> Thưởng thức bữa tối trên sông và nghe đờn ca tài tử Nam Bộ."
+      ]
     },
     {
       "type": "img",
@@ -82,37 +95,30 @@
       "alt": "Chùa Vĩnh Tràng, Mỹ Tho"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>Tiếp theo – DU NGOẠN SÔNG TIỀN – MIỆT VƯỜN BẾN TRE:</strong> Từ bến tàu Mỹ Tho, đoàn du ngoạn sông Tiền ngắm bốn cù lao <strong>Long – Lân – Quy – Phụng</strong>:"
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790681092931-0.jpg",
+      "alt": "Xuồng ba lá trong rạch dừa Cù lao Thới Sơn"
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790681092931-1.jpg",
+      "alt": "Di tích Đạo Dừa trên Cồn Phụng, Bến Tre"
+    },
+    {
+      "type": "h3",
+      "text": "🌸 NGÀY 02: CHỢ NỔI CÁI RĂNG – MỸ KHÁNH – THIỀN VIỆN TRÚC LÂM PHƯƠNG NAM (Ăn sáng, trưa)"
     },
     {
       "type": "list",
       "items": [
-        "Thăm trại nuôi ong, thưởng thức trà mật ong",
-        "Xem làm kẹo dừa, thưởng thức trái cây theo mùa, nghe đờn ca tài tử",
-        "Ngồi xe ngựa trên đường làng, chèo xuồng ba lá len rạch dừa nước",
-        "Mỗi khách được mời <strong>01 trái dừa ba nhát</strong> đặc sản Bến Tre"
+        "<strong>Chợ nổi Cái Răng:</strong> Trải nghiệm không khí giao thương trên sông lúc sáng sớm.",
+        "Tham quan <strong>lò hủ tiếu truyền thống</strong>.",
+        "Dùng điểm tâm, trả phòng.",
+        "<strong>Làng du lịch Mỹ Khánh:</strong> Khám phá không gian miệt vườn và các trò chơi dân gian.",
+        "Dùng bữa trưa với những món ăn đặc trưng miền Tây.",
+        "<strong>Thiền viện Trúc Lâm Phương Nam:</strong> Tham quan công trình Phật giáo với kiến trúc mang phong cách thời Lý – Trần.",
+        "Khởi hành về Đồng Nai."
       ]
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Trưa – CỒN PHỤNG – ĂN TRƯA:</strong> Thuyền đưa đoàn đến <strong>Khu du lịch Cồn Phụng</strong>, tham quan di tích Đạo Dừa và dùng cơm trưa với món ăn Nam Bộ."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Chiều – VỀ CẦN THƠ:</strong> Trở lại bến tàu Mỹ Tho, xe đưa đoàn đi Cần Thơ, nhận phòng khách sạn."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Tối – DU THUYỀN BẾN NINH KIỀU:</strong> Dùng <strong>bữa tối trên du thuyền</strong> sông Cần Thơ, nghe đờn ca tài tử Nam Bộ. Tự do dạo chợ đêm Tây Đô."
-    },
-    {
-      "type": "h3",
-      "text": "🌸 NGÀY 02: CHỢ NỔI CÁI RĂNG – MỸ KHÁNH – THIỀN VIỆN TRÚC LÂM PHƯƠNG NAM – BIÊN HÒA (Ăn sáng, trưa)"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>05h30 – CHỢ NỔI CÁI RĂNG – LÒ HỦ TIẾU:</strong> Thuyền đưa đoàn du ngoạn sông Cần Thơ, ngắm cảng cá, chợ Cần Thơ và <strong>chợ nổi Cái Răng</strong> – một trong những chợ nổi lớn nhất đồng bằng sông Cửu Long. Ghé lò hủ tiếu truyền thống trên sông."
     },
     {
       "type": "img",
@@ -120,33 +126,9 @@
       "alt": "Chợ nổi Cái Răng, Cần Thơ"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – ĂN SÁNG – TRẢ PHÒNG:</strong> Về khách sạn dùng điểm tâm, làm thủ tục trả phòng."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Sáng – LÀNG DU LỊCH MỸ KHÁNH:</strong> <strong>Làng du lịch Mỹ Khánh</strong> với trò chơi dân gian, đua heo, đua chó."
-    },
-    {
       "type": "img",
       "src": "/content/vi/images/pasted-1790522223379-3.jpg",
       "alt": "Khu du lịch Mỹ Khánh, Cần Thơ"
-    },
-    {
-      "type": "p",
-      "text": "<em>Vườn trái cây theo mùa: chi phí tự túc.</em>"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Trưa – ĂN TRƯA:</strong> Dùng cơm trưa với các món đậm chất miền Tây."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Chiều – THIỀN VIỆN TRÚC LÂM PHƯƠNG NAM:</strong> <strong>Thiền viện Trúc Lâm Phương Nam</strong> – thiền viện lớn nhất miền Tây, kiến trúc Phật giáo mang vẻ đẹp thời Lý – Trần. Đoàn khởi hành về, dự kiến buổi tối về đến các điểm đón tại Đồng Nai."
-    },
-    {
-      "type": "p",
-      "text": "<em>Có thể ghé nhà gỗ dát vàng hoặc căn nhà màu tím (chi phí tự túc).</em>"
     },
     {
       "type": "p",
@@ -219,7 +201,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false

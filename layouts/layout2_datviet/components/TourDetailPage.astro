@@ -39,11 +39,11 @@ const zaloHref = ZALO_URL;
 const pricing = getContent('vi', `tours/${tour.slug}`);
 const bookLink = `${href(lang, 'dat-tour')}?tour=${encodeURIComponent(slug)}`;
 
-// Nhãn "TẾT 2027" trên ảnh bìa: lấy lịch khởi hành từ khối 📍 trong nội dung tour.
+// Nhãn "TẾT 2027" trên ảnh bìa: lấy lịch khởi hành từ dòng 🗓 của khối Tóm tắt nhanh.
 const isTet = String(tour.slug || '').startsWith('tour-tet-2027-');
 const tetDates = isTet
-  ? (tour.content || []).map((b) => String(b?.text || '')).find((t) => t.startsWith('📍'))
-      ?.split('</strong>')[1]?.split('– đón')[0].replace(/\s*\([^)]*\)/g, '').trim()
+  ? (tour.content || []).map((b) => String(b?.text || '')).find((t) => t.startsWith('🗓'))
+      ?.split('</strong>')[1]?.replace(/\s*\([^)]*\)/g, '').replace(/\.\s*$/, '').trim()
   : '';
 ---
 
@@ -142,12 +142,15 @@ const tetDates = isTet
           )}
         </div>
 
-        <div data-reveal class="mt-8">
-          <p class="text-lg leading-relaxed text-ink-soft">{tour.desc}</p>
-        </div>
+        {/* Tour Tết: phần mở đầu là Sapo + Tóm tắt nhanh trong content; desc chỉ làm Meta Description. */}
+        {!isTet && (
+          <div data-reveal class="mt-8">
+            <p class="text-lg leading-relaxed text-ink-soft">{tour.desc}</p>
+          </div>
+        )}
 
         {
-          tour.highlights.length > 0 && (
+          !isTet && tour.highlights.length > 0 && (
             <div data-reveal class="mt-10">
               <h2 class="font-display text-2xl text-ink">{tour.name}</h2>
               <ul class="mt-5 grid gap-3 sm:grid-cols-2">

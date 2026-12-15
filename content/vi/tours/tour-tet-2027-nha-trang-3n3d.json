@@ -7,39 +7,43 @@
   "duration": "3 ngày 3 đêm",
   "price": "2.690.000đ/khách",
   "image": "tour-tet-2027-nha-trang-3n3d-hero.jpg",
-  "desc": "Tour Tết Nha Trang 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết, mùng 6 Tết. Giá từ 2.690.000đ. Zalo 0902 898 726.",
+  "desc": "Tour Tết Nha Trang 3N3Đ từ Đồng Nai, Biên Hòa, TP.HCM. Khởi hành tối mùng 1–4 và mùng 6, tắm khoáng, du ngoạn biển đảo, từ 2.690.000đ.",
   "highlights": [
     "Chùa Long Sơn",
     "Nhà thờ Núi",
     "Tắm khoáng Tháp Bà",
     "Nhà hát Đó",
-    "Bãi Tranh"
+    "Du ngoạn biển đảo"
   ],
   "itinerary": [],
   "content": [
     {
       "type": "p",
-      "text": "🌸 <strong>NHA TRANG – PHỐ BIỂN XỨ TRẦM</strong> – chương trình du xuân Tết Nguyên Đán Đinh Mùi 2027."
+      "text": "Đón Tết tại thành phố biển Nha Trang với hành trình 3 ngày 3 đêm kết hợp tham quan văn hóa, thư giãn tắm khoáng và khám phá biển đảo. Điểm nhấn gồm Chùa Long Sơn, Nhà thờ Núi, Tháp Bà, Nhà hát Đó, Vịnh San Hô và đặc sản nem nướng Nha Trang. Khởi hành tối mùng 1, 2, 3, 4 và mùng 6 Tết. Giá tham khảo từ 2.690.000đ/khách."
+    },
+    {
+      "type": "h3",
+      "text": "⚡ TÓM TẮT NHANH"
     },
     {
       "type": "p",
-      "text": "Đầu năm về phố biển: viếng chùa Long Sơn cầu an, ngâm mình trong suối khoáng nóng Tháp Bà, rồi lên tàu ra Bãi Tranh, Vịnh San Hô tắm biển giữa làn nước xanh trong. <strong>TodayTourist</strong> trân trọng gửi Quý khách chương trình du xuân Nha Trang 3 ngày 3 đêm, khởi hành <strong>tối mùng 1 đến mùng 4 và tối mùng 6 Tết</strong>."
+      "text": "🗓 <strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4 và mùng 6 Tết."
     },
     {
       "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 3 ngày 3 đêm"
+      "text": "🚌 <strong>Phương tiện:</strong> Xe ghế ngả đời mới, tàu tham quan vịnh."
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe du lịch ghế ngả và tàu tham quan vịnh Nha Trang"
+      "text": "📍 <strong>Điểm đón:</strong> TP. Đồng Nai (Biên Hòa), dọc tuyến; TP.HCM theo điểm hẹn xác nhận."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4 Tết (06/02 – 09/02/2027) và tối mùng 6 Tết (11/02/2027) – đón khách tại TP. Đồng Nai (Biên Hòa) và dọc tuyến."
+      "text": "✨ <strong>Điểm nhấn chính:</strong> Tắm khoáng Tháp Bà, Nhà hát Đó, du ngoạn biển đảo, Vịnh San Hô."
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<strong>Giá tham khảo:</strong> Từ 2.690.000đ/khách. Giá thay đổi theo ngày đi và hạng khách sạn."
     },
     {
       "type": "h3",
@@ -67,23 +71,29 @@
     },
     {
       "type": "h3",
-      "text": "🌸 ĐÊM 01: BIÊN HÒA – NHA TRANG (Nghỉ đêm trên xe)"
+      "text": "🌸 ĐÊM KHỞI HÀNH: BIÊN HÒA – NHA TRANG (Nghỉ đêm trên xe)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>22h00 – ĐÓN KHÁCH – KHỞI HÀNH ĐI NHA TRANG:</strong> Xe và HDV TodayTourist đón Quý khách, khởi hành du xuân. Nón du lịch, nước suối, khăn lạnh được phục vụ trên xe. Quý khách nghỉ ngơi trên xe."
+      "type": "list",
+      "items": [
+        "Đón khách, khởi hành đi Nha Trang.",
+        "Dừng dùng điểm tâm tại Cam Ranh."
+      ]
     },
     {
       "type": "h3",
-      "text": "🌸 NGÀY 01: CHÙA LONG SƠN – NHÀ THỜ NÚI – TẮM KHOÁNG THÁP BÀ – NHÀ HÁT ĐÓ (Ăn sáng, trưa, tối)"
+      "text": "🌸 NGÀY 01: CHÙA LONG SƠN – NHÀ THỜ NÚI – THÁP BÀ – NHÀ HÁT ĐÓ (Ăn sáng, trưa, tối)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>06h00 – ĐIỂM TÂM TẠI CAM RANH:</strong> Đoàn dùng điểm tâm (01 tô + 01 ly), tiếp tục vào thành phố biển Nha Trang."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Sáng – CHÙA LONG SƠN – NHÀ THỜ NÚI:</strong> <strong>Chùa Long Sơn</strong> là ngôi cổ tự lâu đời của Nha Trang, nổi tiếng với tượng Phật Tổ ngoài trời được ghi vào sách kỷ lục Việt Nam – nơi Quý khách dâng hương cầu bình an đầu năm. Đoàn tiếp tục tham quan <strong>Nhà thờ Núi (Nhà thờ Đá)</strong> hơn 80 năm tuổi giữa trung tâm thành phố."
+      "type": "list",
+      "items": [
+        "<strong>Chùa Long Sơn:</strong> Viếng chùa, chiêm bái tượng Phật trắng nổi bật trên đồi Trại Thủy.",
+        "<strong>Nhà thờ Núi:</strong> Tham quan công trình kiến trúc Gothic đặc trưng giữa trung tâm thành phố.",
+        "<strong>Suối khoáng nóng Tháp Bà:</strong> Thư giãn với hồ khoáng và hệ thống thủy liệu pháp (vé tắm khoáng theo chương trình).",
+        "Dùng bữa trưa, nhận phòng khách sạn.",
+        "<strong>Nhà hát Đó:</strong> Check-in công trình kiến trúc lấy cảm hứng từ chiếc đó truyền thống.",
+        "Thưởng thức <strong>nem nướng Nha Trang</strong> trong bữa tối."
+      ]
     },
     {
       "type": "img",
@@ -96,49 +106,24 @@
       "alt": "Nhà thờ Núi (Nhà thờ Đá) Nha Trang"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>Tiếp theo – TẮM KHOÁNG NÓNG THÁP BÀ:</strong> Thư giãn tại <strong>Trung tâm Suối khoáng nóng Tháp Bà</strong>: hồ bơi và thác nước khoáng thiên nhiên, hệ thống ôn tuyền thủy liệu pháp, Jacuzzi (<strong>đã bao gồm vé tắm khoáng</strong>)."
-    },
-    {
-      "type": "p",
-      "text": "<em>Các gói tắm bùn khoáng: chi phí tự túc nếu Quý khách có nhu cầu.</em>"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Trưa – ĂN TRƯA – NHẬN PHÒNG:</strong> Đoàn dùng cơm trưa tại nhà hàng, về khách sạn nhận phòng nghỉ ngơi."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>15h00 – NHÀ HÁT ĐÓ:</strong> Check-in bên ngoài <strong>Nhà hát Đó</strong> – công trình mang hình chiếc đó khổng lồ, cùng Bức tường danh vọng lưu danh những đóng góp cho điện ảnh Việt. Sau đó tự do tắm biển."
-    },
-    {
       "type": "img",
       "src": "/content/vi/images/pasted-1790680859091-2.jpg",
       "alt": "Nhà hát Đó, Nha Trang"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>18h30 – ĂN TỐI ĐẶC SẢN NEM NƯỚNG:</strong> Đoàn thưởng thức đặc sản <strong>nem nướng Nha Trang</strong> thay cho bữa cơm tối, sau đó tự do khám phá phố biển về đêm."
-    },
-    {
       "type": "h3",
-      "text": "🌸 NGÀY 02: BÃI TRANH – VỊNH SAN HÔ – LÀNG YẾN MAI SINH (Ăn sáng, trưa – tối tự túc)"
+      "text": "🌸 NGÀY 02: DU NGOẠN BIỂN ĐẢO – VỊNH SAN HÔ – LÀNG YẾN MAI SINH (Ăn sáng, trưa – tối tự túc)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – ĂN SÁNG BUFFET:</strong> Đoàn dùng buffet sáng tại khách sạn."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>08h00 – KHU DU LỊCH BÃI TRANH:</strong> Tàu đưa đoàn đến <strong>Khu du lịch Bãi Tranh</strong> trên đảo Trí Nguyên – một bên bãi cát trắng, một bên bãi sỏi, nước biển trong xanh mát rượi. Quý khách tắm biển, thư giãn (đã bao gồm vé và ghế lều)."
-    },
-    {
-      "type": "p",
-      "text": "<em>Dù bay, mô tô nước, kayak, đi bộ dưới đáy biển: chi phí tự túc.</em>"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Tiếp theo – VỊNH SAN HÔ:</strong> Tàu đưa đoàn sang <strong>Khu du lịch Vịnh San Hô</strong> (khoảng 15 phút), ngắm bè nuôi hải sản và toàn cảnh vịnh Nha Trang. Tự do tắm biển, tắm hồ bơi, chụp ảnh."
+      "type": "list",
+      "items": [
+        "Dùng buffet sáng tại khách sạn.",
+        "<strong>Du ngoạn biển đảo Nha Trang:</strong> Trải nghiệm tàu tham quan vịnh, ngắm cảnh biển xanh và các đảo.",
+        "<strong>Vịnh San Hô:</strong> Tắm biển, thư giãn và chụp ảnh giữa không gian biển đảo.",
+        "Dùng bữa trưa tại khu du lịch.",
+        "<strong>Làng Tre Việt – Làng Yến Mai Sinh:</strong> Khám phá mô hình hang yến, không gian tre và khu trưng bày sản phẩm yến sào.",
+        "Buổi tối tự do khám phá phố biển; có thể lựa chọn VinWonders Nha Trang (vé tự túc)."
+      ]
     },
     {
       "type": "img",
@@ -146,38 +131,23 @@
       "alt": "Vịnh San Hô, Nha Trang"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>12h00 – ĂN TRƯA TẠI VỊNH SAN HÔ:</strong> Đoàn dùng cơm trưa tại nhà hàng trong khu du lịch."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>14h00 – LÀNG TRE VIỆT – LÀNG YẾN MAI SINH:</strong> Tàu đưa đoàn về đất liền, ghé <strong>Làng Tre Việt – Làng Yến Mai Sinh</strong>: mô hình hang yến, góc phố ô dù Agueda, khu mua sắm yến sào. Về khách sạn nghỉ ngơi."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Tối – TỰ DO KHÁM PHÁ NHA TRANG:</strong> Quý khách <strong>ăn tối tự túc</strong>, tự do tắm biển và dạo Nha Trang về đêm."
-    },
-    {
-      "type": "list",
-      "items": [
-        "<strong>Lựa chọn khác:</strong> thay cho chương trình buổi chiều, Quý khách có thể đi cáp treo vượt biển sang <strong>VinWonders Nha Trang</strong> (vé tự túc, tham khảo: người lớn 1.050.000đ; trẻ em 100–140cm và người cao tuổi 800.000đ; tự túc phương tiện về khách sạn)."
-      ]
-    },
-    {
       "type": "h3",
       "text": "🌸 NGÀY 03: NHA TRANG – PHAN RANG – BIÊN HÒA (Ăn sáng, trưa)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – ĂN SÁNG – TRẢ PHÒNG:</strong> Đoàn dùng buffet sáng, làm thủ tục trả phòng, mua quà lưu niệm rồi khởi hành về."
+      "type": "list",
+      "items": [
+        "Dùng buffet sáng, trả phòng khách sạn.",
+        "Khởi hành về Đồng Nai.",
+        "Dùng bữa trưa tại nhà hàng trên tuyến.",
+        "Ghé mua đặc sản <strong>nho Phan Rang, tỏi và nước mắm</strong> làm quà.",
+        "Về đến các điểm đón, kết thúc hành trình."
+      ]
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>Trưa – ĂN TRƯA – ĐẶC SẢN PHAN RANG:</strong> Dùng cơm trưa tại nhà hàng; trên đường về ghé mua đặc sản nho, tỏi, nước mắm…"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Tối – VỀ ĐẾN ĐỒNG NAI:</strong> Dự kiến buổi tối đoàn về đến các điểm đón tại Đồng Nai. HDV chia tay và hẹn gặp lại Quý khách trong những hành trình tiếp theo!"
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790495590388-3.jpg",
+      "alt": "Vườn nho Phan Rang (Thái An, Ninh Thuận)"
     },
     {
       "type": "p",
@@ -190,10 +160,10 @@
     {
       "type": "list",
       "items": [
-        "<strong>Vận chuyển:</strong> Xe du lịch đời mới 16, 29 hoặc 45 chỗ, ghế ngả, máy lạnh, phục vụ suốt tuyến; tàu tham quan Bãi Tranh – Vịnh San Hô.",
+        "<strong>Vận chuyển:</strong> Xe du lịch đời mới 16, 29 hoặc 45 chỗ, ghế ngả, máy lạnh, phục vụ suốt tuyến; tàu du ngoạn biển đảo – Vịnh San Hô.",
         "<strong>Lưu trú:</strong> 02 đêm khách sạn trung tâm thành phố theo hạng đăng ký (2, 3 khách/phòng). • Khách sạn 3 sao: Apus, Dendro… hoặc tương đương. • Khách sạn 5 sao: Panama, Vesna, Florida, TTC Hotel… hoặc tương đương.",
         "<strong>Ăn uống:</strong> 03 bữa sáng (01 bữa tô + ly, 02 bữa buffet tại khách sạn); 04 bữa chính: 03 bữa set menu từ 05 món trở lên, tiêu chuẩn 120.000đ – 150.000đ/suất, 01 bữa đặc sản nem nướng.",
-        "<strong>Vé tham quan:</strong> Vé vào cổng các điểm theo chương trình; vé và ghế lều tại Bãi Tranh; vé tắm khoáng Tháp Bà.",
+        "<strong>Vé tham quan:</strong> Vé vào cổng các điểm theo chương trình; vé và ghế lều tại điểm du ngoạn biển đảo; vé tắm khoáng Tháp Bà.",
         "<strong>Hướng dẫn viên:</strong> HDV tiếng Việt vui vẻ, nhiệt tình, nhiều kinh nghiệm, phục vụ suốt tuyến.",
         "<strong>Quà tặng:</strong> Nón du lịch; 01 chai nước suối và 01 khăn lạnh/khách/ngày.",
         "<strong>Bảo hiểm:</strong> Bảo hiểm du lịch với mức bồi thường cao nhất 30.000.000đ/người/vụ."
@@ -251,7 +221,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false

@@ -7,7 +7,7 @@
   "duration": "3 ngày 3 đêm",
   "price": "3.290.000đ/khách",
   "image": "tour-tet-2027-quy-nhon-phu-yen-3n3d-cover.webp",
-  "desc": "Tour Tết Quy Nhơn – Phú Yên 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4, 6 Tết. Giá từ 3.290.000đ. Zalo 0902 898 726.",
+  "desc": "Tour Tết Quy Nhơn – Phú Yên 3N3Đ từ Đồng Nai, Biên Hòa, TP.HCM. Khởi hành tối mùng 1–4, mùng 6, Kỳ Co, Eo Gió, từ 3.290.000đ.",
   "highlights": [
     "Mũi Điện",
     "Tháp Nghinh Phong",
@@ -19,27 +19,31 @@
   "content": [
     {
       "type": "p",
-      "text": "🌸 <strong>QUY NHƠN – PHÚ YÊN: DUYÊN HẢI GIAO HÒA</strong> – chương trình du xuân Tết Nguyên Đán Đinh Mùi 2027."
+      "text": "Khám phá vẻ đẹp duyên hải Nam Trung Bộ với hành trình Quy Nhơn – Phú Yên 3 ngày 3 đêm. Đón bình minh tại Mũi Điện, chiêm ngưỡng Gành Đá Đĩa, trải nghiệm biển xanh Kỳ Co và ngắm cảnh Eo Gió. Chương trình khởi hành tối mùng 1, 2, 3, 4 và mùng 6 Tết, xe giường nằm hoặc ghế ngả tùy ngày. Giá tham khảo từ 3.290.000đ/khách."
+    },
+    {
+      "type": "h3",
+      "text": "⚡ TÓM TẮT NHANH"
     },
     {
       "type": "p",
-      "text": "Một hành trình – hai miền ký ức: đón bình minh đầu năm ở Mũi Điện, đứng giữa những cột đá xếp tầng ở Gành Đá Đĩa, tắm biển xanh ngọc Kỳ Co và ngắm hoàng hôn Eo Gió. <strong>TodayTourist</strong> trân trọng gửi Quý khách chương trình du xuân Quy Nhơn – Phú Yên 3 ngày 3 đêm, khởi hành <strong>tối mùng 1, 2, 3, 4 và mùng 6 Tết</strong>."
+      "text": "🗓 <strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4 và mùng 6 Tết."
     },
     {
       "type": "p",
-      "text": "📅 <strong>Thời gian:</strong> 3 ngày 3 đêm"
+      "text": "🚌 <strong>Phương tiện:</strong> Xe giường nằm hoặc xe ghế ngả theo ngày."
     },
     {
       "type": "p",
-      "text": "🚍 <strong>Phương tiện:</strong> xe giường nằm (tối mùng 1, 2) hoặc xe ghế ngả (tối mùng 2, 3, 4, 6)"
+      "text": "📍 <strong>Điểm đón:</strong> TP. Đồng Nai (Biên Hòa), dọc tuyến; TP.HCM theo điểm hẹn xác nhận."
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> Tối mùng 1, 2, 3, 4, 6 Tết (06/02, 07/02, 08/02, 09/02, 11/02/2027) – đón khách tại TP. Đồng Nai (Biên Hòa) và dọc tuyến."
+      "text": "✨ <strong>Điểm nhấn chính:</strong> Mũi Điện, Gành Đá Đĩa, Kỳ Co, Eo Gió, tiệc hải sản."
     },
     {
       "type": "p",
-      "text": "📞 <strong>Tư vấn:</strong> Mr. Anh Văn (Phòng Kinh Doanh) – 0902 898 726"
+      "text": "<strong>Giá tham khảo:</strong> Từ 3.290.000đ/khách; tùy phương tiện, ngày khởi hành và hạng khách sạn."
     },
     {
       "type": "h3",
@@ -67,19 +71,13 @@
     },
     {
       "type": "h3",
-      "text": "🌸 ĐÊM 01: BIÊN HÒA – PHÚ YÊN (Nghỉ đêm trên xe)"
+      "text": "🌸 ĐÊM KHỞI HÀNH: BIÊN HÒA – PHÚ YÊN (Nghỉ đêm trên xe)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>19h00 – ĐÓN KHÁCH – KHỞI HÀNH ĐI PHÚ YÊN:</strong> Xe và HDV TodayTourist đón Quý khách, khởi hành du xuân. Nón du lịch, nước suối, khăn lạnh được phục vụ trên xe. Quý khách nghỉ ngơi trên xe."
-    },
-    {
-      "type": "h3",
-      "text": "🌸 NGÀY 01: MŨI ĐIỆN – THÁP NGHINH PHONG – NHÀ THỜ MẰNG LĂNG – GÀNH ĐÁ ĐĨA – QUY NHƠN (Ăn sáng, trưa, tối)"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>05h30 – BÌNH MINH Ở MŨI ĐIỆN:</strong> <strong>Mũi Điện – Cap Varella</strong>, cực Đông đất liền Việt Nam, với ngọn hải đăng người Pháp xây năm 1890. Đoàn chụp ảnh bên cột mốc Cực Đông, ngắm toàn cảnh biển Bãi Môn trong ánh bình minh đầu năm."
+      "type": "list",
+      "items": [
+        "Đón khách, khởi hành theo tuyến đi Phú Yên."
+      ]
     },
     {
       "type": "img",
@@ -87,8 +85,24 @@
       "alt": "Tháp Nghinh Phong và Mũi Điện, Phú Yên"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>07h30 – ĐIỂM TÂM – THÁP NGHINH PHONG – NHÀ THỜ MẰNG LĂNG:</strong> Dùng điểm tâm, check-in <strong>Tháp Nghinh Phong</strong> – biểu tượng mới của du lịch Phú Yên, rồi đến <strong>Nhà thờ Mằng Lăng</strong> kiến trúc Gothic xây năm 1892, nơi lưu giữ câu chuyện về Á Thánh Anrê Phú Yên và cuốn sách chữ Quốc ngữ đầu tiên của Việt Nam."
+      "type": "h3",
+      "text": "🌸 NGÀY 01: MŨI ĐIỆN – THÁP NGHINH PHONG – NHÀ THỜ MẰNG LĂNG – GÀNH ĐÁ ĐĨA (Ăn sáng, trưa, tối)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Mũi Điện – Cap Varella:</strong> Đón bình minh tại một trong những nơi đón nắng sớm nhất trên đất liền Việt Nam, ngắm biển Bãi Môn và ngọn hải đăng.",
+        "<strong>Tháp Nghinh Phong:</strong> Check-in biểu tượng kiến trúc đặc trưng của Phú Yên.",
+        "<strong>Nhà thờ Mằng Lăng:</strong> Khám phá kiến trúc Gothic cổ kính và câu chuyện về chữ Quốc ngữ.",
+        "<strong>Gành Đá Đĩa:</strong> Chiêm ngưỡng những khối đá bazan xếp tầng độc đáo.",
+        "Dùng bữa trưa tại <strong>Đầm Ô Loan</strong>, về Quy Nhơn nhận phòng.",
+        "Dùng bữa tối tại nhà hàng."
+      ]
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/thap-nghinh-phong-tuy-hoa-todaytourist.jpg",
+      "alt": "Tháp Nghinh Phong, Tuy Hòa"
     },
     {
       "type": "img",
@@ -96,33 +110,25 @@
       "alt": "Nhà thờ Mằng Lăng, Phú Yên"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>Sáng – THẮNG CẢNH QUỐC GIA GÀNH ĐÁ ĐĨA:</strong> <strong>Gành Đá Đĩa</strong> với những khối đá xếp chồng khít nhau như do bàn tay con người sắp đặt – một danh thắng độc đáo về địa chất của Việt Nam."
-    },
-    {
       "type": "img",
       "src": "/content/vi/images/ganh-da-dia-phu-yen-todaytourist.jpg",
       "alt": "Gành Đá Đĩa, Phú Yên"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Trưa – ĂN TRƯA TẠI ĐẦM Ô LOAN:</strong> Dùng cơm trưa tại đầm Ô Loan, sau đó về TP. Quy Nhơn nhận phòng khách sạn, tự do tắm biển."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Tối – ĂN TỐI:</strong> Đoàn dùng bữa tối tại nhà hàng, nghỉ đêm tại Quy Nhơn."
     },
     {
       "type": "h3",
       "text": "🌸 NGÀY 02: KỲ CO – EO GIÓ – TỊNH XÁ NGỌC HÒA – CHÙA ÔNG NÚI (Ăn sáng, trưa – tối tự túc)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – ĂN SÁNG – CẦU THỊ NẠI:</strong> Dùng điểm tâm, xe đưa đoàn ngoạn cảnh qua <strong>cầu Thị Nại</strong> nối TP. Quy Nhơn với bán đảo Phương Mai."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Sáng – KỲ CO – THIÊN ĐƯỜNG BIỂN XANH:</strong> Xe trung chuyển của khu du lịch đưa đoàn xuống <strong>bãi Kỳ Co</strong> – nước xanh ngọc, cát trắng mịn, sóng êm. Quý khách tắm biển, check-in cầu gỗ hướng biển, dãy đá cánh cung, biểu tượng “I ❤ Kỳ Co”."
+      "type": "list",
+      "items": [
+        "<strong>Cầu Thị Nại:</strong> Ngắm cảnh cây cầu vượt biển nối Quy Nhơn với bán đảo Phương Mai.",
+        "<strong>Kỳ Co:</strong> Tắm biển, check-in bãi cát trắng và làn nước xanh ngọc.",
+        "Thưởng thức <strong>tiệc hải sản tươi sống</strong> tại nhà hàng.",
+        "<strong>Eo Gió:</strong> Khám phá cung đường ven biển với những ghềnh đá hùng vĩ.",
+        "<strong>Tịnh xá Ngọc Hòa:</strong> Chiêm bái tượng Phật đôi Quan Thế Âm.",
+        "<strong>Chùa Ông Núi:</strong> Tham quan quần thể tâm linh với tượng Phật ngồi trên đài sen.",
+        "Buổi tối tự do khám phá Quy Nhơn."
+      ]
     },
     {
       "type": "img",
@@ -130,43 +136,23 @@
       "alt": "Bãi biển Kỳ Co, Quy Nhơn"
     },
     {
-      "type": "list",
-      "items": [
-        "Có thể xem xiếc hải cẩu theo khung giờ biểu diễn của khu du lịch."
-      ]
-    },
-    {
-      "type": "p",
-      "text": "<em>Mô tô nước, phao chuối, SUP/kayak, ghế nằm: chi phí tự túc.</em>"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>12h00 – TIỆC HẢI SẢN:</strong> Thưởng thức bữa trưa <strong>hải sản tươi sống</strong> tại nhà hàng bến thuyền, nghỉ trưa."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>14h00 – EO GIÓ – TỊNH XÁ NGỌC HÒA – CHÙA ÔNG NÚI:</strong> <strong>Eo Gió</strong> – ghềnh đá lộng gió quanh năm, một trong những nơi ngắm hoàng hôn đẹp nhất. Đoàn viếng <strong>Tịnh xá Ngọc Hòa</strong> với tượng Phật đôi Quan Thế Âm cao 30m, ngắm <strong>cánh đồng điện gió Phương Mai</strong> và qua <strong>Chùa Ông Núi</strong> – nơi có tượng Phật ngồi trên đài sen cao 69m."
-    },
-    {
       "type": "img",
       "src": "/content/vi/images/pasted-1790495848281-1.jpg",
       "alt": "Eo Gió, Quy Nhơn"
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Chiều – VỀ KHÁCH SẠN – TỰ DO:</strong> Về khách sạn nghỉ ngơi, tắm biển Quy Nhơn. Buổi tối tự do khám phá thành phố, <strong>ăn tối tự túc</strong>."
     },
     {
       "type": "h3",
       "text": "🌸 NGÀY 03: GHỀNH RÁNG TIÊN SA – PHAN RANG – BIÊN HÒA (Ăn sáng, trưa)"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>07h00 – TRẢ PHÒNG – ĂN SÁNG:</strong> Đoàn làm thủ tục trả phòng và dùng điểm tâm tại nhà hàng."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Sáng – GHỀNH RÁNG TIÊN SA:</strong> <strong>Ghềnh Ráng Tiên Sa</strong> với bãi tắm Hoàng Hậu đầy đá cuội tròn nhẵn – nơi Nam Phương Hoàng hậu từng nghỉ mát. Bên sườn đồi là nơi an nghỉ của thi sĩ <strong>Hàn Mặc Tử</strong>; từ đây ngắm toàn cảnh Quy Nhơn và bán đảo Phương Mai. Đoàn khởi hành về."
+      "type": "list",
+      "items": [
+        "<strong>Ghềnh Ráng Tiên Sa:</strong> Ngắm bãi tắm Hoàng Hậu, tham quan khu mộ thi sĩ <strong>Hàn Mặc Tử</strong>.",
+        "Dùng bữa sáng, làm thủ tục trả phòng.",
+        "Dùng bữa trưa và ghé <strong>vườn nho Phan Rang</strong> thưởng thức rượu nho, mật nho.",
+        "Dừng mua đặc sản và tham quan cơ sở sản xuất <strong>nước mắm Phan Thiết</strong>.",
+        "Tiếp tục về Đồng Nai."
+      ]
     },
     {
       "type": "img",
@@ -174,16 +160,9 @@
       "alt": "Ghềnh Ráng Tiên Sa, Quy Nhơn"
     },
     {
-      "type": "p",
-      "text": "🕔 <strong>12h00 – ĂN TRƯA – VƯỜN NHO PHAN RANG:</strong> Dùng cơm trưa; ghé vườn nho Phan Rang thưởng thức rượu nho, mật nho, mua tỏi và nho làm quà."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>14h00 – NƯỚC MẮM PHAN THIẾT:</strong> Dừng chân tham quan một cơ sở sản xuất nước mắm tại Phan Thiết."
-    },
-    {
-      "type": "p",
-      "text": "🕔 <strong>Tối – VỀ ĐẾN ĐỒNG NAI:</strong> Dự kiến buổi tối đoàn về đến các điểm đón tại Đồng Nai. HDV chia tay và hẹn gặp lại Quý khách!"
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790495590388-3.jpg",
+      "alt": "Vườn nho Phan Rang (Thái An, Ninh Thuận)"
     },
     {
       "type": "p",
@@ -256,7 +235,7 @@
     },
     {
       "type": "p",
-      "text": "📞 Đặt tour Tết: gọi/Zalo <strong>0902 898 726</strong> (Mr. Anh Văn) hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
+      "text": "📞 Đặt tour Tết: nhắn Zalo TodayTourist <strong>0902 898 726</strong> hoặc Hotline <strong>0913 787 647</strong>. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ."
     }
   ],
   "hidden": false
