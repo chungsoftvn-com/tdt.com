@@ -2,7 +2,7 @@
   "title": "Tour học sinh Đồng Nai, TP.HCM: tham quan, ngoại khóa, về nguồn",
   "hero_kicker": "Tour học sinh",
   "hero_title": "Tour học sinh – ngoại khóa, về nguồn, trải nghiệm từ Đồng Nai và TP.HCM",
-  "hero_text": "Chương trình ngoại khóa theo cấp học, có xe đưa đón và hướng dẫn viên đi cùng đoàn. Nhắn Zalo TodayTourist 0902 898 726.",
+  "hero_text": "Chương trình ngoại khóa theo cấp học, có xe đưa đón và hướng dẫn viên đi cùng đoàn. Nhắn Zalo TodayTourist 0902 898 726 · Hotline: 0913 787 647.",
   "content": [
     {
       "type": "h2",
@@ -124,7 +124,7 @@
     },
     {
       "type": "html",
-      "html": "<p><a href=\"https://zalo.me/0902898726\">Nhắn Zalo TodayTourist 0902 898 726 để nhận phương án cho trường</a></p>"
+      "html": "<p><a href=\"https://zalo.me/0902898726\">Nhắn Zalo TodayTourist 0902 898 726 để nhận phương án cho trường</a> · <a href=\"tel:0913787647\">Hotline: 0913 787 647</a></p>"
     },
     {
       "type": "h2",
@@ -180,7 +180,7 @@
     },
     {
       "type": "p",
-      "text": "CÔNG TY TNHH DU LỊCH NGÀY HÔM NAY (TODAYTOURIST)<br>Địa chỉ: Số 80 Đặng Nguyên, Khu phố 29, Phường Long Bình, TP. Đồng Nai<br>Zalo TodayTourist 0902 898 726<br>Hotline: 0913 787 647 (Lê Sang)<br>Email: info@todaytourist.com"
+      "text": "CÔNG TY TNHH DU LỊCH NGÀY HÔM NAY (TODAYTOURIST)<br>Địa chỉ: Số 80 Đặng Nguyên, Khu phố 29, Phường Long Bình, TP. Đồng Nai<br>Zalo TodayTourist 0902 898 726 · Hotline: 0913 787 647<br>Email: info@todaytourist.com"
     }
   ]
 }

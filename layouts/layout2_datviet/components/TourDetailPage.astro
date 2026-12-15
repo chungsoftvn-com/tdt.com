@@ -184,11 +184,13 @@ const tetDates = isTet
           <h2 class="font-display text-xl text-white">{c.cta_contact}</h2>
           <p class="mt-2 text-sm text-sand/80">{tour.name}</p>
           <ul class="mt-5 space-y-3 text-sm">
-            <li class="flex items-start gap-2.5">
+            <li class="flex flex-wrap items-start gap-x-2.5 gap-y-1">
               <Icon name="zalo" class="mt-0.5 h-4 w-4 shrink-0 text-accent-pale" />
               <a href={zaloHref} target="_blank" rel="noopener noreferrer" class="hover:underline">
-                {c.zalo_label}: {c.zalo}
+                Zalo TodayTourist: 0902 898 726
               </a>
+              <span aria-hidden="true">·</span>
+              <a href="tel:0913787647" class="whitespace-nowrap hover:underline">Hotline: 0913 787 647</a>
             </li>
             <li class="flex items-start gap-2.5">
               <Icon name="mail" class="mt-0.5 h-4 w-4 shrink-0 text-accent-pale" />
