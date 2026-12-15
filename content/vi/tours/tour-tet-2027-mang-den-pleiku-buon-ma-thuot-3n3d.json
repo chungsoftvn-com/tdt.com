@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "3 ngày 3 đêm",
   "price": "3.290.000đ/khách",
-  "image": "tour-tet-2027-mang-den-pleiku-buon-ma-thuot-3n3d-v2.jpg",
-  "desc": "Tour Tết Tây Nguyên Măng Đen 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết. Giá từ 3.290.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-mang-den-pleiku-buon-ma-thuot-3n3d-cover.webp",
+  "desc": "Tour Tết Tây Nguyên Măng Đen 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết. Giá từ 3.290.000đ. Zalo 0902 898 726.",
   "highlights": [
     "Măng Đen",
     "Đức Mẹ Măng Đen",
@@ -49,7 +49,7 @@
       "type": "list",
       "items": [
         "<strong>Giá tour / khách:</strong> Khách sạn 3 sao 3.290.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -87,6 +87,11 @@
     {
       "type": "p",
       "text": "🕔 <strong>09h30 – THÁC PA SỸ:</strong> Xuyên qua rừng nguyên sinh và vườn tượng gỗ, đoàn đến <strong>thác Pa Sỹ</strong> – dòng nước trắng xóa đổ xuống thung lũng giữa đại ngàn xanh."
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790909473258-0.jpg",
+      "alt": "Thác Pa Sỹ, Măng Đen"
     },
     {
       "type": "p",

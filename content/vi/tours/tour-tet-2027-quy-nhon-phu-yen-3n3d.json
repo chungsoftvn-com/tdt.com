@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "3 ngày 3 đêm",
   "price": "3.290.000đ/khách",
-  "image": "tour-tet-2027-quy-nhon-phu-yen-3n3d-v2.jpg",
-  "desc": "Tour Tết Quy Nhơn – Phú Yên 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4, 6 Tết. Giá từ 3.290.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-quy-nhon-phu-yen-3n3d-cover.webp",
+  "desc": "Tour Tết Quy Nhơn – Phú Yên 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4, 6 Tết. Giá từ 3.290.000đ. Zalo 0902 898 726.",
   "highlights": [
     "Mũi Điện",
     "Tháp Nghinh Phong",
@@ -50,7 +50,7 @@
       "items": [
         "<strong>Xe giường nằm – tối mùng 1, 2:</strong> Khách sạn 2 sao 3.550.000đ • Khách sạn 3 sao 3.950.000đ",
         "<strong>Xe ghế ngả – tối mùng 2, 3, 4, 6:</strong> Khách sạn 2 sao 3.290.000đ • Khách sạn 3 sao 3.690.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -82,12 +82,27 @@
       "text": "🕔 <strong>05h30 – BÌNH MINH Ở MŨI ĐIỆN:</strong> <strong>Mũi Điện – Cap Varella</strong>, cực Đông đất liền Việt Nam, với ngọn hải đăng người Pháp xây năm 1890. Đoàn chụp ảnh bên cột mốc Cực Đông, ngắm toàn cảnh biển Bãi Môn trong ánh bình minh đầu năm."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1791611720201-0.jpg",
+      "alt": "Tháp Nghinh Phong và Mũi Điện, Phú Yên"
+    },
+    {
       "type": "p",
       "text": "🕔 <strong>07h30 – ĐIỂM TÂM – THÁP NGHINH PHONG – NHÀ THỜ MẰNG LĂNG:</strong> Dùng điểm tâm, check-in <strong>Tháp Nghinh Phong</strong> – biểu tượng mới của du lịch Phú Yên, rồi đến <strong>Nhà thờ Mằng Lăng</strong> kiến trúc Gothic xây năm 1892, nơi lưu giữ câu chuyện về Á Thánh Anrê Phú Yên và cuốn sách chữ Quốc ngữ đầu tiên của Việt Nam."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790495848280-0.jpg",
+      "alt": "Nhà thờ Mằng Lăng, Phú Yên"
+    },
+    {
       "type": "p",
       "text": "🕔 <strong>Sáng – THẮNG CẢNH QUỐC GIA GÀNH ĐÁ ĐĨA:</strong> <strong>Gành Đá Đĩa</strong> với những khối đá xếp chồng khít nhau như do bàn tay con người sắp đặt – một danh thắng độc đáo về địa chất của Việt Nam."
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/ganh-da-dia-phu-yen-todaytourist.jpg",
+      "alt": "Gành Đá Đĩa, Phú Yên"
     },
     {
       "type": "p",
@@ -110,6 +125,11 @@
       "text": "🕔 <strong>Sáng – KỲ CO – THIÊN ĐƯỜNG BIỂN XANH:</strong> Xe trung chuyển của khu du lịch đưa đoàn xuống <strong>bãi Kỳ Co</strong> – nước xanh ngọc, cát trắng mịn, sóng êm. Quý khách tắm biển, check-in cầu gỗ hướng biển, dãy đá cánh cung, biểu tượng “I ❤ Kỳ Co”."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1791558853517-1.jpg",
+      "alt": "Bãi biển Kỳ Co, Quy Nhơn"
+    },
+    {
       "type": "list",
       "items": [
         "Có thể xem xiếc hải cẩu theo khung giờ biểu diễn của khu du lịch."
@@ -128,6 +148,11 @@
       "text": "🕔 <strong>14h00 – EO GIÓ – TỊNH XÁ NGỌC HÒA – CHÙA ÔNG NÚI:</strong> <strong>Eo Gió</strong> – ghềnh đá lộng gió quanh năm, một trong những nơi ngắm hoàng hôn đẹp nhất. Đoàn viếng <strong>Tịnh xá Ngọc Hòa</strong> với tượng Phật đôi Quan Thế Âm cao 30m, ngắm <strong>cánh đồng điện gió Phương Mai</strong> và qua <strong>Chùa Ông Núi</strong> – nơi có tượng Phật ngồi trên đài sen cao 69m."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790495848281-1.jpg",
+      "alt": "Eo Gió, Quy Nhơn"
+    },
+    {
       "type": "p",
       "text": "🕔 <strong>Chiều – VỀ KHÁCH SẠN – TỰ DO:</strong> Về khách sạn nghỉ ngơi, tắm biển Quy Nhơn. Buổi tối tự do khám phá thành phố, <strong>ăn tối tự túc</strong>."
     },
@@ -142,6 +167,11 @@
     {
       "type": "p",
       "text": "🕔 <strong>Sáng – GHỀNH RÁNG TIÊN SA:</strong> <strong>Ghềnh Ráng Tiên Sa</strong> với bãi tắm Hoàng Hậu đầy đá cuội tròn nhẵn – nơi Nam Phương Hoàng hậu từng nghỉ mát. Bên sườn đồi là nơi an nghỉ của thi sĩ <strong>Hàn Mặc Tử</strong>; từ đây ngắm toàn cảnh Quy Nhơn và bán đảo Phương Mai. Đoàn khởi hành về."
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790495848281-2.jpg",
+      "alt": "Ghềnh Ráng Tiên Sa, Quy Nhơn"
     },
     {
       "type": "p",

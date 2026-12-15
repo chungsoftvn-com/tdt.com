@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "1 ngày",
   "price": "1.250.000đ/khách",
-  "image": "tour-tet-2027-vung-tau-cong-vien-nuoc-sun-world-1-ngay-v2.jpg",
-  "desc": "Tour Tết Vũng Tàu Sun World 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4, 5 Tết. Giá từ 1.250.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-vung-tau-cong-vien-nuoc-sun-world-1-ngay-hero.jpg",
+  "desc": "Tour Tết Vũng Tàu Sun World 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4, 5 Tết. Giá từ 1.250.000đ. Zalo 0902 898 726.",
   "highlights": [
     "Nhà thờ Song Vĩnh",
     "Tháp Tam Thắng",
@@ -49,7 +49,7 @@
       "type": "list",
       "items": [
         "<strong>Giá tour / khách:</strong> Người lớn (từ 10 tuổi) 1.250.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -81,12 +81,27 @@
       "text": "🕔 <strong>08h00 – NHÀ THỜ GIÁO XỨ SONG VĨNH:</strong> <strong>Nhà thờ Song Vĩnh</strong> nguy nga, lộng lẫy như một cung điện giữa trời Âu, mang đậm nét kiến trúc Gothic phương Tây."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790482560054-0.jpg",
+      "alt": "Giáo xứ Song Vĩnh"
+    },
+    {
       "type": "p",
       "text": "🕔 <strong>09h30 – THÁP TAM THẮNG – BÃI SAU:</strong> Check-in <strong>Tháp Tam Thắng</strong> ở Bãi Sau: 143 trụ tháp vươn ra biển gợi hình ba mũi thuyền, lấy cảm hứng từ ba làng Thắng Nhất, Thắng Nhì, Thắng Tam. Tự do tắm biển."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790520308141-1.jpg",
+      "alt": "Tháp Tam Thắng, Vũng Tàu"
+    },
+    {
       "type": "p",
       "text": "🕔 <strong>10h30 – AQUA ADVENTURE – SUN WORLD VŨNG TÀU:</strong> <strong>Công viên nước Aqua Adventure</strong> rộng 15ha với khoảng 20 trò chơi và gần 100 làn trượt tốc độ cao (<strong>đã bao gồm vé</strong>):"
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/tour-tet-2027-doan-sun-world-vung-tau.jpg",
+      "alt": "Đoàn khách TodayTourist tại Sun World Vũng Tàu"
     },
     {
       "type": "list",

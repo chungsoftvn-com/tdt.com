@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "3 ngày 3 đêm",
   "price": "2.690.000đ/khách",
-  "image": "tour-tet-2027-nha-trang-3n3d-v2.jpg",
-  "desc": "Tour Tết Nha Trang 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết, mùng 6 Tết. Giá từ 2.690.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-nha-trang-3n3d-hero.jpg",
+  "desc": "Tour Tết Nha Trang 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết, mùng 6 Tết. Giá từ 2.690.000đ. Zalo 0902 898 726.",
   "highlights": [
     "Chùa Long Sơn",
     "Nhà thờ Núi",
@@ -50,7 +50,7 @@
       "items": [
         "<strong>Tối mùng 1, 2, 3, 4:</strong> Khách sạn 3 sao 2.890.000đ • Khách sạn 5 sao 3.690.000đ",
         "<strong>Tối mùng 6:</strong> Khách sạn 3 sao 2.690.000đ • Khách sạn 5 sao 3.290.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -86,6 +86,16 @@
       "text": "🕔 <strong>Sáng – CHÙA LONG SƠN – NHÀ THỜ NÚI:</strong> <strong>Chùa Long Sơn</strong> là ngôi cổ tự lâu đời của Nha Trang, nổi tiếng với tượng Phật Tổ ngoài trời được ghi vào sách kỷ lục Việt Nam – nơi Quý khách dâng hương cầu bình an đầu năm. Đoàn tiếp tục tham quan <strong>Nhà thờ Núi (Nhà thờ Đá)</strong> hơn 80 năm tuổi giữa trung tâm thành phố."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1791608643167-2.jpg",
+      "alt": "Chùa Long Sơn, Nha Trang"
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790680859092-4.jpg",
+      "alt": "Nhà thờ Núi (Nhà thờ Đá) Nha Trang"
+    },
+    {
       "type": "p",
       "text": "🕔 <strong>Tiếp theo – TẮM KHOÁNG NÓNG THÁP BÀ:</strong> Thư giãn tại <strong>Trung tâm Suối khoáng nóng Tháp Bà</strong>: hồ bơi và thác nước khoáng thiên nhiên, hệ thống ôn tuyền thủy liệu pháp, Jacuzzi (<strong>đã bao gồm vé tắm khoáng</strong>)."
     },
@@ -100,6 +110,11 @@
     {
       "type": "p",
       "text": "🕔 <strong>15h00 – NHÀ HÁT ĐÓ:</strong> Check-in bên ngoài <strong>Nhà hát Đó</strong> – công trình mang hình chiếc đó khổng lồ, cùng Bức tường danh vọng lưu danh những đóng góp cho điện ảnh Việt. Sau đó tự do tắm biển."
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790680859091-2.jpg",
+      "alt": "Nhà hát Đó, Nha Trang"
     },
     {
       "type": "p",
@@ -124,6 +139,11 @@
     {
       "type": "p",
       "text": "🕔 <strong>Tiếp theo – VỊNH SAN HÔ:</strong> Tàu đưa đoàn sang <strong>Khu du lịch Vịnh San Hô</strong> (khoảng 15 phút), ngắm bè nuôi hải sản và toàn cảnh vịnh Nha Trang. Tự do tắm biển, tắm hồ bơi, chụp ảnh."
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790521184516-3.jpg",
+      "alt": "Vịnh San Hô, Nha Trang"
     },
     {
       "type": "p",

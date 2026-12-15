@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "2 ngày 1 đêm",
   "price": "1.950.000đ/khách",
-  "image": "tour-tet-2027-mien-tay-my-tho-ben-tre-can-tho-2n1d-v2.jpg",
-  "desc": "Tour Tết Miền Tây 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4 Tết. Giá từ 1.950.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-mien-tay-my-tho-ben-tre-can-tho-2n1d-cover.webp",
+  "desc": "Tour Tết Miền Tây 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4 Tết. Giá từ 1.950.000đ. Zalo 0902 898 726.",
   "highlights": [
     "Chùa Vĩnh Tràng",
     "Sông Tiền, cù lao Long Lân Quy Phụng",
@@ -49,7 +49,7 @@
       "type": "list",
       "items": [
         "<strong>Giá tour / khách:</strong> Khách sạn 3 sao 1.950.000đ • Khách sạn 4 sao 2.250.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -75,6 +75,11 @@
     {
       "type": "p",
       "text": "🕔 <strong>Sáng – ĂN SÁNG – CHÙA VĨNH TRÀNG:</strong> Đến Mỹ Tho, đoàn dừng chân ăn sáng (<strong>tự túc</strong>), sau đó chiêm bái <strong>chùa Vĩnh Tràng</strong> – một trong những ngôi chùa cổ nổi tiếng nhất miền Tây, di tích cấp quốc gia từ năm 1984."
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790681092932-2.jpg",
+      "alt": "Chùa Vĩnh Tràng, Mỹ Tho"
     },
     {
       "type": "p",
@@ -110,12 +115,22 @@
       "text": "🕔 <strong>05h30 – CHỢ NỔI CÁI RĂNG – LÒ HỦ TIẾU:</strong> Thuyền đưa đoàn du ngoạn sông Cần Thơ, ngắm cảng cá, chợ Cần Thơ và <strong>chợ nổi Cái Răng</strong> – một trong những chợ nổi lớn nhất đồng bằng sông Cửu Long. Ghé lò hủ tiếu truyền thống trên sông."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790522223379-2.jpg",
+      "alt": "Chợ nổi Cái Răng, Cần Thơ"
+    },
+    {
       "type": "p",
       "text": "🕔 <strong>07h00 – ĂN SÁNG – TRẢ PHÒNG:</strong> Về khách sạn dùng điểm tâm, làm thủ tục trả phòng."
     },
     {
       "type": "p",
       "text": "🕔 <strong>Sáng – LÀNG DU LỊCH MỸ KHÁNH:</strong> <strong>Làng du lịch Mỹ Khánh</strong> với trò chơi dân gian, đua heo, đua chó."
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790522223379-3.jpg",
+      "alt": "Khu du lịch Mỹ Khánh, Cần Thơ"
     },
     {
       "type": "p",

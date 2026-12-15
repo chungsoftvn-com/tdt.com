@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "2 ngày 2 đêm",
   "price": "3.090.000đ/khách",
-  "image": "con-dao-2n2d-todaytourist.webp",
-  "desc": "Tour Tết Côn Đảo 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM: xe giường nằm + tàu cao tốc Trần Đề, đi tối mùng 2, 3, 4 Tết. Giá từ 3.090.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-con-dao-2n2d-hero.jpg",
+  "desc": "Tour Tết Côn Đảo 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM: xe giường nằm + tàu cao tốc Trần Đề, đi tối mùng 2, 3, 4 Tết. Giá từ 3.090.000đ. Zalo 0902 898 726.",
   "highlights": [
     "Nghĩa trang Hàng Dương – mộ cô Võ Thị Sáu",
     "Vân Sơn Tự (chùa Núi Một)",
@@ -51,7 +51,7 @@
         "<strong>Tối mùng 2, 3 Tết – xe giường nằm:</strong> 3.190.000đ/khách",
         "<strong>Tối mùng 4 Tết – xe ghế ngả:</strong> 3.090.000đ/khách",
         "Khách sạn 2 sao trên đảo, phòng 2 – 4 – 6 khách. Phụ thu phòng đơn 300.000đ/khách; phòng 3 người 50.000đ/khách.",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -87,8 +87,28 @@
       "text": "🕔 <strong>14h00 – THAM QUAN:</strong> <strong>Vân Sơn Tự (chùa Núi Một)</strong> – ngôi chùa do tù nhân trại Phú Hải xây dựng những năm 1960, nhìn toàn cảnh thị trấn; <strong>An Sơn Miếu (Miếu Bà Phi Yến)</strong> và Miếu Hoàng tử Cải; tắm biển, ngắm hoàng hôn ở <strong>bãi Đầm Trầu</strong>."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790353668122-1.jpg",
+      "alt": "Vân Sơn Tự, Côn Đảo"
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790429931969-0.jpg",
+      "alt": "An Sơn Miếu, Côn Đảo"
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790353668122-2.jpg",
+      "alt": "Bãi Đầm Trầu, Côn Đảo"
+    },
+    {
       "type": "p",
       "text": "🕔 <strong>Chiều tối – NGHĨA TRANG HÀNG DƯƠNG:</strong> Viếng đài tưởng niệm, các phần mộ liệt sĩ và mộ cô Võ Thị Sáu. Ăn tối thực đơn hải sản, tự do dạo phố biển Côn Đảo."
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790353668122-3.jpg",
+      "alt": "Nghĩa trang Hàng Dương, Côn Đảo"
     },
     {
       "type": "h3",
@@ -97,6 +117,11 @@
     {
       "type": "p",
       "text": "🕔 <strong>07h00 – KHÁM PHÁ DI TÍCH:</strong> <strong>Bảo tàng Côn Đảo</strong>, <strong>Trại Phú Hải</strong> (khu biệt giam, khu đập đá Côn Lôn), <strong>Chuồng cọp kiểu Pháp</strong> (trại Phú Tường) và <strong>Chuồng cọp kiểu Mỹ</strong> (trại Phú Bình). Mua đặc sản Côn Đảo."
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790353668122-4.jpg",
+      "alt": "Chuồng Cọp, nhà tù Côn Đảo"
     },
     {
       "type": "p",

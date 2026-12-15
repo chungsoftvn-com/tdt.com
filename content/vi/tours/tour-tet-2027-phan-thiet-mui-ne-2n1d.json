@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "2 ngày 1 đêm",
   "price": "2.150.000đ/khách",
-  "image": "tour-tet-2027-phan-thiet-mui-ne-2n1d-v2.jpg",
-  "desc": "Tour Tết Phan Thiết Mũi Né 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4, 5, 6 Tết. Giá từ 2.150.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-phan-thiet-mui-ne-2n1d-cover.webp",
+  "desc": "Tour Tết Phan Thiết Mũi Né 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4, 5, 6 Tết. Giá từ 2.150.000đ. Zalo 0902 898 726.",
   "highlights": [
     "Bikini Beach",
     "NovaWorld Phan Thiết",
@@ -49,7 +49,7 @@
       "type": "list",
       "items": [
         "<strong>Giá tour / khách:</strong> Resort 3 sao 2.150.000đ • Resort 4 sao 2.490.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -79,6 +79,11 @@
     {
       "type": "p",
       "text": "🕔 <strong>09h00 – BIKINI BEACH – NOVAWORLD PHAN THIẾT:</strong> <strong>Bikini Beach</strong> là tọa độ check-in mới với biểu tượng khổng lồ, cánh cửa đỏ, cổng Cầu Vồng, nhà gỗ và khung ảnh NovaWorld Phan Thiết. Quý khách có thể chọn vào 1–2 công viên trong quần thể NovaWorld theo sở thích (giá tham khảo người lớn / trẻ em 1m–1m4):"
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790428338266-0.jpg",
+      "alt": "Bikini Beach, Phan Thiết"
     },
     {
       "type": "list",
@@ -127,6 +132,11 @@
       "text": "🕔 <strong>08h00 – BÀU TRẮNG – CHINH PHỤC ĐỒI CÁT BẰNG XE JEEP:</strong> <strong>Bàu Trắng</strong> là sự kết hợp độc đáo giữa đồi cát trắng mịn trải dài và hồ nước xanh biếc, xa xa là rặng phi lao xào xạc trong gió. Đoàn trải nghiệm <strong>xe Jeep/xe địa hình khám phá đồi cát</strong> (6–8 khách/xe) – đã bao gồm vé."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790428338266-1.jpg",
+      "alt": "Đồi cát Bàu Trắng, Mũi Né"
+    },
+    {
       "type": "p",
       "text": "🕔 <strong>10h00 – TRẢ PHÒNG RESORT:</strong> Đoàn về resort làm thủ tục trả phòng."
     },
@@ -137,6 +147,11 @@
     {
       "type": "p",
       "text": "🕔 <strong>Chiều – LÂU ĐÀI RƯỢU VANG – RẶNG DỪA HÀM TIẾN:</strong> <strong>Lâu Đài Rượu Vang</strong> trong khu Sea Links mang kiến trúc lộng lẫy kiểu châu Âu thời Trung Cổ, là một trong những hầm rượu vang lớn của Việt Nam (vé vào cổng tự túc). Đoàn check-in <strong>Rặng dừa Hàm Tiến</strong>, <strong>Bãi Đá Ông Địa</strong> và ghé mua đặc sản Phan Thiết: mực một nắng, nước mắm nhĩ, thanh long ruột trắng, ruột đỏ…"
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1791530664477-0.jpg",
+      "alt": "Lâu đài Rượu Vang, Mũi Né"
     },
     {
       "type": "p",

@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "3 ngày 3 đêm",
   "price": "3.350.000đ/khách",
-  "image": "tour-tet-2027-phu-quoc-3n3d-v2.jpg",
-  "desc": "Tour Tết Phú Quốc 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết, mùng 6 Tết. Giá từ 3.350.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-phu-quoc-3n3d-cover.webp",
+  "desc": "Tour Tết Phú Quốc 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi tối mùng 1, 2, 3, 4 Tết, mùng 6 Tết. Giá từ 3.350.000đ. Zalo 0902 898 726.",
   "highlights": [
     "Làng chài Hàm Ninh",
     "Grand World",
@@ -50,7 +50,7 @@
       "items": [
         "<strong>Tối mùng 1, 2, 3, 4:</strong> Khách sạn 2 sao 3.550.000đ",
         "<strong>Tối mùng 6:</strong> Khách sạn 2 sao 3.350.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -123,12 +123,22 @@
       "text": "🕔 <strong>08h00 – NGỌC TRAI – CÂU CÁ, LẶN NGẮM SAN HÔ:</strong> Tham quan cơ sở nuôi cấy <strong>ngọc trai</strong>, xem quy trình lấy ngọc. Lên tàu <strong>câu cá và lặn ngắm san hô</strong> với đầy đủ trang thiết bị."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790846593676-0.jpg",
+      "alt": "Cơ sở nuôi cấy ngọc trai Phú Quốc"
+    },
+    {
       "type": "p",
       "text": "🕔 <strong>11h30 – ĂN TRƯA TRÊN TÀU:</strong> Thưởng thức bữa trưa trên tàu cùng “chiến lợi phẩm” vừa câu được, sau đó trở về đất liền."
     },
     {
       "type": "p",
       "text": "🕔 <strong>Chiều – BÃI SAO – NHÀ TÙ PHÚ QUỐC – NHÀ THÙNG NƯỚC MẮM:</strong> <strong>Bãi Sao</strong> – một trong những bãi biển đẹp nhất đảo với cát trắng mịn. Tham quan <strong>di tích Nhà tù Phú Quốc</strong> và nhà thùng nước mắm truyền thống."
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790846593677-1.jpg",
+      "alt": "Bãi Sao, Phú Quốc"
     },
     {
       "type": "p",

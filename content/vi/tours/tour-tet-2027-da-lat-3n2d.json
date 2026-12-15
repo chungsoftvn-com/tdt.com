@@ -6,8 +6,8 @@
   "departure": "TP. Đồng Nai / Biên Hòa",
   "duration": "3 ngày 2 đêm",
   "price": "3.290.000đ/khách",
-  "image": "tour-tet-2027-da-lat-3n2d-v2.jpg",
-  "desc": "Tour Tết Đà Lạt 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4 Tết. Giá từ 3.290.000đ, cọc 30%. Zalo 0902 898 726.",
+  "image": "tour-tet-2027-da-lat-3n2d-hero.jpg",
+  "desc": "Tour Tết Đà Lạt 2027 từ TP. Đồng Nai, Biên Hòa, TP.HCM, đi sáng mùng 2, 3, 4 Tết. Giá từ 3.290.000đ. Zalo 0902 898 726.",
   "highlights": [
     "Thiền Trang Trúc Lâm Đông Tuệ",
     "Thác Pongour",
@@ -49,7 +49,7 @@
       "type": "list",
       "items": [
         "<strong>Giá tour / khách:</strong> Khách sạn 3 sao 3.290.000đ • Khách sạn 4 sao 4.090.000đ",
-        "Giá chưa bao gồm VAT. <strong>Đặt cọc 30%</strong> khi đăng ký, phần còn lại thanh toán cho HDV trên xe."
+        "Giá chưa bao gồm VAT."
       ]
     },
     {
@@ -105,6 +105,11 @@
       "text": "🕔 <strong>Sáng – HOÀNG LONG OHAYO (TRƯỚC ĐÂY LÀ QUE GARDEN):</strong> “Tiểu Nhật Bản” giữa phố núi: vườn bonsai lá kim, khu phố Nhật Iyashi, vườn hoa phong cách châu Âu, tiệm bánh Đoàn tàu ký ức và hồ cá Koi."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1791557372513-3.jpg",
+      "alt": "Hoàng Long Ohayo, Đà Lạt"
+    },
+    {
       "type": "p",
       "text": "🕔 <strong>Tiếp theo – MUA SẮM ĐẶC SẢN THANH NHU:</strong> Trái cây sấy, nước cốt dâu tằm, trà atiso, trà hoa… làm quà Tết cho người thân."
     },
@@ -131,6 +136,11 @@
     {
       "type": "p",
       "text": "🕔 <strong>08h00 – CHỢ ĐÀ LẠT:</strong> Tự do mua đặc sản, rau củ, hoa và quà lưu niệm tại <strong>Chợ Đà Lạt</strong> gần hồ Xuân Hương, sau đó chia tay thành phố sương mù."
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1792214313986-0.jpg",
+      "alt": "Chợ Đà Lạt"
     },
     {
       "type": "p",
