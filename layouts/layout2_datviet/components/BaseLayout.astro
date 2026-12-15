@@ -270,6 +270,24 @@ const graph = [agencyDetails(travelAgencyLd(lang)), website, crumbGraph, webpage
           window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
         });
       }
+      // V254: trên điện thoại, nút tròn nổi tự ẩn khi sắp đè lên nút Zalo/Hotline trong nội dung.
+      const fabs = document.querySelectorAll<HTMLElement>('.dv-sticky-actions a, .dv-support-fab, [data-back-to-top]');
+      const ctas = document.querySelectorAll<HTMLElement>('main a[href*="zalo.me"], main a[href^="tel:"]');
+      const phone = window.matchMedia('(max-width: 639px)');
+      let fabFrame = 0;
+      const dodge = () => {
+        fabFrame = 0;
+        const boxes = phone.matches ? Array.from(ctas, (a) => a.getBoundingClientRect()).filter((r) => r.width && r.bottom > 0 && r.top < innerHeight) : [];
+        fabs.forEach((fab) => {
+          const f = fab.getBoundingClientRect();
+          const covers = f.width > 0 && boxes.some((r) => r.left < f.right + 4 && r.right > f.left - 4 && r.top < f.bottom + 4 && r.bottom > f.top - 4);
+          fab.classList.toggle('tt-fab-dodge', covers);
+        });
+      };
+      const queueDodge = () => { fabFrame ||= requestAnimationFrame(dodge); };
+      ['scroll', 'resize', 'load', 'pageshow'].forEach((ev) => window.addEventListener(ev, queueDodge, { passive: true }));
+      document.addEventListener('transitionend', queueDodge, { passive: true });
+      queueDodge();
       // V251: bảng từ 4 cột → gắn nhãn cột cho từng ô để xếp thành thẻ trên mobile.
       document.querySelectorAll<HTMLTableElement>('main table').forEach((table) => {
         const head = table.tHead?.rows[0] ?? table.rows[0];

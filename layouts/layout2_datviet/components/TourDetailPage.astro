@@ -172,7 +172,7 @@ const tetDates = isTet
         {
           tour.content.length > 0 && (
             <div data-reveal class="mt-10">
-              <RichContent content={tour.content} tourContact />
+              <RichContent content={tour.content} tourContact dayPlan={isTet} />
             </div>
           )
         }
