@@ -11,9 +11,10 @@ import {
 
 interface Props {
   compact?: boolean;
+  showAddress?: boolean;
 }
 
-const { compact = false } = Astro.props;
+const { compact = false, showAddress = true } = Astro.props;
 const capital = new Intl.NumberFormat('vi-VN').format(CHARTER_CAPITAL);
 const issueDate = DOMESTIC_LICENSE.issued.split('-').reverse().join('/');
 ---
@@ -27,8 +28,10 @@ const issueDate = DOMESTIC_LICENSE.issued.split('-').reverse().join('/');
   <p>
     Vốn điều lệ {capital} đồng. Người đại diện theo pháp luật: Ông {REPRESENTATIVE} – Giám đốc.
   </p>
-  <address class="not-italic">
-    {OFFICE_ADDRESS}<br />
-    <a class="underline" href={`mailto:${OFFICIAL_EMAIL}`}>{OFFICIAL_EMAIL}</a>
-  </address>
+  {showAddress && (
+    <address class="not-italic">
+      {OFFICE_ADDRESS}<br />
+      <a class="underline" href={`mailto:${OFFICIAL_EMAIL}`}>{OFFICIAL_EMAIL}</a>
+    </address>
+  )}
 </div>

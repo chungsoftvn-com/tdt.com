@@ -1,5 +1,6 @@
 ---
 import CompanyLegal from './CompanyLegal.astro';
+import { HOTLINE_LABEL, HOTLINE_URL, OFFICE_ADDRESS, OFFICIAL_EMAIL, ZALO_URL } from '@/lib/december-site.js';
 /** Single footer: contact, services, information and official social links. */
 import { getContent, href } from '@/lib/content.js';
 
@@ -9,7 +10,6 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = getContent(lang, 'common');
-const tel = String(t.hotline || '').replace(/[^0-9+]/g, '');
 
 const services = [
   { label: t.region_domestic, url: `${href(lang, 'tours')}?region=domestic` },
@@ -65,8 +65,8 @@ const socials = [
     </div>
   </div>
   <div class="dv-footer-grid mx-auto grid max-w-6xl gap-6 px-5 py-6 sm:grid-cols-2 lg:grid-cols-4">
-    <!-- Cột 1: thương hiệu + liên hệ -->
-    <div>
+    <!-- Cột 1: thương hiệu + pháp lý -->
+    <div class="lg:row-span-2">
       <div class="flex items-center gap-2.5">
         <img
           src="/content/vi/images/logo.webp"
@@ -84,19 +84,13 @@ const socials = [
           </span>
         </span>
       </div>
-      <div class="mt-3"><CompanyLegal compact /></div>
-      <p class="mt-3 leading-relaxed text-ink-soft">Đồng hành cùng gia đình, trường học và doanh nghiệp trong những hành trình trong nước, quốc tế và sự kiện theo yêu cầu.</p>
-      <ul class="mt-3 grid gap-1.5">
-        <li>
-          <a class="dv-btn dv-btn-accent dv-footer-hotline" href={`tel:${tel}`}>Hotline Lê Sang: 0913 787 647</a>
-        </li>
-      </ul>
+      <div class="mt-3"><CompanyLegal compact showAddress={false} /></div>
     </div>
 
     <!-- Cột 2: dịch vụ -->
     <div>
       <h3>Dịch vụ du lịch</h3>
-      <ul class="grid gap-1.5">
+      <ul class="dv-footer-links grid gap-1.5">
         {
           services.map((s) => (
             <li>
@@ -110,7 +104,7 @@ const socials = [
     <!-- Cột 3: thông tin -->
     <div>
       <h3>Về TodayTourist</h3>
-      <ul class="grid gap-1.5">
+      <ul class="dv-footer-links grid gap-1.5">
         {
           infos.map((s) => (
             <li>
@@ -123,18 +117,17 @@ const socials = [
 
     <!-- Cột 4: nhận tin + social -->
     <div>
-      <p class="mb-4 text-sm text-ink-soft">Nhắn Zalo để được tư vấn lịch trình và báo giá; theo dõi Facebook, TikTok để xem hành trình thực tế.</p>
       {
         socials.length > 0 && (
           <>
-            <h3 class="mt-5">{t.footer_social_title}</h3>
+            <h3>{t.footer_social_title}</h3>
             <div class="flex flex-wrap items-center gap-2">
               {socials.map((s) => (
                 <a
                   href={s.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="dv-footer-social inline-flex min-h-11 items-center justify-center rounded px-4 py-2 text-sm font-semibold text-white"
+                  class="dv-footer-social inline-flex min-h-11 items-center justify-center rounded px-3 py-2 text-sm font-semibold text-white"
                   aria-label={`${s.label} của TodayTourist (mở tab mới)`}
                   style={`background:${s.color}`}
                 >
@@ -146,13 +139,27 @@ const socials = [
         )
       }
 
+      <p class="mt-4 text-sm text-ink-soft">Nhắn Zalo để được tư vấn lịch trình và báo giá; theo dõi Facebook, TikTok để xem hành trình thực tế.</p>
+
       {
         t.website && (
-          <p class="mt-5 text-sm text-ink-soft">
+          <p class="mt-2 text-sm text-ink-soft">
             <span class="font-semibold">{t.website_label}:</span> {t.website}
           </p>
         )
       }
+    </div>
+    <!-- Khối liên hệ: nằm dưới 3 cột bên phải trên máy tính -->
+    <div class="dv-footer-info sm:col-span-2 lg:col-span-3 lg:col-start-2">
+      <h3>{t.footer_contact_title || 'Thông tin liên hệ'}</h3>
+      <address class="dv-footer-address not-italic">
+        <p><strong>Địa chỉ:</strong> {OFFICE_ADDRESS}</p>
+        <p><strong>Email:</strong> <a class="underline" href={`mailto:${OFFICIAL_EMAIL}`}>{OFFICIAL_EMAIL}</a></p>
+      </address>
+      <div class="dv-footer-actions">
+        <a href={ZALO_URL} target="_blank" rel="noopener noreferrer" class="dv-btn dv-footer-action dv-footer-action-zalo">Zalo TodayTourist: 0902 898 726</a>
+        <a href={HOTLINE_URL} class="dv-btn dv-footer-action dv-footer-action-hotline">{HOTLINE_LABEL}</a>
+      </div>
     </div>
   </div>
 
@@ -181,8 +188,6 @@ const socials = [
   .dv-footer-contact .dv-btn { color: var(--color-sea-deep); }
   .dv-footer .dv-copyright { background: var(--color-sand); color: var(--color-ink-soft); font-size: .8rem; }
   .dv-footer li a { display: inline-block; padding-block: .1rem; }
-  .dv-footer a.dv-footer-hotline { padding: .6rem 1rem; background: var(--color-accent); color: white; font-size: .875rem; }
-  .dv-footer a.dv-footer-hotline:hover { color: white; }
   .dv-footer-contact .dv-btn:hover { color: white; }
 
   .dv-footer { border-top: 4px solid var(--color-gold); }
@@ -191,7 +196,7 @@ const socials = [
   .dv-footer h3 { font-weight: 800; color: var(--color-accent); letter-spacing: .035em; padding-bottom: .55rem; border-bottom: 1px solid #d6dee7; margin-bottom: .85rem; }
   .dv-footer-grid li { line-height: 1.7; }
   .dv-footer-grid a { overflow-wrap: anywhere; }
-  .dv-footer-grid li a:not(.dv-footer-hotline) { padding-block: .25rem; color: var(--color-ink); }
+  .dv-footer-grid li a { padding-block: .25rem; color: var(--color-ink); }
   .dv-footer-contact { background: var(--color-sea-pale); border-radius: 0 0 12px 12px; gap: 1rem; }
   .dv-footer-contact h2 { color: var(--color-sea-deep); line-height: 1.4; }
   .dv-footer-contact p { color: var(--color-ink); }
@@ -201,7 +206,7 @@ const socials = [
     .dv-footer-grid { gap: 1.5rem; padding-right: 4.5rem; }
     .dv-footer-grid > div + div { padding-top: 1rem; border-top: 1px solid #e2e8f0; }
     .dv-footer-contact { margin-inline: .75rem; padding-inline: 1rem; }
-    .dv-footer-contact .dv-btn { width: 100%; white-space: normal; text-align: center; }
+    .dv-footer-contact .dv-btn { width: 100%; white-space: nowrap; justify-content: center; text-align: center; padding-inline: .25rem; font-size: .75rem; }
   }
 
 
@@ -209,4 +214,25 @@ const socials = [
   .dv-footer .dv-footer-social:hover { color: #fff; text-decoration: none; filter: brightness(.88); }
   .dv-footer-contact .dv-footer-zalo { background: var(--color-gold); border-color: var(--color-gold); color: var(--color-sea-deep); }
   .dv-footer-contact .dv-footer-zalo:hover { background: var(--color-gold-deep); border-color: var(--color-gold-deep); color: var(--color-sea-deep); }
+  .dv-footer-address { display: flex; flex-wrap: wrap; column-gap: 1.5rem; row-gap: .25rem; color: var(--color-ink); }
+  .dv-footer-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .85rem; }
+  .dv-footer a.dv-footer-action { min-height: 44px; justify-content: center; padding: .6rem 1.1rem; font-size: .875rem; text-transform: none; white-space: nowrap; }
+  .dv-footer a.dv-footer-action:hover { text-decoration: none; }
+  .dv-footer a.dv-footer-action-zalo { background: var(--color-gold); border-color: var(--color-gold); color: var(--color-sea-deep); }
+  .dv-footer a.dv-footer-action-zalo:hover { background: var(--color-gold-deep); color: var(--color-sea-deep); }
+  .dv-footer a.dv-footer-action-hotline { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+  .dv-footer a.dv-footer-action-hotline:hover { background: var(--color-accent-deep); color: #fff; }
+  @media (min-width: 1024px) {
+    .dv-footer-grid { grid-template-columns: minmax(0, 1.08fr) repeat(3, minmax(0, 1fr)); grid-template-rows: auto 1fr; row-gap: 1rem; }
+    .dv-footer-links { row-gap: .125rem; }
+    .dv-footer .dv-footer-grid .dv-footer-links a { padding-block: .1rem; }
+    .dv-footer-info { align-self: end; }
+  }
+  @media (min-width: 1180px) {
+    .dv-footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: .75rem; }
+  }
+  @media (max-width: 639px) {
+    .dv-footer-actions { flex-direction: column; }
+    .dv-footer a.dv-footer-action { padding-inline: .5rem; font-size: .82rem; }
+  }
 </style>
