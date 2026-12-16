@@ -15,6 +15,12 @@ test('contents anchors are unique for repeated headings and retain body text',()
  const {blocks,toc}=articleContents([{type:'h2',text:'Giá tour'},{type:'html',html:'<h3>Giá tour</h3><p>Không gồm vé máy bay</p>'},{type:'h2',text:'Giá tour'}]);
  assert.equal(new Set(toc.map(x=>x.id)).size,3);assert.match(blocks[1].html,/Không gồm vé máy bay/);assert.match(blocks[1].html,/id="reading-section-2"/);
 });
+test('separate RichContent blocks on one page use distinct heading id prefixes',()=>{
+ const a=articleContents([{type:'h2',text:'Bảng giá'},{type:'h2',text:'Điều kiện'}]).toc.map(x=>x.id);
+ const b=articleContents([{type:'h2',text:'Hỏi đáp'},{type:'h2',text:'Đặt xe'}],{idPrefix:'hoi-dap-muc'}).toc.map(x=>x.id);
+ assert.deepEqual(a,['reading-section-1','reading-section-2']);assert.deepEqual(b,['hoi-dap-muc-1','hoi-dap-muc-2']);
+ assert.equal(articleContents([{type:'h2',text:'X'}],{idPrefix:'1 bad"'}).toc[0].id,'reading-section-1');
+});
 test('related results prioritize topic/category and exclude the current or hidden item',()=>{
  const current={slug:'a',title:'Thuê xe học sinh Đồng Nai',category:'Thuê xe'};
  const list=[{slug:'b',title:'Tour Nhật Bản'},{...current},{slug:'c',title:'Thuê xe đưa đón học sinh',category:'Thuê xe'},{slug:'d',title:'Thuê xe học sinh',hidden:true}];
