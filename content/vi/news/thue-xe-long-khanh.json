@@ -2,7 +2,7 @@
   "slug": "thue-xe-long-khanh",
   "title": "Thuê xe Long Khánh, TP. Đồng Nai: Chọn xe du lịch phù hợp cho đoàn",
   "category": "Cẩm nang",
-  "image": "",
+  "image": "thue-xe-long-khanh.jpg",
   "summary": "Thuê xe Long Khánh, TP. Đồng Nai: xe 45 chỗ, giường nằm, 29 chỗ, 16 chỗ. Tư vấn điểm đón, giá theo tuyến và cách giữ xe cho đoàn.",
   "published_at": "2026-12-18",
   "hidden": false,
@@ -15,6 +15,10 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Từ khu vực Long Khánh, khách có thể lên kế hoạch <a href=\"/vi/cho-thue-xe/\">thuê xe du lịch</a> đi nghỉ dưỡng, hành hương, công tác, hội nghị hoặc đưa đón sự kiện. Chọn xe phù hợp ngay từ đầu giúp đoàn chủ động lịch trình và hạn chế chi phí phát sinh.</span>"
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/thue-xe-long-khanh.jpg\" alt=\"Xe du lịch 45 chỗ và khoang ghế ngồi của TodayTourist, minh họa dịch vụ thuê xe cho khách khu vực Long Khánh, TP. Đồng Nai\"></figure>"
     },
     {
       "type": "h2",
