@@ -154,5 +154,13 @@
   "/tours/giam-gia-tour-du-lich-nha-trang": "/vi/tour-nha-trang/",
   "/vi/tours/tour-da-lat-nha-trang-4n4d": "/vi/tours/tour-da-lat-nha-trang-3n3d/",
   "/vi/tours/khu-vuc/mien-nam": "/vi/tours/",
-  "/vi/tours/tour-hanh-trinh-tam-linh-con-dao-2n2d": "/vi/tours/tour-con-dao-2n2d/"
+  "/vi/tours/tour-hanh-trinh-tam-linh-con-dao-2n2d": "/vi/tours/tour-con-dao-2n2d/",
+  "/vi/tin-tuc/tour-binh-hung/": "/vi/tour-ninh-chu/",
+  "/tin-tuc/tour-binh-hung/": "/vi/tour-ninh-chu/",
+  "/vi/tin-tuc/tour-binh-hung-2-ngay-2-dem/": "/vi/tour-ninh-chu/",
+  "/tin-tuc/tour-binh-hung-2-ngay-2-dem/": "/vi/tour-ninh-chu/",
+  "/vi/tin-tuc/tour-binh-hung-3-ngay-2-dem/": "/vi/tour-ninh-chu/",
+  "/tin-tuc/tour-binh-hung-3-ngay-2-dem/": "/vi/tour-ninh-chu/",
+  "/vi/tin-tuc/bai-kinh-binh-hung/": "/vi/tour-ninh-chu/",
+  "/tin-tuc/bai-kinh-binh-hung/": "/vi/tour-ninh-chu/"
 }

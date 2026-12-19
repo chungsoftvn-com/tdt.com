@@ -9,7 +9,7 @@
   "content": [
     {
       "type": "html",
-      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Tour biển cho công ty cần đáp ứng lịch nghỉ, ngân sách và mục tiêu của đơn vị. Ninh Chữ có thể làm điểm nghỉ chung, còn Vĩnh Hy và Bình Hưng tạo trải nghiệm khác nhau. Người phụ trách nên gửi một bộ yêu cầu rõ để so phương án, thay vì chỉ hỏi giá rồi bổ sung sự kiện sau.</span></p></blockquote>"
+      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Tour biển cho công ty cần đáp ứng lịch nghỉ, ngân sách và mục tiêu của đơn vị. Ninh Chữ có thể làm điểm nghỉ chung, còn Vĩnh Hy tạo thêm trải nghiệm tham quan vịnh. Người phụ trách nên gửi một bộ yêu cầu rõ để so phương án, thay vì chỉ hỏi giá rồi bổ sung sự kiện sau.</span></p></blockquote>"
     },
     {
       "type": "h2",
@@ -21,7 +21,7 @@
     },
     {
       "type": "html",
-      "html": "<figure><img src=\"/content/vi/images/pasted-1792412009102-0.jpg\" alt=\"Ninh Chữ – Vĩnh Hy – Bình Hưng – TodayTourist\"></figure>"
+      "html": "<figure><img src=\"/content/vi/images/pasted-1792412009102-0.jpg\" alt=\"Ninh Chữ – Vĩnh Hy – TodayTourist\"></figure>"
     },
     {
       "type": "h2",
@@ -29,7 +29,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Muốn Team Building và Gala, kiểm tra khu tổ chức cùng phòng trước khi chọn chặng đảo. Đoàn đông có thể cần chia tàu hoặc lượt ăn, nên tính thời gian điều phối. Không nên chọn một điểm chỉ vì ảnh đẹp nếu sức phục vụ không đáp ứng cùng lúc cả đoàn.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Muốn Team Building và Gala, kiểm tra khu tổ chức cùng phòng trước khi chọn chặng tàu. Đoàn đông có thể cần chia tàu hoặc lượt ăn, nên tính thời gian điều phối. Không nên chọn một điểm chỉ vì ảnh đẹp nếu sức phục vụ không đáp ứng cùng lúc cả đoàn.</span>"
     },
     {
       "type": "h2",
@@ -45,11 +45,11 @@
     },
     {
       "type": "h3",
-      "text": "<strong><span style=\"color:#263238;font-size:20px\">Có thể bỏ đảo để tăng thời gian Team Building không?</span></strong>"
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Có thể bỏ chặng tàu để tăng thời gian Team Building không?</span></strong>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Có thể trao đổi thiết kế riêng. Cần tính lại tuyến và dịch vụ; không mặc định chuyển toàn bộ giá chặng đảo sang sự kiện mà không có báo giá xác nhận.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Có thể trao đổi thiết kế riêng. Cần tính lại tuyến và dịch vụ; không mặc định chuyển toàn bộ giá chặng tàu sang sự kiện mà không có báo giá xác nhận.</span>"
     },
     {
       "type": "h2",
@@ -85,7 +85,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-vinh-hy/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ–Vĩnh Hy–Bình Hưng: chọn tuyến theo mục đích chuyến đi</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-vinh-hy/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ–Vĩnh Hy: chọn tuyến theo mục đích chuyến đi</span></u></strong></a></span>"
     },
     {
       "type": "h2",
@@ -98,10 +98,6 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-ninh-chu-vinh-hy-3n2d/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ – Vĩnh Hy 3 ngày 2 đêm</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-dao-binh-hung-ninh-chu-3n2d/\"><strong><u><span style=\"color:#00695c\">Tour Bình Hưng – Ninh Chữ 3 ngày 2 đêm</span></u></strong></a></span>"
     }
   ],
   "hidden": false

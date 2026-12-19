@@ -21,7 +21,7 @@
     },
     {
       "type": "html",
-      "html": "<figure><img src=\"/content/vi/images/pasted-1792412086763-0.jpg\" alt=\"Ninh Chữ – Vĩnh Hy – Bình Hưng – TodayTourist\"></figure>"
+      "html": "<figure><img src=\"/content/vi/images/pasted-1792412086763-0.jpg\" alt=\"Ninh Chữ – Vĩnh Hy – TodayTourist\"></figure>"
     },
     {
       "type": "h2",
@@ -45,11 +45,11 @@
     },
     {
       "type": "h3",
-      "text": "<strong><span style=\"color:#263238;font-size:20px\">Có thể chỉ đi Vĩnh Hy, không ra Bình Hưng không?</span></strong>"
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Có thể chỉ đi Vĩnh Hy, không kết hợp điểm khác không?</span></strong>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Có. Hai điểm không bắt buộc đi cùng nhau. Xem tour Ninh Chữ–Vĩnh Hy hoặc đề nghị chương trình riêng tập trung vịnh và nghỉ biển theo thời gian của nhóm.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Có. Vĩnh Hy và Ninh Chữ không bắt buộc đi cùng nhau. Xem tour Ninh Chữ–Vĩnh Hy hoặc đề nghị chương trình riêng tập trung vịnh và nghỉ biển theo thời gian của nhóm.</span>"
     },
     {
       "type": "h2",
@@ -85,7 +85,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-vinh-hy/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ–Vĩnh Hy–Bình Hưng: chọn tuyến theo mục đích chuyến đi</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-vinh-hy/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ–Vĩnh Hy: chọn tuyến theo mục đích chuyến đi</span></u></strong></a></span>"
     },
     {
       "type": "h2",
@@ -98,10 +98,6 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-ninh-chu-vinh-hy-3n2d/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ – Vĩnh Hy 3 ngày 2 đêm</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-dao-binh-hung-ninh-chu-3n2d/\"><strong><u><span style=\"color:#00695c\">Tour Bình Hưng – Ninh Chữ 3 ngày 2 đêm</span></u></strong></a></span>"
     }
   ],
   "hidden": false

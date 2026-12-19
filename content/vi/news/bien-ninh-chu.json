@@ -1,6 +1,6 @@
 {
   "slug": "bien-ninh-chu",
-  "title": "Ninh Chữ, Bình Tiên hay biển Bình Hưng: chọn nơi nghỉ và tắm biển",
+  "title": "Ninh Chữ hay Bình Tiên: chọn nơi nghỉ và tắm biển",
   "category": "Tour Ninh Chữ – Tư vấn đoàn",
   "image": "bien-ninh-chu-v2.jpg",
   "summary": "Chọn bãi biển cho chuyến đi cần xem cả nơi nghỉ, đường đến và tiện ích, không chỉ màu nước trong ảnh.",
@@ -9,7 +9,7 @@
   "content": [
     {
       "type": "html",
-      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Chọn bãi biển cho chuyến đi cần xem cả nơi nghỉ, đường đến và tiện ích, không chỉ màu nước trong ảnh. Ninh Chữ, Bình Tiên và các bãi quanh Bình Hưng có điều kiện khác nhau. Nhóm nên nói rõ muốn nghỉ dưỡng, chụp ảnh hay hoạt động biển để chọn điểm phù hợp.</span></p></blockquote>"
+      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Chọn bãi biển cho chuyến đi cần xem cả nơi nghỉ, đường đến và tiện ích, không chỉ màu nước trong ảnh. Ninh Chữ, Bình Tiên và các bãi trên tuyến có điều kiện khác nhau. Nhóm nên nói rõ muốn nghỉ dưỡng, chụp ảnh hay hoạt động biển để chọn điểm phù hợp.</span></p></blockquote>"
     },
     {
       "type": "h2",
@@ -17,11 +17,11 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Ninh Chữ có thể được chọn làm điểm lưu trú đất liền trong chương trình. Bình Hưng thêm khâu bến tàu và chuyển hành lý. Muốn ghé Bình Tiên hoặc một bãi trên tuyến, cần kiểm tra dịch vụ, điểm xe tiếp cận và điều kiện hoạt động đúng ngày, không coi mọi nơi đều có tiện ích như resort.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Ninh Chữ có thể được chọn làm điểm lưu trú đất liền trong chương trình. Muốn ghé Bình Tiên hoặc một bãi trên tuyến, cần kiểm tra dịch vụ, điểm xe tiếp cận và điều kiện hoạt động đúng ngày, không coi mọi nơi đều có tiện ích như resort.</span>"
     },
     {
       "type": "html",
-      "html": "<figure><img src=\"/content/vi/images/pasted-1792412116721-0.jpg\" alt=\"Ninh Chữ – Vĩnh Hy – Bình Hưng – TodayTourist\"></figure>"
+      "html": "<figure><img src=\"/content/vi/images/pasted-1792412116721-0.jpg\" alt=\"Ninh Chữ – Vĩnh Hy – TodayTourist\"></figure>"
     },
     {
       "type": "h2",
@@ -85,7 +85,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-vinh-hy/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ–Vĩnh Hy–Bình Hưng: chọn tuyến theo mục đích chuyến đi</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-vinh-hy/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ–Vĩnh Hy: chọn tuyến theo mục đích chuyến đi</span></u></strong></a></span>"
     },
     {
       "type": "h2",
@@ -98,10 +98,6 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-ninh-chu-vinh-hy-3n2d/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ – Vĩnh Hy 3 ngày 2 đêm</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-dao-binh-hung-ninh-chu-3n2d/\"><strong><u><span style=\"color:#00695c\">Tour Bình Hưng – Ninh Chữ 3 ngày 2 đêm</span></u></strong></a></span>"
     }
   ],
   "hidden": false
