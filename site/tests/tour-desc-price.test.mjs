@@ -23,15 +23,6 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const dir = path.join(here, '../../content/vi/tours');
 const orderFile = path.join(here, '../../content/vi/tours.json');
 
-// Exceptions approved for V295 (Bình Ba / Bình Hưng are out of scope). The approved list is
-// written out a second time in the test below, so adding or removing a slug here fails the test.
-const KNOWN_PENDING = new Set([
-  'tour-dao-binh-ba-2n2d',
-  'tour-dao-binh-ba-ninh-chu-2n2d',
-  'tour-dao-binh-hung-ninh-chu-2n2d',
-  'tour-dao-binh-hung-ninh-chu-3n2d',
-]);
-
 const ALLOWED_PHONES = new Set(['0902898726', '0913787647']);
 const PRIVATE_CAR = /xe riêng|thuê (?:nguyên )?xe/i;
 
@@ -104,36 +95,17 @@ test('every tour file is loaded: directory matches content/vi/tours.json order',
   t.diagnostic(`tour files checked: ${tours.length}`);
 });
 
-test('KNOWN_PENDING is locked to exactly the 4 approved slugs', () => {
-  const approved = [
-    'tour-dao-binh-ba-2n2d',
-    'tour-dao-binh-ba-ninh-chu-2n2d',
-    'tour-dao-binh-hung-ninh-chu-2n2d',
-    'tour-dao-binh-hung-ninh-chu-3n2d',
-  ];
-  assert.equal(KNOWN_PENDING.size, 4);
-  assert.deepEqual([...KNOWN_PENDING].sort(), [...approved].sort());
-});
-
-test('every KNOWN_PENDING tour exists and still fails validation', () => {
-  for (const slug of KNOWN_PENDING) {
-    const t = tours.find((x) => x.slug === slug);
-    assert.ok(t, `${slug} not found`);
-    assert.ok(validateTour(t).length > 0, `${slug} is fixed: remove it from KNOWN_PENDING`);
-  }
-});
-
 test('desc amounts agree with price data in all tours', (t) => {
   const failures = [];
   let withAmounts = 0;
   let checked = 0;
   for (const tour of tours) {
-    if (KNOWN_PENDING.has(tour.slug)) continue;
     checked += 1;
     if (amounts(tour.desc).length) withAmounts += 1;
     for (const f of validateTour(tour)) failures.push(`${tour.slug}: ${f}`);
   }
-  t.diagnostic(`validated ${checked} of ${tours.length} tours (${tours.length - checked} pending exceptions); ${withAmounts} have amounts in desc; failing: ${new Set(failures.map((x) => x.split(':')[0])).size}`);
+  t.diagnostic(`validated ${checked} of ${tours.length} tours; ${withAmounts} have amounts in desc; failing: ${new Set(failures.map((x) => x.split(':')[0])).size}`);
+  assert.equal(checked, tours.length, 'every tour file must be validated, no exceptions');
   assert.deepEqual(failures, []);
 });
 

@@ -45,8 +45,8 @@
     "description": "Tìm tour TodayTourist theo điểm đến, vùng miền và thời gian: tour biển, Đà Lạt, miền Tây, miền Trung, miền Bắc và tour quốc tế."
   },
   "tours/khu-vuc/bien-dao": {
-    "title": "Tour biển đảo từ Đồng Nai, TP.HCM – Côn Đảo, Phú Quý, Bình Ba",
-    "description": "Tour biển đảo khởi hành từ Biên Hòa, Đồng Nai, TP.HCM: Côn Đảo, Phú Quốc, Phú Quý, Bình Ba, Bình Hưng, Nam Du, Hòn Sơn. Đi đoàn hoặc ghép, tư vấn 0902 898 726."
+    "title": "Tour biển đảo từ Đồng Nai, TP.HCM – Côn Đảo, Phú Quý, Nam Du",
+    "description": "Tour biển đảo khởi hành từ Biên Hòa, Đồng Nai, TP.HCM: Côn Đảo, Phú Quốc, Phú Quý, Nam Du, Hòn Sơn. Đi đoàn hoặc ghép, tư vấn 0902 898 726."
   },
   "tours/khu-vuc/dong-nam-bo": {
     "title": "Tour gần Đồng Nai, TP.HCM 1–2 ngày – Vũng Tàu, Hồ Tràm, Nam Cát Tiên",
@@ -3346,7 +3346,7 @@
   },
   "tour-nha-trang": {
     "title": "Tour Nha Trang từ Biên Hòa, Đồng Nai, TP.HCM – đi xe, tàu, bay",
-    "description": "Tour Nha Trang từ Biên Hòa, TP. Đồng Nai, TP.HCM: 3N2Đ đi xe, tàu hỏa từ ga Biên Hòa, bay Cam Ranh, kết hợp Bình Ba, Đà Lạt, Quy Nhơn."
+    "description": "Tour Nha Trang từ Biên Hòa, TP. Đồng Nai, TP.HCM: 3N2Đ đi xe, tàu hỏa từ ga Biên Hòa, bay Cam Ranh, kết hợp Đà Lạt, Quy Nhơn."
   },
   "tour-vung-tau": {
     "title": "Tour Vũng Tàu – Long Hải – Hồ Tràm từ Biên Hòa, Đồng Nai",
