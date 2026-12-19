@@ -1,6 +1,6 @@
 {
   "slug": "tour-ninh-chu-gia-dinh",
-  "title": "Ninh Chữ hay Bình Hưng cho gia đình và người lớn tuổi: chọn nhịp đi",
+  "title": "Ninh Chữ cho gia đình và người lớn tuổi: chọn nhịp đi",
   "category": "Tour Ninh Chữ – Tư vấn đoàn",
   "image": "tour-ninh-chu-gia-dinh-v3.jpg",
   "summary": "Gia đình có trẻ nhỏ và nhóm người lớn tuổi cần chọn tour biển theo nhịp nghỉ, không chỉ cảnh đẹp.",
@@ -9,7 +9,7 @@
   "content": [
     {
       "type": "html",
-      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Gia đình có trẻ nhỏ và nhóm người lớn tuổi cần chọn tour biển theo nhịp nghỉ, không chỉ cảnh đẹp. Ninh Chữ có thể thuận tiện giữ phòng trên đất liền; Bình Hưng thêm chặng tàu và chuyển hành lý. Hãy báo nhu cầu của thành viên để kiểm tra điểm, phòng và hoạt động phù hợp.</span></p></blockquote>"
+      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Gia đình có trẻ nhỏ và nhóm người lớn tuổi cần chọn tour biển theo nhịp nghỉ, không chỉ cảnh đẹp. Ninh Chữ có thể thuận tiện giữ phòng trên đất liền. Hãy báo nhu cầu của thành viên để kiểm tra điểm, phòng và hoạt động phù hợp.</span></p></blockquote>"
     },
     {
       "type": "h2",
@@ -17,11 +17,11 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Nếu thành viên khó lên xuống tàu hoặc dễ mệt sau đường xe, có thể chọn nghỉ Ninh Chữ và một vài điểm đất liền. Muốn đi đảo cần hỏi lối lên xuống, bến, chỗ nghỉ và thời lượng. Không mặc định chuyến tàu ngắn phù hợp tất cả người tham gia.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Nếu thành viên khó lên xuống tàu hoặc dễ mệt sau đường xe, có thể chọn nghỉ Ninh Chữ và một vài điểm đất liền. Muốn thêm điểm cần đi tàu như tàu đáy kính Vĩnh Hy, cần hỏi lối lên xuống, bến, chỗ nghỉ và thời lượng. Không mặc định chuyến tàu ngắn phù hợp tất cả người tham gia.</span>"
     },
     {
       "type": "html",
-      "html": "<figure><img src=\"/content/vi/images/pasted-1792412057055-0.jpg\" alt=\"Ninh Chữ – Vĩnh Hy – Bình Hưng – TodayTourist\"></figure>"
+      "html": "<figure><img src=\"/content/vi/images/pasted-1792412057055-0.jpg\" alt=\"Ninh Chữ – Vĩnh Hy – TodayTourist\"></figure>"
     },
     {
       "type": "h2",
@@ -77,15 +77,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-binh-hung/\"><strong><u><span style=\"color:#00695c\">Tour Bình Hưng: chọn đi đảo, ngủ đêm và trải nghiệm biển</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/bai-kinh-binh-hung/\"><strong><u><span style=\"color:#00695c\">Bãi Kinh và đường ra Bình Hưng: chuẩn bị chặng tàu cho đoàn</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-vinh-hy/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ–Vĩnh Hy–Bình Hưng: chọn tuyến theo mục đích chuyến đi</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-vinh-hy/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ–Vĩnh Hy: chọn tuyến theo mục đích chuyến đi</span></u></strong></a></span>"
     },
     {
       "type": "h2",
@@ -98,10 +90,6 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-ninh-chu-vinh-hy-3n2d/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ – Vĩnh Hy 3 ngày 2 đêm</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-dao-binh-hung-ninh-chu-3n2d/\"><strong><u><span style=\"color:#00695c\">Tour Bình Hưng – Ninh Chữ 3 ngày 2 đêm</span></u></strong></a></span>"
     }
   ],
   "hidden": false
