@@ -35,6 +35,14 @@ jobs:
         working-directory: site
         run: npm ci
 
+      # Chạy toàn bộ test trước khi build. Test nào lỗi thì job dừng ngay tại đây:
+      # các bước Build, Upload artifact và Deploy phía sau không chạy, website giữ
+      # nguyên bản đang chạy. Vd: test hotfix-binh-ba-binh-hung kiểm cờ ẩn của các
+      # tour/bài/ý kiến khách Bình Ba – Bình Hưng; lưu admin làm mất cờ thì không deploy.
+      - name: Chạy test (lỗi thì chặn deploy)
+        working-directory: site
+        run: node --test tests/*.test.mjs
+
       - name: Copy layout
         working-directory: site
         run: node scripts/copy-layout.mjs
