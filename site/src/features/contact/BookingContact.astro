@@ -1,5 +1,7 @@
 ---
 /** One tour contact card, shared by tour details and travel articles. */
+// Tour Tết 2027: dùng đúng câu chuẩn của Hub (không nói về tình trạng chỗ).
+const { tet = false } = Astro.props;
 ---
 <section class="tour-contact" data-tour-contact aria-label="Thông tin liên hệ đặt tour">
   <h2>Thông tin liên hệ đặt tour</h2>
@@ -11,7 +13,9 @@
     <li><span aria-hidden="true">✉️</span><span><strong>Email:</strong> <a href="mailto:info@todaytourist.com">info@todaytourist.com</a></span></li>
     <li><span aria-hidden="true">🌐</span><span><strong>Website:</strong> <a href="/vi/">todaytourist.com</a></span></li>
   </ul>
-  <p class="tour-contact-note">Gửi ngày đi, số khách và điểm đón để nhận lịch trình, kiểm tra chỗ và báo giá phù hợp.</p>
+  <p class="tour-contact-note">{tet
+    ? 'Gửi ngày đi, số khách và điểm đón. TodayTourist kiểm tra lịch khởi hành và tư vấn báo giá theo ngày đi, số lượng khách.'
+    : 'Gửi ngày đi, số khách và điểm đón để nhận lịch trình, kiểm tra chỗ và báo giá phù hợp.'}</p>
 </section>
 <style>
   .tour-contact { margin-block: 1.75rem 1rem; padding: 1.25rem 1.4rem; border: 1px solid #bcdcec; border-left: 5px solid #246e91; border-radius: .75rem; background: #edf7fc; color: #234759; font-family: var(--font-body); overflow-wrap: anywhere; }

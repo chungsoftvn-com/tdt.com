@@ -37,7 +37,7 @@
   },
   "hub": {
     "cta_label": "Nhận báo giá tour Tết 2027",
-    "cta_text": "Hãy gửi số lượng người lớn, trẻ em, ngày đi dự kiến và điểm đến mong muốn. TodayTourist sẽ kiểm tra lịch khởi hành và tư vấn chi phí phù hợp.",
+    "cta_text": "Hãy gửi số lượng người lớn, trẻ em, ngày đi dự kiến và điểm đến mong muốn. TodayTourist kiểm tra lịch khởi hành và tư vấn báo giá theo ngày đi, số lượng khách.",
     "cta_primary": "XEM LỊCH KHỞI HÀNH & BÁO GIÁ",
     "policy_h2": "Chính sách đặt cọc, đổi/hủy tour Tết",
     "price_note": "Giá chưa bao gồm VAT. Giá thấp nhất mỗi tour ghi “từ”; giá chính xác theo ngày khởi hành và hạng khách sạn ghi tại từng trang tour."
@@ -75,5 +75,6 @@
     }
   ],
   "change_date_free_hours": 480,
-  "change_date_fee_hours": 240
+  "change_date_fee_hours": 240,
+  "contact_sentence": "kiểm tra lịch khởi hành và tư vấn báo giá theo ngày đi, số lượng khách."
 }
