@@ -193,9 +193,11 @@
     {
       "type": "list",
       "items": [
-        "<strong>Đổi ngày:</strong> trước ngày khởi hành 20 ngày – miễn phí, chỉ đổi một lần, tùy tình trạng dịch vụ tại thời điểm đổi.",
+        "<strong>Đổi ngày:</strong> trước ngày khởi hành từ 20 ngày trở lên – miễn phí, chỉ đổi một lần, tùy tình trạng dịch vụ tại thời điểm đổi. Đổi ngày từ 10 đến dưới 20 ngày không được miễn phí: TodayTourist báo phí đổi dịch vụ thực tế (nếu có) để khách xác nhận trước khi đổi; khoản này tách riêng với phí hủy tour.",
         "<strong>Hủy tour:</strong> từ 10 ngày trở lên – 30%; từ 4–9 ngày – 50%; từ 2–3 ngày – 70%; từ 24 giờ đến dưới 48 giờ – 70%; trong vòng 24 giờ hoặc không tham gia – 100%.",
-        "<strong>Cách tính:</strong> mốc thời gian tính từ lúc TodayTourist nhận được thông báo hủy/đổi đến giờ khởi hành; mức phí tính theo tỷ lệ % trên giá tour đã xác nhận.",
+        "<strong>Cách tính:</strong> mốc thời gian tính theo đủ 24 giờ (1 ngày = 24 giờ), từ lúc TodayTourist nhận được thông báo hủy/đổi đến giờ khởi hành; mức phí tính theo tỷ lệ % trên giá tour đã xác nhận.",
+        "<strong>Không tham gia:</strong> khách vắng mặt quá 30 phút sau giờ hẹn của HDV mà không thông báo.",
+        "<strong>Vé tàu, vé máy bay đã xuất:</strong> áp dụng điều kiện riêng của nhà vận chuyển; các khoản phí thực tế phát sinh không được hoàn.",
         "<strong>Tour ghép đoàn:</strong> nếu không đủ số khách tối thiểu để khởi hành, TodayTourist thông báo phương án đổi ngày hoặc hoàn tiền theo xác nhận với khách."
       ]
     },
