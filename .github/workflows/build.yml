@@ -83,6 +83,13 @@ jobs:
           cp -r ../content .astro-dist/content
           cp -r ../layouts .astro-dist/layouts
 
+      # Gỡ tour, tin tức, ý kiến khách đã ẩn (hidden: true) khỏi BẢN CÔNG KHAI
+      # .astro-dist/content. Dữ liệu nguồn trong repo giữ nguyên cho trang quản trị.
+      # Còn sót dữ liệu ẩn thì script báo lỗi, build dừng, không deploy.
+      - name: Gỡ dữ liệu đã ẩn khỏi bản công khai
+        working-directory: site
+        run: node scripts/strip-hidden-content.mjs
+
       - name: Optimize responsive images
         working-directory: site
         run: node scripts/optimize-responsive-images.mjs
