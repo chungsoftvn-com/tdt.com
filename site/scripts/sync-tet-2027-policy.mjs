@@ -15,6 +15,8 @@ const rules = [
   [/ đời mới(, chất lượng cao)?/g, ''],
   [/xác nhận chỗ trước khi đăng ký/g, 'xác nhận lịch khởi hành trước khi đăng ký'],
   [/Giá tham khảo (?=\d)/g, 'Giá tham khảo từ '],
+  [/giá tham khảo (?=\d)/g, 'giá tham khảo từ '],
+  [/Giá tham khảo:<\/strong> (?=\d)/g, 'Giá tham khảo:</strong> Từ '],
 ];
 
 function mapStrings(o, fn, key = '') {

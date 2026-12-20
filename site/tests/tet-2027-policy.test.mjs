@@ -67,3 +67,10 @@ test('HTML nguồn của 12 tour và Hub giống hệt nhau về khối chính s
   const ref = blocks('tour-tet-2027.json');
   for (const slug of policy.slugs) assert.equal(blocks(`tours/${slug}.json`), ref, slug);
 });
+
+test('Giá thấp nhất luôn ghi "từ" ở dòng giá tham khảo', () => {
+  const files = [...policy.slugs.map((s) => `tours/${s}.json`), 'tour-tet-2027.json'];
+  for (const f of files) {
+    assert.ok(!/[Gg]iá tham khảo:?(<\/strong>)? \d/.test(read(f)), `${f}: "giá tham khảo" thiếu chữ từ`);
+  }
+});
