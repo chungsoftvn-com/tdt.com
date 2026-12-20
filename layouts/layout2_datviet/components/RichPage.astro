@@ -6,6 +6,7 @@
  * như Vé máy bay, Cho thuê xe, ...
  */
 import { getContent } from '@/lib/content.js';
+import { ZALO_LABEL, ZALO_URL, HOTLINE_LABEL, HOTLINE_URL } from '@/lib/december-site.js';
 import BaseLayout from './BaseLayout.astro';
 import PageHero from './PageHero.astro';
 import RichContent from './RichContent.astro';
@@ -18,10 +19,21 @@ interface Props {
 const { lang, page } = Astro.props;
 const t = getContent(lang, page);
 const content = Array.isArray(t.content) ? t.content : [];
+// V307-C14-B: trang dịch vụ doanh nghiệp có nút Zalo / Hotline ngay màn hình đầu (trước đây số chỉ là chữ thường,
+// nút đầu tiên nằm ở khoảng 35% trang). Zalo đứng trước Hotline theo quy chuẩn.
+const B2B_HERO_CTA = new Set(['to-chuc-team-building', 'to-chuc-gala-dinner', 'tour-hoc-sinh']);
+const showHeroCta = lang === 'vi' && B2B_HERO_CTA.has(page);
 ---
 
 <BaseLayout lang={lang} title={t.title}>
-  <PageHero kicker={t.hero_kicker} title={t.hero_title} text={t.hero_text} />
+  <PageHero kicker={t.hero_kicker} title={t.hero_title} text={t.hero_text}>
+    {showHeroCta && (
+      <div class="mt-6 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
+        <a href={ZALO_URL} data-cta="hero" target="_blank" rel="noopener" class="inline-flex min-h-12 items-center justify-center rounded-full bg-[#0054cc] px-6 py-3 text-sm font-bold text-white transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97]">{ZALO_LABEL}</a>
+        <a href={HOTLINE_URL} data-cta="hero" class="inline-flex min-h-12 items-center justify-center rounded-full border-2 border-sea-deep bg-white px-6 py-3 text-sm font-bold text-sea-deep transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97]">{HOTLINE_LABEL}</a>
+      </div>
+    )}
+  </PageHero>
 
   <section class="px-5 py-14 sm:py-16">
     <div data-reveal class="mx-auto max-w-3xl">

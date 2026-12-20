@@ -2,7 +2,7 @@
 import '@/styles/global.css';
 // Theme riêng của layout2 — nạp SAU global.css để ghi đè token (xem styles/theme.css).
 import '@/styles/theme.css';
-import { getContent } from '@/lib/content.js';
+import { DEST_PAGES, getContent } from '@/lib/content.js';
 import { agencyDetails, pageDetails, ZALO_LABEL, ZALO_URL, HOTLINE_LABEL, HOTLINE_URL } from '@/lib/december-site.js';
 import {
   DEFAULT_OG_IMAGE,
@@ -42,6 +42,8 @@ interface Props {
   jsonLd?: Array<Record<string, unknown>>;
   /** Buộc noindex (trang 404…). */
   noindex?: boolean;
+  /** V307-C14-B: bật/tắt thanh Zalo + Hotline dưới đáy màn hình điện thoại (mặc định theo đường dẫn). */
+  mobileContactBar?: boolean;
 }
 
 const {
@@ -54,6 +56,7 @@ const {
   publishedTime,
   jsonLd = [],
   noindex = false,
+  mobileContactBar,
 } = Astro.props;
 
 const t = getContent(lang, 'common');
@@ -113,6 +116,16 @@ const ogImageAlt = pickStr(socialEntry.og_image_alt) || ogTitle;
 const hasCustomImage = Boolean(image);
 const isHandoffImage = String(ogImageName || '').includes('tt-20261214-');
 const showMobileTourCta = /^\/vi\/tours\/(?!khu-vuc\/)[^/]+\/$/.test(pathname);
+// V307-C14-B: các trang khách đoàn/tour Tết có ý định mua cao nhưng trước đây chỉ có nút tròn nổi.
+// Dùng chung thanh Zalo + Hotline của trang tour. Bài tin bật qua prop (NewsDetailPage), trừ nhóm Vé máy bay.
+const MOBILE_CONTACT_BAR_PAGES = new Set([
+  '/vi/to-chuc-team-building/',
+  '/vi/to-chuc-gala-dinner/',
+  '/vi/tour-hoc-sinh/',
+  ...DEST_PAGES.map((p) => `/vi/${p}/`),
+]);
+const showMobileContactBar =
+  mobileContactBar ?? (showMobileTourCta || MOBILE_CONTACT_BAR_PAGES.has(pathname));
 
 const crumbs = isHidden ? [] : breadcrumbs(lang, pathname, title || '');
 const website = websiteLd(lang);
@@ -194,7 +207,7 @@ const graph = [agencyDetails(travelAgencyLd(lang)), website, crumbGraph, webpage
       )
     }
   </head>
-  <body class:list={["flex min-h-dvh flex-col bg-sand text-ink antialiased", showMobileTourCta && "pb-[calc(4.25rem+env(safe-area-inset-bottom))] sm:pb-0"]}>
+  <body class:list={["flex min-h-dvh flex-col bg-sand text-ink antialiased", showMobileContactBar && "pb-[calc(4.25rem+env(safe-area-inset-bottom))] sm:pb-0"]}>
     <a
       href="#main"
       class="sr-only z-[100] rounded-full bg-ink px-4 py-2 text-sand focus:not-sr-only focus:absolute focus:left-4 focus:top-4"
@@ -218,7 +231,7 @@ const graph = [agencyDetails(travelAgencyLd(lang)), website, crumbGraph, webpage
     </button>
 
     <!-- Nút nổi: chỉ đường Google Maps + chat Zalo (thói quen người dùng du lịch) -->
-    <div class:list={["dv-sticky-actions", (showMobileTourCta || pathname === "/vi/cho-thue-xe/") && "tt-hide-tour-fab"]}>
+    <div class:list={["dv-sticky-actions", (showMobileContactBar || pathname === "/vi/cho-thue-xe/") && "tt-hide-tour-fab"]}>
       <a
         class="dv-fab-maps"
         href={mapHref}
@@ -248,7 +261,7 @@ const graph = [agencyDetails(travelAgencyLd(lang)), website, crumbGraph, webpage
           0913 787 647 (Mr. Lê Sang) vẫn gọi được ngay trong khung hỗ trợ và ở các nút Zalo/Hotline trong trang. */}
     </div>
 
-    {showMobileTourCta && (
+    {showMobileContactBar && (
       <nav aria-label="Tư vấn tour" class="fixed inset-x-0 bottom-0 z-40 border-t border-ink/10 bg-paper p-2 sm:hidden"
         style="padding-bottom:max(0.5rem,env(safe-area-inset-bottom))">
         <div class="mx-auto grid max-w-lg grid-cols-2 gap-2">
