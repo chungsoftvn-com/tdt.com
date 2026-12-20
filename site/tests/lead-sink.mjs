@@ -15,19 +15,23 @@ const port = Number(process.argv[2] || 8787);
 const file = process.argv[3] || '/tmp/lead-sink.json';
 let mode = 'ok';
 let leads = [];
-const save = () => fs.writeFileSync(file, JSON.stringify(leads, null, 2));
+const save = () => fs.writeFileSync(file, JSON.stringify(leads, null, 2), { mode: 0o600 });
 save();
 
 function cors(req, res) {
-  const origin = req.headers.origin || '*';
+  const origin = req.headers.origin;
+  if (!origin) return req.headers['sec-fetch-site'] !== 'cross-site';
+  if (!['http://127.0.0.1:4321', 'http://localhost:4321'].includes(origin)) return false;
+  res.setHeader('Vary', 'Origin');
   res.setHeader('Access-Control-Allow-Origin', origin);
   res.setHeader('Access-Control-Allow-Credentials', 'true');
   res.setHeader('Access-Control-Allow-Methods', 'POST, GET, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+  return true;
 }
 
 http.createServer((req, res) => {
-  cors(req, res);
+  if (!cors(req, res)) { res.writeHead(403); return res.end(); }
   const url = new URL(req.url, `http://${req.headers.host}`);
   if (req.method === 'OPTIONS') { res.writeHead(204); return res.end(); }
   if (url.pathname === '/__mode') { mode = url.searchParams.get('m') || 'ok'; res.end(mode); return; }
@@ -42,6 +46,10 @@ http.createServer((req, res) => {
         if (mode === 'fail') { res.writeHead(500, { 'Content-Type': 'application/json' }); res.end('{"ok":false,"error":"test"}'); return; }
         let data = {};
         try { data = JSON.parse(body); } catch { res.writeHead(400); res.end('{"ok":false}'); return; }
+        if (data?.name !== 'Nguyễn Test' || !/^090000000[1-7]$/.test(String(data.phone || ''))) {
+          res.writeHead(400, { 'Content-Type': 'application/json' });
+          return res.end('{"ok":false,"error":"synthetic_fixture_required"}');
+        }
         const id = (String(data.yeu_cau_khac || '').match(/Mã yêu cầu: (TT-[\w-]+)/) || [])[1] || null;
         const dup = id && leads.some((l) => l.lead_id === id);
         if (!dup) { leads.push({ lead_id: id, received_at: new Date().toISOString(), payload: data }); save(); }
