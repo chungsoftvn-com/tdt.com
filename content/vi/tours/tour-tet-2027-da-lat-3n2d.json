@@ -19,7 +19,7 @@
   "content": [
     {
       "type": "p",
-      "text": "Du xuân Đà Lạt 3 ngày 2 đêm, khởi hành sáng mùng 2, 3, 4 Tết 2027. Hành trình đưa Quý khách đến Thiền Trang Trúc Lâm Đông Tuệ, Thác Pongour, Thung Lũng Đèn, Hoàng Long Ohayo và nông trại Puppy Farm. Kết hợp nghỉ dưỡng, tham quan và thưởng thức đặc sản phố núi. Xe đời mới, HDV suốt tuyến, giá tham khảo từ 3.290.000đ/khách."
+      "text": "Du xuân Đà Lạt 3 ngày 2 đêm, khởi hành sáng mùng 2, 3, 4 Tết 2027. Hành trình đưa Quý khách đến Thiền Trang Trúc Lâm Đông Tuệ, Thác Pongour, Thung Lũng Đèn, Hoàng Long Ohayo và nông trại Puppy Farm. Kết hợp nghỉ dưỡng, tham quan và thưởng thức đặc sản phố núi. Xe du lịch, HDV suốt tuyến, giá tham khảo từ 3.290.000đ/khách."
     },
     {
       "type": "h3",
@@ -31,7 +31,7 @@
     },
     {
       "type": "p",
-      "text": "🚌 <strong>Phương tiện:</strong> Xe du lịch đời mới, ghế ngả, máy lạnh."
+      "text": "🚌 <strong>Phương tiện:</strong> Xe du lịch, ghế ngả, máy lạnh."
     },
     {
       "type": "p",
@@ -132,7 +132,7 @@
     {
       "type": "list",
       "items": [
-        "<strong>Vận chuyển:</strong> Xe du lịch đời mới 16, 29 hoặc 45 chỗ (tùy số lượng khách), ghế ngả, máy lạnh, phục vụ đoàn suốt tuyến.",
+        "<strong>Vận chuyển:</strong> Xe du lịch 16, 29 hoặc 45 chỗ (tùy số lượng khách), ghế ngả, máy lạnh, phục vụ đoàn suốt tuyến.",
         "<strong>Lưu trú:</strong> 02 đêm khách sạn theo hạng đăng ký. 3 sao: River Park, Hoàng Minh Châu, Lan Anh, Dream Luxury… hoặc tương đương. 4 sao: Kings, Andal Camelia, SanDal Lily, River Prince… hoặc tương đương.",
         "<strong>Ăn uống:</strong> 03 bữa sáng (01 bữa tô + ly, 02 bữa buffet tại khách sạn); 04 bữa chính, set menu từ 05 món trở lên, tiêu chuẩn 120.000đ – 150.000đ/suất.",
         "<strong>Vé tham quan:</strong> Vé vào cổng các điểm theo chương trình.",
@@ -174,9 +174,24 @@
     {
       "type": "list",
       "items": [
-        "<strong>Thanh toán:</strong> đặt cọc 30% khi đăng ký, phần còn lại thanh toán trực tiếp cho HDV trên xe.",
+        "<strong>Đặt cọc:</strong> 30% theo chính sách bán hàng TodayTourist. Phần còn lại thực hiện theo xác nhận đặt tour/hợp đồng.",
         "Mang theo CCCD/hộ chiếu bản chính; trẻ em dưới 14 tuổi mang giấy khai sinh.",
         "Đà Lạt sáng sớm và về đêm khá lạnh: nên mang áo khoác ấm, giày dép êm chân."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "🔄 CHÍNH SÁCH ĐỔI/HỦY TOUR"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Đổi ngày:</strong> từ 20 ngày trở lên trước giờ khởi hành – miễn phí, chỉ đổi một lần, tùy tình trạng dịch vụ tại thời điểm đổi; từ 10 đến dưới 20 ngày – khách thanh toán chi phí đổi dịch vụ thực tế (nếu có), TodayTourist báo trước để khách xác nhận; dưới 10 ngày – không áp dụng đổi ngày miễn phí, xử lý theo chính sách hủy tour và đăng ký hành trình mới.",
+        "<strong>Hủy tour:</strong> từ 240 giờ trở lên – 30%; từ 96 giờ đến dưới 240 giờ – 50%; từ 48 giờ đến dưới 96 giờ – 70%; từ 24 giờ đến dưới 48 giờ – 70%; dưới 24 giờ – 100%.",
+        "<strong>Cách tính:</strong> mốc thời gian tính theo số giờ thực tế (1 ngày = 24 giờ) từ lúc TodayTourist nhận được thông báo hủy/đổi đến giờ khởi hành; mức phí tính theo tỷ lệ % trên giá tour đã xác nhận.",
+        "<strong>Không tham gia (No-show):</strong> khách vắng mặt quá 30 phút sau giờ hẹn của HDV mà không thông báo – 100%.",
+        "<strong>Vé tàu, vé máy bay đã xuất:</strong> theo điều kiện của nhà vận chuyển; các khoản phí thực tế không được hoàn.",
+        "<strong>Tour ghép đoàn:</strong> nếu không đủ số khách tối thiểu để khởi hành, TodayTourist thông báo phương án đổi ngày hoặc hoàn tiền theo xác nhận với khách."
       ]
     },
     {
@@ -197,7 +212,7 @@
     },
     {
       "type": "p",
-      "text": "Khởi hành: Sáng mùng 2, 3, 4 Tết (07–09/02/2027). Phương tiện: Xe du lịch đời mới, ghế ngả, máy lạnh."
+      "text": "Khởi hành: Sáng mùng 2, 3, 4 Tết (07–09/02/2027). Phương tiện: Xe du lịch, ghế ngả, máy lạnh."
     },
     {
       "type": "p",
@@ -213,7 +228,7 @@
     },
     {
       "type": "p",
-      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ trước khi đăng ký."
+      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận lịch khởi hành trước khi đăng ký."
     },
     {
       "type": "h3",

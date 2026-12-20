@@ -31,7 +31,7 @@
     },
     {
       "type": "p",
-      "text": "🚌 <strong>Phương tiện:</strong> Xe ghế ngả đời mới, tàu tham quan vịnh."
+      "text": "🚌 <strong>Phương tiện:</strong> Xe ghế ngả, tàu tham quan vịnh."
     },
     {
       "type": "p",
@@ -160,7 +160,7 @@
     {
       "type": "list",
       "items": [
-        "<strong>Vận chuyển:</strong> Xe du lịch đời mới 16, 29 hoặc 45 chỗ, ghế ngả, máy lạnh, phục vụ suốt tuyến; tàu du ngoạn biển đảo – Vịnh San Hô.",
+        "<strong>Vận chuyển:</strong> Xe du lịch 16, 29 hoặc 45 chỗ, ghế ngả, máy lạnh, phục vụ suốt tuyến; tàu du ngoạn biển đảo – Vịnh San Hô.",
         "<strong>Lưu trú:</strong> 02 đêm khách sạn trung tâm thành phố theo hạng đăng ký (2, 3 khách/phòng). • Khách sạn 3 sao: Apus, Dendro… hoặc tương đương. • Khách sạn 5 sao: Panama, Vesna, Florida, TTC Hotel… hoặc tương đương.",
         "<strong>Ăn uống:</strong> 03 bữa sáng (01 bữa tô + ly, 02 bữa buffet tại khách sạn); 04 bữa chính: 03 bữa set menu từ 05 món trở lên, tiêu chuẩn 120.000đ – 150.000đ/suất, 01 bữa đặc sản nem nướng.",
         "<strong>Vé tham quan:</strong> Vé vào cổng các điểm theo chương trình; vé và ghế lều tại điểm du ngoạn biển đảo; vé tắm khoáng Tháp Bà.",
@@ -202,10 +202,25 @@
     {
       "type": "list",
       "items": [
-        "<strong>Thanh toán:</strong> đặt cọc 30% khi đăng ký, phần còn lại thanh toán trực tiếp cho HDV trên xe.",
+        "<strong>Đặt cọc:</strong> 30% theo chính sách bán hàng TodayTourist. Phần còn lại thực hiện theo xác nhận đặt tour/hợp đồng.",
         "Mang theo CCCD/hộ chiếu bản chính; trẻ em dưới 14 tuổi mang giấy khai sinh.",
         "Phụ thu phòng đơn: 800.000đ (khách sạn 3 sao), 1.400.000đ (khách sạn 5 sao).",
         "Lịch tàu tham quan vịnh có thể điều chỉnh theo thời tiết và hướng dẫn của cảng vụ."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "🔄 CHÍNH SÁCH ĐỔI/HỦY TOUR"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Đổi ngày:</strong> từ 20 ngày trở lên trước giờ khởi hành – miễn phí, chỉ đổi một lần, tùy tình trạng dịch vụ tại thời điểm đổi; từ 10 đến dưới 20 ngày – khách thanh toán chi phí đổi dịch vụ thực tế (nếu có), TodayTourist báo trước để khách xác nhận; dưới 10 ngày – không áp dụng đổi ngày miễn phí, xử lý theo chính sách hủy tour và đăng ký hành trình mới.",
+        "<strong>Hủy tour:</strong> từ 240 giờ trở lên – 30%; từ 96 giờ đến dưới 240 giờ – 50%; từ 48 giờ đến dưới 96 giờ – 70%; từ 24 giờ đến dưới 48 giờ – 70%; dưới 24 giờ – 100%.",
+        "<strong>Cách tính:</strong> mốc thời gian tính theo số giờ thực tế (1 ngày = 24 giờ) từ lúc TodayTourist nhận được thông báo hủy/đổi đến giờ khởi hành; mức phí tính theo tỷ lệ % trên giá tour đã xác nhận.",
+        "<strong>Không tham gia (No-show):</strong> khách vắng mặt quá 30 phút sau giờ hẹn của HDV mà không thông báo – 100%.",
+        "<strong>Vé tàu, vé máy bay đã xuất:</strong> theo điều kiện của nhà vận chuyển; các khoản phí thực tế không được hoàn.",
+        "<strong>Tour ghép đoàn:</strong> nếu không đủ số khách tối thiểu để khởi hành, TodayTourist thông báo phương án đổi ngày hoặc hoàn tiền theo xác nhận với khách."
       ]
     },
     {
@@ -226,7 +241,7 @@
     },
     {
       "type": "p",
-      "text": "Khởi hành: Tối mùng 1, 2, 3, 4 và mùng 6 Tết. Phương tiện: Xe ghế ngả đời mới, tàu tham quan vịnh."
+      "text": "Khởi hành: Tối mùng 1, 2, 3, 4 và mùng 6 Tết. Phương tiện: Xe ghế ngả, tàu tham quan vịnh."
     },
     {
       "type": "p",
@@ -242,7 +257,7 @@
     },
     {
       "type": "p",
-      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ trước khi đăng ký."
+      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận lịch khởi hành trước khi đăng ký."
     },
     {
       "type": "h3",

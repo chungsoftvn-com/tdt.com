@@ -19,7 +19,7 @@
   "content": [
     {
       "type": "p",
-      "text": "Hành hương Châu Đốc đầu năm với chương trình 1 ngày 1 đêm, khởi hành tối mùng 1, 2, 3, 4 và mùng 9 đến mùng 13 Tết. Viếng Miếu Bà Chúa Xứ Núi Sam, Tây An Cổ Tự, Lăng Thoại Ngọc Hầu, thưởng thức đặc sản vùng Bảy Núi và khám phá Núi Cấm. Xe du lịch đời mới, HDV đồng hành suốt tuyến, giá tham khảo 1.050.000đ/khách."
+      "text": "Hành hương Châu Đốc đầu năm với chương trình 1 ngày 1 đêm, khởi hành tối mùng 1, 2, 3, 4 và mùng 9 đến mùng 13 Tết. Viếng Miếu Bà Chúa Xứ Núi Sam, Tây An Cổ Tự, Lăng Thoại Ngọc Hầu, thưởng thức đặc sản vùng Bảy Núi và khám phá Núi Cấm. Xe du lịch, HDV đồng hành suốt tuyến, giá tham khảo từ 1.050.000đ/khách."
     },
     {
       "type": "h3",
@@ -43,7 +43,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Giá tham khảo:</strong> 1.050.000đ/khách."
+      "text": "<strong>Giá tham khảo:</strong> Từ 1.050.000đ/khách."
     },
     {
       "type": "h3",
@@ -158,10 +158,25 @@
     {
       "type": "list",
       "items": [
-        "<strong>Thanh toán:</strong> đặt cọc 30% khi đăng ký, phần còn lại thanh toán trực tiếp cho HDV trên xe.",
+        "<strong>Đặt cọc:</strong> 30% theo chính sách bán hàng TodayTourist. Phần còn lại thực hiện theo xác nhận đặt tour/hợp đồng.",
         "Mang theo CCCD/hộ chiếu bản chính; trẻ em dưới 14 tuổi mang giấy khai sinh.",
         "Phụ thu giường tầng dưới (xe giường nằm): 100.000đ/giường.",
         "Vào viếng miếu, chùa vui lòng mặc trang phục lịch sự, kín đáo."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "🔄 CHÍNH SÁCH ĐỔI/HỦY TOUR"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Đổi ngày:</strong> từ 20 ngày trở lên trước giờ khởi hành – miễn phí, chỉ đổi một lần, tùy tình trạng dịch vụ tại thời điểm đổi; từ 10 đến dưới 20 ngày – khách thanh toán chi phí đổi dịch vụ thực tế (nếu có), TodayTourist báo trước để khách xác nhận; dưới 10 ngày – không áp dụng đổi ngày miễn phí, xử lý theo chính sách hủy tour và đăng ký hành trình mới.",
+        "<strong>Hủy tour:</strong> từ 240 giờ trở lên – 30%; từ 96 giờ đến dưới 240 giờ – 50%; từ 48 giờ đến dưới 96 giờ – 70%; từ 24 giờ đến dưới 48 giờ – 70%; dưới 24 giờ – 100%.",
+        "<strong>Cách tính:</strong> mốc thời gian tính theo số giờ thực tế (1 ngày = 24 giờ) từ lúc TodayTourist nhận được thông báo hủy/đổi đến giờ khởi hành; mức phí tính theo tỷ lệ % trên giá tour đã xác nhận.",
+        "<strong>Không tham gia (No-show):</strong> khách vắng mặt quá 30 phút sau giờ hẹn của HDV mà không thông báo – 100%.",
+        "<strong>Vé tàu, vé máy bay đã xuất:</strong> theo điều kiện của nhà vận chuyển; các khoản phí thực tế không được hoàn.",
+        "<strong>Tour ghép đoàn:</strong> nếu không đủ số khách tối thiểu để khởi hành, TodayTourist thông báo phương án đổi ngày hoặc hoàn tiền theo xác nhận với khách."
       ]
     },
     {
@@ -198,7 +213,7 @@
     },
     {
       "type": "p",
-      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ trước khi đăng ký."
+      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận lịch khởi hành trước khi đăng ký."
     },
     {
       "type": "h3",
