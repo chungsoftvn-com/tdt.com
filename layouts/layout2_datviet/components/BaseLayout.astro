@@ -121,7 +121,7 @@ const webpage = pageDetails({ canonical, title: fullTitle, description: desc,
   webSite: website, breadcrumb: crumbGraph, image: ogImageName ? ogImage : undefined, firstNode: jsonLd.find(Boolean) });
 const graph = [agencyDetails(travelAgencyLd(lang)), website, crumbGraph, webpage, ...jsonLd].filter(Boolean);
 // An isolated Booking staging build never falls back to the production property.
-const bookingStaging = import.meta.env.PUBLIC_LEAD_PROTOCOL === 'v2';
+const bookingStaging = import.meta.env.PUBLIC_LEAD_PROTOCOL === 'v2' && import.meta.env.PUBLIC_BOOKING_V2_PRODUCTION !== '1';
 const stagingMeasurementId = String(import.meta.env.PUBLIC_STAGING_GA4_ID || '').trim();
 const gaMeasurementId = bookingStaging
   ? (/^G-[A-Z0-9]+$/.test(stagingMeasurementId) && stagingMeasurementId !== 'G-RE7QFZYFN2' ? stagingMeasurementId : '')

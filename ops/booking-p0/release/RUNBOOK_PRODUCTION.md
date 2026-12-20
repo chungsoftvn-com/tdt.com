@@ -22,8 +22,21 @@ Trạng thái: gói chuẩn bị. Không merge, không deploy khi chưa đủ 5 
 - Website: revert merge commit (chờ build GitHub Pages xong mới đẩy tiếp).
 - Điều kiện rollback ngay: lỗi 5xx liên tục ở `/api/bookings`, booking không vào `public.bookings`, bản ghi trùng, PII xuất hiện trong GA4.
 
-## 4. Điểm cần quyết định
-`site/src/lib/booking-stage.js` chặn endpoint production (`site-admin-worker…`) cho giao thức v2. Muốn form production dùng v2 cần một thay đổi riêng, có duyệt; PR này không làm việc đó.
+## 4. Công tắc bật/tắt v2 (mặc định TẮT cả ba)
+| Lớp | Công tắc | Bật | Tắt / rollback về v1 |
+|---|---|---|---|
+| Worker | `BOOKING_V2_ENABLED` | `1` | `0` (form v2 nhận 503, không tạo booking trùng) |
+| Website | biến build `PUBLIC_LEAD_PROTOCOL=v2` **và** `PUBLIC_BOOKING_V2_PRODUCTION=1` | build với cả hai | build không có hai biến, hoặc revert commit; chờ GitHub Pages build xong |
+| Phục hồi | `BOOKING_RECOVERY_ENABLED=1` + `BOOKING_RECOVERY_SITES=todaytourist` + Cron | bật sau khi v2 chạy ổn | `BOOKING_RECOVERY_ENABLED=0` hoặc xóa Cron |
 
-## 5. Phục hồi conversion `pending`
-- DB có `recover_booking_conversions(site)` (pending quá 5 phút, sending quá 10 phút → uncertain). Worker chưa có Cron gọi hàm này; hiện chỉ gửi lại (replay 200) mới phát lại conversion pending. Mất conversion chỉ ảnh hưởng đo GA4, không mất booking.
+Thứ tự bật: DB migration → Worker (v2 tắt) → `BOOKING_V2_ENABLED=1` → build website v2 → thử 1 booking TEST → bật phục hồi.
+Thứ tự rollback (ngược lại): website về v1 trước (khách gửi lại qua v1), rồi `BOOKING_V2_ENABLED=0`; nếu cần, Worker về `955000b0`. Tắt Worker v2 khi form v2 còn chạy sẽ khiến khách thấy lỗi kèm nút Gọi/Zalo (không mất booking đã nhận).
+Mặc định build thường là v1; đã kiểm build mặc định cho HTML trang thuê xe giống bản C10 và sitemap giống `main`.
+Chưa thử form v2 gửi tới Worker production (chưa có quyền, không dùng dữ liệu thật).
+
+## 5. Phục hồi conversion `pending` (C11)
+- Mã: `worker/recovery.js`; test `worker/recovery-tests.mjs` (11 ca đạt trên PostgreSQL local, bộ gửi GA4 giả lập).
+- Cron gọi `handleScheduled(env)`: lấy tối đa 25 dòng pending quá 5 phút từ RPC `recover_booking_conversions`, gửi qua dispatcher cũ (claim có điều kiện → không gửi trùng khi Cron chạy song song hoặc khách gửi lại). `sending` kẹt >10 phút → `uncertain`, không gửi lại.
+- Cấu hình GA4 sai môi trường/thiếu → không claim, giữ pending.
+- Gắn vào Worker (khi được duyệt deploy): thêm `import { handleScheduled } from './recovery.js'` và trong `export default` thêm `async scheduled(event, env, ctx) { ctx.waitUntil(handleScheduled(env)); }`; thêm Cron Trigger `*/10 * * * *`.
+- Không có Cron thì conversion pending chỉ được phát lại khi khách gửi lại. Mất conversion chỉ ảnh hưởng đo GA4, không mất booking.

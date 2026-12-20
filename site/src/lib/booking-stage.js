@@ -1,5 +1,10 @@
 // Staging form and admin must share the same explicitly configured Worker.
-export const bookingStaging = import.meta.env.PUBLIC_LEAD_PROTOCOL === 'v2';
+const v2Protocol = import.meta.env.PUBLIC_LEAD_PROTOCOL === 'v2';
+// Công tắc bật Booking v2 trên production: cần CẢ HAI biến lúc build (PUBLIC_LEAD_PROTOCOL=v2 và PUBLIC_BOOKING_V2_PRODUCTION=1).
+// Mặc định TẮT: build thường vẫn là v1. Tắt lại = build lại không có hai biến này (hoặc revert commit).
+// Worker production phải bật BOOKING_V2_ENABLED=1 trước; nếu chưa, form v2 nhận 503 và hiện Gọi/Zalo, không tạo booking.
+export const bookingProductionV2 = v2Protocol && import.meta.env.PUBLIC_BOOKING_V2_PRODUCTION === '1';
+export const bookingStaging = v2Protocol && !bookingProductionV2;
 export const productionBookingOrigin = 'https://site-admin-worker.nvtuan1689.workers.dev';
 const productionHost = new URL(productionBookingOrigin).hostname;
 const localHosts = new Set(['localhost', '127.0.0.1', '[::1]']);

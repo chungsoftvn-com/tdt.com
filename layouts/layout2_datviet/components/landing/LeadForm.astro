@@ -129,10 +129,13 @@ const tel = hotline.replace(/[^\d+]/g, '');
 </div>
 
 <script>
-  import { bookingStaging as bookingV2, bookingStagingEndpoint, productionBookingOrigin } from '@/lib/booking-stage.js';
+  import { bookingStaging, bookingProductionV2, bookingStagingEndpoint, productionBookingOrigin } from '@/lib/booking-stage.js';
 
   const configuredEndpoint = import.meta.env.PUBLIC_LEAD_ENDPOINT as string | undefined;
-  const endpoint = bookingV2
+  const bookingV2 = bookingStaging || bookingProductionV2;
+  const endpoint = bookingProductionV2
+    ? `${productionBookingOrigin}/todaytourist/api/bookings`
+    : bookingStaging
     ? bookingStagingEndpoint?.href
     : configuredEndpoint?.trim() || (import.meta.env.DEV
       ? 'http://localhost:8787/todaytourist/api/bookings'
