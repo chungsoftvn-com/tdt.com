@@ -1,3 +1,5 @@
+import { bookingStaging, bookingStagingEndpoint, productionBookingOrigin } from './booking-stage.js';
+
 /**
  * Cấu hình + helper cho Admin UI.
  * Worker dùng chung (đa site): <site-id>/api/...
@@ -6,14 +8,15 @@
  */
 export const ADMIN_SITE_ID = 'todaytourist';
 
-export const ADMIN_WORKER_ORIGIN = import.meta.env.DEV
-  ? 'http://localhost:8787'
-  : 'https://site-admin-worker.nvtuan1689.workers.dev'; // Worker DÙNG CHUNG cho mọi site
+export const ADMIN_WORKER_ORIGIN = bookingStaging
+  ? bookingStagingEndpoint?.origin
+  : import.meta.env.DEV ? 'http://localhost:8787' : productionBookingOrigin;
 
 /** Repo GitHub mà Worker commit nội dung bài viết (khớp github.owner/repo trong worker/sites.config.json). */
 export const ADMIN_GITHUB_REPO = 'chungsoftvn-com/tdt.com';
 
 export function adminApi(path) {
+  if (!ADMIN_WORKER_ORIGIN) throw new Error('Booking staging Worker endpoint is missing or invalid');
   return `${ADMIN_WORKER_ORIGIN}/${ADMIN_SITE_ID}/api${path}`;
 }
 

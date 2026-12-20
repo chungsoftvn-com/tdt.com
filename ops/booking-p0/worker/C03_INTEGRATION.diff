@@ -1,0 +1,47 @@
+# Điểm chèn vào site-admin-worker – NHÁP BẢN v4a-final, CHƯA ÁP DỤNG, CHƯA DEPLOY (03/12/2026 18:4x)
+#
+# PHIÊN BẢN ĐANG CHẠY: Active 955000b0 (100% traffic, 27/10/2026 07:49 UTC, chỉ đổi secret; mã = fc3bcc88).
+# MÃ index.js: CHƯA ĐỐI CHIẾU. Kiểm 18:1x ngày 03/12: ~/Downloads/site-admin-worker-index.js CHƯA CÓ.
+#   → Hunk dưới đây KHÔNG gắn số dòng, không giả định tên biến của mã thật. Chỉ mô tả 3 điểm
+#     tiếp xúc bắt buộc; vị trí chính xác căn lại khi có index.js.
+#   Cách mở: anh Văn mở Edit code của site-admin-worker → chép toàn bộ index.js →
+#   lưu thành ~/Downloads/site-admin-worker-index.js (Downloads đã cấp quyền đọc cho Claude).
+
+## Điểm tiếp xúc 1 – import (đầu file)
++import { maybeHandleBookingV2 } from './booking-v2.js';   // booking-v2.js tự import lead-dispatch.js + config.js
+
+## Điểm tiếp xúc 2 – đầu nhánh POST bookings, NGAY SAU khi parse JSON, TRƯỚC mọi kiểm tra/ghi của luồng cũ
++    const v2 = await maybeHandleBookingV2(body, { env, siteId, ctx });
++    if (v2) {
++      return new Response(JSON.stringify(v2.body), {
++        status: v2.status,
++        headers: { ...<headers CORS hiện có>, 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
++      });
++    }
+     // v2 === null → luồng cũ giữ nguyên (kiểm name+phone → createBooking …)
+#
+# Quy tắc định tuyến bản 4 (routeBooking xét request_id TRƯỚC, cờ SAU):
+#   body KHÔNG có khóa request_id                   → null → luồng cũ (không phụ thuộc cờ)
+#   body CÓ khóa request_id + sai UUID (cờ bật/tắt) → 400 invalid_request_id (kiểm TRƯỚC cờ)
+#   body CÓ khóa request_id hợp lệ + cờ tắt         → 503 booking_v2_disabled (KHÔNG luồng cũ, KHÔNG ghi)
+#   body CÓ khóa request_id + cờ bật + thiếu RPC    → 503 backend_unavailable
+#   → Không có đường nào để yêu cầu của LeadForm v2 đi vào createBooking() cũ, kể cả khi rollback cờ.
+# Dispatcher: maybeHandleBookingV2 tự gọi cho cả 201 và 200 replay khi đủ điều kiện đo, qua ctx.waitUntil.
+#   ctx.waitUntil không có → không claim (giữ pending), trả phản hồi bình thường.
+
+## Điểm tiếp xúc 3 – truyền ctx
+#   export default { async fetch(request, env, ctx) { … } } phải truyền ctx xuống tới chỗ gọi ở điểm 2.
+#   Nếu mã thật chưa truyền ctx thì chỉ thêm tham số, không đổi logic khác.
+
+# Biến môi trường (Settings → Variables; secret dùng lại SUPABASE_URL/SUPABASE_SERVICE_ROLE_KEY hiện có, KHÔNG đổi):
+#   (bản 4a) Mọi giá trị được TRIM; rỗng / chỉ khoảng trắng / không phải chuỗi = THIẾU cấu hình.
+#   BOOKING_V2_ENABLED = 0                          chỉ đúng '1' (sau trim) mới bật; mặc định TẮT
+#   BOOKING_V2_RPC     = <tên hàm Work bổ sung>     bắt buộc, dạng ^[a-z_][a-z0-9_]*$; thiếu/sai → 503, KHÔNG luồng cũ
+#   BOOKING_V2_SCHEMA  = todaytourist_booking_p0    bắt buộc (không còn giá trị mặc định ngầm); thiếu/sai → 503; dispatcher không claim
+#   GA4_MEASUREMENT_ID, GA4_API_SECRET              chưa có → conversion ghi 'skipped', không gửi GA4
+# Thứ tự bật an toàn: (1) Work chạy migration + RPC ở staging → (2) đặt BOOKING_V2_RPC → (3) mới bật BOOKING_V2_ENABLED=1.
+# Rollback:
+#   - Tắt cờ BOOKING_V2_ENABLED=0 khi LeadForm v2 CÒN chạy → khách nhận 503 (form hiện lỗi + Gọi/Zalo), không tạo booking trùng.
+#     Muốn khách gửi được lại qua luồng cũ thì Work phải rollback LeadForm v2 (form không còn gửi request_id) TRƯỚC hoặc CÙNG lúc.
+#   - Deployments → 955000b0: Worker cũ không biết request_id → booking qua luồng cũ, KHÔNG chống trùng. Chỉ làm khi LeadForm v2 đã gỡ.
+#   - Không xóa requests/conversions/bookings.

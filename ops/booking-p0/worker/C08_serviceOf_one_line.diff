@@ -1,0 +1,11 @@
+--- out/index.staging.before.js	2026-12-20 20:52:58.541729258 +0700
++++ out/index.staging.js	2026-12-20 20:52:58.582088269 +0700
+@@ -1759,7 +1759,7 @@
+     }
+     return { status: r.status, body: r.body, dispatch, job };
+   }
+-  var serviceOf = (body) => String(body.loai_tour || body.tour_slug || "chua-ro").slice(0, 60);
++  var serviceOf = (body) => String(body.service || body.loai_tour || body.tour_slug || "chua-ro").slice(0, 60);
+   return __toCommonJS(entry_exports);
+ })();
+ 
