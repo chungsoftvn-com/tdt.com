@@ -70,6 +70,7 @@ function renderBody(body: string): string {
   type="article"
   publishedTime={item.published_at}
   jsonLd={[newsLd(lang, item)]}
+  mobileContactBar={!String(item.category || '').startsWith('Vé máy bay')}
 >
   <!-- Hero -->
   <section class="bg-ink px-5 py-16 text-sand sm:py-20">
