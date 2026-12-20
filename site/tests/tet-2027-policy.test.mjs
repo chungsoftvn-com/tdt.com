@@ -35,3 +35,35 @@ test('Côn Đảo và Bảo Lộc: trẻ em 75%', () => {
     assert.ok(!raw.includes('tuổi – 80%') && !raw.includes('mua 80%'), `${slug}: còn 80%`);
   }
 });
+
+test('Mốc hủy theo giờ: liên tục, không chồng lấn, không khoảng trống', () => {
+  const tiers = [...policy.cancel_tiers].sort((a, b) => b.min_hours - a.min_hours);
+  assert.equal(tiers.at(-1).min_hours, 0, 'phải phủ đến 0 giờ');
+  assert.equal(tiers[0].max_hours, null, 'mốc cao nhất không giới hạn trên');
+  for (let i = 1; i < tiers.length; i++) {
+    assert.equal(tiers[i].max_hours, tiers[i - 1].min_hours, `khoảng trống/chồng lấn tại ${tiers[i].min_hours} giờ`);
+  }
+  assert.deepEqual(tiers.map((t) => t.min_hours), [240, 96, 48, 24, 0]);
+  assert.deepEqual(tiers.map((t) => t.pct), [30, 50, 70, 70, 100]);
+  // Mốc đổi ngày khớp mốc hủy: 10 ngày = 240 giờ, 20 ngày = 480 giờ
+  assert.equal(policy.change_date_fee_hours, tiers[0].min_hours);
+  assert.equal(policy.change_date_free_hours, 2 * policy.change_date_fee_hours);
+  // Câu chữ "Hủy tour" sinh đúng từ dữ liệu mốc
+  const expected = '<strong>Hủy tour:</strong> ' + policy.cancel_tiers.map((t) => `${t.label} – ${t.pct}%`).join('; ') + '.';
+  assert.ok(policy.policy_items.includes(expected));
+  const text = policy.policy_items.join(' ');
+  for (const k of ['từ 20 ngày trở lên', 'từ 10 đến dưới 20 ngày', 'dưới 10 ngày', 'quá 30 phút', 'vé máy bay đã xuất', '1 ngày = 24 giờ']) {
+    assert.ok(text.includes(k), `thiếu: ${k}`);
+  }
+  assert.ok(!/\d+–\d+ ngày|trước 10 ngày/.test(text), 'còn cách ghi mốc theo ngày cũ');
+});
+
+test('HTML nguồn của 12 tour và Hub giống hệt nhau về khối chính sách', () => {
+  const blocks = (f) => {
+    const d = JSON.parse(read(f));
+    const i = d.content.findIndex((b) => b.text === policy.policy_heading || b.text === policy.hub.policy_h2);
+    return JSON.stringify(d.content[i + 1].items.filter((x) => policy.policy_items.includes(x)));
+  };
+  const ref = blocks('tour-tet-2027.json');
+  for (const slug of policy.slugs) assert.equal(blocks(`tours/${slug}.json`), ref, slug);
+});
