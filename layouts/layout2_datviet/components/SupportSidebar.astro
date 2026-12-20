@@ -122,7 +122,8 @@ const fabTitle = lang === 'vi' ? 'Gọi tư vấn / đặt tour' : 'Call for adv
     transform: translate(calc(100% + 4.5rem), -50%);
     z-index: 80;
     width: min(19rem, calc(100vw - 4.75rem));
-    max-height: min(70vh, calc(100dvh - 2rem));
+    max-height: calc(100vh - 2rem); /* đủ chỗ cho cả 5 đầu mối kể cả màn hình thấp */
+    max-height: calc(100dvh - 2rem);
     overflow-y: auto;
     overscroll-behavior: contain;
     visibility: hidden;
