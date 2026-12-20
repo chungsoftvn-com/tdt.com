@@ -117,21 +117,27 @@ const fabTitle = lang === 'vi' ? 'Gọi tư vấn / đặt tour' : 'Call for adv
   }
   .dv-support-panel {
     position: fixed;
-    right: 0;
+    right: 4rem; /* chừa chỗ cho nút điện thoại: mở khung không che mất nút mở/đóng */
     top: 50%;
-    transform: translate(105%, -50%);
-    z-index: 70;
-    width: min(19rem, 88vw);
-    max-height: 70vh;
+    transform: translate(calc(100% + 4.5rem), -50%);
+    z-index: 80;
+    width: min(19rem, calc(100vw - 4.75rem));
+    max-height: min(70vh, calc(100dvh - 2rem));
     overflow-y: auto;
+    overscroll-behavior: contain;
+    visibility: hidden;
     background: #fff;
-    border-radius: 12px 0 0 12px;
+    border-radius: 12px;
     box-shadow: var(--shadow-lift-2);
     padding: 0.9rem 1rem 1rem;
-    transition: transform 0.28s ease;
+    transition:
+      transform 0.28s ease,
+      visibility 0s linear 0.28s;
   }
   .dv-support[data-open='true'] .dv-support-panel {
     transform: translate(0, -50%);
+    visibility: visible;
+    transition-delay: 0s;
   }
   .dv-support-head {
     display: flex;
@@ -214,5 +220,8 @@ const fabTitle = lang === 'vi' ? 'Gọi tư vấn / đặt tour' : 'Call for adv
   closeBtn?.addEventListener('click', () => setOpen(false));
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') setOpen(false);
+  });
+  document.addEventListener('click', (e) => {
+    if (root?.getAttribute('data-open') === 'true' && e.target instanceof Node && !root.contains(e.target)) setOpen(false);
   });
 </script>
