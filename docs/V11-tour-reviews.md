@@ -1,6 +1,6 @@
 # V11 – Đánh giá sao từng tour
 
-Ngày triển khai: 28/10/2026. Anh Văn xác nhận hiện chỉ có đánh giá Google Maps.
+Ngày triển khai: 28/10/2026. BGĐ xác nhận hiện chỉ có đánh giá Google Maps.
 
 ## Hành vi
 
