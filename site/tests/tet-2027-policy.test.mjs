@@ -74,3 +74,15 @@ test('Giá thấp nhất luôn ghi "từ" ở dòng giá tham khảo', () => {
     assert.ok(!/[Gg]iá tham khảo:?(<\/strong>)? \d/.test(read(f)), `${f}: "giá tham khảo" thiếu chữ từ`);
   }
 });
+
+test('Câu liên hệ thống nhất, không còn "xác nhận chỗ"/"kiểm tra chỗ"', () => {
+  const files = ['tour-tet-2027.json', ...policy.slugs.map((s) => `tours/${s}.json`)];
+  for (const f of files) {
+    const raw = read(f);
+    assert.ok(!/xác nhận chỗ|kiểm tra chỗ|còn chỗ|giữ chỗ/i.test(raw), `${f}: còn câu nói về chỗ`);
+    assert.ok(raw.includes(policy.contact_sentence), `${f}: thiếu câu liên hệ chuẩn`);
+    assert.ok(raw.includes('0902 898 726') && raw.includes('0913 787 647'), `${f}: thiếu Zalo/Hotline`);
+  }
+  const comp = fs.readFileSync(path.join(dir, '../../site/src/features/contact/BookingContact.astro'), 'utf8');
+  assert.ok(/tet\s*\?/.test(comp), 'BookingContact thiếu nhánh Tết');
+});

@@ -14,6 +14,8 @@ const rules = [
   [/\b([Xx])e đời mới/g, '$1e du lịch'],
   [/ đời mới(, chất lượng cao)?/g, ''],
   [/xác nhận chỗ trước khi đăng ký/g, 'xác nhận lịch khởi hành trước khi đăng ký'],
+  [/TodayTourist gửi chương trình chi tiết \(PDF\) và xác nhận (chỗ|lịch khởi hành trước khi đăng ký)\./g,
+    () => `TodayTourist gửi chương trình chi tiết (PDF), ${policy.contact_sentence}`],
   [/Giá tham khảo (?=\d)/g, 'Giá tham khảo từ '],
   [/giá tham khảo (?=\d)/g, 'giá tham khảo từ '],
   [/Giá tham khảo:<\/strong> (?=\d)/g, 'Giá tham khảo:</strong> Từ '],
