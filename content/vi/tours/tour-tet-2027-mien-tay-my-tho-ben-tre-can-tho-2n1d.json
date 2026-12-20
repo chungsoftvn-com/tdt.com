@@ -31,7 +31,7 @@
     },
     {
       "type": "p",
-      "text": "🚌 <strong>Phương tiện:</strong> Xe du lịch đời mới, máy lạnh."
+      "text": "🚌 <strong>Phương tiện:</strong> Xe du lịch, máy lạnh."
     },
     {
       "type": "p",
@@ -141,7 +141,7 @@
     {
       "type": "list",
       "items": [
-        "<strong>Vận chuyển:</strong> Xe du lịch đời mới 16, 29 hoặc 45 chỗ, máy lạnh; tàu tham quan trên sông (có trang bị áo phao).",
+        "<strong>Vận chuyển:</strong> Xe du lịch 16, 29 hoặc 45 chỗ, máy lạnh; tàu tham quan trên sông (có trang bị áo phao).",
         "<strong>Lưu trú:</strong> 01 đêm khách sạn tại Cần Thơ (2 hoặc 3 khách/phòng). • Khách sạn 3 sao: Phương Nga, Sài Gòn Cần Thơ, Holiday… hoặc tương đương. • Khách sạn 4 sao: Holiday One, Ninh Kiều, West, Fortuneland, Vạn Phát… hoặc tương đương.",
         "<strong>Ăn uống:</strong> 01 bữa sáng; 03 bữa chính (trong đó 01 bữa tối trên du thuyền), set menu 4–5 món, tiêu chuẩn 120.000đ – 150.000đ/suất.",
         "<strong>Vé tham quan:</strong> Ngày 1: trại ong, kẹo dừa, trái cây, đờn ca tài tử, xe ngựa, xuồng ba lá, vé Cồn Phụng. Ngày 2: chợ nổi Cái Răng, lò hủ tiếu, Thiền viện Trúc Lâm, vé cổng Mỹ Khánh.",
@@ -183,9 +183,22 @@
     {
       "type": "list",
       "items": [
-        "<strong>Thanh toán:</strong> đặt cọc 30% khi đăng ký, phần còn lại thanh toán trực tiếp cho HDV trên xe.",
+        "<strong>Đặt cọc:</strong> 30% theo chính sách bán hàng TodayTourist. Phần còn lại thực hiện theo xác nhận đặt tour/hợp đồng.",
         "Mang theo CCCD/hộ chiếu bản chính; trẻ em dưới 14 tuổi mang giấy khai sinh.",
         "Phụ thu phòng đơn: 350.000đ (khách sạn 3 sao), 500.000đ (khách sạn 4 sao)."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "🔄 CHÍNH SÁCH ĐỔI/HỦY TOUR"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Đổi ngày:</strong> trước ngày khởi hành 20 ngày – miễn phí, chỉ đổi một lần, tùy tình trạng dịch vụ tại thời điểm đổi.",
+        "<strong>Hủy tour:</strong> trước 10 ngày – 30%; trước 4–9 ngày – 50%; trước 2–3 ngày – 70%; trong vòng 24 giờ hoặc không tham gia – 100%.",
+        "<strong>Cách tính:</strong> mốc thời gian tính từ lúc TodayTourist nhận được thông báo hủy/đổi đến giờ khởi hành; mức phí tính theo tỷ lệ % trên giá tour đã xác nhận.",
+        "<strong>Tour ghép đoàn:</strong> nếu không đủ số khách tối thiểu để khởi hành, TodayTourist thông báo phương án đổi ngày hoặc hoàn tiền theo xác nhận với khách."
       ]
     },
     {
@@ -206,7 +219,7 @@
     },
     {
       "type": "p",
-      "text": "Khởi hành: Sáng mùng 2, 3, 4 Tết (07–09/02/2027). Phương tiện: Xe du lịch đời mới, máy lạnh."
+      "text": "Khởi hành: Sáng mùng 2, 3, 4 Tết (07–09/02/2027). Phương tiện: Xe du lịch, máy lạnh."
     },
     {
       "type": "p",
@@ -222,7 +235,7 @@
     },
     {
       "type": "p",
-      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ trước khi đăng ký."
+      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận lịch khởi hành trước khi đăng ký."
     },
     {
       "type": "h3",

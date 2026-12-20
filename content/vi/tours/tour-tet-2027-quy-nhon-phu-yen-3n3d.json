@@ -217,9 +217,22 @@
     {
       "type": "list",
       "items": [
-        "<strong>Thanh toán:</strong> đặt cọc 30% khi đăng ký, phần còn lại thanh toán trực tiếp cho HDV trên xe.",
+        "<strong>Đặt cọc:</strong> 30% theo chính sách bán hàng TodayTourist. Phần còn lại thực hiện theo xác nhận đặt tour/hợp đồng.",
         "Mang theo CCCD/hộ chiếu bản chính; trẻ em dưới 14 tuổi mang giấy khai sinh.",
         "Phụ thu: giường tầng dưới (xe giường nằm) 100.000đ/giường; phòng đơn 500.000đ (2 sao) / 800.000đ (3 sao); phòng 3 người (khách sạn 2 sao) 300.000đ/phòng."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "🔄 CHÍNH SÁCH ĐỔI/HỦY TOUR"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Đổi ngày:</strong> trước ngày khởi hành 20 ngày – miễn phí, chỉ đổi một lần, tùy tình trạng dịch vụ tại thời điểm đổi.",
+        "<strong>Hủy tour:</strong> trước 10 ngày – 30%; trước 4–9 ngày – 50%; trước 2–3 ngày – 70%; trong vòng 24 giờ hoặc không tham gia – 100%.",
+        "<strong>Cách tính:</strong> mốc thời gian tính từ lúc TodayTourist nhận được thông báo hủy/đổi đến giờ khởi hành; mức phí tính theo tỷ lệ % trên giá tour đã xác nhận.",
+        "<strong>Tour ghép đoàn:</strong> nếu không đủ số khách tối thiểu để khởi hành, TodayTourist thông báo phương án đổi ngày hoặc hoàn tiền theo xác nhận với khách."
       ]
     },
     {
@@ -256,7 +269,7 @@
     },
     {
       "type": "p",
-      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ trước khi đăng ký."
+      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận lịch khởi hành trước khi đăng ký."
     },
     {
       "type": "h3",

@@ -1,0 +1,34 @@
+{
+  "_comment": "Bộ chính sách bán tour Tết 2027 dùng chung cho 12 tour + Hub. Chỉnh ở đây rồi chạy: node site/scripts/sync-tet-2027-policy.mjs. Không ghi giá nội bộ/giá nhà cung cấp vào tệp này.",
+  "version": "2026-12-20",
+  "slugs": [
+    "tour-tet-2027-da-lat-3n2d",
+    "tour-tet-2027-phan-thiet-mui-ne-2n1d",
+    "tour-tet-2027-nha-trang-3n3d",
+    "tour-tet-2027-quy-nhon-phu-yen-3n3d",
+    "tour-tet-2027-mang-den-pleiku-buon-ma-thuot-3n3d",
+    "tour-tet-2027-phu-quoc-3n3d",
+    "tour-tet-2027-mien-tay-my-tho-ben-tre-can-tho-2n1d",
+    "tour-tet-2027-chau-doc-vieng-ba-1n1d",
+    "tour-tet-2027-tay-ninh-nui-ba-den-1-ngay",
+    "tour-tet-2027-vung-tau-cong-vien-nuoc-sun-world-1-ngay",
+    "tour-tet-2027-con-dao-2n2d",
+    "tour-tet-2027-hanh-huong-10-canh-chua-bao-loc-1n1d"
+  ],
+  "deposit_item": "<strong>Đặt cọc:</strong> 30% theo chính sách bán hàng TodayTourist. Phần còn lại thực hiện theo xác nhận đặt tour/hợp đồng.",
+  "policy_heading": "🔄 CHÍNH SÁCH ĐỔI/HỦY TOUR",
+  "policy_items": [
+    "<strong>Đổi ngày:</strong> trước ngày khởi hành 20 ngày – miễn phí, chỉ đổi một lần, tùy tình trạng dịch vụ tại thời điểm đổi.",
+    "<strong>Hủy tour:</strong> trước 10 ngày – 30%; trước 4–9 ngày – 50%; trước 2–3 ngày – 70%; trong vòng 24 giờ hoặc không tham gia – 100%.",
+    "<strong>Cách tính:</strong> mốc thời gian tính từ lúc TodayTourist nhận được thông báo hủy/đổi đến giờ khởi hành; mức phí tính theo tỷ lệ % trên giá tour đã xác nhận.",
+    "<strong>Tour ghép đoàn:</strong> nếu không đủ số khách tối thiểu để khởi hành, TodayTourist thông báo phương án đổi ngày hoặc hoàn tiền theo xác nhận với khách."
+  ],
+  "child_pct_override": { "tour-tet-2027-con-dao-2n2d": [80, 75], "tour-tet-2027-hanh-huong-10-canh-chua-bao-loc-1n1d": [80, 75] },
+  "hub": {
+    "cta_label": "Nhận báo giá tour Tết 2027",
+    "cta_text": "Hãy gửi số lượng người lớn, trẻ em, ngày đi dự kiến và điểm đến mong muốn. TodayTourist sẽ kiểm tra lịch khởi hành và tư vấn chi phí phù hợp.",
+    "cta_primary": "XEM LỊCH KHỞI HÀNH & BÁO GIÁ",
+    "policy_h2": "Chính sách đặt cọc, đổi/hủy tour Tết",
+    "price_note": "Giá chưa bao gồm VAT. Giá thấp nhất mỗi tour ghi “từ”; giá chính xác theo ngày khởi hành và hạng khách sạn ghi tại từng trang tour."
+  }
+}

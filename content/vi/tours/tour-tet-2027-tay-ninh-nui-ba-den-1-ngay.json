@@ -19,7 +19,7 @@
   "content": [
     {
       "type": "p",
-      "text": "Du xuân Tây Ninh – Núi Bà Đen 1 ngày, khởi hành từ mùng 1 đến mùng 15 Tết Đinh Mùi 2027. Hành trình kết hợp viếng Chùa Gò Kén, tham quan Tòa Thánh Tây Ninh, trải nghiệm cáp treo Vân Sơn lên đỉnh núi và thưởng thức buffet Năm Châu giữa không gian mây trời. Xe du lịch đời mới, HDV suốt tuyến, giá tham khảo từ 1.250.000đ/khách."
+      "text": "Du xuân Tây Ninh – Núi Bà Đen 1 ngày, khởi hành từ mùng 1 đến mùng 15 Tết Đinh Mùi 2027. Hành trình kết hợp viếng Chùa Gò Kén, tham quan Tòa Thánh Tây Ninh, trải nghiệm cáp treo Vân Sơn lên đỉnh núi và thưởng thức buffet Năm Châu giữa không gian mây trời. Xe du lịch, HDV suốt tuyến, giá tham khảo từ 1.250.000đ/khách."
     },
     {
       "type": "h3",
@@ -97,7 +97,7 @@
     {
       "type": "list",
       "items": [
-        "<strong>Vận chuyển:</strong> Xe du lịch ghế ngả 16, 29 hoặc 45 chỗ đời mới, chất lượng cao.",
+        "<strong>Vận chuyển:</strong> Xe du lịch ghế ngả 16, 29 hoặc 45 chỗ.",
         "<strong>Ăn uống:</strong> 01 bữa sáng (01 tô + 01 ly); 01 bữa trưa buffet tại nhà hàng Năm Châu – Đỉnh Vân Sơn.",
         "<strong>Vé tham quan:</strong> Vé vào cổng các điểm theo chương trình; vé cáp treo khứ hồi tuyến Vân Sơn.",
         "<strong>Hướng dẫn viên:</strong> HDV tiếng Việt vui vẻ, nhiệt tình, nhiều kinh nghiệm, phục vụ suốt tuyến.",
@@ -137,9 +137,22 @@
     {
       "type": "list",
       "items": [
-        "<strong>Thanh toán:</strong> đặt cọc 30% khi đăng ký, phần còn lại thanh toán trực tiếp cho HDV trên xe.",
+        "<strong>Đặt cọc:</strong> 30% theo chính sách bán hàng TodayTourist. Phần còn lại thực hiện theo xác nhận đặt tour/hợp đồng.",
         "Mang theo CCCD/hộ chiếu bản chính; trẻ em dưới 14 tuổi mang giấy khai sinh.",
         "Vào chùa, Tòa Thánh vui lòng mặc trang phục lịch sự, kín đáo."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "🔄 CHÍNH SÁCH ĐỔI/HỦY TOUR"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Đổi ngày:</strong> trước ngày khởi hành 20 ngày – miễn phí, chỉ đổi một lần, tùy tình trạng dịch vụ tại thời điểm đổi.",
+        "<strong>Hủy tour:</strong> trước 10 ngày – 30%; trước 4–9 ngày – 50%; trước 2–3 ngày – 70%; trong vòng 24 giờ hoặc không tham gia – 100%.",
+        "<strong>Cách tính:</strong> mốc thời gian tính từ lúc TodayTourist nhận được thông báo hủy/đổi đến giờ khởi hành; mức phí tính theo tỷ lệ % trên giá tour đã xác nhận.",
+        "<strong>Tour ghép đoàn:</strong> nếu không đủ số khách tối thiểu để khởi hành, TodayTourist thông báo phương án đổi ngày hoặc hoàn tiền theo xác nhận với khách."
       ]
     },
     {
@@ -176,7 +189,7 @@
     },
     {
       "type": "p",
-      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận chỗ trước khi đăng ký."
+      "text": "Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647. TodayTourist gửi chương trình chi tiết (PDF) và xác nhận lịch khởi hành trước khi đăng ký."
     },
     {
       "type": "h3",
