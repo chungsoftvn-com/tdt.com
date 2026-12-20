@@ -39,6 +39,14 @@ interface Props {
   successText?: string;
   hotline?: string;
   zaloUrl?: string;
+  /** V307-C15: ô "Tên đơn vị" (form doanh nghiệp). Để trống = không hiện, form cũ giữ nguyên. */
+  companyLabel?: string;
+  /** V307-C15: ô chữ "Thời gian dự kiến" thay cho 2 ô ngày (khách chưa chốt ngày cụ thể). */
+  timeHintLabel?: string;
+  timeHintPlaceholder?: string;
+  showPickup?: boolean;
+  showRoute?: boolean;
+  notePlaceholder?: string;
 }
 const {
   service,
@@ -58,6 +66,12 @@ const {
   successText = 'Đã nhận yêu cầu. TodayTourist sẽ liên hệ lại theo số điện thoại anh/chị để lại.',
   hotline = '',
   zaloUrl = '',
+  companyLabel = '',
+  timeHintLabel = '',
+  timeHintPlaceholder = 'VD: cuối tháng 3/2027, chưa chốt ngày',
+  showPickup = true,
+  showRoute = true,
+  notePlaceholder = 'Giờ đón, hành lý, số ngày dùng xe, cần xuất hóa đơn…',
 } = Astro.props;
 const field = 'w-full rounded-xl border border-ink/15 bg-white px-3 py-3 text-base text-ink outline-none focus:border-sea focus:ring-2 focus:ring-sea/20';
 const lab = 'mb-1 block text-sm font-medium text-ink';
@@ -75,6 +89,12 @@ const tel = hotline.replace(/[^\d+]/g, '');
     data-service-name={serviceName}
     data-success={successText}
   >
+    {companyLabel && (
+      <div class="sm:col-span-2">
+        <label class={lab} for={`lf-company-${service}`}>{companyLabel}</label>
+        <input id={`lf-company-${service}`} name="company" type="text" autocomplete="organization" maxlength="160" class={field} />
+      </div>
+    )}
     <div class="sm:col-span-2">
       <label class={lab} for={`lf-name-${service}`}>Họ tên người liên hệ <span class="text-red-600">*</span></label>
       <input id={`lf-name-${service}`} name="name" type="text" autocomplete="name" required maxlength="80" class={field} />
@@ -91,29 +111,42 @@ const tel = hotline.replace(/[^\d+]/g, '');
         </select>
       </div>
     )}
-    <div>
-      <label class={lab} for={`lf-pickup-${service}`}>{pickupLabel}</label>
-      <input id={`lf-pickup-${service}`} name="pickup" type="text" maxlength="160" placeholder={pickupPlaceholder} class={field} />
-    </div>
-    <div>
-      <label class={lab} for={`lf-route-${service}`}>{routeLabel}</label>
-      <input id={`lf-route-${service}`} name="route" type="text" maxlength="200" placeholder={routePlaceholder} class={field} />
-    </div>
-    <div>
-      <label class={lab} for={`lf-from-${service}`}>Ngày đi</label>
-      <input id={`lf-from-${service}`} name="date_from" type="date" class={field} />
-    </div>
-    <div>
-      <label class={lab} for={`lf-to-${service}`}>Ngày về</label>
-      <input id={`lf-to-${service}`} name="date_to" type="date" class={field} />
-    </div>
+    {showPickup && (
+      <div>
+        <label class={lab} for={`lf-pickup-${service}`}>{pickupLabel}</label>
+        <input id={`lf-pickup-${service}`} name="pickup" type="text" maxlength="160" placeholder={pickupPlaceholder} class={field} />
+      </div>
+    )}
+    {showRoute && (
+      <div>
+        <label class={lab} for={`lf-route-${service}`}>{routeLabel}</label>
+        <input id={`lf-route-${service}`} name="route" type="text" maxlength="200" placeholder={routePlaceholder} class={field} />
+      </div>
+    )}
+    {timeHintLabel ? (
+      <div class="sm:col-span-2">
+        <label class={lab} for={`lf-time-${service}`}>{timeHintLabel}</label>
+        <input id={`lf-time-${service}`} name="time_hint" type="text" maxlength="120" placeholder={timeHintPlaceholder} class={field} />
+      </div>
+    ) : (
+      <>
+        <div>
+          <label class={lab} for={`lf-from-${service}`}>Ngày đi</label>
+          <input id={`lf-from-${service}`} name="date_from" type="date" class={field} />
+        </div>
+        <div>
+          <label class={lab} for={`lf-to-${service}`}>Ngày về</label>
+          <input id={`lf-to-${service}`} name="date_to" type="date" class={field} />
+        </div>
+      </>
+    )}
     <div class="sm:col-span-2">
       <label class={lab} for={`lf-people-${service}`}>{peopleLabel}</label>
       <input id={`lf-people-${service}`} name="people" type="number" inputmode="numeric" min="1" max="2000" class={field} />
     </div>
     <div class="sm:col-span-2">
       <label class={lab} for={`lf-note-${service}`}>Ghi chú (không bắt buộc)</label>
-      <textarea id={`lf-note-${service}`} name="note" rows="3" maxlength="1000" placeholder="Giờ đón, hành lý, số ngày dùng xe, cần xuất hóa đơn…" class={`${field} resize-y`}></textarea>
+      <textarea id={`lf-note-${service}`} name="note" rows="3" maxlength="1000" placeholder={notePlaceholder} class={`${field} resize-y`}></textarea>
     </div>
     {/* Bẫy bot: người thật không thấy ô này. */}
     <div class="hidden" aria-hidden="true">
@@ -260,7 +293,11 @@ const tel = hotline.replace(/[^\d+]/g, '');
 
       const attr = attribution();
       const attrText = Object.entries(attr).filter(([k]) => k !== 'referrer').map(([k, val]) => `${k}=${val}`).join(' · ');
+      // V307-C15: form doanh nghiệp ghi Tên đơn vị + Thời gian dự kiến vào ghi chú (schema Booking v1 không có cột riêng).
+      // Form cũ không có 2 ô này nên 2 dòng rỗng bị lọc, nội dung gửi đi không đổi.
       const note = [
+        v('company') ? `Đơn vị: ${v('company')}` : '',
+        v('time_hint') ? `Thời gian dự kiến: ${v('time_hint')}` : '',
         v('note'),
         `— Mã yêu cầu: ${leadId}`,
         `Dịch vụ: ${serviceName}${optionName ? ' – ' + optionName : ''}`,
