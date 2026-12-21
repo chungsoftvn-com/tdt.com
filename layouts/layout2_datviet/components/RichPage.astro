@@ -10,6 +10,7 @@ import { ZALO_LABEL, ZALO_URL, HOTLINE_LABEL, HOTLINE_URL } from '@/lib/december
 import BaseLayout from './BaseLayout.astro';
 import PageHero from './PageHero.astro';
 import RichContent from './RichContent.astro';
+import LeadForm from './landing/LeadForm.astro';
 
 interface Props {
   lang: string;
@@ -23,6 +24,22 @@ const content = Array.isArray(t.content) ? t.content : [];
 // nút đầu tiên nằm ở khoảng 35% trang). Zalo đứng trước Hotline theo quy chuẩn.
 const B2B_HERO_CTA = new Set(['to-chuc-team-building', 'to-chuc-gala-dinner', 'tour-hoc-sinh']);
 const showHeroCta = lang === 'vi' && B2B_HERO_CTA.has(page);
+// V307-C15: form báo giá doanh nghiệp ngắn, gửi về Booking v1 hiện có qua LeadForm (không cần Worker mới).
+// Nhu cầu của chính trang đứng đầu danh sách để khách khỏi phải chọn lại.
+const B2B_NEEDS = [
+  { id: 'tour-cong-ty', name: 'Tour du lịch công ty' },
+  { id: 'team-building', name: 'Team Building' },
+  { id: 'gala-dinner', name: 'Gala Dinner' },
+  { id: 'tour-hoc-sinh', name: 'Tour học sinh – trường học' },
+  { id: 'thue-xe-doan', name: 'Thuê xe đưa đón đoàn' },
+  { id: 'khac', name: 'Nhu cầu khác' },
+];
+const OWN_NEED: Record<string, string> = {
+  'to-chuc-team-building': 'team-building',
+  'to-chuc-gala-dinner': 'gala-dinner',
+  'tour-hoc-sinh': 'tour-hoc-sinh',
+};
+const b2bNeeds = [...B2B_NEEDS].sort((a, b) => Number(b.id === OWN_NEED[page]) - Number(a.id === OWN_NEED[page]));
 ---
 
 <BaseLayout lang={lang} title={t.title}>
@@ -31,6 +48,7 @@ const showHeroCta = lang === 'vi' && B2B_HERO_CTA.has(page);
       <div class="mt-6 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
         <a href={ZALO_URL} data-cta="hero" target="_blank" rel="noopener" class="inline-flex min-h-12 items-center justify-center rounded-full bg-[#0054cc] px-6 py-3 text-sm font-bold text-white transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97]">{ZALO_LABEL}</a>
         <a href={HOTLINE_URL} data-cta="hero" class="inline-flex min-h-12 items-center justify-center rounded-full border-2 border-sea-deep bg-white px-6 py-3 text-sm font-bold text-sea-deep transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97]">{HOTLINE_LABEL}</a>
+        <a href="#bao-gia-doanh-nghiep" data-cta="hero" class="inline-flex min-h-12 items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-bold text-white transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97]">Nhận báo giá doanh nghiệp</a>
       </div>
     )}
   </PageHero>
@@ -40,4 +58,32 @@ const showHeroCta = lang === 'vi' && B2B_HERO_CTA.has(page);
       <RichContent content={content} />
     </div>
   </section>
+
+  {showHeroCta && (
+    <section id="bao-gia-doanh-nghiep" class="scroll-mt-24 px-5 pb-14 sm:pb-16">
+      <div class="mx-auto max-w-3xl">
+        <LeadForm
+          service="doanh-nghiep"
+          serviceName="Khách doanh nghiệp"
+          title="Nhận báo giá cho doanh nghiệp"
+          titleTag="p"
+          intro="Chỉ bắt buộc người liên hệ và số điện thoại / Zalo. Các ô khác giúp báo giá sát hơn, chưa rõ thì để trống."
+          companyLabel="Tên đơn vị (công ty, trường, cơ quan)"
+          optionLabel="Nhu cầu"
+          options={b2bNeeds}
+          peopleLabel="Số lượng khách dự kiến"
+          timeHintLabel="Thời gian dự kiến"
+          showPickup={false}
+          showRoute={false}
+          notePlaceholder="Điểm đón, điểm đến mong muốn, ngân sách, cần xuất hóa đơn VAT…"
+          submitLabel="Gửi yêu cầu báo giá"
+          privacyText="TodayTourist chỉ dùng thông tin này để liên hệ, tư vấn và báo giá theo yêu cầu của đơn vị."
+          privacyUrl="/vi/chinh-sach-bao-mat/"
+          successText="Đã nhận yêu cầu. TodayTourist sẽ liên hệ lại theo số điện thoại anh/chị để lại."
+          hotline="0913 787 647"
+          zaloUrl={ZALO_URL}
+        />
+      </div>
+    </section>
+  )}
 </BaseLayout>
