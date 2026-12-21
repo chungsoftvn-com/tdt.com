@@ -47,6 +47,8 @@ interface Props {
   showPickup?: boolean;
   showRoute?: boolean;
   notePlaceholder?: string;
+  /** V308-B4: 'p' để tiêu đề form không thành thẻ tiêu đề (trang đang khóa SEO). Mặc định 'h2' như cũ. */
+  titleTag?: 'h2' | 'p';
 }
 const {
   service,
@@ -72,6 +74,7 @@ const {
   showPickup = true,
   showRoute = true,
   notePlaceholder = 'Giờ đón, hành lý, số ngày dùng xe, cần xuất hóa đơn…',
+  titleTag = 'h2',
 } = Astro.props;
 const field = 'w-full rounded-xl border border-ink/15 bg-white px-3 py-3 text-base text-ink outline-none focus:border-sea focus:ring-2 focus:ring-sea/20';
 const lab = 'mb-1 block text-sm font-medium text-ink';
@@ -79,7 +82,9 @@ const tel = hotline.replace(/[^\d+]/g, '');
 ---
 
 <div class="lead-form-wrap rounded-2xl bg-paper p-5 shadow-[var(--shadow-lift-1)] sm:p-8">
-  <h2 class="font-display text-2xl leading-tight text-ink sm:text-3xl">{title}</h2>
+  {titleTag === 'p'
+    ? <p class="font-display text-2xl leading-tight text-ink sm:text-3xl">{title}</p>
+    : <h2 class="font-display text-2xl leading-tight text-ink sm:text-3xl">{title}</h2>}
   {intro && <p class="mt-2 text-sm leading-relaxed text-ink-soft sm:text-base">{intro}</p>}
 
   <form

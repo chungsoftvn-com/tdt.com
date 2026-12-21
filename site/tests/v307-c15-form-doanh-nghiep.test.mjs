@@ -44,3 +44,16 @@ test('V308-B: khóa gửi lặp trước bước await đầu tiên', () => {
   const doneBranch = h.slice(h.indexOf('Yêu cầu này đã được gửi'), h.indexOf('Yêu cầu này đã được gửi') + 300);
   assert.match(doneBranch, /inFlight = false;\s*return;/, 'nhánh đã gửi phải mở khóa');
 });
+
+test('V308-B4: tiêu đề form doanh nghiệp không phải thẻ tiêu đề; form thuê xe giữ H2', { skip: !existsSync(built('/vi/to-chuc-team-building/')) && 'chưa build' }, () => {
+  for (const p of ['/vi/to-chuc-team-building/', '/vi/to-chuc-gala-dinner/', '/vi/tour-hoc-sinh/']) {
+    const html = readFileSync(built(p), 'utf8');
+    const sec = html.slice(html.indexOf('id="bao-gia-doanh-nghiep"'));
+    const form = sec.slice(0, sec.indexOf('</form>'));
+    assert.ok(form.includes('Nhận báo giá cho doanh nghiệp'), `${p}: thiếu tiêu đề form`);
+    assert.ok(!/<h[1-6][\s>]/.test(form), `${p}: khối form không được có thẻ tiêu đề`);
+  }
+  const xe = readFileSync(built('/vi/cho-thue-xe/'), 'utf8');
+  const xf = xe.slice(xe.lastIndexOf('<h2', xe.indexOf('data-service="thue-xe"')));
+  assert.ok(xf.startsWith('<h2'), 'form thuê xe giữ tiêu đề H2');
+});
