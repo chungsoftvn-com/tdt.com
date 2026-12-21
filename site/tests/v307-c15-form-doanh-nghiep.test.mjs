@@ -34,3 +34,13 @@ test('bản dựng: 3 trang doanh nghiệp có form ngắn, trang thuê xe giữ
   assert.ok(xe.includes('data-service="thue-xe"') && xe.includes('name="date_from"') && xe.includes('name="pickup"'));
   assert.ok(!xe.includes('name="company"') && !xe.includes('name="time_hint"'));
 });
+
+test('V308-B: khóa gửi lặp trước bước await đầu tiên', () => {
+  const src = readFileSync(join(ROOT, 'layouts/layout2_datviet/components/landing/LeadForm.astro'), 'utf8');
+  const h = src.slice(src.indexOf("form.addEventListener('submit'"));
+  const lock = h.indexOf('inFlight = true');
+  const firstAwait = h.indexOf('await ');
+  assert.ok(lock > 0 && lock < firstAwait, 'inFlight phải bật trước await đầu tiên');
+  const doneBranch = h.slice(h.indexOf('Yêu cầu này đã được gửi'), h.indexOf('Yêu cầu này đã được gửi') + 300);
+  assert.match(doneBranch, /inFlight = false;\s*return;/, 'nhánh đã gửi phải mở khóa');
+});

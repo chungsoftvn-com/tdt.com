@@ -277,6 +277,8 @@ const tel = hotline.replace(/[^\d+]/g, '');
       const optionEl = form.querySelector<HTMLSelectElement>('[name="option"]');
       const optionId = optionEl?.value || '';
       const optionName = optionEl?.selectedOptions[0]?.text || '';
+      // V308-B: khóa ngay trước bước chờ tính mã, để bấm/Enter lặp không tạo thêm yêu cầu.
+      inFlight = true;
       const fp = await fingerprint([service, phoneDigits, optionId, df]);
       const doneKey = `tt_lead_done_${fp}`;
       const pendKey = `tt_lead_pend_${fp}`;
@@ -285,6 +287,7 @@ const tel = hotline.replace(/[^\d+]/g, '');
       const done = store.get(doneKey, localStorage);
       if (done && Date.now() - done.ts < DONE_TTL) {
         show(`Yêu cầu này đã được gửi (mã ${done.id}). TodayTourist sẽ liên hệ lại, anh/chị không cần gửi thêm.`, true);
+        inFlight = false;
         return;
       }
       // Lần thử trước bị lỗi → dùng lại mã cũ để backend có thể gộp trùng.
