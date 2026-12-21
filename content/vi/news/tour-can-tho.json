@@ -1,47 +1,141 @@
 {
   "slug": "tour-can-tho",
-  "title": "Tour Cần Thơ: chọn chợ nổi, miệt vườn và trải nghiệm buổi tối",
+  "title": "Kinh nghiệm du lịch Cần Thơ 2 ngày 1 đêm từ TP. Đồng Nai cho gia đình, doanh nghiệp và đoàn thể",
+  "seo_title": "Kinh nghiệm du lịch Cần Thơ 2 ngày 1 đêm từ TP. Đồng Nai",
   "category": "Tour Miền Tây – Tư vấn đoàn",
   "image": "anh-bia-tour-can-tho-v2.jpg",
-  "summary": "Tour Cần Thơ: chọn chợ nổi, miệt vườn và trải nghiệm buổi tối; bố trí lịch nghỉ và dịch vụ theo nhu cầu gia đình, khách đoàn.",
+  "summary": "Lịch trình Cần Thơ 2 ngày 1 đêm từ TP. Đồng Nai cho gia đình, doanh nghiệp, đoàn thể: cù lao Thới Sơn, du thuyền sông Hậu, chợ nổi Cái Răng.",
+  "quick_answer": {
+    "summary": "Từ TP. Đồng Nai đi Cần Thơ 2 ngày 1 đêm, chương trình mẫu của TodayTourist xuất phát khoảng 05h00. Ngày đầu đi thuyền cù lao Thới Sơn (Tiền Giang), nghe đờn ca tài tử, tối ăn trên du thuyền sông Hậu và nghỉ khách sạn 3 sao tại Cần Thơ. Ngày hai dậy sớm xem chợ nổi Cái Răng, ghé Khu du lịch Mỹ Khánh rồi về. Giờ giấc và dịch vụ được chốt theo ngày đi, số khách và điểm đón.",
+    "links": [
+      {
+        "href": "/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/",
+        "label": "Tour Cần Thơ 2 ngày 1 đêm từ TP. Đồng Nai"
+      },
+      {
+        "href": "/vi/tin-tuc/tour-cho-noi-cai-rang/",
+        "label": "Chợ nổi Cái Răng: chọn giờ đi và thuyền"
+      },
+      {
+        "href": "/vi/tin-tuc/khach-san-can-tho-cho-doan/",
+        "label": "Khách sạn Cần Thơ cho đoàn"
+      }
+    ]
+  },
   "body": "",
   "published_at": "2026-10-19",
   "content": [
     {
       "type": "html",
-      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Tour Cần Thơ có thể là chuyến riêng hoặc một chặng trong hành trình Miền Tây. Chợ nổi, miệt vườn, văn hóa và buổi tối bên sông tạo ra nhiều cách đi khác nhau. Để chọn đúng, nên quyết định muốn nghỉ một đêm hay chỉ ghé, rồi ưu tiên hai đến ba trải nghiệm chính.</span></p></blockquote>"
+      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Cần Thơ 2 ngày 1 đêm là cách đi gọn nhất từ TP. Đồng Nai để vừa xem được chợ nổi Cái Răng lúc sáng sớm, vừa không phải chạy đua với thời gian. Điểm mấu chốt là ngủ lại Cần Thơ: ngày đầu dành cho miệt vườn và buổi tối bên sông Hậu, ngày hai dành trọn buổi sáng cho chợ nổi. Bài này tóm lịch trình thực tế, giờ nào nên dậy và cách chọn phương án cho gia đình, doanh nghiệp hay đoàn thể.</span></p></blockquote>"
     },
     {
       "type": "h2",
-      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Qua đêm để thuận tiện lịch sáng</span></strong>"
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Lịch trình 2 ngày 1 đêm từ TP. Đồng Nai: đi gì, mấy giờ</span></strong>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Nếu muốn đi chợ nổi Cái Răng buổi sớm, lưu trú tại Cần Thơ giúp bớt chặng đường trước giờ lên thuyền. Buổi chiều hôm trước có thể nghỉ hoặc tham quan nhẹ. Đoàn có Gala Dinner nên cân nhắc giờ kết thúc với lịch dậy sáng; không cần vừa tiệc muộn vừa bắt đầu ngày mới quá sớm.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Đây là khung chương trình mẫu của <a href=\"/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/\">tour Cần Thơ 2 ngày 1 đêm</a> do TodayTourist tổ chức. Giờ giấc chỉ là dự kiến và được chốt lại theo ngày đi, số khách và điểm đón.</span>"
     },
     {
-      "type": "html",
-      "html": "<figure> <img src=\"/content/vi/images/pasted-1792406976306-0.jpg\" alt=\"Miền Tây sông nước – TodayTourist\"> </figure>"
+      "type": "list",
+      "items": [
+        "<strong>Ngày 1, buổi sáng:</strong> xe và hướng dẫn viên đón khoảng 05h00 tại điểm tập kết ở TP. Đồng Nai, ăn sáng khu vực Trung Lương. Đoàn xuống thuyền sông Tiền đến cù lao Thới Sơn (Tiền Giang): thưởng thức trà mật ong chanh, nghe đờn ca tài tử, ngồi xuồng ba lá trong rạch dừa nước, ghé vườn trái cây và lò kẹo dừa. Trưa ăn tại nhà hàng miệt vườn.",
+        "<strong>Ngày 1, chiều và tối:</strong> di chuyển về Cần Thơ, nhận phòng khách sạn 3 sao (nếu phòng chưa sẵn sàng, đoàn gửi hành lý và nghỉ ở khu vực chung đến sau 14h). Tối ăn trên du thuyền sông Hậu, sau đó tự do dạo Bến Ninh Kiều và cầu đi bộ.",
+        "<strong>Ngày 2:</strong> sáng sớm xuống thuyền xem chợ nổi Cái Răng; về khách sạn ăn sáng, trả phòng dự kiến 08h30; tham quan Khu du lịch Mỹ Khánh (nhà cổ, vườn trái cây, trò chơi dân gian, biểu diễn truyền thống); ăn trưa tại khu du lịch rồi về, dừng mua đặc sản miền Tây trên đường."
+      ]
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/news/hanh-trinh-kham-pha-mien-tay-can-tho-soc-trang-bac-lieu-ca-m-06-07-3.jpg",
+      "alt": "Đoàn khách chụp ảnh tại bến chợ nổi Cái Răng, Cần Thơ"
     },
     {
       "type": "h2",
-      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Chọn miệt vườn hoặc văn hóa theo nhóm</span></strong>"
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Vì sao nên ngủ lại Cần Thơ thay vì đi trong ngày</span></strong>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Cồn Sơn thiên về trải nghiệm cộng đồng; Mỹ Khánh có nhiều dịch vụ vui chơi và đoàn; Bình Thủy hoặc khu trung tâm phù hợp phần văn hóa. Không cần đi tất cả trong một buổi. Hỏi thời lượng, lượt qua sông và dịch vụ cụ thể để lựa chọn theo tuổi, số người và mục đích chuyến đi.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Từ khi cao tốc Trung Lương – Mỹ Thuận – Cần Thơ thông xe, báo chí ghi nhận thời gian TP.HCM – Cần Thơ rút xuống còn khoảng 2 giờ khi đường thông thoáng. Nhưng một đoàn đi xe lớn còn phải dừng ăn sáng, xuống thuyền ở Thới Sơn, ăn trưa và nhận phòng, nên quỹ thời gian trong ngày không dư.</span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Chợ nổi Cái Răng lại họp sớm. Theo các báo, ghe thuyền họp từ mờ sáng, khoảng 6–7h là đông và đến khoảng 8–9h thì vãn dần. Xuất phát buổi sáng từ TP. Đồng Nai rồi đi thẳng đến chợ nổi thường sẽ đến sau giờ đông nhất. Ngủ lại Cần Thơ giúp đoàn xuống thuyền đúng giờ đẹp mà không phải khởi hành giữa đêm.</span>"
     },
     {
       "type": "h2",
-      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Xác nhận ăn tối và khu lưu trú</span></strong>"
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Chợ nổi Cái Răng: dậy sớm thế nào cho đáng</span></strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Từ Bến Ninh Kiều đi thuyền đến chợ nổi mất khoảng 30 phút, nên đoàn cần xuống thuyền sớm hơn giờ muốn có mặt ở chợ.",
+        "Ghe nào bán gì thì treo món đó lên cây sào gọi là “cây bẹo”; nhìn cây bẹo là biết ghe bán khoai, bí hay sầu riêng.",
+        "Bún, cà phê hay trái cây mua ngay trên ghe là chi phí tự túc theo chương trình. Mang theo tiền lẻ cho gọn.",
+        "Quy mô chợ thay đổi theo ngày và theo mùa, nên hãy xem đây là trải nghiệm đời sống sông nước hơn là một khung cảnh đông cố định.",
+        "Chuẩn bị mũ nón, áo khoác mỏng cho gió sông buổi sáng, giày dép chống trượt và mặc áo phao theo hướng dẫn trên thuyền."
+      ]
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Bữa tối trên du thuyền, nhà hàng hoặc tiệc riêng có điều kiện khác nhau. Phòng cần rõ khu vực, số người và giờ nhận–trả. TodayTourist có chương trình Tiền Giang–Cần Thơ để tham khảo; nếu muốn chỉ tập trung Cần Thơ, cần trao đổi lại điểm đón, lịch và báo giá theo yêu cầu.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Muốn đi sâu hơn về giờ đi, loại thuyền và những điểm dừng trên sông, xem bài <a href=\"/vi/tin-tuc/tour-cho-noi-cai-rang/\">chợ nổi Cái Răng: chọn giờ đi, thuyền và dịch vụ trong tour</a>.</span>"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Miệt vườn: Thới Sơn, Mỹ Khánh, Cồn Sơn – chọn theo nhóm</span></strong>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Công ty cần chốt số ngày, điểm đón và hạng mục sự kiện cho đoàn đi Miền Tây? Xem bài <a href=\"/vi/tin-tuc/tour-mien-tay-cho-cong-ty/\">tour miền tây cho công ty</a> để so sánh phương án 1 ngày và 2 ngày 1 đêm.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Chương trình mẫu đặt Thới Sơn ở buổi sáng ngày 1 và Mỹ Khánh ở cuối ngày 2, nên đoàn đã có hai buổi miệt vườn mà không phải đi thêm. Mỹ Khánh có nhiều dịch vụ vui chơi và phù hợp đoàn đông; xem thêm bài <a href=\"/vi/tin-tuc/tour-my-khanh/\">tour Mỹ Khánh</a>. Nếu nhóm thích một điểm miệt vườn khác, đọc bài <a href=\"/vi/tin-tuc/tour-con-son/\">tour Cồn Sơn Cần Thơ</a>. Phần văn hóa có thể chọn Bình Thủy hoặc khu trung tâm.</span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Không cần đi tất cả trong một buổi. Khi so sánh chương trình, hãy hỏi thời lượng, số lượt qua sông, hoạt động nào đã gồm trong giá và hoạt động nào tính riêng, rồi chọn theo tuổi và số người trong đoàn.</span>"
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1790522223379-3.jpg",
+      "alt": "Đoàn khách mặc áo bà ba tại cổng Khu du lịch Mỹ Khánh, Cần Thơ"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Buổi tối ở Cần Thơ: du thuyền sông Hậu và Bến Ninh Kiều</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Bữa tối trên du thuyền sông Hậu vừa ăn vừa ngắm thành phố về đêm. Sau bữa ăn, đoàn có thể tự do dạo Bến Ninh Kiều và cầu đi bộ lên đèn. Chi tiết từng điểm có trong bài <a href=\"/vi/tin-tuc/ben-ninh-kieu/\">Bến Ninh Kiều và du thuyền Cần Thơ</a>.</span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Bữa tối trên du thuyền, nhà hàng hay tiệc riêng có điều kiện khác nhau về sức chứa, âm thanh và giờ kết thúc. Đoàn có Gala Dinner nên tính giờ kết thúc so với giờ dậy ngày 2, tránh vừa tiệc muộn vừa phải xuống thuyền lúc sáng sớm.</span>"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Chọn phương án theo nhóm: gia đình, doanh nghiệp, đoàn thể</span></strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Gia đình có người lớn tuổi hoặc trẻ nhỏ:</strong> phần nặng nhất là giờ dậy sớm ngày 2 và thời gian ngồi xe. Nên chốt trước điểm đón gần nhà, giờ xuống thuyền và chính sách trẻ em ghi ở trang tour.",
+        "<strong>Doanh nghiệp, công ty:</strong> đoàn đông nên cân nhắc đi xe riêng theo số khách (xem mục xe riêng ở trang tour). Team Building và Gala Dinner là dịch vụ tùy chọn, báo giá riêng; tham khảo <a href=\"/vi/tin-tuc/team-building-mien-tay/\">Team Building Miền Tây</a>, <a href=\"/vi/tin-tuc/gala-dinner-mien-tay/\">Gala Dinner Miền Tây</a> và <a href=\"/vi/tin-tuc/tour-mien-tay-cho-cong-ty/\">tour Miền Tây cho công ty</a>.",
+        "<strong>Cơ quan, công đoàn, đoàn thể:</strong> ưu tiên lịch nhẹ, có đêm nghỉ đủ và bữa ăn thống nhất trước. Xem thêm <a href=\"/vi/tin-tuc/tour-cong-doan-mien-tay/\">tour công đoàn Miền Tây</a>."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Khi nào đi Cần Thơ thuận lợi</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Cần Thơ có mùa khô từ tháng 12 đến tháng 4 và mùa mưa từ tháng 5 đến tháng 11. Mùa khô nắng ráo, thuận cho đi thuyền và xem chợ nổi. Vườn trái cây rộ mùa khoảng tháng 5 đến tháng 8; đi mùa mưa nên mang áo mưa mỏng và để lịch có chỗ linh hoạt khi trời đổ mưa.</span>"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Lưu ý địa danh sau sáp nhập</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Từ 01/7/2025, thành phố Cần Thơ nhập cùng tỉnh Sóc Trăng và tỉnh Hậu Giang để thành TP. Cần Thơ mới (Nghị quyết 202/2025/QH15). Vì vậy một số điểm trước đây gọi là Sóc Trăng hay Hậu Giang nay thuộc TP. Cần Thơ, dù biển hiệu và bản đồ cũ vẫn dùng tên quen thuộc.</span>"
     },
     {
       "type": "h2",
@@ -49,11 +143,43 @@
     },
     {
       "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Tour Cần Thơ 2 ngày 1 đêm từ TP. Đồng Nai đón khách ở đâu, mấy giờ?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Theo chương trình mẫu, xe đón khoảng 05h00 tại điểm tập kết ở TP. Đồng Nai; chương trình cũng có điểm đón tại TP.HCM. Giờ cụ thể được chốt khi đăng ký.</span>"
+    },
+    {
+      "type": "h3",
       "text": "<strong><span style=\"color:#263238;font-size:20px\">Tour Cần Thơ một ngày có đi chợ nổi được không?</span></strong>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Phụ thuộc điểm xuất phát và giờ đi. Nếu phải di chuyển rất sớm hoặc đi đêm, cần đọc rõ cách tính thời lượng. Không nên mặc định chuyến xuất phát sáng từ Biên Hòa vẫn đến chợ đúng khung mong muốn.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Phụ thuộc điểm xuất phát và giờ đi. Từ TP. Đồng Nai, chuyến khởi hành buổi sáng thường đến Cần Thơ sau giờ chợ đông nhất; muốn đi trong ngày cần đi rất sớm hoặc đi đêm. Hãy đọc kỹ cách tính thời lượng trước khi chọn.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Chợ nổi Cái Răng họp đến mấy giờ?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Các báo ghi chợ họp từ mờ sáng, đông khoảng 6–7h và vãn dần khoảng 8–9h. Vì vậy chương trình xuống thuyền vào sáng sớm ngày 2.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Đoàn ít người có đi riêng được không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Có thể tổ chức đi riêng theo số khách. Điều kiện ghép đoàn hàng tuần ghi ở <a href=\"/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/\">trang tour</a>; đoàn nhỏ hơn hoặc muốn lịch khác cần trao đổi để báo giá riêng.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Lịch trình có thay đổi được không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Thứ tự tham quan có thể điều chỉnh theo điều kiện thực tế, nhưng vẫn bảo đảm đủ điểm theo chương trình. Với đoàn riêng, điểm đón, giờ giấc và dịch vụ được thiết kế lại theo yêu cầu.</span>"
     },
     {
       "type": "h2",
@@ -81,15 +207,23 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-cho-noi-cai-rang/\"><strong><u><span style=\"color:#00695c\">Chợ nổi Cái Răng: chọn giờ đi, thuyền và dịch vụ trong tour</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"/vi/tin-tuc/tour-cho-noi-cai-rang/\"><strong><u><span style=\"color:#00695c\">Chợ nổi Cái Răng: chọn giờ đi, thuyền và dịch vụ trong tour</span></u></strong></a></span>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-con-son/\"><strong><u><span style=\"color:#00695c\">Tour Cồn Sơn Cần Thơ: chọn trải nghiệm cộng đồng và bữa ăn</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"/vi/tin-tuc/tour-con-son/\"><strong><u><span style=\"color:#00695c\">Tour Cồn Sơn Cần Thơ: chọn trải nghiệm cộng đồng và bữa ăn</span></u></strong></a></span>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/ben-ninh-kieu/\"><strong><u><span style=\"color:#00695c\">Bến Ninh Kiều và du thuyền Cần Thơ: chọn trải nghiệm buổi tối</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"/vi/tin-tuc/ben-ninh-kieu/\"><strong><u><span style=\"color:#00695c\">Bến Ninh Kiều và du thuyền Cần Thơ: chọn trải nghiệm buổi tối</span></u></strong></a></span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"/vi/tin-tuc/khach-san-can-tho-cho-doan/\"><strong><u><span style=\"color:#00695c\">Khách sạn Cần Thơ cho đoàn: chọn khu vực, phòng và giờ nhận phòng</span></u></strong></a></span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"/vi/tin-tuc/tour-ca-mau/\"><strong><u><span style=\"color:#00695c\">Kinh nghiệm đi Cà Mau – Đất Mũi 3 ngày 3 đêm từ TP. Đồng Nai</span></u></strong></a></span>"
     },
     {
       "type": "h2",
@@ -101,11 +235,11 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/\"><strong><u><span style=\"color:#00695c\">Tour Tiền Giang – Cần Thơ 2 ngày 1 đêm</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/\"><strong><u><span style=\"color:#00695c\">Tour Tiền Giang – Cần Thơ 2 ngày 1 đêm</span></u></strong></a></span>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-luc-tinh-mien-tay-3n3d/\"><strong><u><span style=\"color:#00695c\">Tour Lục tỉnh Miền Tây 3 ngày 3 đêm</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"/vi/tours/tour-luc-tinh-mien-tay-3n3d/\"><strong><u><span style=\"color:#00695c\">Tour Cà Mau – Đất Mũi 3 ngày 3 đêm (Lục tỉnh Miền Tây)</span></u></strong></a></span>"
     }
   ],
   "hidden": false
