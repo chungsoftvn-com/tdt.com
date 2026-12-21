@@ -129,3 +129,29 @@ test('Bộ kiểm tra phát hiện mọi thay đổi trường SEO và tiêu đ�
   assert.deepEqual(seoViolations(before, { ...before, desc: 'B2', seo_title: 'C2' }, 'tour', new Set()), ['desc', 'seo_title']);
   assert.deepEqual(seoViolations(before, { ...before, content: [{ type: 'h2', text: 'H2' }] }, 'tour', new Set()), ['content: tiêu đề H1/H2/H3']);
 });
+
+test('V313-E: tệp khóa thật chặn ghi cả 13 trang trước 29/12; sau mở khóa giá, lịch trình giữ nguyên, chính sách đúng 1 lần', () => {
+  const d = sandbox();
+  const pf = path.join(d, 'tet-2027-policy.json');
+  const p = rd(pf);
+  p.deposit_item = p.deposit_item.replace('30%', '30% (bản thử)');
+  fs.writeFileSync(pf, JSON.stringify(p, null, 2));
+  const ids = [...policy.slugs.map((s) => [s, tourFile(d, s)]), ['hub', path.join(d, 'tour-tet-2027.json')]];
+  const raw0 = Object.fromEntries(ids.map(([id, f]) => [id, fs.readFileSync(f, 'utf8')]));
+
+  const r1 = syncTet2027({ dir: d, locksFile: realLocks, write: true, today: '2026-12-28' });
+  assert.equal(r1.pages.filter((x) => x.changed.length).length, 13, 'phải có thay đổi chờ ghi ở 13 trang');
+  assert.equal(r1.pages.filter((x) => x.written).length, 0, 'trang khóa bị ghi');
+  for (const [id, f] of ids) assert.equal(fs.readFileSync(f, 'utf8'), raw0[id], `${id}: tệp khóa bị đổi`);
+
+  const r2 = syncTet2027({ dir: d, locksFile: realLocks, write: true, today: '2026-12-29' });
+  assert.equal(r2.pages.filter((x) => x.written).length, 13);
+  const prices = (s) => (s.match(/\d{1,3}(?:\.\d{3})+\s?đ/g) || []).sort();
+  for (const [id, f] of ids) {
+    const b = JSON.parse(raw0[id]), a = rd(f), s = JSON.stringify(a);
+    assert.deepEqual(prices(s), prices(JSON.stringify(b)), `${id}: giá đổi`);
+    for (const k of ['price', 'departure', 'duration', 'itinerary']) assert.deepEqual(a[k], b[k], `${id}: ${k} đổi`);
+    for (const it of p.policy_items) assert.equal(s.split(JSON.stringify(it).slice(1, -1)).length - 1, 1, `${id}: mục chính sách lặp/thiếu`);
+    assert.ok(s.includes(JSON.stringify(p.deposit_item).slice(1, -1)), `${id}: thiếu dòng cọc mới`);
+  }
+});
