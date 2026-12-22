@@ -57,3 +57,10 @@ test('V308-B4: tiêu đề form doanh nghiệp không phải thẻ tiêu đề; 
   const xf = xe.slice(xe.lastIndexOf('<h2', xe.indexOf('data-service="thue-xe"')));
   assert.ok(xf.startsWith('<h2'), 'form thuê xe giữ tiêu đề H2');
 });
+
+test('22/12: mã chống trùng gồm nội dung khách nhập; tính mã lỗi không khóa form', () => {
+  const src = readFileSync(join(ROOT, 'layouts/layout2_datviet/components/landing/LeadForm.astro'), 'utf8');
+  const call = src.slice(src.indexOf('fp = await fingerprint(['), src.indexOf(']);', src.indexOf('fp = await fingerprint([')));
+  for (const k of ["v('company')", "v('time_hint')", "v('people')", "v('pickup')", "v('route')", "v('note')", 'location.pathname', 'phoneDigits']) assert.ok(call.includes(k), `thiếu ${k} trong mã chống trùng`);
+  assert.match(src, /try \{\s*fp = await fingerprint\([\s\S]*?\} catch \{\s*fp = /, 'phải bắt lỗi khi tính mã');
+});

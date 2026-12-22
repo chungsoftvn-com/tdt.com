@@ -284,7 +284,15 @@ const tel = hotline.replace(/[^\d+]/g, '');
       const optionName = optionEl?.selectedOptions[0]?.text || '';
       // V308-B: khóa ngay trước bước chờ tính mã, để bấm/Enter lặp không tạo thêm yêu cầu.
       inFlight = true;
-      const fp = await fingerprint([service, phoneDigits, optionId, df]);
+      // 22/12: mã chống trùng gồm cả nội dung khách nhập (đơn vị, thời gian, số khách, điểm đón, tuyến,
+      // ghi chú, trang gửi), để cùng SĐT gửi yêu cầu MỚI trong 30 phút vẫn đi; gửi lại y hệt mới bị chặn.
+      // Tính mã lỗi (trình duyệt thiếu crypto.subtle…) thì vẫn gửi, không khóa form.
+      let fp: string;
+      try {
+        fp = await fingerprint([service, phoneDigits, optionId, df, dt, v('company'), v('time_hint'), v('people'), v('pickup'), v('route'), v('note'), location.pathname]);
+      } catch {
+        fp = `nofp-${newLeadId()}`;
+      }
       const doneKey = `tt_lead_done_${fp}`;
       const pendKey = `tt_lead_pend_${fp}`;
 
