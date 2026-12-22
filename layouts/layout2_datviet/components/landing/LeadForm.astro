@@ -79,6 +79,9 @@ const {
 const field = 'w-full rounded-xl border border-ink/15 bg-white px-3 py-3 text-base text-ink outline-none focus:border-sea focus:ring-2 focus:ring-sea/20';
 const lab = 'mb-1 block text-sm font-medium text-ink';
 const tel = hotline.replace(/[^\d+]/g, '');
+// V313-E: số Zalo hiển thị trong dòng dự phòng khi biểu mẫu chưa chạy được.
+const zaloDigits = (zaloUrl.match(/(\d{9,11})\/?$/) || [])[1] || '';
+const zaloText = zaloDigits.length === 10 ? `${zaloDigits.slice(0, 4)} ${zaloDigits.slice(4, 7)} ${zaloDigits.slice(7)}` : zaloDigits;
 ---
 
 <div class="lead-form-wrap rounded-2xl bg-paper p-5 shadow-[var(--shadow-lift-1)] sm:p-8">
@@ -89,6 +92,7 @@ const tel = hotline.replace(/[^\d+]/g, '');
 
   <form
     class="lead-form mt-5 grid gap-4 sm:grid-cols-2"
+    method="post"
     novalidate
     data-service={service}
     data-service-name={serviceName}
@@ -164,10 +168,13 @@ const tel = hotline.replace(/[^\d+]/g, '');
     </p>
 
     <div class="sm:col-span-2">
-      <button type="submit" class="lead-submit inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full bg-accent px-7 py-3 text-base font-bold uppercase tracking-wide text-white shadow-lg transition hover:brightness-110 disabled:cursor-wait disabled:opacity-70">
+      <button type="submit" disabled class="lead-submit inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full bg-accent px-7 py-3 text-base font-bold uppercase tracking-wide text-white shadow-lg transition hover:brightness-110 disabled:cursor-wait disabled:opacity-70">
         {submitLabel}
       </button>
     </div>
+    <p class="lead-fallback hidden rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-900 sm:col-span-2" role="alert">
+      Biểu mẫu chưa sẵn sàng trên trình duyệt này. Anh/chị vui lòng {zaloText ? <>nhắn Zalo <a class="font-semibold underline" href={zaloUrl} target="_blank" rel="noopener">{zaloText}</a></> : 'nhắn Zalo'}{tel && <> hoặc gọi <a class="font-semibold underline" href={`tel:${tel}`}>Hotline: {hotline}</a></>} để TodayTourist báo giá ngay.
+    </p>
     <p class="lead-msg hidden rounded-xl px-4 py-3 text-sm sm:col-span-2" role="status" aria-live="polite"></p>
   </form>
 
@@ -178,6 +185,17 @@ const tel = hotline.replace(/[^\d+]/g, '');
     </div>
   )}
 </div>
+
+<noscript><style>.lead-fallback{display:block!important}</style></noscript>
+<script is:inline>
+  // V313-E: script biểu mẫu chưa chạy sau 5 giây (mạng chậm, tải lỗi) thì hiện dòng dự phòng Zalo/Hotline.
+  setTimeout(function () {
+    document.querySelectorAll('form.lead-form:not([data-ready])').forEach(function (f) {
+      var h = f.querySelector('.lead-fallback');
+      if (h) h.classList.remove('hidden');
+    });
+  }, 5000);
+</script>
 
 <script>
   // ---- Cấu hình backend ----------------------------------------------------
@@ -197,9 +215,17 @@ const tel = hotline.replace(/[^\d+]/g, '');
   const CLICK_IDS = ['gclid', 'gbraid', 'wbraid'];
   const UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
 
+  // V313-E: trình duyệt chặn lưu trữ thì chỉ đọc localStorage/sessionStorage cũng lỗi; bọc lại để
+  // script không dừng trước khi gắn xử lý gửi (trước đây form tự gửi GET, lộ họ tên/SĐT trên URL).
+  const storageOf = (name: 'localStorage' | 'sessionStorage'): Storage | null => {
+    try { return window[name]; } catch { return null; }
+  };
+  const LS = storageOf('localStorage');
+  const SS = storageOf('sessionStorage');
   const store = {
-    get(k: string, s: Storage) { try { return JSON.parse(s.getItem(k) || 'null'); } catch { return null; } },
-    set(k: string, v: unknown, s: Storage) { try { s.setItem(k, JSON.stringify(v)); } catch { /* chế độ riêng tư */ } },
+    get(k: string, s: Storage | null) { try { return s ? JSON.parse(s.getItem(k) || 'null') : null; } catch { return null; } },
+    set(k: string, v: unknown, s: Storage | null) { try { s?.setItem(k, JSON.stringify(v)); } catch { /* chế độ riêng tư */ } },
+    del(k: string, s: Storage | null) { try { s?.removeItem(k); } catch { /* chế độ riêng tư */ } },
   };
 
   // ---- Nguồn truy cập (lần chạm đầu có click ID/UTM thì giữ 90 ngày) -------
@@ -207,16 +233,16 @@ const tel = hotline.replace(/[^\d+]/g, '');
     const q = new URLSearchParams(location.search);
     const fresh: Record<string, string> = {};
     [...CLICK_IDS, ...UTM].forEach((k) => { const v = q.get(k); if (v) fresh[k] = v.slice(0, 200); });
-    const old = store.get(ATTR_KEY, localStorage);
+    const old = store.get(ATTR_KEY, LS);
     const valid = old && Date.now() - old.ts < ATTR_TTL ? old : null;
     if (Object.keys(fresh).length && !(valid && CLICK_IDS.some((k) => valid[k]) && !CLICK_IDS.some((k) => fresh[k]))) {
-      store.set(ATTR_KEY, { ...fresh, landing: location.pathname, referrer: document.referrer.slice(0, 200), ts: Date.now() }, localStorage);
+      store.set(ATTR_KEY, { ...fresh, landing: location.pathname, referrer: document.referrer.slice(0, 200), ts: Date.now() }, LS);
     } else if (!valid) {
-      store.set(ATTR_KEY, { landing: location.pathname, referrer: document.referrer.slice(0, 200), ts: Date.now() }, localStorage);
+      store.set(ATTR_KEY, { landing: location.pathname, referrer: document.referrer.slice(0, 200), ts: Date.now() }, LS);
     }
   }
   function attribution(): Record<string, string> {
-    const a = store.get(ATTR_KEY, localStorage) || {};
+    const a = store.get(ATTR_KEY, LS) || {};
     const out: Record<string, string> = {};
     [...CLICK_IDS, ...UTM, 'landing', 'referrer'].forEach((k) => { if (a[k]) out[k] = String(a[k]); });
     return out;
@@ -237,8 +263,8 @@ const tel = hotline.replace(/[^\d+]/g, '');
 
   function pushLeadEvent(leadId: string, params: Record<string, string>) {
     const sentKey = `tt_lead_evt_${leadId}`;
-    if (store.get(sentKey, sessionStorage)) return false; // đúng 1 lần / lead_id
-    store.set(sentKey, 1, sessionStorage);
+    if (store.get(sentKey, SS)) return false; // đúng 1 lần / lead_id
+    store.set(sentKey, 1, SS);
     const w = window as unknown as { gtag?: (...a: unknown[]) => void; dataLayer?: unknown[] };
     // CHỈ tham số không định danh cá nhân.
     const payload = { form_id: 'lead-form', method: 'lead_form', lead_id: leadId, page_path: location.pathname, ...params };
@@ -247,7 +273,7 @@ const tel = hotline.replace(/[^\d+]/g, '');
     return true;
   }
 
-  captureAttribution();
+  try { captureAttribution(); } catch { /* không để lỗi nguồn truy cập chặn biểu mẫu */ }
 
   document.querySelectorAll<HTMLFormElement>('form.lead-form').forEach((form) => {
     const btn = form.querySelector<HTMLButtonElement>('.lead-submit')!;
@@ -261,9 +287,19 @@ const tel = hotline.replace(/[^\d+]/g, '');
       msg.classList.add(...(ok ? ['bg-emerald-50', 'text-emerald-800'] : ['bg-red-50', 'text-red-700']));
     };
 
-    form.addEventListener('submit', async (e) => {
+    form.addEventListener('submit', (e) => {
       e.preventDefault();
       if (inFlight) return; // double-click / Enter lặp
+      handleSubmit().catch(() => {
+        // V313-E: lỗi bất ngờ → báo rõ, giữ nội dung, mở lại nút để khách thử lại.
+        inFlight = false;
+        btn.disabled = false;
+        btn.textContent = btnText;
+        show('Chưa gửi được yêu cầu. Thông tin vẫn còn trong biểu mẫu — anh/chị bấm gửi lại, hoặc gọi / nhắn Zalo cho TodayTourist.', false);
+      });
+    });
+
+    async function handleSubmit() {
       const f = new FormData(form);
       const v = (k: string) => String(f.get(k) || '').trim();
       if (v('website')) return; // bot
@@ -297,15 +333,15 @@ const tel = hotline.replace(/[^\d+]/g, '');
       const pendKey = `tt_lead_pend_${fp}`;
 
       // Đã gửi thành công cùng nội dung trong 30 phút → không gửi lại.
-      const done = store.get(doneKey, localStorage);
+      const done = store.get(doneKey, LS);
       if (done && Date.now() - done.ts < DONE_TTL) {
         show(`Yêu cầu này đã được gửi (mã ${done.id}). TodayTourist sẽ liên hệ lại, anh/chị không cần gửi thêm.`, true);
         inFlight = false;
         return;
       }
       // Lần thử trước bị lỗi → dùng lại mã cũ để backend có thể gộp trùng.
-      const leadId: string = store.get(pendKey, sessionStorage) || newLeadId();
-      store.set(pendKey, leadId, sessionStorage);
+      const leadId: string = store.get(pendKey, SS) || newLeadId();
+      store.set(pendKey, leadId, SS);
 
       const attr = attribution();
       const attrText = Object.entries(attr).filter(([k]) => k !== 'referrer').map(([k, val]) => `${k}=${val}`).join(' · ');
@@ -355,8 +391,8 @@ const tel = hotline.replace(/[^\d+]/g, '');
         clearTimeout(timer);
         const data = await res.json().catch(() => ({}));
         if (res.ok && data && data.ok) {
-          store.set(doneKey, { id: leadId, ts: Date.now() }, localStorage);
-          sessionStorage.removeItem(pendKey);
+          store.set(doneKey, { id: leadId, ts: Date.now() }, LS);
+          store.del(pendKey, SS);
           pushLeadEvent(leadId, { service, option: optionId || 'chua-chon' });
           show(`${form.dataset.success} Mã yêu cầu: ${leadId}.`, true);
           form.reset();
@@ -370,7 +406,12 @@ const tel = hotline.replace(/[^\d+]/g, '');
         btn.disabled = false;
         btn.textContent = btnText;
       }
-    });
+    }
+
+    // V313-E: nút gửi khóa sẵn trong HTML, chỉ mở khi xử lý gửi đã gắn → không còn gửi GET kèm họ tên/SĐT.
+    btn.disabled = false;
+    form.dataset.ready = '1';
+    form.querySelector('.lead-fallback')?.classList.add('hidden');
   });
 
   // Nút "Báo giá xe …" ở các khối: chọn sẵn lựa chọn trong form rồi cuộn tới form.
