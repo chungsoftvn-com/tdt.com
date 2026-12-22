@@ -1,0 +1,18 @@
+{
+  "_comment": "Khóa SEO các trang tour Tết 2027 (V313-D). Script sync-tet-2027-policy.mjs bỏ qua trang có ngày mở khóa lớn hơn ngày hôm nay (giờ Việt Nam). Title/meta/H1 đổi 15/12/2026, nội dung chính sách đổi 20/12/2026; mở khóa theo kế hoạch V270 là 29/12/2026. Sửa ngày ở đây khi khóa thay đổi; ghi đè khóa chỉ bằng --include-locked khi anh Văn duyệt.",
+  "locks": {
+    "tour-tet-2027-da-lat-3n2d": "2026-12-29",
+    "tour-tet-2027-phan-thiet-mui-ne-2n1d": "2026-12-29",
+    "tour-tet-2027-nha-trang-3n3d": "2026-12-29",
+    "tour-tet-2027-quy-nhon-phu-yen-3n3d": "2026-12-29",
+    "tour-tet-2027-mang-den-pleiku-buon-ma-thuot-3n3d": "2026-12-29",
+    "tour-tet-2027-phu-quoc-3n3d": "2026-12-29",
+    "tour-tet-2027-mien-tay-my-tho-ben-tre-can-tho-2n1d": "2026-12-29",
+    "tour-tet-2027-chau-doc-vieng-ba-1n1d": "2026-12-29",
+    "tour-tet-2027-tay-ninh-nui-ba-den-1-ngay": "2026-12-29",
+    "tour-tet-2027-vung-tau-cong-vien-nuoc-sun-world-1-ngay": "2026-12-29",
+    "tour-tet-2027-con-dao-2n2d": "2026-12-29",
+    "tour-tet-2027-hanh-huong-10-canh-chua-bao-loc-1n1d": "2026-12-29",
+    "hub": "2026-12-29"
+  }
+}
