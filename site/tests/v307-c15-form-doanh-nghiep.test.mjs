@@ -64,3 +64,32 @@ test('22/12: mã chống trùng gồm nội dung khách nhập; tính mã lỗi 
   for (const k of ["v('company')", "v('time_hint')", "v('people')", "v('pickup')", "v('route')", "v('note')", 'location.pathname', 'phoneDigits']) assert.ok(call.includes(k), `thiếu ${k} trong mã chống trùng`);
   assert.match(src, /try \{\s*fp = await fingerprint\([\s\S]*?\} catch \{\s*fp = /, 'phải bắt lỗi khi tính mã');
 });
+
+test('V313-E: form không tự gửi GET; chặn lưu trữ không làm dừng script', () => {
+  const src = readFileSync(join(ROOT, 'layouts/layout2_datviet/components/landing/LeadForm.astro'), 'utf8');
+  // Tự gửi (script chưa chạy) không được đưa họ tên/SĐT lên URL.
+  assert.match(src, /class="lead-form[^"]*"\s+method="post"/);
+  // Nút gửi khóa sẵn, chỉ mở sau khi gắn xử lý gửi.
+  assert.match(src, /<button type="submit" disabled class="lead-submit/);
+  assert.match(src, /btn\.disabled = false;\s+form\.dataset\.ready = '1';/);
+  // Không chạm thẳng localStorage/sessionStorage ngoài hàm bọc try.
+  const outside = src.replace(/const storageOf[\s\S]*?\n  \};/, '').replace(/\/\/.*$/gm, '');
+  assert.doesNotMatch(outside, /\b(localStorage|sessionStorage)\b(?!')/);
+  assert.match(src, /try \{ captureAttribution\(\); \} catch/);
+  // Dòng dự phòng Zalo trước Hotline.
+  const fb = src.slice(src.indexOf('class="lead-fallback'), src.indexOf('class="lead-msg'));
+  assert.ok(fb.indexOf('nhắn Zalo') > -1 && fb.indexOf('nhắn Zalo') < fb.indexOf('Hotline'));
+});
+
+test('V313-E bản dựng: 4 trang có form khóa nút sẵn, method post, có dòng Zalo/Hotline dự phòng', { skip: !hasBuild && 'chưa build' }, () => {
+  for (const p of ['/vi/to-chuc-team-building/', '/vi/to-chuc-gala-dinner/', '/vi/tour-hoc-sinh/', '/vi/cho-thue-xe/']) {
+    const html = readFileSync(built(p), 'utf8');
+    const i = html.indexOf('<form class="lead-form');
+    assert.ok(i > -1, `${p}: thiếu form`);
+    const form = html.slice(i, html.indexOf('</form>', i));
+    assert.match(form.slice(0, 200), /method="post"/, `${p}: form phải là post`);
+    assert.match(form, /<button type="submit" disabled/, `${p}: nút gửi phải khóa sẵn`);
+    assert.match(form, /lead-fallback hidden[\s\S]*0902 898 726[\s\S]*Hotline: 0913 787 647/, `${p}: thiếu dòng dự phòng`);
+    assert.ok(html.includes('.lead-fallback{display:block!important}'), `${p}: thiếu dự phòng khi tắt JS`);
+  }
+});
