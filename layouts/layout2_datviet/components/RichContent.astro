@@ -24,10 +24,12 @@ interface Props {
   tourContact?: boolean;
   /** Tour Tết: tô nổi lịch trình theo ngày và xếp ảnh liền nhau thành lưới 2 cột. */
   dayPlan?: boolean;
+  /** Tiền tố id mục lục; trang có nhiều khối RichContent phải dùng tiền tố khác nhau để không trùng id. */
+  idPrefix?: string;
 }
-const { content = [], tourContact = false, dayPlan = false } = Astro.props;
+const { content = [], tourContact = false, dayPlan = false, idPrefix = 'reading-section' } = Astro.props;
 const sourceBlocks = Array.isArray(content) ? content : [];
-const { blocks, toc } = articleContents(tourContact ? withoutLegacyTourContact(sourceBlocks) : sourceBlocks);
+const { blocks, toc } = articleContents(tourContact ? withoutLegacyTourContact(sourceBlocks) : sourceBlocks, { idPrefix });
 
 // Reuse existing route photographs only on railway tour pages.
 const railwayPage = Astro.url.pathname.includes('-tau-hoa-');

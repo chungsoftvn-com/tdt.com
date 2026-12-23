@@ -1,11 +1,12 @@
 import sanitizeHtml from 'sanitize-html';
 const text = (s = '') => sanitizeHtml(String(s), { allowedTags: [], allowedAttributes: {} }).trim();
 /** Stable, unique anchors generated from the same blocks that are rendered. */
-export function articleContents(source = []) {
+export function articleContents(source = [], { idPrefix = 'reading-section' } = {}) {
+  const prefix = /^[a-zA-Z][\w-]*$/.test(String(idPrefix)) ? String(idPrefix) : 'reading-section';
   const toc = [];
   const used = new Set();
   const heading = (label, level, preferred) => {
-    let id = preferred && /^[a-zA-Z][\w:.-]*$/.test(preferred) && !used.has(preferred) ? preferred : `reading-section-${toc.length + 1}`;
+    let id = preferred && /^[a-zA-Z][\w:.-]*$/.test(preferred) && !used.has(preferred) ? preferred : `${prefix}-${toc.length + 1}`;
     while (used.has(id)) id += '-section';
     used.add(id);
     toc.push({ id, label: text(label), level });
