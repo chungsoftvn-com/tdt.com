@@ -32,7 +32,7 @@ const body = bodyFor('contact', t);
       <h2 class="font-display text-2xl text-ink">{t.form_title}</h2>
       <p class="mt-2 text-sm text-ink-soft">{t.form_note}</p>
 
-      <form data-contact-form class="mt-6 grid gap-4 sm:grid-cols-2">
+      <form data-contact-form method="post" class="mt-6 grid gap-4 sm:grid-cols-2">
         <label class="block text-sm font-medium text-ink">
           {t.form_name}
           <input
@@ -68,6 +68,7 @@ const body = bodyFor('contact', t);
           ></textarea>
         </label>
 
+        <p class="contact-fallback hidden rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-900 sm:col-span-2" role="alert">Biểu mẫu chưa sẵn sàng trên trình duyệt này. Anh/chị vui lòng nhắn Zalo <a class="font-semibold underline" href="https://zalo.me/0902898726" target="_blank" rel="noopener noreferrer">0902 898 726</a> hoặc gọi <a class="font-semibold underline" href="tel:0913787647">Hotline: 0913 787 647</a> để TodayTourist hỗ trợ ngay.</p>
         <p data-form-required class="hidden text-sm text-red-600 sm:col-span-2">
           {t.form_required}
         </p>
@@ -78,6 +79,7 @@ const body = bodyFor('contact', t);
         <div class="sm:col-span-2">
           <button
             type="submit"
+            disabled
             class="inline-flex items-center gap-2 rounded-full bg-sea px-7 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]"
           >
             {t.form_submit}
@@ -88,6 +90,18 @@ const body = bodyFor('contact', t);
     </div>
   </section>
 </BaseLayout>
+
+<noscript><style>.contact-fallback{display:block!important}</style></noscript>
+<script is:inline>
+  // V314-T1: script biểu mẫu chưa chạy sau 5 giây (mạng chậm, tải lỗi) thì hiện dòng dự phòng Zalo/Hotline.
+  setTimeout(function () {
+    var f = document.querySelector('[data-contact-form]');
+    if (f && !f.hasAttribute('data-ready')) {
+      var h = f.querySelector('.contact-fallback');
+      if (h) h.classList.remove('hidden');
+    }
+  }, 5000);
+</script>
 
 <script define:vars={{ t }}>
   const form = document.querySelector('[data-contact-form]');
@@ -119,6 +133,14 @@ const body = bodyFor('contact', t);
     success?.classList.remove('hidden');
     // Opening an email draft does not confirm delivery; preserve the customer's input.
   });
+
+  // V314-T1: nút gửi khóa sẵn trong HTML, chỉ mở khi xử lý gửi đã gắn → không còn gửi GET kèm họ tên/SĐT.
+  if (form) {
+    const btn = form.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = false;
+    form.dataset.ready = '1';
+    form.querySelector('.contact-fallback')?.classList.add('hidden');
+  }
 </script>
 
 <style>

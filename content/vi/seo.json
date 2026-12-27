@@ -45,8 +45,8 @@
     "description": "Tìm tour TodayTourist theo điểm đến, vùng miền và thời gian: tour biển, Đà Lạt, miền Tây, miền Trung, miền Bắc và tour quốc tế."
   },
   "tours/khu-vuc/bien-dao": {
-    "title": "Tour biển đảo từ Đồng Nai, TP.HCM – Côn Đảo, Phú Quý, Bình Ba",
-    "description": "Tour biển đảo khởi hành từ Biên Hòa, Đồng Nai, TP.HCM: Côn Đảo, Phú Quốc, Phú Quý, Bình Ba, Bình Hưng, Nam Du, Hòn Sơn. Đi đoàn hoặc ghép, tư vấn 0902 898 726."
+    "title": "Tour biển đảo từ Đồng Nai, TP.HCM – Côn Đảo, Phú Quý, Nam Du",
+    "description": "Tour biển đảo khởi hành từ Biên Hòa, Đồng Nai, TP.HCM: Côn Đảo, Phú Quốc, Phú Quý, Nam Du, Hòn Sơn. Đi đoàn hoặc ghép, tư vấn 0902 898 726."
   },
   "tours/khu-vuc/dong-nam-bo": {
     "title": "Tour gần Đồng Nai, TP.HCM 1–2 ngày – Vũng Tàu, Hồ Tràm, Nam Cát Tiên",
@@ -221,7 +221,7 @@
     "description": ""
   },
   "tin-tuc/bien-ninh-chu": {
-    "title": "Ninh Chữ, Bình Tiên hay biển Bình Hưng: chọn nơi nghỉ và tắm biển",
+    "title": "Ninh Chữ hay Bình Tiên: chọn nơi nghỉ và tắm biển",
     "description": ""
   },
   "tin-tuc/cach-bo-tri-nhieu-xe-cho-doan-hoc-sinh": {
@@ -429,7 +429,7 @@
     "description": ""
   },
   "tin-tuc/dat-tour-ninh-chu": {
-    "title": "Đặt tour Ninh Chữ–Vĩnh Hy–Bình Hưng: kiểm tra trước khi cọc",
+    "title": "Đặt tour Ninh Chữ–Vĩnh Hy: kiểm tra trước khi cọc",
     "description": ""
   },
   "tin-tuc/dat-tour-phu-quoc-kiem-tra-ve-phong-dat-coc-va-doi-huy": {
@@ -781,7 +781,7 @@
     "description": ""
   },
   "tin-tuc/gia-tour-ninh-chu": {
-    "title": "Giá tour Ninh Chữ–Vĩnh Hy–Bình Hưng: so đúng phần dịch vụ",
+    "title": "Giá tour Ninh Chữ–Vĩnh Hy: so đúng phần dịch vụ",
     "description": ""
   },
   "tin-tuc/gia-tour-phan-thiet-mui-ne-cho-khach-doan-can-so-sanh-nhung-gi": {
@@ -1001,7 +1001,7 @@
     "description": ""
   },
   "tin-tuc/lua-trai-ninh-chu": {
-    "title": "Lửa trại và BBQ Ninh Chữ–Bình Hưng: phân biệt hai hoạt động",
+    "title": "Lửa trại và BBQ Ninh Chữ: phân biệt hai hoạt động",
     "description": ""
   },
   "tin-tuc/lua-trai-tay-nguyen": {
@@ -1089,7 +1089,7 @@
     "description": ""
   },
   "tin-tuc/ninh-chu-an-gi": {
-    "title": "Ninh Chữ–Bình Hưng ăn gì: chọn hải sản và BBQ cho đoàn · TodayTourist",
+    "title": "Ninh Chữ ăn gì: chọn hải sản và BBQ cho đoàn · TodayTourist",
     "description": ""
   },
   "tin-tuc/nui-cao-cat-phu-quy": {
@@ -1161,7 +1161,7 @@
     "description": ""
   },
   "tin-tuc/resort-ninh-chu": {
-    "title": "Resort Ninh Chữ hay phòng trên Bình Hưng: chọn nơi ở cho đoàn",
+    "title": "Resort Ninh Chữ: chọn nơi ở cho đoàn",
     "description": ""
   },
   "tin-tuc/resort-phu-quoc-cho-doan-kiem-tra-phong-bien-va-khu-su-kien": {
@@ -2361,11 +2361,11 @@
     "description": "Tour biển cho công ty cần đáp ứng lịch nghỉ, ngân sách và mục tiêu của đơn vị. Ninh Chữ có thể làm điểm nghỉ chung, còn Vĩnh Hy và Bình Hưng tạo trải…"
   },
   "tin-tuc/tour-ninh-chu-gia-dinh": {
-    "title": "Ninh Chữ hay Bình Hưng cho gia đình và người lớn tuổi: chọn nhịp đi",
+    "title": "Ninh Chữ cho gia đình và người lớn tuổi: chọn nhịp đi",
     "description": ""
   },
   "tin-tuc/tour-ninh-chu-tu-dong-nai": {
-    "title": "Tour Ninh Chữ–Bình Hưng từ Biên Hòa, Đồng Nai và TP.HCM: điểm đón",
+    "title": "Tour Ninh Chữ từ Biên Hòa, Đồng Nai và TP.HCM: điểm đón",
     "description": ""
   },
   "tin-tuc/tour-ninh-chu-vinh-hy-2-ngay-1-dem": {
@@ -2377,7 +2377,7 @@
     "description": ""
   },
   "tin-tuc/tour-ninh-chu-vinh-hy": {
-    "title": "Tour Ninh Chữ–Vĩnh Hy–Bình Hưng: chọn tuyến theo mục đích chuyến đi",
+    "title": "Tour Ninh Chữ–Vĩnh Hy: chọn tuyến theo mục đích chuyến đi",
     "description": ""
   },
   "tin-tuc/tour-nong-trai-cho-hoc-sinh-chon-trai-nghiem-thuc-hanh-phu-hop": {
@@ -2769,7 +2769,7 @@
     "description": ""
   },
   "tin-tuc/vinh-hy-mua-nao-dep": {
-    "title": "Ninh Chữ–Vĩnh Hy–Bình Hưng mùa nào: chọn lịch và phương án biển",
+    "title": "Ninh Chữ–Vĩnh Hy mùa nào: chọn lịch và phương án biển",
     "description": ""
   },
   "tin-tuc/vinh-trieu-duong": {
@@ -2817,7 +2817,7 @@
     "description": "Chọn xe đi Nam Du hoặc Hòn Sơn cần xem chặng đất liền riêng với vận chuyển tại đảo. Xe đưa đoàn tới Rạch Giá không mặc định tiếp tục theo đoàn ra đảo."
   },
   "tin-tuc/xe-di-ninh-chu": {
-    "title": "Xe đi Ninh Chữ–Bình Hưng: chọn 45 chỗ, giường nằm, 29 và 16 chỗ",
+    "title": "Xe đi Ninh Chữ: chọn 45 chỗ, giường nằm, 29 và 16 chỗ",
     "description": ""
   },
   "tin-tuc/xe-di-phu-quy": {
@@ -3346,7 +3346,7 @@
   },
   "tour-nha-trang": {
     "title": "Tour Nha Trang từ Biên Hòa, Đồng Nai, TP.HCM – đi xe, tàu, bay",
-    "description": "Tour Nha Trang từ Biên Hòa, TP. Đồng Nai, TP.HCM: 3N2Đ đi xe, tàu hỏa từ ga Biên Hòa, bay Cam Ranh, kết hợp Bình Ba, Đà Lạt, Quy Nhơn."
+    "description": "Tour Nha Trang từ Biên Hòa, TP. Đồng Nai, TP.HCM: 3N2Đ đi xe, tàu hỏa từ ga Biên Hòa, bay Cam Ranh, kết hợp Đà Lạt, Quy Nhơn."
   },
   "tour-vung-tau": {
     "title": "Tour Vũng Tàu – Long Hải – Hồ Tràm từ Biên Hòa, Đồng Nai",

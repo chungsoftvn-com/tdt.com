@@ -3,7 +3,7 @@
   "menu_label": "Tour Ninh Chữ",
   "hero_kicker": "Tour Ninh Chữ",
   "hero_title": "Tour Ninh Chữ – Vĩnh Hy từ Biên Hòa, Đồng Nai, TP.HCM",
-  "hero_text": "Tổng hợp tour Ninh Chữ – Vĩnh Hy của TodayTourist: 3 ngày 2 đêm kết hợp đảo Bình Ba, Bình Hưng, Cà Ná – Mũi Dinh và tour Phan Rang đi tàu hỏa từ ga Biên Hòa. Đón khách tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
+  "hero_text": "Tổng hợp tour Ninh Chữ – Vĩnh Hy của TodayTourist: 3 ngày 2 đêm kết hợp Cà Ná – Mũi Dinh và tour Phan Rang đi tàu hỏa từ ga Biên Hòa. Đón khách tại Biên Hòa (TP. Đồng Nai) và TP.HCM.",
   "region": "nam-trung-bo",
   "groups": [
     {
@@ -42,13 +42,12 @@
     },
     {
       "type": "p",
-      "text": "Ninh Chữ – Vĩnh Hy là cung biển Ninh Thuận nổi tiếng với vịnh Vĩnh Hy, tàu đáy kính và các đảo tôm hùm Bình Ba, Bình Hưng. Trang này gom toàn bộ tour Ninh Chữ của TodayTourist để anh chị so sánh lịch trình và mức giá."
+      "text": "Ninh Chữ – Vĩnh Hy là cung biển Ninh Thuận nổi tiếng với vịnh Vĩnh Hy và tàu đáy kính. Trang này gom toàn bộ tour Ninh Chữ của TodayTourist để anh chị so sánh lịch trình và mức giá."
     },
     {
       "type": "list",
       "items": [
         "<strong>Ninh Chữ – Vĩnh Hy:</strong> <a href=\"/vi/tours/tour-ninh-chu-vinh-hy-3n2d/\">tour 3 ngày 2 đêm</a> – tàu đáy kính, tháp Chăm, giá từ 3.570.000đ/khách.",
-        "<strong>Kết hợp đảo tôm hùm:</strong> <a href=\"/vi/tours/tour-dao-binh-ba-ninh-chu-3n2d/\">Bình Ba – Ninh Chữ</a> hoặc <a href=\"/vi/tours/tour-dao-binh-hung-ninh-chu-3n2d/\">Bình Hưng – Ninh Chữ</a> 3 ngày 2 đêm.",
         "<strong>Cà Ná – Mũi Dinh:</strong> <a href=\"/vi/tours/tour-ca-na-mui-dinh-ninh-chu-3n2d/\">tour 3 ngày 2 đêm</a> – Hang Rái, đồng cừu.",
         "<strong>Đi tàu hỏa từ ga Biên Hòa:</strong> <a href=\"/vi/tours/tour-phan-rang-tau-hoa-3n2d-p1/\">đi tàu – về xe</a> hoặc <a href=\"/vi/tours/tour-phan-rang-tau-hoa-4n3d-p2/\">đi và về bằng tàu</a>, giá tour chưa gồm vé tàu."
       ]
@@ -84,7 +83,7 @@
     },
     {
       "type": "p",
-      "text": "Tàu đáy kính là trải nghiệm quan sát từ tàu, không đồng nghĩa với lặn ngắm hoặc tắm biển. Cần hỏi điểm lên xuống, thời lượng, số khách mỗi chuyến và dịch vụ đã gồm. Nếu kết hợp Bình Hưng hoặc điểm đảo khác, phải xác nhận phương tiện, điều kiện vận hành và phương án khi biển không thuận lợi. Người không đi tàu nên được bố trí hoạt động đất liền và đầu mối phụ trách rõ ràng."
+      "text": "Tàu đáy kính là trải nghiệm quan sát từ tàu, không đồng nghĩa với lặn ngắm hoặc tắm biển. Cần hỏi điểm lên xuống, thời lượng, số khách mỗi chuyến và dịch vụ đã gồm. Nếu kết hợp thêm điểm tham quan cần đi tàu, phải xác nhận phương tiện, điều kiện vận hành và phương án khi biển không thuận lợi. Người không đi tàu nên được bố trí hoạt động đất liền và đầu mối phụ trách rõ ràng."
     },
     {
       "type": "h3",
@@ -131,14 +130,6 @@
     {
       "type": "p",
       "text": "Đối chiếu hai chương trình trong <a href=\"#tau-hoa\">nhóm tour tàu hỏa</a>. Khi hỏi lịch, gửi ngày đi, ga dự kiến và số khách để kiểm tra chuyến, hạng chỗ và tổng chi phí. Giá niêm yết của hai chương trình trong bảng chưa gồm vé tàu."
-    },
-    {
-      "type": "h3",
-      "text": "Đi Ninh Chữ nên ghép đảo Bình Ba hay Bình Hưng?"
-    },
-    {
-      "type": "p",
-      "text": "Cả hai đều là đảo tôm hùm gần Vĩnh Hy và đi được trong tour 3 ngày 2 đêm. Anh chị xem lịch trình từng tour để chọn bãi tắm, hoạt động và nơi nghỉ phù hợp với đoàn."
     },
     {
       "type": "h3",

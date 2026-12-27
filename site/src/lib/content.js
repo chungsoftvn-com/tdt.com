@@ -461,7 +461,10 @@ export function getTestimonials(lang) {
   const d = getContent(lang, 'testimonials');
   const order = Array.isArray(d.order) ? d.order : [];
   const items = d.items && typeof d.items === 'object' ? d.items : {};
-  return order.map((slug) => (items[slug] ? { ...items[slug], slug } : null)).filter(Boolean);
+  // Mục có `hidden: true` không ra website (danh sách, trang chi tiết, sitemap) nhưng vẫn giữ trong file.
+  return order
+    .map((slug) => (items[slug] ? { ...items[slug], slug } : null))
+    .filter((x) => isVisible(x));
 }
 
 /** Đọc 1 ý kiến khách hàng theo slug (null nếu không có). */
