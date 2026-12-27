@@ -35,6 +35,14 @@ jobs:
         working-directory: site
         run: npm ci
 
+      # Chạy toàn bộ test trước khi build. Test nào lỗi thì job dừng ngay tại đây:
+      # các bước Build, Upload artifact và Deploy phía sau không chạy, website giữ
+      # nguyên bản đang chạy. Vd: test hotfix-binh-ba-binh-hung kiểm cờ ẩn của các
+      # tour/bài/ý kiến khách Bình Ba – Bình Hưng; lưu admin làm mất cờ thì không deploy.
+      - name: Chạy test (lỗi thì chặn deploy)
+        working-directory: site
+        run: node --test tests/*.test.mjs
+
       - name: Copy layout
         working-directory: site
         run: node scripts/copy-layout.mjs
@@ -74,6 +82,13 @@ jobs:
           cp admin/config.json .astro-dist/admin/config.json
           cp -r ../content .astro-dist/content
           cp -r ../layouts .astro-dist/layouts
+
+      # Gỡ tour, tin tức, ý kiến khách đã ẩn (hidden: true) khỏi BẢN CÔNG KHAI
+      # .astro-dist/content. Dữ liệu nguồn trong repo giữ nguyên cho trang quản trị.
+      # Còn sót dữ liệu ẩn thì script báo lỗi, build dừng, không deploy.
+      - name: Gỡ dữ liệu đã ẩn khỏi bản công khai
+        working-directory: site
+        run: node scripts/strip-hidden-content.mjs
 
       - name: Optimize responsive images
         working-directory: site

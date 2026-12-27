@@ -1,6 +1,6 @@
 {
   "slug": "lua-trai-ninh-chu",
-  "title": "Lửa trại và BBQ Ninh Chữ–Bình Hưng: phân biệt hai hoạt động",
+  "title": "Lửa trại và BBQ Ninh Chữ: phân biệt hai hoạt động",
   "category": "Tour Ninh Chữ – Tư vấn đoàn",
   "image": "lua-trai-ninh-chu-v2.jpg",
   "summary": "BBQ là hình thức bữa ăn, còn lửa trại là chương trình sinh hoạt cần địa điểm và phần tổ chức riêng.",
@@ -9,7 +9,7 @@
   "content": [
     {
       "type": "html",
-      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">BBQ là hình thức bữa ăn, còn lửa trại là chương trình sinh hoạt cần địa điểm và phần tổ chức riêng. Khi đặt tour Ninh Chữ hoặc Bình Hưng, không nên hiểu tên tiệc BBQ đã có MC, trò chơi và lửa trại. Đoàn cần xác nhận từng hoạt động theo khu phục vụ thực tế.</span></p></blockquote>"
+      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">BBQ là hình thức bữa ăn, còn lửa trại là chương trình sinh hoạt cần địa điểm và phần tổ chức riêng. Khi đặt tour Ninh Chữ, không nên hiểu tên tiệc BBQ đã có MC, trò chơi và lửa trại. Đoàn cần xác nhận từng hoạt động theo khu phục vụ thực tế.</span></p></blockquote>"
     },
     {
       "type": "h2",
@@ -17,11 +17,11 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Hỏi món, khẩu phần, nước uống, khu ngồi và cách phục vụ. Nếu có tôm hùm hoặc hải sản đặc biệt, phần định lượng cần được mô tả rõ. Không mặc định một người được một con hay mọi bữa BBQ có cùng món; chương trình cuối cùng phải ghi phần đoàn đã chọn.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Hỏi món, khẩu phần, nước uống, khu ngồi và cách phục vụ. Nếu có hải sản đặc biệt, phần định lượng cần được mô tả rõ. Không mặc định mọi bữa BBQ có cùng món hay cùng khẩu phần; chương trình cuối cùng phải ghi phần đoàn đã chọn.</span>"
     },
     {
       "type": "html",
-      "html": "<figure><img src=\"/content/vi/images/pasted-1792412038776-0.jpg\" alt=\"Ninh Chữ – Vĩnh Hy – Bình Hưng – TodayTourist\"></figure>"
+      "html": "<figure><img src=\"/content/vi/images/pasted-1792412038776-0.jpg\" alt=\"Ninh Chữ – Vĩnh Hy – TodayTourist\"></figure>"
     },
     {
       "type": "h2",
@@ -81,11 +81,11 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-gia-dinh/\"><strong><u><span style=\"color:#00695c\">Ninh Chữ hay Bình Hưng cho gia đình và người lớn tuổi: chọn nhịp đi</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-gia-dinh/\"><strong><u><span style=\"color:#00695c\">Ninh Chữ cho gia đình và người lớn tuổi: chọn nhịp đi</span></u></strong></a></span>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-vinh-hy/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ–Vĩnh Hy–Bình Hưng: chọn tuyến theo mục đích chuyến đi</span></u></strong></a></span>"
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/tour-ninh-chu-vinh-hy/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ–Vĩnh Hy: chọn tuyến theo mục đích chuyến đi</span></u></strong></a></span>"
     },
     {
       "type": "h2",
@@ -98,10 +98,6 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-ninh-chu-vinh-hy-3n2d/\"><strong><u><span style=\"color:#00695c\">Tour Ninh Chữ – Vĩnh Hy 3 ngày 2 đêm</span></u></strong></a></span>"
-    },
-    {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tours/tour-dao-binh-hung-ninh-chu-3n2d/\"><strong><u><span style=\"color:#00695c\">Tour Bình Hưng – Ninh Chữ 3 ngày 2 đêm</span></u></strong></a></span>"
     }
   ],
   "hidden": false
