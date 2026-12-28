@@ -25,7 +25,7 @@ const nums = [...new Set([1, page - 2, page - 1, page, page + 1, page + 2, total
 const pageTitle = page > 1 ? `${t.list_title} – Trang ${page}` : t.list_title;
 ---
 
-<BaseLayout lang={lang} title={pageTitle}>
+<BaseLayout lang={lang} title={pageTitle} description={page > 1 ? `${t.list_text || 'Tin tức, cẩm nang du lịch từ TodayTourist.'} Trang ${page}.` : undefined}>
   <PageHero kicker={t.list_title} title={t.list_title} text={t.list_text} />
     {page === 1 && <HandoffCover lang={lang} page="tin-tuc" />}
 

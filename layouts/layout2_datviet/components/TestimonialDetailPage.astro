@@ -17,9 +17,17 @@ const c = getContent(lang, 'common');
 const x = getTestimonial(lang, slug);
 const listUrl = href(lang, 'y-kien-khach-hang');
 const backLabel = t.back_label || '← Quay lại danh sách';
+// Mô tả riêng cho từng trang (tránh 46 trang dùng chung mô tả mặc định).
+const plain = (h) => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+function cut(s, n) {
+  if (s.length <= n) return s;
+  const i = s.lastIndexOf(' ', n - 1);
+  return s.slice(0, i > 40 ? i : n - 1).replace(/[\s,.;:–-]+$/, '') + '…';
+}
+const pageDesc = x ? cut(`Ý kiến khách hàng TodayTourist – ${x.name}: ${plain(x.feeling)}`, 158) : undefined;
 ---
 
-<BaseLayout lang={lang} title={x ? x.name : t.list_title}>
+<BaseLayout lang={lang} title={x ? x.name : t.list_title} description={pageDesc}>
   {x ? (
     <>
       <PageHero kicker={t.list_title} title={x.name} text={[x.org, x.tour].filter(Boolean).join(' · ') || x.destination} />
@@ -50,7 +58,7 @@ const backLabel = t.back_label || '← Quay lại danh sách';
                   <Icon name="star" class="h-6 w-6" />
                 </span>
                 <div>
-                  <h1 class="font-display text-2xl text-ink">{x.name}</h1>
+                  <h2 class="font-display text-2xl text-ink">{x.name}</h2>
                   {x.org && <p class="text-sm text-ink-soft">{x.org}</p>}
                 </div>
                 {(x.date || x.destination) && (
