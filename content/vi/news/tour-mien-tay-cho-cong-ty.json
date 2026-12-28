@@ -3,7 +3,7 @@
   "title": "Tour Miền Tây cho công ty: chọn lịch 1 ngày hay 2 ngày 1 đêm",
   "category": "Tour Miền Tây – Tư vấn đoàn",
   "image": "anh-bia-tour-mien-tay-cho-cong-ty-v2.jpg",
-  "summary": "Tổ chức tour Miền Tây cho công ty từ Đồng Nai, TP.HCM. Thiết kế lịch trình theo số khách, ngân sách; tư vấn xe đoàn và báo giá riêng.",
+  "summary": "Tour Miền Tây doanh nghiệp, công ty từ Đồng Nai, TP.HCM: Cồn Phụng 1 ngày, Cần Thơ 2N1Đ hoặc thiết kế riêng theo đoàn. Gửi số khách để nhận báo giá.",
   "body": "",
   "published_at": "2026-10-19",
   "content": [
@@ -17,7 +17,7 @@
     },
     {
       "type": "html",
-      "html": "<table>\n<thead>\n<tr class=\"header\">\n<th>Chương trình</th>\n<th>Hành trình</th>\n<th>Nội dung cần chốt</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>1 ngày</td>\n<td>Mỹ Tho – Bến Tre – Cồn Phụng</td>\n<td>Cổng đón, số khách, thực đơn trưa và trò chơi ngắn</td>\n</tr>\n<tr class=\"even\">\n<td>2 ngày 1 đêm</td>\n<td>Mỹ Tho – Bến Tre – Cần Thơ</td>\n<td>Hạng phòng, xe, âm thanh và Gala Dinner nếu có</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<thead>\n<tr class=\"header\">\n<th>Chương trình</th>\n<th>Hành trình</th>\n<th>Nội dung cần chốt</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>1 ngày</td>\n<td>Mỹ Tho – Bến Tre – Cồn Phụng</td>\n<td>Cổng đón, số khách, thực đơn trưa và trò chơi ngắn</td>\n</tr>\n<tr class=\"even\">\n<td>2 ngày 1 đêm</td>\n<td>Tiền Giang – Cần Thơ, chợ nổi Cái Răng</td>\n<td>Hạng phòng, xe, âm thanh và Gala Dinner nếu có</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "type": "html",
@@ -154,7 +154,7 @@
   ],
   "hidden": false,
   "quick_answer": {
-    "summary": "Đang tìm Tour Miền Tây cho công ty, công đoàn hoặc khách hàng? TodayTourist thiết kế tour đoàn riêng từ Đồng Nai và TP.HCM, linh hoạt lịch trình, phương tiện, ăn uống và các hoạt động gắn kết tập thể theo ngân sách doanh nghiệp.",
+    "summary": "Tour Miền Tây cho công ty từ Đồng Nai, TP.HCM có 3 lựa chọn: Cồn Phụng – Bến Tre 1 ngày khi đoàn muốn đi về trong ngày; Tiền Giang – Cần Thơ, chợ nổi Cái Răng 2 ngày 1 đêm khi cần nghỉ lại và giao lưu; hoặc thiết kế riêng theo số khách, ngân sách và hoạt động của đoàn. Gửi số khách, ngày đi và điểm đón để TodayTourist báo giá.",
     "links": [
       {
         "href": "/vi/tours/tour-con-phung-ben-tre-1-ngay/",
@@ -162,7 +162,7 @@
       },
       {
         "href": "/vi/tours/tour-tien-giang-ben-tre-can-tho-2n1d/",
-        "label": "Tour Mỹ Tho – Bến Tre – Cần Thơ 2N1Đ"
+        "label": "Tour Tiền Giang – Cần Thơ 2N1Đ"
       },
       {
         "href": "/vi/to-chuc-team-building/",
