@@ -22,7 +22,7 @@
     "cta_label": "Nhận báo giá thuê xe",
     "hotline": "0913 787 647",
     "zalo_url": "https://zalo.me/0902898726",
-    "options_title": "ĐA DẠNG CÁC DÒNG XE DU LỊCH ĐỜI MỚI ĐÁP ỨNG MỌI NHU CẦU ĐOÀN",
+    "options_title": "ĐA DẠNG CÁC DÒNG XE DU LỊCH ĐÁP ỨNG MỌI NHU CẦU ĐOÀN",
     "options_intro": "TodayTourist bố trí đầy đủ các phân khúc xe từ 16 chỗ đến 45–47 chỗ và xe giường nằm, phù hợp cho đoàn công ty, trường học, gia đình đi du lịch, hành hương, cưới hỏi hoặc đưa đón sự kiện từ TP. Đồng Nai, Biên Hòa và TP.HCM:",
     "options": [
       {
@@ -108,7 +108,7 @@
           },
           {
             "src": "/content/vi/images/xe-16-cho-ford-transit-todaytourist.webp",
-            "alt": "Xe 16 chỗ Ford Transit đời mới của TodayTourist",
+            "alt": "Xe 16 chỗ Ford Transit của TodayTourist",
             "caption": "Xe 16 chỗ – Ford Transit"
           },
           {
@@ -122,7 +122,7 @@
             "caption": "Xe 16 chỗ – nội thất đèn LED"
           }
         ],
-        "models": "Hyundai Solati và Ford Transit đời mới."
+        "models": "Hyundai Solati và Ford Transit."
       }
     ],
     "option_unknown": "Chưa biết – nhờ tư vấn",
