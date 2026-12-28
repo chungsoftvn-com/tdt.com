@@ -107,7 +107,7 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
     {pricing.length > 0 && (
       <section id="bang-gia" class="scroll-mt-36 sm:scroll-mt-40 bg-sand px-5 py-12 sm:py-16">
         <div class="mx-auto max-w-3xl">
-          <RichContent content={pricing} />
+          <RichContent content={pricing} idPrefix="bang-gia-muc" />
           <div class="mt-6 rounded-2xl bg-paper p-5 text-center shadow-[var(--shadow-lift-1)]">
             <p class="font-semibold text-ink">{L.mid_cta_text || 'Mỗi chuyến có giá riêng theo tuyến, ngày và số khách.'}</p>
             <div class="mt-4 flex flex-wrap justify-center gap-3">
@@ -240,7 +240,7 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
     {faq.length > 0 && (
       <section class="px-5 py-12 sm:py-16">
         <div class="mx-auto max-w-3xl">
-          <RichContent content={faq} />
+          <RichContent content={faq} idPrefix="hoi-dap-muc" />
         </div>
       </section>
     )}
