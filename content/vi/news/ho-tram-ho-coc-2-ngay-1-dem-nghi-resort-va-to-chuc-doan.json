@@ -34,6 +34,18 @@
       ]
     },
     {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/doi-cuu-suoi-nghe-minh-hoa.jpg\" alt=\"Đồi cừu Suối Nghệ – Ảnh minh họa (AI)\" loading=\"lazy\"><figcaption>Đồi cừu Suối Nghệ – Ảnh minh họa (AI)</figcaption></figure>"
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/ho-tram-anh-khach-that.jpg\" alt=\"Đoàn khách TodayTourist tại The Hamptons Pier, Hồ Tràm\" loading=\"lazy\"><figcaption>Đoàn khách TodayTourist tại The Hamptons Pier, Hồ Tràm</figcaption></figure>"
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/bien-ho-coc-minh-hoa.jpg\" alt=\"Biển Hồ Cốc – Ảnh minh họa (AI)\" loading=\"lazy\"><figcaption>Biển Hồ Cốc – Ảnh minh họa (AI)</figcaption></figure>"
+    },
+    {
       "type": "h3",
       "text": "<strong><span style=\"color:#263238;font-size:20px\">Ngày 2</span></strong>"
     },
