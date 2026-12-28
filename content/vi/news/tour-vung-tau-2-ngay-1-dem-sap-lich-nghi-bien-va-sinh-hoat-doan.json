@@ -34,6 +34,10 @@
       ]
     },
     {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/vung-tau-anh-khach-that.jpg\" alt=\"Đoàn khách TodayTourist tại Vũng Tàu\" loading=\"lazy\"><figcaption>Đoàn khách TodayTourist tại Vũng Tàu</figcaption></figure>"
+    },
+    {
       "type": "h3",
       "text": "<strong><span style=\"color:#263238;font-size:20px\">Ngày 2</span></strong>"
     },
@@ -45,6 +49,10 @@
         "11h30: trả phòng, ăn trưa.",
         "Khởi hành về, ghé mua đặc sản bò sữa Long Thành."
       ]
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/tuong-chua-kito-vua-vung-tau-minh-hoa.jpg\" alt=\"Tượng Chúa Kitô Vua, Vũng Tàu – Ảnh minh họa (AI)\" loading=\"lazy\"><figcaption>Tượng Chúa Kitô Vua, Vũng Tàu – Ảnh minh họa (AI)</figcaption></figure>"
     },
     {
       "type": "h2",
