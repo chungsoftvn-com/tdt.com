@@ -3,7 +3,7 @@
   "title": "Thuê xe 45 chỗ Biên Hòa, Đồng Nai, TP.HCM",
   "category": "Cẩm nang thuê xe",
   "image": "thue-xe-45-cho-bien-hoa-dong-nai-tphcm-v2.jpg",
-  "summary": "Thuê xe 45 chỗ từ Biên Hòa, Đồng Nai, TP.HCM cho đoàn đông: khi nào nên chọn, điều kiện đường đi và điểm đón trả. Zalo TodayTourist: 0902 898 726 · Hotline: 0913 787 647.",
+  "summary": "Bảng giá tham khảo thuê xe 45 chỗ từ Biên Hòa, TP. Đồng Nai đi Vũng Tàu, Phan Thiết, Đà Lạt. Zalo TodayTourist: 0902 898 726 · Hotline: 0913 787 647.",
   "body": "",
   "published_at": "2026-10-11",
   "content": [
@@ -17,6 +17,30 @@
     },
     {
       "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Bảng giá tham khảo thuê xe 45 chỗ</span></strong>"
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th>Tuyến từ khu vực Biên Hòa</th><th>Thời gian</th><th>Giá nguyên xe</th></tr></thead><tbody><tr><td>Vũng Tàu</td><td>1 ngày</td><td><strong>Từ 5.500.000đ</strong></td></tr><tr><td>Vũng Tàu, Hồ Tràm</td><td>2 ngày 1 đêm</td><td><strong>Từ 8.000.000đ</strong></td></tr><tr><td>Tây Ninh, Núi Bà Đen</td><td>1 ngày</td><td><strong>Từ 6.000.000đ</strong></td></tr><tr><td>Phan Thiết, Mũi Né</td><td>2 ngày 1 đêm</td><td><strong>Từ 10.500.000đ</strong></td></tr><tr><td>Đà Lạt</td><td>3 ngày 2 đêm</td><td><strong>Từ 15.000.000đ</strong></td></tr><tr><td>Nha Trang</td><td>3 ngày 2 đêm</td><td><strong>Từ 17.000.000đ</strong></td></tr><tr><td>Cần Thơ</td><td>2 ngày 1 đêm</td><td><strong>Từ 11.000.000đ</strong></td></tr><tr><td>Nội khu vực, TP.HCM, Nam Cát Tiên, Châu Đốc</td><td>Theo lịch trình</td><td><strong>Liên hệ</strong></td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo, thay đổi theo ngày khởi hành, điểm đón và số km thực tế. Lễ, Tết báo giá riêng.</span>"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Giá thuê xe gồm những gì</span></strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Đã gồm: xe theo thỏa thuận, tài xế, nhiên liệu theo lịch trình đã thống nhất.",
+        "Xác nhận trong báo giá: VAT, phí cầu đường, cao tốc, bến bãi, ăn nghỉ của tài xế, phụ phí ngoài giờ và ngoài lịch trình.",
+        "Không mặc định gồm: hướng dẫn viên, ăn uống, vé tham quan, khách sạn, Team Building."
+      ]
+    },
+    {
+      "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Xe 45 chỗ phù hợp với những chuyến đi nào</span></strong>"
     },
     {
@@ -26,6 +50,22 @@
     {
       "type": "html",
       "html": "<figure><img src=\"/content/vi/images/thue-xe-45-cho-bien-hoa-dong-nai-tphcm-v2.jpg\" alt=\"Thuê xe 45 chỗ Biên Hòa, Đồng Nai, TP.HCM\"></figure>"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Hình ảnh xe 45 chỗ TodayTourist</span></strong>"
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/doi-xe-45-cho-todaytourist.webp\" alt=\"Đội xe 45 chỗ TodayTourist xếp hàng đón đoàn\" loading=\"lazy\"><figcaption>Đội xe 45 chỗ TodayTourist xếp hàng đón đoàn</figcaption></figure>"
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/xe-45-cho-todaytourist-2.webp\" alt=\"Xe 45 chỗ đón đoàn khách TodayTourist\" loading=\"lazy\"><figcaption>Xe 45 chỗ đón đoàn khách TodayTourist</figcaption></figure>"
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/xe-45-cho-noi-that-todaytourist-1.webp\" alt=\"Nội thất ghế ngồi xe 45 chỗ\" loading=\"lazy\"><figcaption>Nội thất ghế ngồi xe 45 chỗ</figcaption></figure>"
     },
     {
       "type": "h2",
@@ -88,6 +128,28 @@
     },
     {
       "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Quy trình đặt xe</span></strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Gửi ngày đi, ngày về, số khách, điểm đón và điểm đến.",
+        "TodayTourist kiểm tra lịch xe và phương án đón trả.",
+        "Nhận báo giá kèm lịch trình và các khoản có thể phát sinh.",
+        "Ký hợp đồng, đặt cọc, thống nhất thanh toán.",
+        "Nhận thông tin xe, tài xế, giờ đón trước ngày đi."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Khu vực đón khách tại TP. Đồng Nai</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Long Bình, Trấn Biên, Tam Hiệp, Trảng Dài, Long Thành, Nhơn Trạch, Trảng Bom, Long Khánh, Định Quán; các khu công nghiệp Amata, Tam Phước, Long Đức, Giang Điền, Sông Mây. Xe lớn cần đường vào và chỗ dừng đủ rộng, nên gửi định vị trước.</span>"
+    },
+    {
+      "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Vì sao nên đặt xe 45 chỗ sớm vào mùa cao điểm</span></strong>"
     },
     {
@@ -97,6 +159,22 @@
     {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 45 chỗ đi Vũng Tàu giá bao nhiêu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Tham khảo từ 5.500.000đ cho chuyến trong ngày, chốt theo lịch trình thực tế.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe có hợp đồng và hóa đơn không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Nêu yêu cầu khi nhận báo giá để thống nhất hợp đồng, hóa đơn và thanh toán.</span>"
     },
     {
       "type": "h3",
@@ -136,7 +214,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">🚌 Xem dịch vụ <a href=\"/vi/cho-thue-xe/#xe-45-cho\"><strong><u><span style=\"color:#00695c\">cho thuê xe du lịch 16–47 chỗ TodayTourist</span></u></strong></a>. Tư vấn: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline: <strong>0913 787 647</strong>.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">🚌 Xem dịch vụ <a href=\"/vi/cho-thue-xe/#xe-45-cho\"><strong><u><span style=\"color:#00695c\">cho thuê xe du lịch 16–45 chỗ TodayTourist</span></u></strong></a>. Tư vấn: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline: <strong>0913 787 647</strong>.</span>"
     },
     {
       "type": "h2",
