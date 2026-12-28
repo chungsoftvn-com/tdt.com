@@ -90,7 +90,14 @@ function finalTarget(target) {
     const p = String(cur).split(/[?#]/)[0].replace(/^\/+/, '');
     const f = path.join(DIST, ...p.split('/').filter(Boolean), 'index.html');
     let h = '';
-    try { h = fs.readFileSync(f, 'utf8'); } catch { return cur; }
+    try {
+      h = fs.readFileSync(f, 'utf8');
+    } catch (err) {
+      // Trang đích không có file (trang thường, không phải trang chuyển hướng): dừng ở đây.
+      if (err && (err.code === 'ENOENT' || err.code === 'ENOTDIR' || err.code === 'EISDIR')) return cur;
+      // Lỗi đọc khác: dừng build để không triển khai redirect sai mà không ai biết.
+      throw new Error(`build-en-redirects: không đọc được ${f}: ${err && err.message}`);
+    }
     if (h.length > 5000) return cur;
     const m = h.match(/http-equiv=["']?refresh["']?[^>]*content=["']?\d+;\s*url=([^"'>]+)/i);
     if (!m) return cur;
