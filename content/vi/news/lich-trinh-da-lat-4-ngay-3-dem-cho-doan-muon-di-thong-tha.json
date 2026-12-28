@@ -45,6 +45,10 @@
       ]
     },
     {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/da-lat-anh-khach-that.jpg\" alt=\"Đoàn khách TodayTourist tại Đà Lạt\" loading=\"lazy\"><figcaption>Đoàn khách TodayTourist tại Đà Lạt</figcaption></figure>"
+    },
+    {
       "type": "h3",
       "text": "<strong><span style=\"color:#263238;font-size:20px\">Ngày 3</span></strong>"
     },
@@ -54,6 +58,14 @@
         "Sáng: Thiền viện Trúc Lâm, hồ Tuyền Lâm.",
         "Chiều: tự do, có thể ghé Ga Đà Lạt (tự túc phương tiện và vé)."
       ]
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/thien-vien-truc-lam-da-lat-minh-hoa.jpg\" alt=\"Thiền viện Trúc Lâm, Đà Lạt – Ảnh minh họa (AI)\" loading=\"lazy\"><figcaption>Thiền viện Trúc Lâm, Đà Lạt – Ảnh minh họa (AI)</figcaption></figure>"
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/ga-da-lat-minh-hoa.jpg\" alt=\"Ga Đà Lạt – Ảnh minh họa (AI)\" loading=\"lazy\"><figcaption>Ga Đà Lạt – Ảnh minh họa (AI)</figcaption></figure>"
     },
     {
       "type": "h3",
