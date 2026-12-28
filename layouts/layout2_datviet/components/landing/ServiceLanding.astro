@@ -62,6 +62,7 @@ const videos: Array<Record<string, any>> = L.videos || [];
 const cta = 'inline-flex min-h-13 items-center justify-center rounded-full bg-accent px-6 py-3.5 text-base font-bold uppercase tracking-wide text-white shadow-lg transition hover:brightness-110';
 const contactButton = 'inline-flex min-h-12 items-center justify-center rounded-full px-5 py-2.5 text-sm font-bold text-white transition hover:brightness-110';
 const ghost = 'inline-flex min-h-13 items-center justify-center rounded-full border-2 border-white/80 px-5 py-3 text-base font-semibold text-white transition hover:bg-white/10';
+const heroBtnMobile = 'inline-flex min-h-13 items-center justify-center rounded-full px-3 py-3 text-center text-sm font-bold uppercase tracking-wide text-white shadow-lg';
 const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
 ---
 
@@ -83,7 +84,18 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
             {L.trust.map((x: string) => <li class="flex items-start gap-2"><span class="mt-0.5 text-emerald-300" aria-hidden="true">✔</span><span>{x}</span></li>)}
           </ul>
         )}
-        <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        {L.mobile_hero && (
+          <div class="mt-7 sm:hidden" data-lp-mobile-hero>
+            <div class="grid grid-cols-2 gap-3">
+              {L.zalo_url && <a href={L.zalo_url} data-cta="hero_mobile" class={`${heroBtnMobile} bg-[#0068ff]`}>Nhắn Zalo</a>}
+              <a href="#bao-gia" data-cta="hero_quote_mobile" class={`${heroBtnMobile} bg-accent`}>{L.mobile_hero.quote_label || 'Nhận báo giá'}</a>
+            </div>
+            {L.mobile_hero.rating_text && L.mobile_hero.rating_url && (
+              <a href={L.mobile_hero.rating_url} target="_blank" rel="noopener" class="mt-3 flex min-h-11 items-center justify-center text-center text-sm font-semibold text-white underline">★ {L.mobile_hero.rating_text}</a>
+            )}
+          </div>
+        )}
+        <div class={`mt-7 flex-col gap-3 sm:flex-row sm:flex-wrap ${L.mobile_hero ? 'hidden sm:flex' : 'flex'}`}>
           {L.zalo_url && <a href={L.zalo_url} data-cta="hero" class={cta}>Nhắn Zalo TodayTourist 0902 898 726</a>}
           {L.zalo_url && <a href={HOTLINE_URL} data-cta="hero" class={ghost}>{HOTLINE_LABEL}</a>}
           <a href="#bao-gia" class={ghost}>{L.cta_label || 'Nhận báo giá'}</a>
@@ -295,6 +307,7 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
       <a href={HOTLINE_URL} data-cta="sticky_bottom" class="flex min-h-12 flex-col items-center justify-center rounded-xl bg-sea-deep text-xs font-bold leading-tight text-white"><span>Hotline:</span><span class="whitespace-nowrap">0913 787 647</span></a>
       <a href="#bao-gia" data-cta="sticky" class="flex min-h-12 items-center justify-center rounded-xl bg-accent text-sm font-bold text-white">Báo giá</a>
     </nav>
+    {L.hide_support_fab_mobile && <span class="lp-hide-support-fab" hidden></span>}
   </div>
 </BaseLayout>
 
@@ -305,5 +318,6 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
   @media (max-width: 639px) {
     :global(body:has(.lp-sticky) .dv-sticky-actions),
     :global(body:has(.lp-sticky) .dv-back-to-top) { display: none !important; }
+    :global(body:has(.lp-hide-support-fab) .dv-support-fab) { display: none !important; }
   }
 </style>
