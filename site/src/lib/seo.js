@@ -405,6 +405,12 @@ function isoDate(raw) {
   return Number.isNaN(d.getTime()) ? '' : d.toISOString().slice(0, 10);
 }
 
+/** Google Merchant giới hạn sku tối đa 50 ký tự: cắt slug dài, ổn định giữa các lần build. */
+export function skuOf(slug) {
+  const s = String(slug || '');
+  return s.length <= 50 ? s : s.slice(0, 50).replace(/-+$/, '');
+}
+
 /** Product + Offer cho trang chi tiết tour (giá lấy đúng chuỗi admin đã nhập). */
 export function tourLd(lang, tour) {
   const c = commonOf(lang);
@@ -419,7 +425,7 @@ export function tourLd(lang, tour) {
     name: tour.name,
     description: tour.desc || undefined,
     url,
-    sku: tour.slug,
+    sku: skuOf(tour.slug),
     category: tour.regionName || undefined,
     brand: { '@type': 'Brand', name: c.brand_name || BRAND_FALLBACK },
     additionalType: 'https://schema.org/TouristTrip',

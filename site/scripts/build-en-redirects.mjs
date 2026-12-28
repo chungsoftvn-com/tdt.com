@@ -80,6 +80,34 @@ ${targetMeta(target).d ? `<meta name="description" content="${targetMeta(target)
 `;
 }
 
+/**
+ * Nếu trang /vi/ đích lại là trang chuyển hướng (URL cũ đổi tên, meta refresh),
+ * lần theo tới đích cuối để /en/ không chuyển hướng lồng 2 lần.
+ */
+function finalTarget(target) {
+  let cur = target;
+  for (let i = 0; i < 5; i += 1) {
+    const p = String(cur).split(/[?#]/)[0].replace(/^\/+/, '');
+    const f = path.join(DIST, ...p.split('/').filter(Boolean), 'index.html');
+    let h = '';
+    try {
+      h = fs.readFileSync(f, 'utf8');
+    } catch (err) {
+      // Trang đích không có file (trang thường, không phải trang chuyển hướng): dừng ở đây.
+      if (err && (err.code === 'ENOENT' || err.code === 'ENOTDIR' || err.code === 'EISDIR')) return cur;
+      // Lỗi đọc khác: dừng build để không triển khai redirect sai mà không ai biết.
+      throw new Error(`build-en-redirects: không đọc được ${f}: ${err && err.message}`);
+    }
+    if (h.length > 5000) return cur;
+    const m = h.match(/http-equiv=["']?refresh["']?[^>]*content=["']?\d+;\s*url=([^"'>]+)/i);
+    if (!m) return cur;
+    const next = m[1].replace(/&amp;/g, '&').replace(SITE_URL, '');
+    if (!next.startsWith('/') || next === cur) return cur;
+    cur = next;
+  }
+  return cur;
+}
+
 let created = 0;
 let skipped = 0;
 
@@ -93,7 +121,7 @@ function writeRedirect(rel) {
     return;
   }
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(file, html(target), 'utf8');
+  fs.writeFileSync(file, html(finalTarget(target)), 'utf8');
   created += 1;
 }
 
