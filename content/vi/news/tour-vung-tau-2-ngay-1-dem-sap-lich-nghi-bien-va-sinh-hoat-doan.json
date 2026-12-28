@@ -1,15 +1,50 @@
 {
   "slug": "tour-vung-tau-2-ngay-1-dem-sap-lich-nghi-bien-va-sinh-hoat-doan",
-  "title": "Tour Vũng Tàu 2 ngày 1 đêm: sắp lịch nghỉ biển và sinh hoạt đoàn",
+  "title": "Kinh nghiệm du lịch Vũng Tàu 2 ngày 1 đêm từ TP. Đồng Nai: lịch trình theo giờ",
   "category": "Tour Vũng Tàu – Tư vấn đoàn",
   "image": "anh-bia-tour-vung-tau-2-ngay-1-dem-sap-lich-nghi-v2.jpg",
-  "summary": "Hai ngày một đêm giúp chuyến đi Vũng Tàu có thêm thời gian nghỉ và sinh hoạt chung.",
+  "summary": "Lịch trình Vũng Tàu 2 ngày 1 đêm từ TP. Đồng Nai theo giờ cho gia đình, công ty: Song Vĩnh, Bãi Sau, Tượng Chúa Kitô. Zalo TodayTourist: 0902 898 726.",
   "body": "",
   "published_at": "2026-10-17",
   "content": [
     {
       "type": "html",
       "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Hai ngày một đêm giúp chuyến đi Vũng Tàu có thêm thời gian nghỉ và sinh hoạt chung. Điểm quan trọng là dành đủ khoảng trống cho nhận phòng, bữa ăn và chương trình buổi tối.</span></p></blockquote>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Từ TP. Đồng Nai đi Vũng Tàu 2 ngày 1 đêm, đoàn thường xuất phát khoảng 05h00: ngày đầu ghé Giáo xứ Song Vĩnh, Thích Ca Phật Đài rồi tắm biển Bãi Sau; ngày hai leo Tượng Chúa Kitô hoặc nghỉ tại khách sạn trước khi về.</span>"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Lịch trình 2 ngày 1 đêm theo giờ (khung tham khảo)</span></strong>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Ngày 1</span></strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "05h00: xe đón đoàn, ăn sáng trên đường đi.",
+        "Buổi sáng: Giáo xứ Song Vĩnh, Thích Ca Phật Đài.",
+        "Buổi trưa: ăn trưa, về khách sạn; chưa đến giờ nhận phòng thì gửi hành lý.",
+        "Buổi chiều: tắm biển Bãi Sau, chụp ảnh Tháp Tam Thắng.",
+        "Buổi tối: ăn tối, tự do dạo biển và chợ đêm."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Ngày 2</span></strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ăn sáng tại khách sạn.",
+        "Chọn leo Tượng Chúa Kitô Vua (hơn 800 bậc, mặc kín đáo) hoặc nghỉ, tắm biển.",
+        "11h30: trả phòng, ăn trưa.",
+        "Khởi hành về, ghé mua đặc sản bò sữa Long Thành."
+      ]
     },
     {
       "type": "h2",
@@ -41,7 +76,39 @@
     },
     {
       "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Chi phí tour 2 ngày 1 đêm</span></strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiết kiệm: 1.610.000đ/khách.",
+        "Tiêu chuẩn: 1.730.000đ/khách, thêm trải nghiệm Hồ Mây.",
+        "Cao cấp: 2.180.000đ/khách, vé vui chơi trọn gói Hồ Mây."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá người lớn, ngày thường, đoàn từ 20 khách, chưa VAT, không áp dụng lễ, Tết. Xem đầy đủ tại <a href=\"/vi/tours/tour-vung-tau-2n1d/\"><strong><u><span style=\"color:#00695c\">tour Vũng Tàu 2 ngày 1 đêm</span></u></strong></a>. Đoàn công ty cần chương trình riêng xem <a href=\"/vi/to-chuc-team-building/\"><strong><u><span style=\"color:#00695c\">dịch vụ Team Building</span></u></strong></a> và <a href=\"/vi/to-chuc-gala-dinner/\"><strong><u><span style=\"color:#00695c\">Gala Dinner</span></u></strong></a> (tùy chọn, báo giá riêng).</span>"
+    },
+    {
+      "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Người lớn tuổi có nên leo Tượng Chúa không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Đường lên có hơn 800 bậc thang, khá mệt. Sáng ngày hai có thể chọn nghỉ tại khách sạn.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Xe đón ở đâu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Đón trong nội ô khu vực Biên Hòa và dọc tuyến đoàn đi qua; báo điểm đón khi đặt tour.</span>"
     },
     {
       "type": "p",
