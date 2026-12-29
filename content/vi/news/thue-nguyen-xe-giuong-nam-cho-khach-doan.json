@@ -153,6 +153,10 @@
       "text": "<span style=\"font-size:16px;color:#374151\">Xe tuyến cố định chạy theo giờ và điểm của nhà xe, khách mua từng chỗ. Thuê nguyên chiếc thì đoàn là khách duy nhất trên xe, tự chọn giờ xuất phát, điểm đón và các điểm dừng, phù hợp công ty, gia đình đông người, hội nhóm hoặc đoàn hành hương đi chung một lịch.</span>"
     },
     {
+      "type": "html",
+      "html": "<p>👉 Cần xe riêng cho đoàn? Xem <a href=\"/vi/thue-xe-giuong-nam/\"><strong><u>Thuê xe giường nằm Đồng Nai cho đoàn riêng</u></strong></a>.</p>"
+    },
+    {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
     },
