@@ -39,28 +39,8 @@
       "text": "🚐 ĐIỂM ĐÓN KHÁCH TẠI BIÊN HÒA (TP. ĐỒNG NAI) VÀ TP.HCM"
     },
     {
-      "type": "p",
-      "text": "<strong>📍 Khu vực Biên Hòa – TP. Đồng Nai:</strong>"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Điểm tập kết chính: trụ sở TodayTourist – 80 Đặng Nguyên, KP 29, P. Long Bình",
-        "Bưu điện Đồng Nai",
-        "KCN Amata",
-        "Đón tận nơi trong nội ô khu vực Biên Hòa"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "<strong>📍 Khu vực TP.HCM:</strong>"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ngã tư Hàng Xanh",
-        "Khu vực Suối Tiên (Xa lộ Hà Nội)"
-      ]
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Khu vực</div></th><th><div>Điểm đón</div></th><th><div>Giờ đón dự kiến</div></th></tr></thead><tbody><tr><td><div>Biên Hòa – TP. Đồng Nai</div></td><td><div>Điểm tập kết chính: trụ sở TodayTourist – 80 Đặng Nguyên, KP 29, P. Long Bình</div></td><td><div>05h00</div></td></tr><tr><td><div>Biên Hòa – TP. Đồng Nai</div></td><td><div>Bưu điện Đồng Nai · KCN Amata · đón tận nơi trong nội ô khu vực Biên Hòa</div></td><td><div>HDV báo giờ cụ thể trước ngày khởi hành</div></td></tr><tr><td><div>TP.HCM</div></td><td><div>Ngã tư Hàng Xanh · khu vực Suối Tiên (Xa lộ Hà Nội)</div></td><td><div>HDV báo giờ cụ thể trước ngày khởi hành</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -258,6 +238,38 @@
     {
       "type": "p",
       "text": "Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé"
+    },
+    {
+      "type": "p",
+      "text": "<strong>Ba gói Tiết kiệm, Tiêu chuẩn, Cao cấp khác nhau thế nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Cả ba gói có cùng xe, khách sạn, bữa ăn, vé tham quan cơ bản, HDV và bảo hiểm. Gói Tiêu chuẩn thêm vé cáp treo khứ hồi và tham quan Royal Garden 100.000đ; gói Cao cấp nâng lên vé vui chơi trọn gói Hồ Mây Park 475.000đ."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Khách sạn ở mấy người một phòng?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Khách sạn tiêu chuẩn theo chương trình, 2–4 khách/phòng. Quý khách muốn ở phòng đơn phụ thu theo giá khách sạn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Đặt cọc tour Vũng Tàu 2 ngày 1 đêm bao nhiêu?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Đặt cọc 30% khi đăng ký, thanh toán phần còn lại trước ngày khởi hành."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Bé dưới 5 tuổi có cần mua ghế riêng không?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Bé dưới 5 tuổi ngồi cùng bố mẹ, mỗi người lớn kèm tối đa 1 bé; bé thứ 2 trở lên mua ghế riêng. Bé ngồi cùng bố mẹ vẫn được tính vào tổng số người trên xe, nên công ty chỉ nhận khi xe còn đủ chỗ."
     },
     {
       "type": "p",
