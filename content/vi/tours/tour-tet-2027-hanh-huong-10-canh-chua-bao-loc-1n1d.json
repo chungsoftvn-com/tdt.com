@@ -46,6 +46,10 @@
       "text": "<strong>Giá tham khảo:</strong> Từ 990.000đ/khách."
     },
     {
+      "type": "p",
+      "text": "🔄 <strong>Đổi/hủy:</strong> đổi ngày miễn phí khi báo từ 20 ngày trước giờ khởi hành; hủy tour từ 240 giờ phí 30%, dưới 24 giờ 100%. Chi tiết ở mục Chính sách đổi/hủy cuối trang."
+    },
+    {
       "type": "h3",
       "text": "💰 GIÁ TOUR TẾT 2027 (VND/khách)"
     },
@@ -104,6 +108,36 @@
     },
     {
       "type": "h3",
+      "text": "📖 TÌM HIỂU CÁC ĐIỂM HÀNH HƯƠNG"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Linh Quy Pháp Ấn:</strong> ngôi chùa trên đỉnh núi Đại Bình, cách trung tâm Bảo Lộc khoảng 25 km về phía bắc. Lúc rạng sáng, chùa hiện lên giữa biển mây; cổng gỗ kiểu Nhật là góc chụp ảnh quen thuộc. Khi viếng chùa, quý khách giữ yên lặng để không làm phiền chư tăng và giữ vệ sinh chung.",
+        "<strong>Chùa Di Đà (chùa Đăng Đừng):</strong> xây dựng từ năm 2005, rộng khoảng 13 ha giữa đồi chè. Chánh điện làm theo kiểu nhà rông Tây Nguyên, sân trước lát đá tròn xếp thành vòng đồng tâm gợi hình mặt trống đồng Đông Sơn. Lối nhỏ phía sau chùa dẫn xuống thác Tam Hợp cao khoảng 70 m.",
+        "<strong>Tu viện Bát Nhã:</strong> nằm trên ngọn đồi rộng khoảng 25 ha, xung quanh là đồi chè và rừng thông. Tu viện nổi tiếng với hàng phượng vàng, thường nở vào khoảng cuối tháng 1.",
+        "<strong>Chùa Trà:</strong> nằm trên ngọn đồi cao khoảng 830 m, cách trung tâm Bảo Lộc khoảng 2 km. Chùa mở cửa hằng ngày từ 7h00 đến 17h00, có quán trà Hương Trà Quán; dịp Tết chùa thường treo đèn lồng đỏ."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<em>Nguồn: <a href=\"https://vietnamnews.vn/life-style/376178/a-pagoda-in-the-clouds-a-sunset-for-the-soul.html\" target=\"_blank\" rel=\"noopener\">Việt Nam News – Linh Quy Pháp Ấn</a>; <a href=\"https://vnexpress.net/48-gio-du-xuan-o-bao-loc-4842638.html\" target=\"_blank\" rel=\"noopener\">VnExpress – 48 giờ du xuân ở Bảo Lộc</a>; <a href=\"https://vinwonders.com/vi/wonderpedia/news/chua-di-da-bao-loc/\" target=\"_blank\" rel=\"noopener\">VinWonders – Chùa Di Đà Bảo Lộc</a>.</em>"
+    },
+    {
+      "type": "h3",
+      "text": "👵 LƯU Ý CHO NGƯỜI LỚN TUỔI"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Chương trình đi đêm, nghỉ trên xe ghế ngả và bắt đầu tham quan từ 04h30 tại Linh Quy Pháp Ấn. Quý khách nên ngủ sớm trên xe, mang theo gối cổ, áo khoác và khăn choàng.",
+        "Đoạn lên Linh Quy Pháp Ấn đi xe ôm (tự túc). Quý khách có vấn đề về sức khỏe nên báo hướng dẫn viên trước để được hỗ trợ sắp xếp.",
+        "Mang theo thuốc dùng hằng ngày, nước uống và giày đế bám; thời tiết Bảo Lộc sáng sớm lạnh, trưa có thể nắng.",
+        "Người cao tuổi đi cùng người thân và báo bệnh lý cần lưu ý (huyết áp, tim mạch, tiểu đường) cho hướng dẫn viên khi đăng ký."
+      ]
+    },
+    {
+      "type": "h3",
       "text": "✅ GIÁ TOUR BAO GỒM"
     },
     {
@@ -151,7 +185,7 @@
       "items": [
         "<strong>Đặt cọc:</strong> 30% theo chính sách bán hàng TodayTourist. Phần còn lại thực hiện theo xác nhận đặt tour/hợp đồng.",
         "Mang theo CCCD/hộ chiếu bản chính; trẻ em dưới 14 tuổi mang giấy khai sinh.",
-        "Vào viếng chùa vui lòng mặc trang phục lịch sự, kín đáo; sáng sớm trên Bảo Lộc khá lạnh, nên mang áo khoác."
+        "Vào viếng chùa vui lòng mặc trang phục lịch sự, kín đáo: quần dài hoặc váy qua gối, áo có tay; sáng sớm trên Bảo Lộc khá lạnh, nên mang áo khoác và giày đế bám để đi lại ở sân chùa, đồi chè."
       ]
     },
     {
