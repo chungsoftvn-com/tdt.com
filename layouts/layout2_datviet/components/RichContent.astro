@@ -430,6 +430,12 @@ for (const b of blocks as Block[]) {
     background: var(--color-sea-pale);
     color: var(--color-sea-deep);
   }
+  /* Điện thoại: bảng 2–4 cột co vừa màn hình, không phải vuốt ngang; bảng quá rộng vẫn cuộn ngang nhờ overflow-x. */
+  @media (max-width: 40rem) {
+    .rich-html :global(table) { min-width: 0; font-size: 0.85rem; }
+    .rich-html :global(th),
+    .rich-html :global(td) { padding: 0.4rem 0.45rem; overflow-wrap: break-word; }
+  }
   .rich-html :global(caption) {
     text-align: left;
     font-weight: 700;
