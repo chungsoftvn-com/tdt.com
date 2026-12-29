@@ -9,7 +9,7 @@
   "content": [
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\"><strong>Trả lời nhanh:</strong> Thuê xe 16 chỗ có tài xế từ khu vực Biên Hòa (TP. Đồng Nai), theo bảng giá tham khảo của TodayTourist, khứ hồi nội tỉnh 1 ngày từ 2 triệu đồng, đưa hoặc đón sân bay Tân Sơn Nhất 1 chiều từ 1,4 triệu đồng; giá gồm xe, nhiên liệu, tài xế, phí cầu đường, chưa gồm VAT, ăn nghỉ tài xế và bến bãi. Gửi số người, ngày đi và điểm đón qua Zalo TodayTourist 0902 898 726 hoặc Hotline 0913 787 647 để nhận báo giá theo lịch trình.</span>"
+      "text": "<strong>Trả lời nhanh:</strong> Để thuê xe 16 chỗ có tài xế tại Biên Hòa, nhắn <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a> hoặc gọi <a href=\"tel:0913787647\">0913 787 647</a>. Giá thuê chưa gồm VAT và TodayTourist xuất hóa đơn điện tử trong 7 ngày làm việc sau khi nhận đủ thanh toán."
     },
     {
       "type": "html",
@@ -18,6 +18,18 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">👉 <strong>Cần báo giá thuê xe 16 chỗ có tài xế cho đoàn nhỏ?</strong> Nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Zalo TodayTourist 0902 898 726</span></u></strong></a> hoặc gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Hotline: 0913 787 647</span></u></strong></a>. Chỉ cần cho biết số người, ngày đi và nơi đón.</span>"
+    },
+    {
+      "type": "h2",
+      "text": "Bảng giá tham khảo thuê xe 16 chỗ"
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th scope=\"col\">Tuyến từ khu vực Biên Hòa</th><th scope=\"col\">Thời gian</th><th scope=\"col\">Giá nguyên xe (triệu đồng)</th></tr></thead><tbody><tr><td>Nội tỉnh Đồng Nai (Long Thành, Nhơn Trạch, Giang Điền)</td><td>1 ngày</td><td>2 – 2,5</td></tr><tr><td>TP.HCM</td><td>1 ngày</td><td>2 – 2,5</td></tr><tr><td>Sân bay Tân Sơn Nhất</td><td>1 chiều</td><td>từ 1,4</td></tr><tr><td>Vũng Tàu</td><td>1 ngày</td><td>2,5 – 3</td></tr><tr><td>Hồ Tràm / Bình Châu</td><td>1 ngày</td><td>3 – 3,5</td></tr><tr><td>Tây Ninh – Núi Bà Đen</td><td>1 ngày</td><td>3 – 3,5</td></tr><tr><td>Phan Thiết – Mũi Né</td><td>2 ngày</td><td>5,5 – 6</td></tr><tr><td>Cần Thơ</td><td>2 ngày</td><td>6 – 6,5</td></tr><tr><td>Đà Lạt</td><td>3 ngày</td><td>8 – 9</td></tr><tr><td>Nha Trang / Cam Ranh</td><td>3 ngày</td><td>9,5 – 11</td></tr><tr><td>Châu Đốc – Cần Thơ</td><td>3 ngày</td><td>8,5 – 9,5</td></tr><tr><td>Cà Mau – Đất Mũi</td><td>4 ngày</td><td>11,5 – 13</td></tr><tr><td>Quy Nhơn</td><td>4 ngày</td><td>17,5 – 19,5</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Giá từ <a href=\"/vi/cho-thue-xe/\">bảng giá thuê xe TodayTourist</a>. Mức thấp áp dụng ngày thường, mùa thấp điểm. Mức cao áp dụng cuối tuần, lễ Tết, mùa cao điểm. Giá đã gồm xe, nhiên liệu, lương tài xế và phí cầu đường, chưa gồm VAT. Giá chính thức theo báo giá bằng văn bản."
     },
     {
       "type": "h2",
