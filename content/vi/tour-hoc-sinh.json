@@ -196,6 +196,20 @@
     },
     {
       "type": "p",
+      "text": "Để nhận báo giá tour học sinh, nhà trường hoặc phụ huynh phụ trách chỉ cần gửi 5 thông tin dưới đây. Chọn “Tour học sinh – trường học” ở ô Nhu cầu trong form, hoặc nhắn Zalo TodayTourist 0902 898 726."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Cấp học và số học sinh",
+        "Số giáo viên, phụ huynh đi cùng",
+        "Ngày đi dự kiến (nửa ngày, 1 ngày hay nhiều ngày)",
+        "Điểm đón và nơi muốn đến",
+        "Ngân sách dự kiến và mục tiêu chuyến đi"
+      ]
+    },
+    {
+      "type": "p",
       "text": "CÔNG TY TNHH DU LỊCH NGÀY HÔM NAY (TODAYTOURIST)<br>Địa chỉ: Số 80 Đặng Nguyên, Khu phố 29, Phường Long Bình, TP. Đồng Nai<br>Zalo TodayTourist 0902 898 726 · Hotline: 0913 787 647<br>Email: info@todaytourist.com"
     }
   ]
