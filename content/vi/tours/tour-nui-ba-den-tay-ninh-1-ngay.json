@@ -36,7 +36,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Dịch vụ</div></th><th><div>Trước Tết</div></th><th><div>Mùng 1 – 5 Tết 2027 (dự kiến)</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>Xe, HDV, ăn sáng, vé cổng, bảo hiểm. <strong>Không gồm cáp treo</strong>, ăn trưa tự túc (HDV gợi ý quán quanh chân núi)</div></td><td><div>890.000đ</div></td><td><div>990.000đ</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>Gói Tiết kiệm + cáp treo lên đỉnh Vân Sơn khứ hồi + buffet trưa trên đỉnh núi</div></td><td><div>1.290.000đ</div></td><td><div>1.390.000đ</div></td></tr><tr><td><div><strong>Trọn gói</strong></div></td><td><div>Gói Tiêu chuẩn + cáp Chùa Hang viếng chùa Bà + cáp Tâm An (khi tuyến hoạt động)</div></td><td><div>1.440.000đ</div></td><td><div>1.540.000đ</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td><div>Xe 16 chỗ: 1.350.000 – 1.480.000đ/khách<br>Xe 29 chỗ: 1.330.000 – 1.410.000đ/khách<br>Xe 45 chỗ: 1.290.000 – 1.320.000đ/khách<br><em>Có xe 16–47 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td><td colspan=\"2\"><div>Tham khảo từ 1.700.000đ/khách – báo giá theo số khách và loại xe</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Dịch vụ</div></th><th><div>Trước Tết</div></th><th><div>Mùng 1 – 5 Tết 2027 (dự kiến)</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>Xe, HDV, ăn sáng, vé cổng, bảo hiểm. <strong>Không gồm cáp treo</strong>, ăn trưa tự túc (HDV gợi ý quán quanh chân núi)</div></td><td><div>890.000đ</div></td><td><div>990.000đ</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>Gói Tiết kiệm + cáp treo lên đỉnh Vân Sơn khứ hồi + buffet trưa trên đỉnh núi</div></td><td><div>1.290.000đ</div></td><td><div>1.290.000đ</div></td></tr><tr><td><div><strong>Trọn gói</strong></div></td><td><div>Gói Tiêu chuẩn + cáp Chùa Hang viếng chùa Bà + cáp Tâm An (khi tuyến hoạt động)</div></td><td><div>1.440.000đ</div></td><td><div>1.440.000đ</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td><div>Xe 16 chỗ: 1.350.000 – 1.480.000đ/khách<br>Xe 29 chỗ: 1.330.000 – 1.410.000đ/khách<br>Xe 45 chỗ: 1.290.000 – 1.320.000đ/khách<br><em>Có xe 16–47 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td><td colspan=\"2\"><div>Tham khảo từ 1.700.000đ/khách – báo giá theo số khách và loại xe</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -126,7 +126,7 @@
     },
     {
       "type": "p",
-      "text": "Giá trước Tết từ 890.000đ/khách: Tiết kiệm 890.000đ, Tiêu chuẩn 1.290.000đ, Trọn gói 1.440.000đ. Mùng 1–5 Tết 2027 (dự kiến): 990.000đ, 1.390.000đ, 1.540.000đ. Giá người lớn, chưa bao gồm VAT."
+      "text": "Giá trước Tết từ 890.000đ/khách: Tiết kiệm 890.000đ, Tiêu chuẩn 1.290.000đ, Trọn gói 1.440.000đ. Mùng 1–5 Tết 2027 (dự kiến): 990.000đ, 1.290.000đ, 1.440.000đ. Giá người lớn, chưa bao gồm VAT."
     },
     {
       "type": "p",
@@ -163,7 +163,7 @@
   ],
   "hidden": false,
   "quick_answer": {
-    "summary": "Tour Tây Ninh – Núi Bà Đen 1 ngày từ TP. Đồng Nai và TP.HCM: bánh canh Trảng Bàng, chùa Gò Kén, Tòa Thánh Cao Đài, Núi Bà Đen. Giá trước Tết: Tiết kiệm 890.000đ (không gồm cáp treo, ăn trưa tự túc) · Tiêu chuẩn 1.290.000đ (cáp Vân Sơn khứ hồi + buffet trưa trên đỉnh) · Trọn gói 1.440.000đ (thêm cáp Chùa Hang và cáp Tâm An khi tuyến hoạt động); Xe riêng báo giá theo số khách. Giá người lớn, chưa VAT; mùng 1–5 Tết 2027 dự kiến 990.000đ / 1.390.000đ / 1.540.000đ.",
+    "summary": "Tour Tây Ninh – Núi Bà Đen 1 ngày từ TP. Đồng Nai và TP.HCM: bánh canh Trảng Bàng, chùa Gò Kén, Tòa Thánh Cao Đài, Núi Bà Đen. Giá trước Tết: Tiết kiệm 890.000đ (không gồm cáp treo, ăn trưa tự túc) · Tiêu chuẩn 1.290.000đ (cáp Vân Sơn khứ hồi + buffet trưa trên đỉnh) · Trọn gói 1.440.000đ (thêm cáp Chùa Hang và cáp Tâm An khi tuyến hoạt động); Xe riêng báo giá theo số khách. Giá người lớn, chưa VAT; mùng 1–5 Tết 2027 dự kiến 990.000đ / 1.290.000đ / 1.440.000đ.",
     "links": [
       {
         "href": "/vi/tours/tour-tet-2027-tay-ninh-nui-ba-den-1-ngay/",
