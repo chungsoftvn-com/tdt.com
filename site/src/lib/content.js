@@ -36,6 +36,8 @@ export const PAGE_SLUGS = [
   'tour-hoc-sinh',
   'tour-tet-2027',
   'chinh-sach-bao-mat',
+  // SEO-TUKHOA-01B (29/12/2026): trang dịch vụ thuê xe giường nằm cho đoàn riêng.
+  'thue-xe-giuong-nam',
   // Trang ĐIỂM ĐẾN (V201, 12/2026): gom mọi tour của 1 điểm đến để nhắm từ khoá
   // rộng ('tour phan thiết'…). Danh sách nằm ở DEST_PAGES bên dưới.
   'tour-phan-thiet',
