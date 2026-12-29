@@ -38,8 +38,8 @@
     {
       "type": "list",
       "items": [
-        "Đã gồm: xe theo thỏa thuận, tài xế, nhiên liệu theo lịch trình đã thống nhất.",
-        "Xác nhận trong báo giá: VAT, phí cầu đường, cao tốc, bến bãi, ăn nghỉ của tài xế, phụ phí ngoài giờ và ngoài lịch trình.",
+        "Đã gồm (giá tham khảo theo bảng): xe theo thỏa thuận, tài xế, nhiên liệu theo lịch trình đã thống nhất và phí cầu đường.",
+        "Xác nhận trong báo giá: VAT, bến bãi, phí đỗ xe, ăn nghỉ của tài xế, phụ phí ngoài giờ và ngoài lịch trình.",
         "Không mặc định gồm: hướng dẫn viên, ăn uống, vé tham quan, khách sạn, Team Building."
       ]
     },
@@ -77,7 +77,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Bạn nên chốt rõ: số người thực tế, lịch trình từng ngày, điểm đón tại Biên Hòa, Đồng Nai hoặc TP.HCM, giờ xuất phát, xe có ghế ngả, máy lạnh, micro, TV, khoang hành lý, tài xế quen tuyến. Các khoản như phí cầu đường, bến bãi, ăn ở của tài xế nên ghi rõ trong hợp đồng để tránh phát sinh.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Bạn nên chốt rõ: số người thực tế, lịch trình từng ngày, điểm đón tại Biên Hòa, Đồng Nai hoặc TP.HCM, giờ xuất phát, xe có ghế ngả, máy lạnh, micro, TV, khoang hành lý, tài xế quen tuyến. Các khoản như bến bãi, phí đỗ xe, ăn ở của tài xế nên ghi rõ trong hợp đồng để tránh phát sinh.</span>"
     },
     {
       "type": "h2",
@@ -218,7 +218,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Đã gồm tài xế và nhiên liệu theo lịch trình thống nhất. VAT, phí cao tốc, bến bãi và chi phí ăn nghỉ của tài xế cần xác nhận trong báo giá.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo theo bảng đã gồm tài xế, nhiên liệu theo lịch trình thống nhất và phí cầu đường. VAT, bến bãi và chi phí ăn nghỉ của tài xế cần xác nhận trong báo giá.</span>"
     },
     {
       "type": "h3",
