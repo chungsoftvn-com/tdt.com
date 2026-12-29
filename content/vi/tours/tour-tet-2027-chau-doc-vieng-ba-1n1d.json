@@ -46,6 +46,10 @@
       "text": "<strong>Giá tham khảo:</strong> Từ 1.050.000đ/khách."
     },
     {
+      "type": "p",
+      "text": "🔄 <strong>Đổi/hủy:</strong> đổi ngày miễn phí khi báo từ 20 ngày trước giờ khởi hành; hủy tour từ 240 giờ phí 30%, dưới 24 giờ 100%. Chi tiết ở mục Chính sách đổi/hủy cuối trang."
+    },
+    {
       "type": "h3",
       "text": "💰 GIÁ TOUR TẾT 2027 (VND/khách)"
     },
@@ -110,6 +114,47 @@
     {
       "type": "p",
       "text": "<em>Thứ tự các điểm tham quan được sắp xếp theo tình hình thực tế nhưng vẫn đảm bảo đầy đủ các điểm trong chương trình.</em>"
+    },
+    {
+      "type": "h3",
+      "text": "📖 TÌM HIỂU CÁC ĐIỂM HÀNH HƯƠNG"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Miếu Bà Chúa Xứ Núi Sam:</strong> nằm trong Khu du lịch Quốc gia Núi Sam. Theo truyền thuyết, tượng Bà vốn ở trên đỉnh núi, được chín cô gái khiêng xuống chân núi và dân làng lập miếu thờ tại đó. Miếu được xây lại năm 1870 và tái thiết lớn giai đoạn 1972–1976 với dáng vẻ như hiện nay. Ngày 4/12/2024, UNESCO ghi danh Lễ hội Vía Bà Chúa Xứ núi Sam là Di sản văn hóa phi vật thể đại diện của nhân loại; lễ chính diễn ra từ 22 đến 27 tháng 4 âm lịch.",
+        "<strong>Tây An Cổ Tự:</strong> cách Miếu Bà khoảng 110 m, do Tổng đốc Doãn Uẩn cho xây năm 1847 dưới triều vua Thiệu Trị. Kiến trúc kết hợp phong cách Việt cổ Nam Bộ với nghệ thuật Ấn Độ và Hồi giáo; quanh tượng Phật Thích Ca ở chính điện có hơn 200 pho tượng. Chùa được công nhận di tích kiến trúc nghệ thuật cấp quốc gia tháng 7/1980.",
+        "<strong>Núi Cấm (Thiên Cấm Sơn):</strong> cao 715 m, đỉnh cao nhất dãy Thất Sơn. Cáp treo lên núi mất khoảng 15 phút. Chùa Vạn Linh nằm ở độ cao khoảng 600 m, nhìn xuống hồ Thủy Liêm; trên núi còn có Chùa Phật Lớn và tượng Phật Di Lặc lớn được ghi nhận kỷ lục Việt Nam. Vé cáp treo và vé tham quan Núi Cấm là tự túc."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<em>Nguồn số liệu: Báo Nhân Dân, VinWonders.</em>"
+    },
+    {
+      "type": "h3",
+      "text": "👵 LƯU Ý CHO NGƯỜI LỚN TUỔI"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Đi xe đêm: người lớn tuổi nên đặt giường tầng dưới (phụ thu 100.000đ/giường, xem mục Lưu ý) để lên xuống dễ hơn.",
+        "Miếu Bà dịp Tết rất đông khách hành hương. Nên đi cùng người thân, giữ kỹ đồ đạc và hẹn sẵn điểm gặp lại với HDV.",
+        "Lên Núi Cấm nên đi cáp treo thay vì leo bộ; người sợ độ cao hoặc có bệnh tim, huyết áp nên báo HDV trước.",
+        "Mang theo thuốc dùng hằng ngày và chai nước trong túi xách tay."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "👕 TRANG PHỤC GỢI Ý"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Vào miếu, chùa: áo có tay, quần dài hoặc váy qua gối, tránh đồ quá ngắn hay hở vai.",
+        "Mang áo khoác mỏng cho chuyến xe đêm có máy lạnh.",
+        "Giày hoặc dép quai hậu đế bám để đi lại ở chùa, chợ Tịnh Biên và trên Núi Cấm; nón và kem chống nắng cho buổi trưa."
+      ]
     },
     {
       "type": "h3",
