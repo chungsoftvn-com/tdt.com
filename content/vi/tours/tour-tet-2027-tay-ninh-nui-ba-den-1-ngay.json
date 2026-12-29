@@ -19,7 +19,7 @@
   "content": [
     {
       "type": "p",
-      "text": "Du xuân Tây Ninh – Núi Bà Đen 1 ngày, khởi hành từ mùng 1 đến mùng 15 Tết Đinh Mùi 2027. Hành trình kết hợp viếng Chùa Gò Kén, tham quan Tòa Thánh Tây Ninh, trải nghiệm cáp treo Vân Sơn lên đỉnh núi và thưởng thức buffet Năm Châu giữa không gian mây trời. Xe du lịch, HDV suốt tuyến, giá tham khảo từ 1.250.000đ/khách."
+      "text": "Du xuân Tây Ninh – Núi Bà Đen 1 ngày, khởi hành từ mùng 1 đến mùng 15 Tết Đinh Mùi 2027. Hành trình kết hợp viếng Chùa Gò Kén, tham quan Tòa Thánh Tây Ninh, trải nghiệm cáp treo Vân Sơn lên đỉnh núi và thưởng thức buffet Năm Châu giữa không gian mây trời. Xe du lịch, HDV suốt tuyến, giá tham khảo từ 1.250.000đ/khách, <strong>đã gồm vé cáp treo Vân Sơn khứ hồi, buffet trưa Năm Châu và đón khách tại Đồng Nai</strong>."
     },
     {
       "type": "h3",
@@ -43,7 +43,11 @@
     },
     {
       "type": "p",
-      "text": "<strong>Giá tham khảo:</strong> Từ 1.250.000đ/khách. Mùng 1–5 có mức giá riêng."
+      "text": "<strong>Giá tham khảo:</strong> Từ 1.250.000đ/khách. Mùng 1–5 có mức giá riêng. Cả hai mức giá đều đã gồm cáp treo Vân Sơn khứ hồi và buffet Năm Châu."
+    },
+    {
+      "type": "p",
+      "text": "🔄 <strong>Đổi/hủy:</strong> đổi ngày miễn phí khi báo từ 20 ngày trước giờ khởi hành; hủy tour từ 240 giờ phí 30%, dưới 24 giờ 100%. Chi tiết ở mục Chính sách đổi/hủy cuối trang."
     },
     {
       "type": "h3",
@@ -89,6 +93,46 @@
     {
       "type": "p",
       "text": "<em>Thứ tự các điểm tham quan được sắp xếp theo tình hình thực tế nhưng vẫn đảm bảo đầy đủ các điểm trong chương trình.</em>"
+    },
+    {
+      "type": "h3",
+      "text": "📖 TÌM HIỂU CÁC ĐIỂM THAM QUAN"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Chùa Gò Kén (Thiền Lâm Tự):</strong> Hòa thượng Thích Trí Lượng khởi dựng khoảng năm 1904, ban đầu là một am nhỏ; năm 1925 chùa được xây lại kiên cố. Tên Gò Kén gọi theo khu đất xưa có nhiều cây kén. Nổi bật có tượng Bồ tát Quán Thế Âm cưỡi rồng cao khoảng 25 m giữa hồ sen, tượng Phật nhập Niết bàn dài khoảng 25 m và bảo tháp Xá Lợi chín tầng.",
+        "<strong>Tòa Thánh Tây Ninh:</strong> xây dựng từ năm 1933, là trung tâm của đạo Cao Đài Tây Ninh, gồm gần 100 công trình lớn nhỏ; 12 cổng chạm khắc tứ linh và hoa sen. Lễ cúng chính trong ngày diễn ra lúc 12 giờ trưa.",
+        "<strong>Núi Bà Đen và cáp treo Vân Sơn:</strong> núi cao 986 m, được gọi là \"nóc nhà Nam Bộ\". Tuyến cáp Vân Sơn dài 1.847 m, 113 cabin, đưa khách lên ga Vân Sơn ở độ cao 850 m. Trên đỉnh là tượng Phật Bà Tây Bổ Đà Sơn cao 72 m, đúc bằng đồng, nặng hơn 140 tấn. Cáp Chùa Hang là dịch vụ tự chọn, không gồm trong giá."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<em>Nguồn số liệu: VietnamPlus; Sun World Ba Den Mountain.</em>"
+    },
+    {
+      "type": "h3",
+      "text": "👵 LƯU Ý CHO NGƯỜI LỚN TUỔI"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dịp Tết khu du lịch Núi Bà Đen rất đông, có thể phải xếp hàng chờ cáp treo. Người lớn tuổi nên đi cùng người thân và giữ liên lạc với HDV.",
+        "Ga Vân Sơn ở độ cao 850 m; người có bệnh tim, huyết áp hoặc sợ độ cao nên báo HDV trước khi lên cáp treo.",
+        "Xe đón sớm và về trong ngày: mang theo thuốc dùng hằng ngày, nước uống và chút đồ ăn nhẹ."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "👕 TRANG PHỤC GỢI Ý"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Vào chùa và Tòa Thánh: áo có tay, quần dài hoặc váy qua gối, tránh đồ ngắn hay hở vai.",
+        "Mang áo khoác mỏng khi lên đỉnh núi; nón, kính mát và kem chống nắng cho buổi trưa.",
+        "Giày thể thao hoặc dép quai hậu đế bám để đi lại nhiều trên đỉnh núi."
+      ]
     },
     {
       "type": "h3",
