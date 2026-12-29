@@ -84,6 +84,30 @@
     },
     {
       "type": "h3",
+      "text": "🚡 Cáp treo và tượng Phật trên đỉnh Núi Bà Đen"
+    },
+    {
+      "type": "p",
+      "text": "Núi Bà Đen cao 986 m, được gọi là \"nóc nhà Nam Bộ\". Hệ thống cáp treo tại khu du lịch gồm 3 tuyến:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Cáp Vân Sơn (Bà Đen – Vân Sơn):</strong> dài 1.847 m, 113 cabin, mỗi cabin 10 người, đưa khách từ chân núi lên ga Vân Sơn ở độ cao 850 m. Đây là tuyến chính, dài nhất khu du lịch.",
+        "<strong>Cáp Chùa Hang (Bà Đen – Chùa Hang):</strong> dài 1.247 m, 78 cabin, mỗi cabin 10 người, nối ga Vân Sơn với khu vực Chùa Hang.",
+        "<strong>Cáp Tâm An (Hòa Đồng – Tâm An):</strong> dài 1.208 m, 76 cabin, đi khoảng 5–7 phút, nối khu vực Chùa Hòa Đồng với ga Tâm An."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Trên đỉnh núi là tượng Phật Bà Tây Bổ Đà Sơn cao 72 m, đúc bằng đồng, nặng hơn 140 tấn, mất 3 năm để hoàn thiện. Nhà ga cáp treo tại Sun World Ba Den Mountain được Guinness công nhận năm 2020 là nhà ga cáp treo lớn nhất thế giới."
+    },
+    {
+      "type": "p",
+      "text": "<em>Nguồn số liệu: Sun World Ba Den Mountain – <a href=\"https://sunworld.vn/vi/ba-den/an-choi/kham-pha-khu-du-lich-nui-ba-den-hanh-trinh-chinh-phuc-noc-nha-nam-bo-6887\" target=\"_blank\" rel=\"noopener\">Khám phá khu du lịch núi Bà Đen</a> và <a href=\"https://sunworld.vn/vi/ba-den/gioi-thieu\" target=\"_blank\" rel=\"noopener\">Giới thiệu</a>.</em>"
+    },
+    {
+      "type": "h3",
       "text": "✅ Tất cả các gói đều có"
     },
     {
@@ -109,8 +133,16 @@
       ]
     },
     {
+      "type": "h3",
+      "text": "🚐 Điểm đón và giờ đón"
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th><div>Khu vực</div></th><th><div>Điểm đón</div></th><th><div>Giờ đón dự kiến</div></th></tr></thead><tbody><tr><td><div>Biên Hòa – TP. Đồng Nai</div></td><td><div>Trụ sở TodayTourist – 80 Đặng Nguyên, KP 29, P. Long Bình · Bưu điện Đồng Nai · KCN Amata · đón tận nơi trong nội ô khu vực Biên Hòa</div></td><td><div>04h30 – 05h00</div></td></tr><tr><td><div>TP.HCM</div></td><td><div>Ngã tư Hàng Xanh · khu vực Suối Tiên (Xa lộ Hà Nội)</div></td><td><div>Sau giờ đón tại Biên Hòa, HDV báo giờ cụ thể trước ngày khởi hành</div></td></tr></tbody></table>"
+    },
+    {
       "type": "p",
-      "text": "📌 Điểm đón cụ thể và hình thức đưa đón được xác nhận khi đặt tour."
+      "text": "📌 Điểm đón và giờ đón cụ thể được xác nhận khi đặt tour. Khách ở dọc tuyến đường đoàn đi qua có thể báo để được đón trên đường."
     },
     {
       "type": "p",
@@ -151,6 +183,30 @@
     {
       "type": "p",
       "text": "Giá trẻ em tính theo độ tuổi và dịch vụ từng gói. Gửi thêm chiều cao của bé để TodayTourist kiểm tra vé cáp treo; nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói Tiết kiệm có lên đỉnh núi được không?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Gói Tiết kiệm không gồm cáp treo, quý khách tự do tham quan khu chân núi và ăn trưa tự túc. Muốn lên núi, quý khách có thể mua vé cáp tại chỗ."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Nếu tuyến cáp Tâm An tạm ngưng thì sao?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Giờ giấc có thể điều chỉnh theo lịch vận hành cáp treo. Nếu tuyến Tâm An tạm ngưng, TodayTourist thông báo phương án cáp thay thế trước ngày khởi hành."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Gói Xe riêng phù hợp với ai?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Gói Xe riêng dành cho gia đình, công ty, hội nhóm muốn giờ đón linh hoạt. Dịch vụ như gói Tiêu chuẩn; giá theo loại xe 16, 29 hoặc 45 chỗ trong bảng giá."
     },
     {
       "type": "h3",
