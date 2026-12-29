@@ -273,6 +273,38 @@
     },
     {
       "type": "p",
+      "text": "<strong>Hai người muốn ghép tour cuối tuần được không?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Trang tour có công bố tour ghép hằng tuần. Chuyến cuối tuần anh chị muốn đi có khởi hành và còn đủ hai chỗ hay không cần xác nhận theo ngày cụ thể."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Đến Vũng Tàu buổi trưa có nhận phòng ngay được không?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Nếu phòng đã sẵn sàng, hướng dẫn viên sẽ hỗ trợ nhận sớm. Nếu chưa, anh chị có thể gửi hành lý và nghỉ ở khu vực chung. Giờ nhận phòng cụ thể cần xác nhận theo khách sạn."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Sau bữa tối có thời gian tự do đi chơi không?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Có. Tối ngày đầu, sau khi ăn tại nhà hàng, anh chị có thể tự do dạo biển, ghé chợ đêm hoặc khám phá ẩm thực Vũng Tàu."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Đoàn công ty muốn thêm team building hoặc gala tối được không?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Được. TodayTourist có thể thiết kế chương trình riêng, thêm team building hoặc gala dinner. Hạng mục và chi phí cần xác nhận theo báo giá của đoàn."
+    },
+    {
+      "type": "p",
       "text": "<strong>Công ty có xuất hóa đơn VAT không?</strong>"
     },
     {
@@ -350,7 +382,7 @@
   ],
   "hidden": false,
   "quick_answer": {
-    "summary": "Tour Vũng Tàu 2 ngày 1 đêm: Bãi Sau, Tháp Tam Thắng, Tượng Chúa Kitô Vua, 1 đêm khách sạn. Giá từ 1.610.000đ/khách (Tiết kiệm 1.610.000đ · Tiêu chuẩn 1.730.000đ · Cao cấp 2.180.000đ), người lớn, ngày thường, đoàn từ 20 khách, chưa VAT. Đón tại TP. Đồng Nai và TP.HCM, điểm đón cụ thể xác nhận khi đặt.",
+    "summary": "Muốn đi Vũng Tàu từ Đồng Nai và ngủ lại một đêm? TodayTourist có tour 2 ngày 1 đêm, chiều tắm biển Bãi Sau, tối tự do dạo phố. Có cả tour ghép và chương trình riêng cho đoàn. Ngày khởi hành và chỗ còn trống cần xác nhận trước khi đặt.",
     "links": [
       {
         "href": "/vi/tour-vung-tau/",

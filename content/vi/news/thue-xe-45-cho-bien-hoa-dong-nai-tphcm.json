@@ -8,6 +8,10 @@
   "published_at": "2026-10-11",
   "content": [
     {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Anh chị cần thuê xe 45 chỗ ở Đồng Nai cho công ty, trường học hoặc đoàn đi chơi? TodayTourist có xe kèm tài xế và báo giá nguyên xe theo tuyến. Gửi ngày đi, ngày về, số người và định vị điểm đón để kiểm tra xe. Giá cụ thể cần xác nhận theo lịch trình.</span>"
+    },
+    {
       "type": "html",
       "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\"><strong>Xe 45 chỗ là lựa chọn gọn nhất khi cả đoàn muốn đi chung một xe, nhưng chỉ phát huy tốt khi đường vào điểm đón và điểm đến đủ rộng cho xe lớn.</strong></span></p></blockquote>"
     },
@@ -207,6 +211,38 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Dịp lễ, Tết nên đặt sớm; ngày thường có thể linh hoạt hơn.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 45 chỗ đã gồm tài xế và xăng dầu chưa?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Đã gồm tài xế và nhiên liệu theo lịch trình thống nhất. VAT, phí cao tốc, bến bãi và chi phí ăn nghỉ của tài xế cần xác nhận trong báo giá.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Xe có đón đoàn ở KCN Amata hoặc Tam Phước không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Cả hai khu công nghiệp đều nằm trong khu vực đón được công bố. Anh chị gửi định vị cổng đón để TodayTourist kiểm tra đường vào và chỗ dừng cho xe lớn.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Đoàn có hai điểm đón cách xa nhau thì nên đi một hay hai xe?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Nếu muốn đi chung, có thể chọn một xe 45 chỗ. Nếu hai điểm đón xa nhau hoặc cần linh hoạt giờ, có thể cân nhắc hai xe 29 chỗ. Phương án và chi phí cần xác nhận theo lịch đón.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Khi nào đoàn nhận được thông tin xe và tài xế?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Theo quy trình trên trang, sau khi thống nhất báo giá, ký hợp đồng và đặt cọc, đoàn sẽ nhận thông tin xe, tài xế và giờ đón trước ngày đi.</span>"
     },
     {
       "type": "p",
