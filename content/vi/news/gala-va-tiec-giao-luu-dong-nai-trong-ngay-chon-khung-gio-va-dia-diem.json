@@ -44,12 +44,52 @@
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
     },
     {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Đi tour một ngày có bắt buộc làm Gala Dinner buổi tối không?</span>"
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Đi tour một ngày có bắt buộc làm Gala Dinner buổi tối không?</span></strong>"
     },
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Không. Đoàn có thể chọn tiệc giao lưu bữa trưa hoặc một chương trình tổng kết ngắn. Nếu muốn Gala Dinner, cần thống nhất tiệc tối và giờ xe đưa đoàn về ngay từ lúc lên phương án.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Công ty nào tổ chức Gala Dinner ở Đồng Nai?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">TodayTourist tổ chức Gala Dinner cho doanh nghiệp tại Đồng Nai, gồm các hạng mục như kịch bản, MC và vinh danh theo yêu cầu. Nhắn Zalo 0902 898 726 hoặc gọi hotline 0913 787 647 để gửi nhu cầu.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Tổ chức tiệc tất niên công ty ở Đồng Nai giá bao nhiêu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">TodayTourist tính chi phí tất niên theo số khách, thực đơn, địa điểm và hạng mục chương trình. Gửi ngày tổ chức, số khách và ngân sách để nhận báo giá tách phần tiệc, MC, sân khấu và thiết bị.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Gala vinh danh nhân viên ở Đồng Nai có MC và âm thanh, ánh sáng không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">TodayTourist có thể bố trí MC, sân khấu, âm thanh và ánh sáng cho Gala vinh danh. Gửi danh sách hạng mục trao thưởng, số khách và thông tin sảnh để xác nhận thiết bị và thời lượng trong báo giá.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Có thể kết hợp Team Building và Gala Dinner trong một ngày ở Đồng Nai không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Có thể bố trí Team Building ban ngày và Gala Dinner buổi tối tại Đồng Nai. Gửi số khách, giờ cần kết thúc và yêu cầu về tiệc để TodayTourist kiểm tra nơi có cả sân chơi, sảnh tiệc và phương án dự phòng.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Tổ chức Gala Dinner cho 100 khách ở Đồng Nai cần cung cấp gì?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Gửi ngày giờ, số khách dự kiến, khu vực hoặc sảnh đã chọn, mức ngân sách và yêu cầu thực đơn. Nếu có vinh danh hoặc biểu diễn, ghi thêm số lượt trao thưởng, nhu cầu MC, sân khấu, âm thanh và ánh sáng.</span>"
     },
     {
       "type": "h2",
@@ -102,6 +142,14 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/contact/\"><strong><u><span style=\"color:#00695c\">Liên hệ TodayTourist để thiết kế tour đoàn</span></u></strong></a></span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/to-chuc-gala-dinner/\"><strong><u><span style=\"color:#00695c\">Tổ chức Gala Dinner cho doanh nghiệp</span></u></strong></a></span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/to-chuc-team-building/\"><strong><u><span style=\"color:#00695c\">Tổ chức Team Building theo quy mô đoàn</span></u></strong></a></span>"
     },
     {
       "type": "h2",

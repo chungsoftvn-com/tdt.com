@@ -87,7 +87,9 @@
       "items": [
         "<a href=\"/vi/doi-tac/\">Khách hàng TodayTourist đã phục vụ</a>",
         "<a href=\"/vi/tin-tuc/family-day-ngay-hoi-gia-dinh-danh-cho-doanh-nghiep/\">Kịch bản Family Day cho doanh nghiệp</a>",
-        "<a href=\"/vi/to-chuc-team-building/\">Tổ chức Team Building theo quy mô đoàn</a>"
+        "<a href=\"/vi/to-chuc-team-building/\">Tổ chức Team Building theo quy mô đoàn</a>",
+        "<a href=\"/vi/to-chuc-gala-dinner/\">Tổ chức Gala Dinner cho doanh nghiệp</a>",
+        "<a href=\"/vi/tin-tuc/gala-va-tiec-giao-luu-dong-nai-trong-ngay-chon-khung-gio-va-dia-diem/\">Gala và tiệc giao lưu Đồng Nai trong ngày: chọn khung giờ và địa điểm</a>"
       ]
     },
     {
@@ -117,6 +119,46 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Được, nếu báo trước để chọn trò nhẹ, trò ngồi tại chỗ và cho các thành viên giữ vai trò chỉ huy, ghi điểm thay vì chạy nhảy.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Tổ chức Team Building cho công ty ở Đồng Nai ở đâu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">TodayTourist tổ chức Team Building cho doanh nghiệp tại Đồng Nai, có thể làm tại khuôn viên công ty hoặc địa điểm phù hợp với đoàn. Nhắn Zalo 0902 898 726 kèm ngày dự kiến, số người và mục tiêu chương trình.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Team Building cho công ty ở Đồng Nai giá bao nhiêu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">TodayTourist báo giá theo số người, địa điểm, thời lượng và thiết bị. Anh/chị cho biết chỉ cần phần trò chơi hay cần thêm địa điểm và bữa ăn để nhận báo giá từng hạng mục.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Team Building một ngày cho công ty ở Đồng Nai có tổ chức được không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Có thể tổ chức Team Building trong ngày tại Đồng Nai, ngay tại công ty hoặc ở địa điểm phù hợp. Gửi điểm xuất phát, số người và giờ cần kết thúc để TodayTourist chọn sân và xây lịch vừa thời gian.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Team Building cho 50 nhân viên ở Đồng Nai cần chuẩn bị gì?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Chốt ngày, mục tiêu, ngân sách và tổng số người tham gia. Báo thêm nếu có nhân viên làm theo ca hoặc hạn chế vận động để TodayTourist chọn cách chia đội và trò chơi phù hợp.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Trời mưa có tổ chức Team Building trong nhà ở Đồng Nai được không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Có thể chuyển sang chương trình trong nhà nếu có sảnh phù hợp với số người và trò chơi. Nên chốt trước sảnh dự phòng, điều kiện đổi chương trình và các khoản phát sinh với TodayTourist.</span>"
     },
     {
       "type": "h2",
