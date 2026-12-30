@@ -13,6 +13,25 @@
     },
     {
       "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Giá tham khảo team building tại TodayTourist</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo cho đoàn từ 100 khách, chưa gồm VAT.</span>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Team building nửa ngày từ 250.000đ/khách:</strong> gồm MC, trò chơi, đạo cụ, âm thanh. Chưa gồm địa điểm, ăn uống, xe.",
+        "<strong>Team building 1 ngày từ 590.000đ/khách:</strong> gồm xe, vé tham quan, ăn trưa, hướng dẫn viên, team building; điểm đến trong Đồng Nai và lân cận."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá thay đổi theo ngày, địa điểm, số khách; báo giá chính thức theo từng đoàn.</span>"
+    },
+    {
+      "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Phân biệt chi phí theo chương trình và theo khách</span></strong>"
     },
     {
@@ -74,6 +93,14 @@
     {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Giá tổ chức team building bao nhiêu một khách?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo cho đoàn từ 100 khách, chưa gồm VAT. Team building nửa ngày từ 250.000đ/khách (gồm MC, trò chơi, đạo cụ, âm thanh; chưa gồm địa điểm, ăn uống, xe). Team building 1 ngày từ 590.000đ/khách (gồm xe, vé tham quan, ăn trưa, hướng dẫn viên, team building; điểm đến trong Đồng Nai và lân cận). Giá thay đổi theo ngày, địa điểm, số khách; báo giá chính thức theo từng đoàn.</span>"
     },
     {
       "type": "h3",

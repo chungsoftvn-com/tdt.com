@@ -13,6 +13,24 @@
     },
     {
       "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Giá tham khảo gala dinner tại TodayTourist</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo cho đoàn từ 100 khách, chưa gồm VAT.</span>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Gala dinner từ 450.000đ/khách:</strong> gồm tiệc, MC, âm thanh, ánh sáng cơ bản. Chưa gồm sân khấu lớn, LED, ca sĩ, nhóm nhảy, đồ uống."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá thay đổi theo ngày, địa điểm, số khách; báo giá chính thức theo từng đoàn.</span>"
+    },
+    {
+      "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Chốt số người và hình thức phục vụ tiệc</span></strong>"
     },
     {
@@ -79,11 +97,19 @@
     },
     {
       "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Giá tổ chức gala dinner bao nhiêu một khách?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo cho đoàn từ 100 khách, chưa gồm VAT. Gala dinner từ 450.000đ/khách (gồm tiệc, MC, âm thanh, ánh sáng cơ bản; chưa gồm sân khấu lớn, LED, ca sĩ, nhóm nhảy, đồ uống). Giá thay đổi theo ngày, địa điểm, số khách; báo giá chính thức theo từng đoàn.</span>"
+    },
+    {
+      "type": "h3",
       "text": "<strong><span style=\"color:#263238;font-size:20px\">Giá gala dinner đã gồm MC và sân khấu chưa?</span></strong>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Tùy báo giá. Đừng mặc định; hãy yêu cầu nêu rõ từng hạng mục và điều kiện sử dụng thiết bị tại địa điểm.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Với mức giá tham khảo từ 450.000đ/khách của TodayTourist (đoàn từ 100 khách, chưa gồm VAT): đã gồm MC, âm thanh, ánh sáng cơ bản; chưa gồm sân khấu lớn, LED, ca sĩ, nhóm nhảy, đồ uống. Khi so với báo giá nơi khác, đừng mặc định; hãy yêu cầu nêu rõ từng hạng mục và điều kiện sử dụng thiết bị tại địa điểm.</span>"
     },
     {
       "type": "h3",
