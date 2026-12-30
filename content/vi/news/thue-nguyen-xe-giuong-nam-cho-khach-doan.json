@@ -7,7 +7,7 @@
   "body": "",
   "published_at": "2026-10-11",
   "quick_answer": {
-    "summary": "Báo giá theo tuyến, loại xe và số ngày thuê. Đón tại Biên Hòa, Đồng Nai hoặc TP.HCM theo địa chỉ đã thống nhất. Giờ đi và thời lượng phục vụ theo lịch riêng của đoàn.",
+    "summary": "Thuê nguyên chiếc xe giường nằm 40–44 giường là đặt một xe chạy riêng cho đoàn, không ghép khách, theo giờ và điểm đón đoàn chọn. Giá tham khảo từ khu vực Biên Hòa: Đà Lạt 3 ngày 2 đêm 18,5 – 20,5 triệu đồng, Nha Trang / Cam Ranh 3 ngày 2 đêm 22 – 24,5 triệu, trọn gói xe, nhiên liệu, tài xế, cầu đường, chưa VAT.",
     "links": [
       {
         "href": "/vi/tin-tuc/thue-nguyen-xe-dua-cong-nhan-ve-que-va-don-lai-dip-tet/",
@@ -34,11 +34,11 @@
   "content": [
     {
       "type": "html",
-      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\"><strong>Thuê nguyên chiếc xe giường nằm là đặt một xe chạy riêng cho đoàn của anh/chị, theo lịch trình tự chọn, không ghép khách lạ.</strong> Bài này nói về cấu hình giường, khoang hành lý, hợp đồng và cách chốt lịch cho đoàn riêng. Cần xem giá theo từng hạng xe, mở <a href=\"/vi/cho-thue-xe/#bang-gia\"><strong><u><span style=\"color:#00695c\">bảng giá thuê xe 16, 29, 45–47 chỗ và xe giường nằm</span></u></strong></a>.</span></p></blockquote>"
+      "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\"><strong>Thuê nguyên chiếc xe giường nằm là đặt một xe chạy riêng cho đoàn của anh/chị, theo lịch trình tự chọn, không ghép khách lạ.</strong> Bài này nói về cấu hình giường, khoang hành lý, hợp đồng và cách chốt lịch cho đoàn riêng. Cần xem giá theo từng hạng xe, mở <a href=\"/vi/cho-thue-xe/#bang-gia\"><strong><u><span style=\"color:#00695c\">bảng giá thuê xe 16, 29, 45 chỗ và xe giường nằm</span></u></strong></a>.</span></p></blockquote>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">👉 <strong>Cần báo giá thuê nguyên xe giường nằm?</strong> Nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Zalo TodayTourist 0902 898 726</span></u></strong></a> hoặc gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Hotline: 0913 787 647</span></u></strong></a>. Chỉ cần cho biết số người, ngày đi và nơi đón.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">👉 <strong>Cần báo giá thuê nguyên xe giường nằm?</strong> Nhắn <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Zalo TodayTourist 0902 898 726</span></u></strong></a> hoặc gọi <a href=\"tel:0913787647\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Hotline: 0913 787 647</span></u></strong></a>, kèm số người, ngày đi và nơi đến. Hoặc <a href=\"/vi/cho-thue-xe/#bao-gia\"><strong><u><span style=\"color:#00695c\">để lại số điện thoại tại đây</span></u></strong></a>, bên em gọi lại.</span>"
     },
     {
       "type": "h2",
@@ -77,8 +77,12 @@
       ]
     },
     {
+      "type": "html",
+      "html": "<p><span style=\"font-size:16px;color:#374151\">Giá tham khảo thuê nguyên xe giường nằm khứ hồi từ khu vực Biên Hòa (triệu đồng, trọn gói, chưa VAT):</span></p><table><thead><tr><th scope=\"col\">Tuyến</th><th scope=\"col\">Số ngày</th><th scope=\"col\">Xe giường nằm</th></tr></thead><tbody><tr><td>Phan Thiết – Mũi Né</td><td>2N1Đ</td><td>12 – 13</td></tr><tr><td>Cần Thơ</td><td>2N1Đ</td><td>12,5 – 14</td></tr><tr><td>Đà Lạt</td><td>3N2Đ</td><td>18,5 – 20,5</td></tr><tr><td>Nha Trang / Cam Ranh</td><td>3N2Đ</td><td>22 – 24,5</td></tr><tr><td>Châu Đốc – Cần Thơ</td><td>3N2Đ</td><td>18,5 – 20,5</td></tr><tr><td>Cà Mau – Đất Mũi</td><td>4N3Đ</td><td>25,5 – 28,5</td></tr><tr><td>Quy Nhơn</td><td>4N3Đ</td><td>35,5 – 39,5</td></tr></tbody></table><p><span style=\"font-size:16px;color:#374151\">Mức thấp áp dụng ngày thường, mức cao áp dụng cuối tuần, lễ Tết. Xem <a href=\"/vi/cho-thue-xe/#bang-gia\"><strong><u><span style=\"color:#00695c\">bảng giá đủ các loại xe 16, 29, 45 chỗ</span></u></strong></a>.</span></p>"
+    },
+    {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Vì mỗi đoàn khác nhau, TodayTourist báo giá theo từng yêu cầu thay vì một mức chung.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Bảng trên là giá tham khảo; giá chính thức theo lịch trình, ngày đi và cấu hình xe của đoàn, gửi bằng văn bản.</span>"
     },
     {
       "type": "h2",
@@ -123,7 +127,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Muốn so sánh với xe 16, 29 hoặc 45–47 chỗ cho cùng lịch trình? Xem <a href=\"/vi/cho-thue-xe/#bang-gia\"><strong><u><span style=\"color:#00695c\">bảng giá thuê xe 16, 29, 45–47 chỗ và xe giường nằm</span></u></strong></a> để chọn loại xe vừa số khách và điểm đón của đoàn. Trang đó là nơi tổng hợp dịch vụ cho thuê xe của TodayTourist; bài này chỉ tập trung vào xe giường nằm thuê riêng.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Muốn so sánh với xe 16, 29 hoặc 45 chỗ cho cùng lịch trình? Xem <a href=\"/vi/cho-thue-xe/#bang-gia\"><strong><u><span style=\"color:#00695c\">bảng giá thuê xe 16, 29, 45 chỗ và xe giường nằm</span></u></strong></a> để chọn loại xe vừa số khách và điểm đón của đoàn. Trang đó là nơi tổng hợp dịch vụ cho thuê xe của TodayTourist; bài này chỉ tập trung vào xe giường nằm thuê riêng.</span>"
     },
     {
       "type": "h2",
@@ -167,6 +171,14 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Thuê nguyên xe là đặt riêng một xe theo lịch của đoàn; vé xe khách là mua chỗ trên chuyến cố định. Với thuê nguyên xe, đoàn chủ động giờ giấc và điểm đón trả đã thống nhất.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Xe giường nằm chở được bao nhiêu khách?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Xe giường nằm TodayTourist bố trí thường có 40–44 giường tùy cấu hình. Đoàn gửi số người và hành lý để chọn đúng xe; số giường thực tế ghi trong hợp đồng.</span>"
     },
     {
       "type": "h3",
