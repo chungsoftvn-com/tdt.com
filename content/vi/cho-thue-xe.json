@@ -29,12 +29,12 @@
     "hotline": "0913 787 647",
     "zalo_url": "https://zalo.me/0902898726",
     "options_title": "ĐA DẠNG CÁC DÒNG XE DU LỊCH ĐÁP ỨNG MỌI NHU CẦU ĐOÀN",
-    "options_intro": "TodayTourist bố trí đầy đủ các phân khúc xe từ 16 chỗ đến 45–47 chỗ và xe giường nằm, phù hợp cho đoàn công ty, trường học, gia đình đi du lịch, hành hương, cưới hỏi hoặc đưa đón sự kiện từ TP. Đồng Nai và TP.HCM:",
+    "options_intro": "TodayTourist bố trí đầy đủ các phân khúc xe từ 16 chỗ đến 45 chỗ và xe giường nằm 40–44 giường, phù hợp cho đoàn công ty, trường học, gia đình đi du lịch, hành hương, cưới hỏi hoặc đưa đón sự kiện từ TP. Đồng Nai và TP.HCM:",
     "options": [
       {
         "id": "45-cho",
         "anchor": "xe-45-cho",
-        "name": "Xe 45–47 chỗ",
+        "name": "Xe 45 chỗ",
         "fit": "Đoàn đông, công ty, trường học, hành hương",
         "desc": "Không gian rộng rãi, ghế ngả êm, hầm hành lý lớn, điều hòa công suất cao, trang bị micro và màn hình giải trí phục vụ sinh hoạt đoàn suốt tuyến.",
         "cta": "Báo giá xe 45 chỗ",
@@ -208,7 +208,7 @@
     },
     {
       "type": "p",
-      "text": "Giá thực tế theo điểm đón, ngày khởi hành, số ngày và loại xe. Gửi điểm đón, điểm trả, giờ dự kiến và số khách để kiểm tra phương án. <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a> · <a href=\"tel:0913787647\">Hotline: 0913 787 647</a>. Xem <a href=\"/vi/about/\">hồ sơ pháp lý và đội xe TodayTourist</a>."
+      "text": "<strong>Trả lời nhanh:</strong> Thuê xe từ khu vực Biên Hòa (TP. Đồng Nai), khứ hồi nội tỉnh 1 ngày, xe 45 chỗ từ 3,5 triệu đồng, xe giường nằm từ 4,5 triệu, xe 29 chỗ từ 3 triệu, xe 16 chỗ từ 2 triệu. Sân bay Tân Sơn Nhất 1 chiều: 45 chỗ từ 3,0 triệu, 29 chỗ từ 2,2 triệu, 16 chỗ từ 1,4 triệu, giường nằm báo giá riêng. Xe giường nằm đường dài: Đà Lạt 3N2Đ 18,5 – 20,5 triệu, Nha Trang / Cam Ranh 3N2Đ 22 – 24,5 triệu. Giá trọn gói xe, nhiên liệu, tài xế, cầu đường; chưa gồm VAT, ăn nghỉ tài xế và bến bãi. <a href=\"#bang-gia\">Xem bảng giá đầy đủ</a> · <a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist 0902 898 726</a> · <a href=\"tel:0913787647\">Hotline: 0913 787 647</a>. Xem <a href=\"/vi/about/\">hồ sơ pháp lý và đội xe TodayTourist</a>."
     },
     {
       "type": "h2",
@@ -349,10 +349,6 @@
     {
       "type": "h2",
       "text": "Bảng giá thuê xe tham khảo từ Biên Hòa"
-    },
-    {
-      "type": "p",
-      "text": "<strong>Trả lời nhanh:</strong> Thuê xe từ Biên Hòa (TP. Đồng Nai), khứ hồi nội tỉnh 1 ngày: xe 45 chỗ từ 3,5 triệu đồng, xe giường nằm từ 4,5 triệu, xe 29 chỗ từ 3 triệu, xe 16 chỗ từ 2 triệu. Sân bay Tân Sơn Nhất 1 chiều: 45 chỗ từ 3,0 triệu, 29 chỗ từ 2,2 triệu, 16 chỗ từ 1,4 triệu, giường nằm báo giá riêng. Giá gồm xe, nhiên liệu, tài xế, phí cầu đường; chưa gồm VAT, ăn nghỉ tài xế và bến bãi."
     },
     {
       "type": "html",
