@@ -44,8 +44,8 @@
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
     },
     {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">### Tour có mặc định vé du thuyền sông Hàn không?</span>"
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Tour có mặc định vé du thuyền sông Hàn không?</span></strong>"
     },
     {
       "type": "p",
