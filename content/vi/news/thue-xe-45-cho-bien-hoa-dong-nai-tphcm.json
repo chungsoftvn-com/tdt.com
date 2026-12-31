@@ -43,7 +43,7 @@
       "type": "list",
       "items": [
         "Đã gồm (giá tham khảo theo bảng): xe theo thỏa thuận, tài xế, nhiên liệu theo lịch trình đã thống nhất và phí cầu đường.",
-        "Xác nhận trong báo giá: VAT, bến bãi, phí đỗ xe, ăn nghỉ của tài xế, phụ phí ngoài giờ và ngoài lịch trình.",
+        "Giá chưa gồm VAT. Xác nhận trong báo giá: bến bãi, phí đỗ xe, ăn nghỉ của tài xế, phụ phí ngoài giờ và ngoài lịch trình.",
         "Không mặc định gồm: hướng dẫn viên, ăn uống, vé tham quan, khách sạn, Team Building."
       ]
     },
@@ -246,7 +246,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo theo bảng đã gồm tài xế, nhiên liệu theo lịch trình thống nhất và phí cầu đường. VAT, bến bãi và chi phí ăn nghỉ của tài xế cần xác nhận trong báo giá.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo theo bảng đã gồm tài xế, nhiên liệu theo lịch trình thống nhất và phí cầu đường, chưa gồm VAT. Bến bãi và chi phí ăn nghỉ của tài xế cần xác nhận trong báo giá.</span>"
     },
     {
       "type": "h3",
