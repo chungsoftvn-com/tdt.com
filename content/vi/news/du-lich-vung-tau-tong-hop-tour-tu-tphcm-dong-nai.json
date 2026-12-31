@@ -101,7 +101,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Chưa. Giá niêm yết là giá người lớn, ngày thường, chưa VAT. Đoàn cần hóa đơn VAT vui lòng báo khi đăng ký để TodayTourist cộng thuế theo quy định.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Chưa. Giá niêm yết là giá người lớn, ngày thường. Giá chưa gồm VAT; thuế GTGT theo quy định tại thời điểm xuất hóa đơn. Đoàn cần hóa đơn vui lòng gửi thông tin xuất hóa đơn khi đăng ký.</span>"
     },
     {
       "type": "h3",
