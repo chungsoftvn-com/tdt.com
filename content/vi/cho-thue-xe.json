@@ -11,7 +11,7 @@
     "kicker": "Cho thuê xe có tài xế",
     "h1": "Thuê xe du lịch TP. Đồng Nai – xe 16–47 chỗ và giường nằm",
     "area": "Biên Hòa – Đồng Nai – TP.HCM",
-    "lead": "Xe 16–45 chỗ và xe giường nằm chạy riêng theo đoàn, đón tại Biên Hòa, TP. Đồng Nai và TP.HCM.",
+    "lead": "Giá thuê nguyên xe nội tỉnh 1 ngày từ 2 triệu (16 chỗ), 3 triệu (29 chỗ), 3,5 triệu (45 chỗ), 4,5 triệu (giường nằm), chưa gồm VAT; xe chạy riêng theo ngày đi đoàn chọn. Đón tại Biên Hòa, KCN Amata, Long Thành, Nhơn Trạch và TP.HCM.",
     "mobile_hero": {
       "quote_label": "Nhận báo giá",
       "rating_text": "4,9/5 trên Google · hơn 50 đánh giá",
@@ -245,6 +245,44 @@
         "Đi đêm, đường dài: xe giường nằm 40–44 giường"
       ],
       "quote_label": "Nhận báo giá xe này"
+    },
+    "pickup": {
+      "title": "Khu vực đón khách và tuyến thuê xe từ Biên Hòa",
+      "areas_label": "Khu vực đón tại TP. Đồng Nai",
+      "areas": [
+        {
+          "name": "Biên Hòa",
+          "text": "đón theo địa chỉ đoàn gửi; văn phòng TodayTourist ở 80 Đặng Nguyên, P. Long Bình."
+        },
+        {
+          "name": "KCN Amata",
+          "text": "đón tại cổng nhà máy theo định vị doanh nghiệp gửi, cả đoàn công ty và đưa đón theo ca."
+        },
+        {
+          "name": "Long Thành",
+          "text": "đón theo địa chỉ hoặc định vị đoàn gửi, kiểm tra trước đường vào cho xe lớn."
+        },
+        {
+          "name": "Nhơn Trạch",
+          "text": "đón theo địa chỉ hoặc định vị đoàn gửi, kiểm tra trước đường vào cho xe lớn."
+        }
+      ],
+      "routes_label": "Tuyến thuê xe từ Biên Hòa",
+      "routes": [
+        {
+          "label": "Thuê xe Biên Hòa đi Vũng Tàu",
+          "href": "/vi/tin-tuc/thue-xe-di-vung-tau/"
+        },
+        {
+          "label": "Thuê xe Biên Hòa đi Đà Lạt",
+          "href": "/vi/tin-tuc/thue-xe-di-da-lat/"
+        },
+        {
+          "label": "Thuê xe Biên Hòa đi Phan Thiết",
+          "href": "/vi/tin-tuc/thue-xe-di-phan-thiet-mui-ne/"
+        }
+      ],
+      "routes_note": "Giá theo ngày đi, loại xe và số ngày dùng xe: báo giá qua Zalo TodayTourist 0902 898 726."
     }
   },
   "content": [
@@ -298,7 +336,7 @@
     },
     {
       "type": "p",
-      "text": "Xe giường nằm là phương án để cân nhắc cho hành trình liên tỉnh, đường dài hoặc chuyến đi có thời gian di chuyển ban đêm. Lựa chọn này cần được đối chiếu với giờ xuất phát, giờ đến và kế hoạch nghỉ ngơi của đoàn."
+      "text": "Xe giường nằm là phương án để cân nhắc cho hành trình liên tỉnh, đường dài hoặc chuyến đi có thời gian di chuyển ban đêm. Lựa chọn này cần được đối chiếu với giờ xuất phát, giờ đến và kế hoạch nghỉ ngơi của đoàn. Bảng giá theo tuyến có ở trang <a href=\"/vi/thue-xe-giuong-nam/\">thuê xe giường nằm</a>."
     },
     {
       "type": "list",
@@ -638,6 +676,22 @@
     {
       "type": "p",
       "text": "Gửi ngày đi – về, số khách, điểm đón trả và lịch trình dự kiến qua Zalo TodayTourist 0902 898 726 · Hotline: 0913 787 647. Sau khi thống nhất báo giá, hai bên ký hợp đồng, đặt cọc 30%; phần còn lại thanh toán trong 07 ngày sau chuyến đi."
+    },
+    {
+      "type": "h3",
+      "text": "Thuê xe du lịch Đồng Nai có đón ở KCN Amata, Long Thành, Nhơn Trạch không?"
+    },
+    {
+      "type": "p",
+      "text": "Có. Xe đón theo địa chỉ hoặc định vị đoàn gửi tại Biên Hòa, KCN Amata, Long Thành, Nhơn Trạch và TP.HCM; TodayTourist kiểm tra trước đường vào và chỗ dừng cho xe lớn."
+    },
+    {
+      "type": "h3",
+      "text": "Thuê xe Biên Hòa đi Đà Lạt 3 ngày 2 đêm giá bao nhiêu?"
+    },
+    {
+      "type": "p",
+      "text": "Theo bảng giá tham khảo, khứ hồi từ Biên Hòa: xe 45 chỗ 16–16,5 triệu, xe giường nằm 18,5–20,5 triệu, xe 29 chỗ 11–12,5 triệu, xe 16 chỗ 8–9 triệu đồng/xe, chưa gồm VAT. Giá theo ngày đi báo qua <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "h2",
