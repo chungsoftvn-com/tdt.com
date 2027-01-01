@@ -56,7 +56,7 @@
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – ghép đoàn hàng tuần, ghép từ 20 khách. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
+      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – tour ghép đi tối thứ Sáu, về Chủ nhật, ghép từ 20 khách. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
     },
     {
       "type": "p",
@@ -263,7 +263,7 @@
     },
     {
       "type": "p",
-      "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+      "text": "👉 <strong>Tour ghép đi tối thứ Sáu, về Chủ nhật, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
     },
     {
       "type": "h3",
@@ -302,5 +302,15 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "",
+    "links": [],
+    "facts": [
+      {
+        "label": "Ngày đi",
+        "text": "Tour ghép đi tối thứ Sáu, về Chủ nhật, ghép từ 20 khách. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
+      }
+    ]
+  }
 }

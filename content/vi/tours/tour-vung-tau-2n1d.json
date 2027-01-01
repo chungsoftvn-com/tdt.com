@@ -277,7 +277,7 @@
     },
     {
       "type": "p",
-      "text": "Trang tour có công bố tour ghép hằng tuần. Chuyến cuối tuần anh chị muốn đi có khởi hành và còn đủ hai chỗ hay không cần xác nhận theo ngày cụ thể."
+      "text": "Tour ghép đi thứ Bảy, về Chủ nhật. Chuyến cuối tuần anh chị muốn đi có khởi hành và còn đủ hai chỗ hay không cần xác nhận theo ngày cụ thể."
     },
     {
       "type": "p",
@@ -341,7 +341,7 @@
     },
     {
       "type": "p",
-      "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+      "text": "👉 <strong>Tour ghép đi thứ Bảy, về Chủ nhật, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
     },
     {
       "type": "h3",
@@ -395,6 +395,12 @@
       {
         "href": "/vi/tours/tour-ho-coc-ho-tram-2n1d/",
         "label": "Tour Hồ Cốc – Hồ Tràm 2 ngày 1 đêm"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Ngày đi",
+        "text": "Tour ghép đi thứ Bảy, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
       }
     ]
   }

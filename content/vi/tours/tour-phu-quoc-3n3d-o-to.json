@@ -304,7 +304,7 @@
     },
     {
       "type": "p",
-      "text": "👉 <strong>Tour ghép đoàn hàng tuần – nhắn Zalo 0902 898 726!</strong>"
+      "text": "👉 <strong>Tour ghép đi tối thứ Năm, về Chủ nhật – nhắn Zalo 0902 898 726!</strong>"
     },
     {
       "type": "h2",
@@ -329,5 +329,15 @@
   ],
   "hidden": false,
   "seo_title": "Tour Phú Quốc 3N3Đ xe giường nằm và tàu cao tốc | Từ 3.490.000đ",
-  "offer_terms": "Giá từ 3.490.000đ/khách cho gói 1 · tiêu chuẩn, khách sạn 2 sao ghép 3–4 khách/phòng. Giá theo ngày thường, đoàn từ 20 khách, chưa VAT. Xác nhận theo ngày khởi hành và điểm đón."
+  "offer_terms": "Giá từ 3.490.000đ/khách cho gói 1 · tiêu chuẩn, khách sạn 2 sao ghép 3–4 khách/phòng. Giá theo ngày thường, đoàn từ 20 khách, chưa VAT. Xác nhận theo ngày khởi hành và điểm đón.",
+  "quick_answer": {
+    "summary": "",
+    "links": [],
+    "facts": [
+      {
+        "label": "Ngày đi",
+        "text": "Tour ghép đi tối thứ Năm, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
+      }
+    ]
+  }
 }

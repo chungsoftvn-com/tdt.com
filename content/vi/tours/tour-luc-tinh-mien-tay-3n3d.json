@@ -56,7 +56,7 @@
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – khởi hành tối thứ 5 hằng tuần"
+      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – tour ghép đi tối thứ Năm, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
     },
     {
       "type": "p",
@@ -321,7 +321,7 @@
     },
     {
       "type": "p",
-      "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+      "text": "👉 <strong>Tour ghép đi tối thứ Năm, về Chủ nhật, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
     },
     {
       "type": "h3",
@@ -360,5 +360,15 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false
+  "hidden": false,
+  "quick_answer": {
+    "summary": "",
+    "links": [],
+    "facts": [
+      {
+        "label": "Ngày đi",
+        "text": "Tour ghép đi tối thứ Năm, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
+      }
+    ]
+  }
 }

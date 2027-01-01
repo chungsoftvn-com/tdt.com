@@ -78,7 +78,7 @@
     },
     {
       "type": "p",
-      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – ghép đoàn hàng tuần, ghép từ 20 khách. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
+      "text": "📍 <strong>Khởi hành:</strong> TP. Đồng Nai / TP.HCM – tour ghép đi thứ Bảy, về Chủ nhật, ghép từ 20 khách. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu. Đoàn dưới 20 khách (10–15 người) tư vấn đi xe 16 hoặc 18 chỗ, tổ chức riêng cho gia đình; vui lòng liên hệ 0902 898 726 để nhận báo giá riêng."
     },
     {
       "type": "p",
@@ -298,7 +298,7 @@
     },
     {
       "type": "p",
-      "text": "👉 <strong>Tour ghép đoàn hàng tuần, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
+      "text": "👉 <strong>Tour ghép đi thứ Bảy, về Chủ nhật, số chỗ có hạn – nhắn Zalo 0902 898 726 để giữ chỗ sớm!</strong>"
     },
     {
       "type": "h3",
@@ -342,5 +342,15 @@
     }
   ],
   "hidden": false,
-  "seo_title": "Tour Cổ Thạch – Dinh Thầy Thím 2N1Đ | Từ 1.690.000đ"
+  "seo_title": "Tour Cổ Thạch – Dinh Thầy Thím 2N1Đ | Từ 1.690.000đ",
+  "quick_answer": {
+    "summary": "",
+    "links": [],
+    "facts": [
+      {
+        "label": "Ngày đi",
+        "text": "Tour ghép đi thứ Bảy, về Chủ nhật, ghép từ 20 khách. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
+      }
+    ]
+  }
 }
