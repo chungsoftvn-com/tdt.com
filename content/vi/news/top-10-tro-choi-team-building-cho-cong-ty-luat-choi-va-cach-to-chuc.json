@@ -12,6 +12,10 @@
       "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\">Chọn trò chơi team building không khó, khó là chọn đúng trò cho đúng mục tiêu và đúng số người. Dưới đây là 10 trò chơi Today Tourist thường dùng cho đoàn doanh nghiệp tại Biên Hòa, Đồng Nai và TP.HCM, mỗi trò có luật chơi, đạo cụ và thông điệp gắn với công việc.</span></p></blockquote>"
     },
     {
+      "type": "html",
+      "html": "<div style=\"background-color:#f1f8e9;border-left-style:solid;border-left-width:4px;border-left-color:#1b5e20;padding:14px 16px;border-radius:8px;margin:16px 0\"><p style=\"margin:0 0 6px 0;font-size:16px;color:#1b5e20;font-weight:700\">Cần tổ chức team building trọn gói cho công ty?</p><p style=\"margin:0 0 12px 0;font-size:16px;color:#374151\">TodayTourist lo địa điểm, kịch bản, MC, đạo cụ và xe đưa đón theo quy mô đoàn tại Đồng Nai, TP.HCM. Xem <a href=\"/vi/to-chuc-team-building/\"><strong><u><span style=\"color:#00695c\">dịch vụ tổ chức team building</span></u></strong></a>.</p><a href=\"https://zalo.me/0902898726\" data-cta=\"tb_article_top\" style=\"display:inline-block;color:#ffffff;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none;margin:0 8px 8px 0;background-color:#0054cc\">Nhắn Zalo 0902 898 726</a><a href=\"tel:0913787647\" data-cta=\"tb_article_top\" style=\"display:inline-block;color:#ffffff;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none;margin:0 8px 8px 0;background-color:#1b5e20\">Gọi Hotline 0913 787 647</a></div>"
+    },
+    {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Danh sách 10 trò chơi và khi nào nên dùng</span></strong>"
     },
@@ -124,6 +128,10 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\"><a href=\"https://todaytourist.com/vi/tin-tuc/to-chuc-team-building-cho-doanh-nghiep-tai-dong-nai-va-tp-hcm/\"><strong><u><span style=\"color:#00695c\">Tổ chức Team Building cho doanh nghiệp</span></u></strong></a></span>"
+    },
+    {
+      "type": "html",
+      "html": "<div style=\"background-color:#f1f8e9;border-left-style:solid;border-left-width:4px;border-left-color:#1b5e20;padding:14px 16px;border-radius:8px;margin:16px 0\"><p style=\"margin:0 0 6px 0;font-size:16px;color:#1b5e20;font-weight:700\">Muốn dùng các trò chơi này cho chương trình của công ty?</p><p style=\"margin:0 0 12px 0;font-size:16px;color:#374151\">Gửi ngày dự kiến, số người và khu vực, TodayTourist lên kịch bản và báo giá trọn gói. Chi tiết dịch vụ ở trang <a href=\"/vi/to-chuc-team-building/\"><strong><u><span style=\"color:#00695c\">tổ chức team building</span></u></strong></a>.</p><a href=\"https://zalo.me/0902898726\" data-cta=\"tb_article_bottom\" style=\"display:inline-block;color:#ffffff;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none;margin:0 8px 8px 0;background-color:#0054cc\">Nhắn Zalo 0902 898 726</a><a href=\"tel:0913787647\" data-cta=\"tb_article_bottom\" style=\"display:inline-block;color:#ffffff;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none;margin:0 8px 8px 0;background-color:#1b5e20\">Gọi Hotline 0913 787 647</a></div>"
     },
     {
       "type": "h2",
