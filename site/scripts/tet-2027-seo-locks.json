@@ -1,5 +1,5 @@
 {
-  "_comment": "Khóa SEO các trang tour Tết 2027 (V313-D). Script sync-tet-2027-policy.mjs bỏ qua trang có ngày mở khóa lớn hơn ngày hôm nay (giờ Việt Nam). Title/meta/H1 đổi 15/12/2026, nội dung chính sách đổi 20/12/2026; mở khóa theo kế hoạch V270 là 29/12/2026. Sửa ngày ở đây khi khóa thay đổi; ghi đè khóa chỉ bằng --include-locked khi anh Văn duyệt.",
+  "_comment": "Từ 01/01/2027 anh Văn bỏ khóa trang (D-0101-G): không còn trang nào bị khóa SEO, không chờ mốc khóa, không thêm khóa mới. Mọi ngày dưới đây (29/12/2026) đã qua nên script sync-tet-2027-policy.mjs không bỏ qua trang nào; giữ tệp vì script và test còn đọc. Vẫn không đổi URL.",
   "locks": {
     "tour-tet-2027-da-lat-3n2d": "2026-12-29",
     "tour-tet-2027-phan-thiet-mui-ne-2n1d": "2026-12-29",

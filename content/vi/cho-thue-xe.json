@@ -183,8 +183,28 @@
         "alt": "Đoàn khách doanh nghiệp đi xe TodayTourist"
       }
     ],
-    "reviews_title": "Khách hàng nói gì",
-    "reviews": [],
+    "reviews_title": "Khách đi tour đoàn nói về xe",
+    "reviews_intro": "Trích nguyên văn phần nói về xe trong đánh giá của khách trên Google Maps.",
+    "reviews": [
+      {
+        "author": "trinh nguyễn",
+        "text": "…Xe đưa đón đúng giờ…",
+        "source": "Google Maps",
+        "source_url": "https://maps.google.com/?cid=6810984257940566331"
+      },
+      {
+        "author": "vinh pham văn",
+        "text": "…xe và dịch vụ tốt",
+        "source": "Google Maps",
+        "source_url": "https://maps.google.com/?cid=6810984257940566331"
+      },
+      {
+        "author": "Hiếu Nguyễn Trung",
+        "text": "…bác tài tận tâm…",
+        "source": "Google Maps",
+        "source_url": "https://maps.google.com/?cid=6810984257940566331"
+      }
+    ],
     "faq_heading": "Câu hỏi thường gặp",
     "form_title": "Nhận báo giá thuê xe",
     "form_intro": "Chỉ bắt buộc họ tên và số điện thoại / Zalo. Thông tin khác giúp báo giá sát hơn – chưa biết thì để trống.",
@@ -199,7 +219,25 @@
     "success_text": "Đã nhận yêu cầu. TodayTourist sẽ liên hệ lại theo số điện thoại anh/chị để lại.",
     "end_cta_title": "Nhận báo giá riêng cho đoàn",
     "zalo_phone": "0902 898 726",
-    "price_short": true
+    "price_short": true,
+    "picker": {
+      "title": "Chọn nhanh loại xe theo số khách",
+      "people_label": "Số khách của đoàn",
+      "people_placeholder": "VD: 30",
+      "sleeper_label": "Đi đêm, đường dài – muốn xe giường nằm",
+      "result": "Đoàn {n} khách: nên chọn {xe}. Giá tham khảo từ Biên Hòa:",
+      "price_note": "Triệu đồng/xe khứ hồi, chưa VAT. Giá thực tế theo tuyến, ngày đi và số ngày.",
+      "mid_note": "Đoàn đến 35 khách cũng có thể đi xe 35 chỗ, nhắn Zalo để được báo giá.",
+      "sleeper_over": "Xe giường nằm có 40–44 giường. Đoàn {n} khách cần từ 2 xe, nhắn Zalo để TodayTourist xếp xe.",
+      "over": "Đoàn {n} khách cần từ 2 xe trở lên. Nhắn Zalo để TodayTourist xếp xe phù hợp.",
+      "rules": [
+        "Đến 16 khách: xe 16 chỗ",
+        "17–29 khách: xe 29 chỗ",
+        "30–45 khách: xe 45 chỗ",
+        "Đi đêm, đường dài: xe giường nằm 40–44 giường"
+      ],
+      "quote_label": "Nhận báo giá xe này"
+    }
   },
   "content": [
     {
