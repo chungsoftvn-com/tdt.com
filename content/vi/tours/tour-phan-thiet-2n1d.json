@@ -28,7 +28,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div><strong>1.690.000đ</strong></div></td><td><div>Nghỉ dưỡng biển cơ bản</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>1.730.000đ</strong></div></td><td><div>Thêm bữa hải sản</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>1.820.000đ</strong></div></td><td><div>Hải sản thực đơn cao cấp</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 1.890.000 – 2.040.000đ/khách<br>Xe 29 chỗ: 1.820.000 – 1.900.000đ/khách<br>Xe 45 chỗ: 1.740.000 – 1.830.000đ/khách<br><em>Có xe 16–47 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm – khách lẻ ghép đoàn</strong></div></td><td><div><strong>1.690.000đ</strong>/người lớn</div></td><td><div>Khách sạn 3 sao, đi thứ Bảy về Chủ nhật. Trẻ 5–9 tuổi 1.183.000đ; dưới 5 tuổi miễn phí</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div><strong>1.730.000đ</strong></div></td><td><div>Đoàn riêng: thêm bữa hải sản, báo giá qua Zalo 0902 898 726</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div><strong>1.820.000đ</strong></div></td><td><div>Đoàn riêng: hải sản thực đơn cao cấp, báo giá qua Zalo 0902 898 726</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 1.890.000 – 2.040.000đ/khách<br>Xe 29 chỗ: 1.820.000 – 1.900.000đ/khách<br>Xe 45 chỗ: 1.740.000 – 1.830.000đ/khách<br><em>Dành cho đoàn riêng, báo giá qua Zalo 0902 898 726. Có xe 16–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -44,7 +44,7 @@
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>1.690.000đ/khách</strong> (gói Tiết kiệm, người lớn, ngày thường). Xem bảng giá các gói ở đầu trang để chọn gói phù hợp; giá lễ, Tết báo theo ngày đi."
+      "text": "Giá <strong>1.690.000đ/người lớn</strong> (từ 10 tuổi) cho khách lẻ ghép đoàn, khách sạn 3 sao, đi thứ Bảy về Chủ nhật; trẻ 5–9 tuổi 1.183.000đ. Gói Tiêu chuẩn, Cao cấp và xe riêng dành cho đoàn riêng, báo giá qua <a href=\"https://zalo.me/0902898726\">Zalo 0902 898 726</a>. Giá chưa gồm VAT, không áp dụng Lễ – Tết."
     },
     {
       "type": "p",
@@ -84,7 +84,7 @@
     },
     {
       "type": "p",
-      "text": "Tour ghép đi thứ Bảy, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu. Điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
+      "text": "Tour ghép khách lẻ đi thứ Bảy, về Chủ nhật; lịch tháng 01/2027: 09/01, 16/01, 23/01, 30/01/2027. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu. Điểm đón được xác nhận theo từng chuyến."
     },
     {
       "type": "p",
@@ -212,7 +212,7 @@
     },
     {
       "type": "p",
-      "text": "📌 Giá áp dụng cho khách Việt Nam, đoàn từ 20 khách, không áp dụng dịp Lễ – Tết"
+      "text": "📌 Giá 1.690.000đ áp dụng cho khách Việt Nam, khách lẻ ghép đoàn, không áp dụng dịp Lễ – Tết"
     },
     {
       "type": "p",
@@ -220,7 +220,7 @@
     },
     {
       "type": "p",
-      "text": "📌 Trẻ dưới 5 tuổi ngồi cùng bố mẹ: mỗi người lớn kèm tối đa 1 bé, bé thứ 2 trở lên mua ghế riêng"
+      "text": "📌 Trẻ dưới 5 tuổi miễn phí, ngồi cùng bố mẹ: mỗi người lớn kèm tối đa 1 bé, bé thứ 2 trở lên mua ghế riêng"
     },
     {
       "type": "p",
@@ -304,7 +304,7 @@
     },
     {
       "type": "p",
-      "text": "Giá niêm yết áp dụng cho đoàn từ 20 khách vào ngày thường; ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm ít khách hơn liên hệ để được tư vấn báo giá riêng."
+      "text": "Giá 1.690.000đ/người lớn áp dụng cho khách lẻ ghép đoàn theo lịch thứ Bảy – Chủ nhật (09/01, 16/01, 23/01, 30/01/2027). Điểm đón được xác nhận theo từng chuyến. Đoàn riêng báo giá qua <a href=\"https://zalo.me/0902898726\">Zalo 0902 898 726</a>."
     },
     {
       "type": "p",
@@ -336,7 +336,7 @@
     },
     {
       "type": "p",
-      "text": "Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé"
+      "text": "Người lớn từ 10 tuổi 1.690.000đ; trẻ 5–9 tuổi 1.183.000đ; dưới 5 tuổi miễn phí, mỗi người lớn kèm tối đa 1 bé."
     },
     {
       "type": "p",
@@ -360,7 +360,7 @@
     },
     {
       "type": "p",
-      "text": "Giá từ 1.690.000đ/khách. Ba gói: Tiết kiệm 1.690.000đ, Tiêu chuẩn 1.730.000đ (thêm bữa hải sản), Cao cấp 1.820.000đ (hải sản thực đơn cao cấp). Giá người lớn, ngày thường, đoàn từ 20 khách, chưa VAT; lễ, Tết báo theo ngày đi."
+      "text": "Giá 1.690.000đ/người lớn (từ 10 tuổi) cho khách lẻ ghép đoàn, khách sạn 3 sao, đi thứ Bảy về Chủ nhật; trẻ 5–9 tuổi 1.183.000đ, dưới 5 tuổi miễn phí. Gói Tiêu chuẩn (thêm bữa hải sản), Cao cấp (hải sản thực đơn cao cấp) và xe riêng dành cho đoàn riêng, báo giá qua <a href=\"https://zalo.me/0902898726\">Zalo 0902 898 726</a>. Giá chưa gồm VAT, không áp dụng Lễ – Tết."
     },
     {
       "type": "p",
@@ -368,7 +368,7 @@
     },
     {
       "type": "p",
-      "text": "Tour ghép đi thứ Bảy, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
+      "text": "Tour ghép khách lẻ đi thứ Bảy, về Chủ nhật; lịch tháng 01/2027: 09/01, 16/01, 23/01, 30/01/2027. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
     },
     {
       "type": "p",
@@ -408,7 +408,7 @@
     },
     {
       "type": "p",
-      "text": "Tour ghép đi thứ Bảy, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu. Điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
+      "text": "Tour ghép khách lẻ đi thứ Bảy, về Chủ nhật; lịch tháng 01/2027: 09/01, 16/01, 23/01, 30/01/2027. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu. Điểm đón được xác nhận theo từng chuyến."
     },
     {
       "type": "h3",
@@ -417,9 +417,9 @@
     {
       "type": "list",
       "items": [
-        "Tiết kiệm – 1.690.000đ/khách: Gói cơ bản – đủ dịch vụ chung",
-        "Tiêu chuẩn – 1.730.000đ/khách: + nâng 01 bữa chính từ 150.000đ lên set menu hải sản 180.000đ/khách",
-        "Cao cấp – 1.820.000đ/khách: + nâng tiếp set menu hải sản từ 180.000đ lên 260.000đ/khách"
+        "Tiết kiệm – 1.690.000đ/người lớn: khách lẻ ghép đoàn, đủ dịch vụ chung, khách sạn 3 sao",
+        "Tiêu chuẩn – đoàn riêng, báo giá qua Zalo 0902 898 726: nâng 01 bữa chính từ 150.000đ lên set menu hải sản 180.000đ/khách (tham khảo 1.730.000đ/khách)",
+        "Cao cấp – đoàn riêng, báo giá qua Zalo 0902 898 726: nâng tiếp set menu hải sản từ 180.000đ lên 260.000đ/khách (tham khảo 1.820.000đ/khách)"
       ]
     },
     {
@@ -428,7 +428,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 1.890.000 – 2.040.000đ/khách · Xe 29 chỗ: 1.820.000 – 1.900.000đ/khách · Xe 45 chỗ: 1.740.000 – 1.830.000đ/khách. Công ty có xe 16–47 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+      "text": "<strong>Xe riêng (đoàn riêng, báo giá qua Zalo 0902 898 726):</strong> tham khảo xe 16 chỗ 1.890.000 – 2.040.000đ/khách · xe 29 chỗ 1.820.000 – 1.900.000đ/khách · xe 45 chỗ 1.740.000 – 1.830.000đ/khách. Công ty có xe 16–45 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
     },
     {
       "type": "p",
@@ -436,7 +436,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Trẻ em:</strong> Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé"
+      "text": "<strong>Trẻ em:</strong> Người lớn từ 10 tuổi 1.690.000đ; trẻ 5–9 tuổi 1.183.000đ; dưới 5 tuổi miễn phí, mỗi người lớn kèm tối đa 1 bé."
     },
     {
       "type": "p",
@@ -444,14 +444,14 @@
     },
     {
       "type": "p",
-      "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
+      "text": "Giá khách lẻ ghép đoàn, người lớn từ 10 tuổi, chưa gồm VAT, không áp dụng Lễ – Tết. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
   "hidden": false,
   "seo_title": "Tour Phan Thiết 2N1Đ – Mũi Né, Bàu Trắng | Từ 1.690.000đ",
-  "offer_terms": "Gói Tiết kiệm, đoàn từ 20 khách ngày thường, chưa VAT. Lịch và điểm đón xác nhận theo ngày.",
+  "offer_terms": "Giá khách lẻ ghép đoàn, người lớn từ 10 tuổi, khách sạn 3 sao, đi thứ Bảy về Chủ nhật; chưa VAT, không áp dụng Lễ – Tết.",
   "quick_answer": {
-    "summary": "Tour Phan Thiết – Mũi Né 2 ngày 1 đêm từ TP. Đồng Nai có giá từ 1.690.000đ/khách (gói Tiết kiệm, áp dụng cho đoàn từ 20 khách vào ngày thường, chưa gồm VAT; lễ, Tết báo theo ngày đi). Đi xe du lịch khứ hồi, nghỉ 1 đêm khách sạn/resort 3 sao ở Mũi Né, có Bikini Beach, đồi cát Bàu Trắng và chùa Thiện Quang. Điểm đón tại TP. Đồng Nai: 80 Đặng Nguyên (KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata; tại TP.HCM: Ngã tư Hàng Xanh, khu vực Suối Tiên.",
+    "summary": "Tour Phan Thiết – Mũi Né 2 ngày 1 đêm từ TP. Đồng Nai: giá 1.690.000đ/người lớn (từ 10 tuổi) cho khách lẻ ghép đoàn, khách sạn 3 sao, đi thứ Bảy về Chủ nhật; trẻ 5–9 tuổi 1.183.000đ, dưới 5 tuổi miễn phí (mỗi người lớn kèm tối đa 1 bé). Giá chưa gồm VAT, không áp dụng Lễ – Tết. Có Bikini Beach, đồi cát Bàu Trắng và chùa Thiện Quang. Điểm đón tại TP. Đồng Nai: 80 Đặng Nguyên (KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata; tại TP.HCM: Ngã tư Hàng Xanh, khu vực Suối Tiên.",
     "links": [
       {
         "href": "/vi/tour-phan-thiet/",
@@ -469,11 +469,11 @@
     "facts": [
       {
         "label": "Giá",
-        "text": "Giá từ 1.690.000đ/khách (gói Tiết kiệm, người lớn, ngày thường). Giá áp dụng cho khách Việt Nam, đoàn từ 20 khách, không áp dụng dịp Lễ – Tết; giá lễ, Tết báo theo ngày đi."
+        "text": "Giá 1.690.000đ/người lớn (từ 10 tuổi), áp dụng khách lẻ ghép đoàn, khách sạn 3 sao, đi thứ Bảy về Chủ nhật. Giá cho khách Việt Nam, chưa gồm VAT, không áp dụng dịp Lễ – Tết. Gói Tiêu chuẩn, Cao cấp và xe riêng dành cho đoàn riêng, báo giá qua Zalo 0902 898 726."
       },
       {
         "label": "Ngày đi",
-        "text": "Tour ghép đi thứ Bảy, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
+        "text": "Tour ghép khách lẻ đi thứ Bảy, về Chủ nhật; lịch tháng 01/2027: 09/01, 16/01, 23/01, 30/01/2027. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
       },
       {
         "label": "Điểm đón",
@@ -481,7 +481,7 @@
       },
       {
         "label": "Trẻ em",
-        "text": "Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
+        "text": "Người lớn từ 10 tuổi 1.690.000đ; trẻ 5–9 tuổi 1.183.000đ; dưới 5 tuổi miễn phí, mỗi người lớn kèm tối đa 1 bé."
       },
       {
         "label": "VAT",
@@ -495,7 +495,7 @@
       "source_url": "https://maps.google.com/?cid=6810984257940566331"
     },
     "lead": [
-      "Giá từ 1.690.000đ/khách (gói Tiết kiệm, đoàn từ 20 khách, ngày thường, chưa VAT). Tour ghép đi thứ Bảy, về Chủ nhật; đoàn riêng khởi hành ngày bất kỳ.",
+      "Giá 1.690.000đ/người lớn (từ 10 tuổi), khách lẻ ghép đoàn, khách sạn 3 sao, chưa VAT. Đi thứ Bảy, về Chủ nhật: 09/01, 16/01, 23/01, 30/01/2027.",
       "Điểm đón: 80 Đặng Nguyên (P. Long Bình), Bưu điện Đồng Nai, KCN Amata, nội ô Biên Hòa; TP.HCM: Ngã tư Hàng Xanh, khu vực Suối Tiên."
     ]
   }
