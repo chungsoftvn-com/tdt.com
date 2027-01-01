@@ -40,6 +40,10 @@
       "text": "<span style=\"font-size:16px;color:#374151\">Kiểm tra danh sách tàu, phòng và nhu cầu ăn uống theo thời hạn được thông báo. Hỏi giấy tờ phải mang, phương tiện tại đảo và đầu mối điều hành. Mang hành lý gọn, giữ lịch tập trung và cập nhật chuyến về; việc thay đổi vì điều kiện biển cần có cách thông báo rõ cho cả đoàn.</span>"
     },
     {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Các tour đang nhận khách có ở trang <a href=\"/vi/tour-dao-phia-nam/\"><strong><u><span style=\"color:#00695c\">Tour đảo Nam Du, Hòn Sơn, Phú Quốc từ Đồng Nai</span></u></strong></a>.</span>"
+    },
+    {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
     },
