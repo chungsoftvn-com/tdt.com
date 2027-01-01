@@ -198,6 +198,34 @@ const pickButton = 'inline-flex min-h-12 items-center justify-center rounded-ful
       </section>
     )}
 
+    {/* D-0101-L: khu vực đón + tuyến từ Biên Hòa (báo giá qua Zalo) */}
+    {L.pickup && (
+      <section class="bg-paper px-5 py-10 sm:py-12" aria-labelledby="lp-pickup">
+        <div class="mx-auto max-w-5xl">
+          <h2 id="lp-pickup" class={sectionTitle}>{L.pickup.title}</h2>
+          <div class="mt-5 grid gap-6 sm:grid-cols-2">
+            <div>
+              <h3 class="font-display text-lg text-ink">{L.pickup.areas_label}</h3>
+              <ul class="mt-3 space-y-2 text-sm leading-relaxed text-ink-soft">
+                {(L.pickup.areas || []).map((x) => <li><strong class="text-ink">{x.name}:</strong> {x.text}</li>)}
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-display text-lg text-ink">{L.pickup.routes_label}</h3>
+              <ul class="mt-3 space-y-2 text-sm">
+                {(L.pickup.routes || []).map((r) => <li><a href={r.href} class="font-semibold text-sea-deep underline">{r.label}</a></li>)}
+              </ul>
+              {L.pickup.routes_note && <p class="mt-3 text-sm text-ink-soft">{L.pickup.routes_note}</p>}
+              <div class="mt-4 flex flex-wrap gap-2">
+                {L.zalo_url && <a href={L.zalo_url} data-cta="pickup" class="inline-flex min-h-12 items-center rounded-full bg-[#0054cc] px-5 py-2.5 text-sm font-bold text-white">Nhắn Zalo {L.zalo_phone || '0902 898 726'}</a>}
+                <a href={HOTLINE_URL} data-cta="pickup" class="inline-flex min-h-12 items-center rounded-full border border-[#0054cc] px-5 py-2.5 text-sm font-bold text-[#0054cc]">{HOTLINE_LABEL}</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    )}
+
     {/* 2. CHỌN LOẠI XE / GÓI DỊCH VỤ */}
     {vehicles.length > 0 && (
       <section class="bg-sand px-5 py-12 sm:py-16" aria-labelledby="lp-options">

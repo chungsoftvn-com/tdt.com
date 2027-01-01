@@ -6,6 +6,8 @@ interface Props {
     links: { href: string; label: string }[];
     facts?: { label: string; text: string }[];
     quote?: { text: string; author: string; source?: string; source_url?: string };
+    /** D-0101-L: 2 dòng đầu trả lời giá, ngày đi, điểm đón (chép từ chữ đang có trên trang). */
+    lead?: string[];
   };
   zalo: string;
   price?: string;
@@ -17,7 +19,9 @@ const zaloUrl = `https://zalo.me/${zalo.replace(/\D/g, '')}`;
 ---
 
 <section class="mb-7 rounded-2xl border border-ink/15 bg-sand p-5" aria-label="Thông tin nhanh">
-  {price && duration && <p class="mb-2 font-semibold text-ink">{duration} · Giá tham khảo {price}</p>}
+  {Array.isArray(answer.lead) && answer.lead.length > 0
+    ? <div class="mb-3 space-y-1">{answer.lead.map((line, i) => <p class:list={["leading-relaxed text-ink", { "font-semibold": i === 0 }]}>{line}</p>)}</div>
+    : price && duration && <p class="mb-2 font-semibold text-ink">{duration} · Giá tham khảo {price}</p>}
   {Array.isArray(answer.facts) && answer.facts.length > 0 && (
     <dl class="mb-4 grid gap-2 text-sm">
       {answer.facts.map((f) => (
