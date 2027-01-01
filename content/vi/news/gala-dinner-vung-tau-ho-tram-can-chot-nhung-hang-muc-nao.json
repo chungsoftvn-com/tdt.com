@@ -40,6 +40,10 @@
       "text": "<span style=\"font-size:16px;color:#374151\">Công ty gửi tên người phát biểu, nội dung trao thưởng, logo và file trình chiếu theo mốc thống nhất. Duyệt cách đọc tên và thứ tự trước ngày đi. Báo giá cần tách thực đơn với phần tổ chức, làm rõ dịch vụ thêm giờ và thay đổi số bàn. TodayTourist tiếp nhận yêu cầu để xây phương án theo địa điểm và quy mô đã kiểm tra.</span>"
     },
     {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Các tour đang nhận khách có ở trang <a href=\"/vi/tour-vung-tau/\"><strong><u><span style=\"color:#00695c\">Tour Vũng Tàu từ Đồng Nai</span></u></strong></a>.</span>"
+    },
+    {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
     },

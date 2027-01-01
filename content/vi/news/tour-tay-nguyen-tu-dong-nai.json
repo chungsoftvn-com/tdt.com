@@ -40,6 +40,10 @@
       "text": "<span style=\"font-size:16px;color:#374151\">Danh sách khách nên chia theo điểm đón, có số liên lạc của trưởng nhóm. Giờ tập trung cần sớm hơn giờ xe rời điểm. Hỏi nơi gửi xe và phí nếu có. Không chọn điểm dừng tự phát trên đường dài chỉ vì thuận cho một người mà ảnh hưởng cả đoàn.</span>"
     },
     {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Các tour đang nhận khách có ở trang <a href=\"/vi/tour-tay-nguyen/\"><strong><u><span style=\"color:#00695c\">Tour Tây Nguyên từ Đồng Nai</span></u></strong></a>.</span>"
+    },
+    {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
     },

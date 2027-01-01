@@ -40,6 +40,10 @@
       "text": "<span style=\"font-size:16px;color:#374151\">Gửi số người trong từng phòng, yêu cầu tầng hoặc thang máy, thực đơn và giờ nghỉ. Nếu có tình trạng sức khỏe cần lưu ý, gia đình nên xin ý kiến chuyên môn phù hợp và báo các hỗ trợ cần có. Không coi một tour được mô tả nhẹ là chắc chắn phù hợp với mọi người.</span>"
     },
     {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Các tour đang nhận khách có ở trang <a href=\"/vi/tour-tay-nguyen/\"><strong><u><span style=\"color:#00695c\">Tour Tây Nguyên từ Đồng Nai</span></u></strong></a>.</span>"
+    },
+    {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
     },
