@@ -39,6 +39,12 @@ Cần thêm thư mục: `git sparse-checkout add <đường dẫn>`.
 - Sau khi build thử, không commit thay đổi sinh ra ở hai thư mục đó.
 - `layouts/layout1_xugawear.vercel.app/` là theme cũ, không dùng.
 
+## Khóa trang SEO
+
+- Từ 01/01/2027 chủ repo bỏ khóa trang: không còn trang nào bị khóa, không chờ mốc
+  khóa (kể cả quy ước 16 trang chủ lực và "file sửa trong 14 ngày"). Vẫn không đổi URL.
+- `site/scripts/tet-2027-seo-locks.json` giữ lại cho script và test, mọi ngày (29/12/2026) đã qua.
+
 ## Build và kiểm tra (chạy trong `site/`, Node 22)
 
     npm ci

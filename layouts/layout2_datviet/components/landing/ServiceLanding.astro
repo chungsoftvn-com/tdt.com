@@ -64,6 +64,27 @@ const contactButton = 'inline-flex min-h-12 items-center justify-center rounded-
 const ghost = 'inline-flex min-h-13 items-center justify-center rounded-full border-2 border-white/80 px-5 py-3 text-base font-semibold text-white transition hover:bg-white/10';
 const heroBtnMobile = 'inline-flex min-h-13 items-center justify-center rounded-full px-3 py-3 text-center text-sm font-bold uppercase tracking-wide text-white shadow-lg';
 const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
+
+// Bảng giá tham khảo từ Biên Hòa (triệu đồng/xe khứ hồi, chưa VAT). Một nguồn duy nhất cho bảng
+// và cho ô chọn nhanh loại xe (D-0101-G) – sửa giá ở đây là cả hai cùng đổi.
+const shortPriceCols = [
+  { id: '45-cho', label: '45 chỗ' },
+  { id: 'giuong-nam', label: 'Giường nằm' },
+  { id: '29-cho', label: '29 chỗ' },
+  { id: '16-cho', label: '16 chỗ' },
+];
+const shortPriceRows: Array<[string, string[]]> = [
+  ['Nội tỉnh Đồng Nai 1 ngày', ['3,5–4', '4,5–5', '3–3,5', '2–2,5']],
+  ['TP.HCM 1 ngày', ['4–4,5', '4,5–5,5', '3–3,5', '2–2,5']],
+  ['Vũng Tàu 1 ngày', ['5,5–6', '6–7', '3,5–4', '2,5–3']],
+  ['Phan Thiết 2N1Đ', ['10–11,5', '12–13', '7–8', '5,5–6']],
+];
+const picker = L.price_short && L.picker ? L.picker : null;
+const pickerData = picker ? JSON.stringify({
+  cols: shortPriceCols.map((c, i) => ({ ...c, name: c.id === 'giuong-nam' ? 'xe giường nằm (40–44 giường)' : `xe ${c.label}`, prices: shortPriceRows.map(([route, p]) => [route, p[i]]) })),
+  text: picker,
+}) : '';
+const pickButton = 'inline-flex min-h-12 items-center justify-center rounded-full px-5 py-2.5 text-sm font-bold text-white transition hover:brightness-110';
 ---
 
 <BaseLayout lang={lang} title={t.title} image={L.hero_image}>
@@ -136,14 +157,38 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
       <section class="mx-auto max-w-5xl px-5 py-5" aria-labelledby="vehicle-short-prices">
         <h2 id="vehicle-short-prices" class={sectionTitle}>Giá thuê xe tham khảo từ Biên Hòa</h2>
         <p class="my-2 text-sm text-ink-soft">Triệu đồng/xe khứ hồi, chưa VAT. Giá gồm xe, tài xế, nhiên liệu và cầu đường. Ăn nghỉ tài xế và bến bãi tính riêng.</p>
+        {picker && (
+          <div id="chon-xe" class="my-4 scroll-mt-36 rounded-2xl bg-sand p-4 sm:scroll-mt-40 sm:p-5" data-vehicle-picker data-picker={pickerData}>
+            <h3 class="font-display text-xl text-ink">{picker.title}</h3>
+            <div class="mt-3 flex flex-wrap items-end gap-x-5 gap-y-3">
+              <label class="flex flex-col text-sm font-semibold text-ink">
+                {picker.people_label}
+                <input type="number" inputmode="numeric" min="1" max="999" placeholder={picker.people_placeholder} data-pick-people class="mt-1 w-36 rounded-lg border border-ink/25 bg-paper px-3 py-2 text-base text-ink" />
+              </label>
+              {picker.sleeper_label && (
+                <label class="flex min-h-11 items-center gap-2 text-sm text-ink">
+                  <input type="checkbox" data-pick-sleeper class="h-5 w-5 accent-[#0054cc]" />
+                  {picker.sleeper_label}
+                </label>
+              )}
+            </div>
+            <div data-pick-result aria-live="polite" class="mt-3 hidden rounded-xl bg-paper p-3 text-sm text-ink"></div>
+            {Array.isArray(picker.rules) && (
+              <ul class="mt-3 grid gap-1 text-sm text-ink-soft sm:grid-cols-2">
+                {picker.rules.map((r: string) => <li>{r}</li>)}
+              </ul>
+            )}
+            <div class="mt-4 flex flex-wrap gap-3">
+              {L.zalo_url && <a href={L.zalo_url} data-cta="vehicle_picker" class={`${pickButton} bg-[#0054cc]`}>Nhắn Zalo {L.zalo_phone || '0902 898 726'}</a>}
+              <a href="#bao-gia" data-lead-option="chua-biet" data-pick-quote data-cta="vehicle_picker_quote" class={`${pickButton} bg-accent`}>{picker.quote_label || 'Nhận báo giá'}</a>
+            </div>
+          </div>
+        )}
         <div class="overflow-x-auto">
           <table class="min-w-[34rem] text-left text-sm [&_td]:p-2 [&_th]:p-2">
-            <thead><tr><th scope="col">Tuyến</th><th scope="col">45 chỗ</th><th scope="col">Giường nằm</th><th scope="col">29 chỗ</th><th scope="col">16 chỗ</th></tr></thead>
+            <thead><tr><th scope="col">Tuyến</th>{shortPriceCols.map((c) => <th scope="col">{c.label}</th>)}</tr></thead>
             <tbody>
-              <tr><th scope="row">Nội tỉnh Đồng Nai 1 ngày</th><td>3,5–4</td><td>4,5–5</td><td>3–3,5</td><td>2–2,5</td></tr>
-              <tr><th scope="row">TP.HCM 1 ngày</th><td>4–4,5</td><td>4,5–5,5</td><td>3–3,5</td><td>2–2,5</td></tr>
-              <tr><th scope="row">Vũng Tàu 1 ngày</th><td>5,5–6</td><td>6–7</td><td>3,5–4</td><td>2,5–3</td></tr>
-              <tr><th scope="row">Phan Thiết 2N1Đ</th><td>10–11,5</td><td>12–13</td><td>7–8</td><td>5,5–6</td></tr>
+              {shortPriceRows.map(([route, prices]) => <tr><th scope="row">{route}</th>{prices.map((x) => <td>{x}</td>)}</tr>)}
             </tbody>
           </table>
         </div>
@@ -234,11 +279,17 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
       <section class="bg-sand px-5 py-12 sm:py-16" aria-labelledby="lp-reviews">
         <div class="mx-auto max-w-5xl">
           <h2 id="lp-reviews" class={sectionTitle}>{L.reviews_title || 'Khách hàng nói gì'}</h2>
+          {L.reviews_intro && <p class="mt-2 text-ink-soft">{L.reviews_intro}</p>}
           <div class="mt-6 grid gap-4 sm:grid-cols-3">
             {reviews.length > 0 ? reviews.map((r) => (
               <blockquote class="rounded-2xl bg-paper p-5 shadow-[var(--shadow-lift-1)]">
                 <p class="text-sm leading-relaxed text-ink">“{r.text}”</p>
-                <footer class="mt-3 text-xs font-semibold text-ink-soft">{r.author}{r.source ? ` · ${r.source}` : ''}</footer>
+                <footer class="mt-3 text-xs font-semibold text-ink-soft">
+                  {r.author}
+                  {r.source && (r.source_url
+                    ? <> · <a href={r.source_url} target="_blank" rel="noopener" class="underline">{r.source}</a></>
+                    : ` · ${r.source}`)}
+                </footer>
               </blockquote>
             )) : [1, 2, 3].map(() => (
               <div data-placeholder class="rounded-2xl border-2 border-dashed border-ink/25 bg-paper p-5 text-sm text-ink-soft">Đánh giá thật của khách (có nguồn và đồng ý công bố) – chờ tư liệu</div>
@@ -319,7 +370,7 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
   if (bar) {
     const phone = window.matchMedia('(max-width: 639px)');
     const targets = Array.from(document.querySelectorAll<HTMLElement>(
-      'a[href*="zalo.me"], a[href^="tel:"], a[href="#bao-gia"], form.lead-form input, form.lead-form select, form.lead-form textarea, form.lead-form button'
+      'a[href*="zalo.me"], a[href^="tel:"], a[href="#bao-gia"], form.lead-form input, form.lead-form select, form.lead-form textarea, form.lead-form button, [data-vehicle-picker] input'
     )).filter((el) => !bar.contains(el));
     let frame = 0;
     const check = () => {
@@ -330,7 +381,7 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
         const r = el.getBoundingClientRect();
         return r.width > 0 && r.height > 0 && r.bottom > top && r.top < innerHeight;
       });
-      const typing = document.activeElement instanceof HTMLElement && document.activeElement.closest('form.lead-form') !== null;
+      const typing = document.activeElement instanceof HTMLElement && document.activeElement.closest('form.lead-form, [data-vehicle-picker]') !== null;
       bar.classList.toggle('lp-sticky-off', covers || typing);
     };
     const queue = () => { frame ||= requestAnimationFrame(check); };
@@ -339,6 +390,51 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
     document.addEventListener('focusout', queue);
     queue();
   }
+</script>
+
+<script>
+  // D-0101-G: ô chọn nhanh loại xe theo số khách, chỉ dùng giá tham khảo đang có trong bảng.
+  document.querySelectorAll<HTMLElement>('[data-vehicle-picker]').forEach((box) => {
+    const data = JSON.parse(box.dataset.picker || '{}');
+    const cols: Array<{ id: string; name: string; prices: [string, string][] }> = data.cols || [];
+    const text = data.text || {};
+    const people = box.querySelector<HTMLInputElement>('[data-pick-people]');
+    const sleeper = box.querySelector<HTMLInputElement>('[data-pick-sleeper]');
+    const out = box.querySelector<HTMLElement>('[data-pick-result]');
+    const quote = box.querySelector<HTMLElement>('[data-pick-quote]');
+    if (!people || !out) return;
+    const col = (id: string) => cols.find((c) => c.id === id);
+    const line = (tag: string, s: string, cls = '') => { const el = document.createElement(tag); el.textContent = s; if (cls) el.className = cls; return el; };
+    const render = () => {
+      const n = Math.floor(Number(people.value));
+      out.replaceChildren();
+      if (!Number.isFinite(n) || n < 1) { out.classList.add('hidden'); if (quote) quote.dataset.leadOption = 'chua-biet'; return; }
+      out.classList.remove('hidden');
+      const wantSleeper = !!sleeper?.checked;
+      let pick: string | null = null;
+      let note = '';
+      if (wantSleeper && n <= 44) pick = 'giuong-nam';
+      else if (wantSleeper) note = text.sleeper_over || '';
+      else if (n <= 16) pick = '16-cho';
+      else if (n <= 29) pick = '29-cho';
+      else if (n <= 45) { pick = '45-cho'; if (n <= 35) note = text.mid_note || ''; }
+      else note = text.over || '';
+      const c = pick ? col(pick) : null;
+      if (c) {
+        out.append(line('p', `${(text.result || 'Đoàn {n} khách: nên chọn {xe}.').replace('{n}', String(n)).replace('{xe}', c.name)}`, 'font-semibold'));
+        const ul = document.createElement('ul');
+        ul.className = 'mt-2 grid gap-1';
+        c.prices.forEach(([route, p]) => ul.append(line('li', `${route}: ${p} triệu`)));
+        out.append(ul);
+        if (text.price_note) out.append(line('p', text.price_note, 'mt-2 text-xs text-ink-soft'));
+      }
+      if (note) out.append(line('p', note.replace('{n}', String(n)), c ? 'mt-2' : 'font-semibold'));
+      if (quote) quote.dataset.leadOption = c ? c.id : 'chua-biet';
+    };
+    people.addEventListener('input', render);
+    sleeper?.addEventListener('change', render);
+    render();
+  });
 </script>
 
 <style>
