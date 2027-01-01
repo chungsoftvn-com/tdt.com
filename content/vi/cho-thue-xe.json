@@ -60,7 +60,9 @@
             "caption": "Xe 45 chỗ – ghế HDV, trưởng đoàn"
           }
         ],
-        "models": "Hyundai Universe, KIA Granbird, Thaco Cruizer / Thaco Bluesky, Kim Long 99..."
+        "models": "Hyundai Universe, KIA Granbird, Thaco Cruizer / Thaco Bluesky, Kim Long 99...",
+        "page_url": "/vi/tin-tuc/thue-xe-45-cho-bien-hoa-dong-nai-tphcm/",
+        "page_label": "Xem giá xe 45 chỗ theo tuyến"
       },
       {
         "id": "giuong-nam",
@@ -81,7 +83,9 @@
             "caption": "Xe giường nằm – khởi hành đêm"
           }
         ],
-        "models": "Xe giường nằm 34–40–44 giường (Hyundai Universe, Thaco Mobihome, Kim Long...) và dòng Limousine giường phòng riêng tư (22–24 phòng tùy tuyến)."
+        "models": "Xe giường nằm 40–44 giường (Hyundai Universe, Thaco Mobihome, Kim Long...) và dòng Limousine giường phòng riêng tư (22–24 phòng tùy tuyến).",
+        "page_url": "/vi/thue-xe-giuong-nam/",
+        "page_label": "Xem giá xe giường nằm theo tuyến"
       },
       {
         "id": "29-cho",
@@ -97,7 +101,9 @@
             "caption": "Xe 29 chỗ"
           }
         ],
-        "models": "Thaco Town / Thaco Garden / Thaco Meadow, Samco Felix / Samco Allergo, Hyundai County..."
+        "models": "Thaco Town / Thaco Garden / Thaco Meadow, Samco Felix / Samco Allergo, Hyundai County...",
+        "page_url": "/vi/tin-tuc/thue-xe-29-cho-co-tai-xe-theo-lich-trinh-rieng/",
+        "page_label": "Xem giá xe 29 chỗ theo tuyến"
       },
       {
         "id": "16-cho",
@@ -128,7 +134,9 @@
             "caption": "Xe 16 chỗ – nội thất đèn LED"
           }
         ],
-        "models": "Hyundai Solati và Ford Transit."
+        "models": "Hyundai Solati và Ford Transit.",
+        "page_url": "/vi/tin-tuc/thue-xe-16-cho-co-tai-xe-cho-doan-nho/",
+        "page_label": "Xem giá xe 16 chỗ theo tuyến"
       }
     ],
     "option_unknown": "Chưa biết – nhờ tư vấn",

@@ -211,6 +211,7 @@ const pickButton = 'inline-flex min-h-12 items-center justify-center rounded-ful
                 <p class="mt-1 text-sm font-semibold text-sea-deep">{v.models ? `(${v.fit})` : v.fit}</p>
                 {v.models && <p class="mt-3 text-sm leading-relaxed text-ink-soft"><strong class="text-ink">Các dòng xe phục vụ:</strong> {v.models}</p>}
                 {v.desc && <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-soft">{v.models && <strong class="text-ink">Đặc điểm: </strong>}{v.desc}</p>}
+                {v.page_url && <a href={v.page_url} data-cta={`option-page-${v.id}`} class="mt-3 inline-flex min-h-11 items-center text-sm font-bold text-sea-deep underline">{v.page_label || `Xem chi tiết ${v.name}`} →</a>}
                 <a href="#bao-gia" data-lead-option={v.id} data-cta={`option-${v.id}`} class="mt-4 inline-flex min-h-12 items-center justify-center rounded-full bg-sea px-4 py-2.5 text-sm font-bold text-white transition hover:bg-sea-deep">
                   {v.cta || `Báo giá ${v.name}`}
                 </a>
