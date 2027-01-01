@@ -67,7 +67,7 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
 ---
 
 <BaseLayout lang={lang} title={t.title} image={L.hero_image}>
-  <div class="service-landing pb-24 sm:pb-0">
+  <div class="service-landing">
     {/* 1. HERO */}
     <section class="relative isolate overflow-hidden bg-ink text-white">
       {L.hero_image && (
@@ -302,7 +302,8 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
     </section>
 
     {/* 9. THANH LIÊN HỆ NỔI (điện thoại) */}
-    <nav class="lp-sticky fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 gap-2 border-t border-ink/10 bg-paper/95 p-2 shadow-[0_-6px_20px_rgba(0,0,0,0.12)] backdrop-blur sm:hidden" aria-label="Liên hệ nhanh" style="padding-bottom:max(0.5rem,env(safe-area-inset-bottom))">
+    {/* D-0101-C: thanh tự ẩn khi đè lên nút Zalo/Hotline/Báo giá hoặc ô nhập trong trang (xem script bên dưới). */}
+    <nav data-lp-sticky class="lp-sticky fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 gap-2 border-t border-ink/10 bg-paper/95 p-2 shadow-[0_-6px_20px_rgba(0,0,0,0.12)] backdrop-blur sm:hidden" aria-label="Liên hệ nhanh" style="padding-bottom:max(0.5rem,env(safe-area-inset-bottom))">
       {L.zalo_url && <a href={L.zalo_url} data-cta="sticky_bottom" class="flex min-h-12 items-center justify-center rounded-xl bg-[#0068ff] text-sm font-bold text-white">Nhắn Zalo</a>}
       <a href={HOTLINE_URL} data-cta="sticky_bottom" class="flex min-h-12 flex-col items-center justify-center rounded-xl bg-sea-deep text-xs font-bold leading-tight text-white"><span>Hotline:</span><span class="whitespace-nowrap">0913 787 647</span></a>
       <a href="#bao-gia" data-cta="sticky" class="flex min-h-12 items-center justify-center rounded-xl bg-accent text-sm font-bold text-white">Báo giá</a>
@@ -311,13 +312,46 @@ const sectionTitle = 'font-display text-2xl leading-tight text-ink sm:text-3xl';
   </div>
 </BaseLayout>
 
+<script>
+  // D-0101-C: trên điện thoại, thanh liên hệ cố định ẩn đi khi nó sắp che một nút Zalo / Hotline / Báo giá
+  // hoặc ô nhập của form trong trang (kể cả nút ở chân trang), rồi hiện lại khi cuộn qua.
+  const bar = document.querySelector<HTMLElement>('[data-lp-sticky]');
+  if (bar) {
+    const phone = window.matchMedia('(max-width: 639px)');
+    const targets = Array.from(document.querySelectorAll<HTMLElement>(
+      'a[href*="zalo.me"], a[href^="tel:"], a[href="#bao-gia"], form.lead-form input, form.lead-form select, form.lead-form textarea, form.lead-form button'
+    )).filter((el) => !bar.contains(el));
+    let frame = 0;
+    const check = () => {
+      frame = 0;
+      if (!phone.matches) { bar.classList.remove('lp-sticky-off'); return; }
+      const top = innerHeight - bar.offsetHeight - 8;
+      const covers = targets.some((el) => {
+        const r = el.getBoundingClientRect();
+        return r.width > 0 && r.height > 0 && r.bottom > top && r.top < innerHeight;
+      });
+      const typing = document.activeElement instanceof HTMLElement && document.activeElement.closest('form.lead-form') !== null;
+      bar.classList.toggle('lp-sticky-off', covers || typing);
+    };
+    const queue = () => { frame ||= requestAnimationFrame(check); };
+    ['scroll', 'resize', 'load', 'pageshow'].forEach((ev) => window.addEventListener(ev, queue, { passive: true }));
+    document.addEventListener('focusin', queue);
+    document.addEventListener('focusout', queue);
+    queue();
+  }
+</script>
+
 <style>
   .service-landing [data-placeholder] { background-image: repeating-linear-gradient(45deg, transparent 0 10px, rgba(0,0,0,0.025) 10px 20px); }
   .min-h-13 { min-height: 3.25rem; }
+  .lp-sticky { transition: opacity 0.15s ease, visibility 0.15s ease; }
+  .lp-sticky.lp-sticky-off { opacity: 0; visibility: hidden; pointer-events: none; }
   /* Trên điện thoại: thanh liên hệ của landing thay cho cụm nút nổi chung, tránh che nội dung. */
   @media (max-width: 639px) {
     :global(body:has(.lp-sticky) .dv-sticky-actions),
     :global(body:has(.lp-sticky) .dv-back-to-top) { display: none !important; }
     :global(body:has(.lp-hide-support-fab) .dv-support-fab) { display: none !important; }
+    /* D-0101-C: chừa chỗ dưới chân trang để dòng cuối và nút liên hệ ở footer không bị thanh cố định che. */
+    :global(body:has(.lp-sticky)) { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom)); }
   }
 </style>
