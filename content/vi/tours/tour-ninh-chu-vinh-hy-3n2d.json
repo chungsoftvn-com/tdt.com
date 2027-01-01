@@ -52,7 +52,7 @@
     },
     {
       "type": "p",
-      "text": "Ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
+      "text": "Tour ghép đi thứ Sáu, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu. Điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
     },
     {
       "type": "p",
@@ -104,7 +104,7 @@
     },
     {
       "type": "p",
-      "text": "Ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
+      "text": "Tour ghép đi thứ Sáu, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu. Điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
     },
     {
       "type": "p",
@@ -391,7 +391,7 @@
     },
     {
       "type": "p",
-      "text": "Ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
+      "text": "Tour ghép đi thứ Sáu, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu. Điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
     },
     {
       "type": "h3",
@@ -443,6 +443,12 @@
       {
         "href": "/vi/tours/tour-nha-trang-bien-dao-3n2d/",
         "label": "Tour Nha Trang 3 ngày 2 đêm đường bay"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Ngày đi",
+        "text": "Tour ghép đi thứ Sáu, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
       }
     ]
   }

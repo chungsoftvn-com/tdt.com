@@ -68,6 +68,10 @@
   "cta_label": "Gửi yêu cầu tư vấn tour Tây Nguyên",
   "intro": [
     {
+      "type": "p",
+      "text": "<strong>Lịch tour ghép khách lẻ:</strong> 3N3Đ đi tối thứ Năm, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
+    },
+    {
       "type": "h2",
       "text": "Chọn tour theo điểm đón và thời gian di chuyển"
     },
