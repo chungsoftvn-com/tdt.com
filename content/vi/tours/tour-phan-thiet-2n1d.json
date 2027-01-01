@@ -441,6 +441,34 @@
         "href": "/vi/tours/tour-phan-thiet-tau-hoa-2n1d-p1/",
         "label": "Đi tàu từ Ga Biên Hòa"
       }
-    ]
+    ],
+    "facts": [
+      {
+        "label": "Giá",
+        "text": "Giá từ 1.690.000đ/khách (gói Tiết kiệm, người lớn, ngày thường). Giá áp dụng cho khách Việt Nam, đoàn từ 20 khách, không áp dụng dịp Lễ – Tết; giá lễ, Tết báo theo ngày đi."
+      },
+      {
+        "label": "Ngày đi",
+        "text": "Ngày khởi hành và điểm đón được xác nhận theo từng chuyến. Nhóm nhỏ liên hệ báo giá riêng."
+      },
+      {
+        "label": "Điểm đón",
+        "text": "Tại TP. Đồng Nai: trụ sở TodayTourist (80 Đặng Nguyên, KP 29, P. Long Bình), Bưu điện Đồng Nai, KCN Amata hoặc đón tận nơi trong nội ô Biên Hòa. Tại TP.HCM: Ngã tư Hàng Xanh và khu vực Suối Tiên (Xa lộ Hà Nội)."
+      },
+      {
+        "label": "Trẻ em",
+        "text": "Giá trẻ em tính theo độ tuổi & dịch vụ từng gói — nhắn Zalo 0902 898 726 để báo chính xác theo năm sinh của bé."
+      },
+      {
+        "label": "VAT",
+        "text": "Giá tour chưa bao gồm VAT, quý khách cần hóa đơn vui lòng báo khi đăng ký."
+      }
+    ],
+    "quote": {
+      "text": "Một trải nghiệm tuyệt vời mà công ty today mang lại cho công ty trong chuyến Phan Thiết…",
+      "author": "Giải Trí",
+      "source": "đánh giá trên Google Maps",
+      "source_url": "https://maps.google.com/?cid=6810984257940566331"
+    }
   }
 }
