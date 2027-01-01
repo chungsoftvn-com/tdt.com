@@ -32,6 +32,10 @@
       "text": "<span style=\"font-size:16px;color:#374151\">Học sinh và sinh viên có nhu cầu quản lý khác nhau. Trường nên thống nhất giờ nghỉ, hoạt động buổi tối và cách tham gia Team Building. Không cần bố trí săn mây sớm nếu đoàn khó bảo đảm thời gian nghỉ. Những điểm có quãng đi bộ dài hoặc hoạt động ngoài trời cần được cân nhắc theo điều kiện thực tế của nhóm.</span>"
     },
     {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/tour-da-lat-hoc-sinh-cong-langbiang.webp\" alt=\"Đoàn học sinh chụp ảnh lưu niệm tại cổng khu du lịch Langbiang, Đà Lạt\" loading=\"lazy\"></figure>"
+    },
+    {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Quản lý đoàn từ khi lên xe</span></strong>"
     },
@@ -40,12 +44,28 @@
       "text": "<span style=\"font-size:16px;color:#374151\">Danh sách nên chia theo xe và nhóm, xác định giáo viên hoặc người phụ trách từng nhóm. Các điểm tập kết, giờ hẹn và quy trình điểm danh cần thông báo rõ. Trường cung cấp các nhu cầu ăn uống hoặc hỗ trợ đặc biệt cần thiết cho việc tổ chức, qua đầu mối phù hợp. Chỗ ngồi phải được tính cho toàn bộ người đi, gồm cả giáo viên và nhân sự phục vụ.</span>"
     },
     {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/tour-da-lat-hoc-sinh-quang-truong-lam-vien.webp\" alt=\"Đoàn học sinh chụp ảnh tập thể tại Quảng trường Lâm Viên, Đà Lạt\" loading=\"lazy\"></figure>"
+    },
+    {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Gắn hoạt động tập thể với mục tiêu giáo dục</span></strong>"
     },
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Team Building có thể tập trung vào giao tiếp, phân công và phối hợp; không nhất thiết là trò chơi vận động mạnh. Buổi tối có thể dùng cho chia sẻ trải nghiệm, văn nghệ hoặc tổng kết nhóm. TodayTourist tư vấn tour ngoại khóa Đà Lạt theo khối lớp, quy mô và yêu cầu nhà trường, làm rõ chương trình, ăn ở và các hoạt động được bao gồm.</span>"
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/tour-da-lat-hoc-sinh-nghe-huong-dan-lam-tra.webp\" alt=\"Học sinh nghe hướng dẫn quy trình làm trà ô long trong buổi trải nghiệm chế biến trà\" loading=\"lazy\"></figure>"
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/tour-da-lat-hoc-sinh-thuc-hanh-lam-tra.webp\" alt=\"Học sinh chia nhóm thực hành làm trà dưới mái che vườn chè\" loading=\"lazy\"></figure>"
+    },
+    {
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/tour-da-lat-hoc-sinh-sang-la-tra.webp\" alt=\"Học sinh ngồi quanh nia sàng lá trà tươi trong buổi học làm trà\" loading=\"lazy\"></figure>"
     },
     {
       "type": "p",
