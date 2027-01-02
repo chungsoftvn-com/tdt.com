@@ -22,15 +22,15 @@
     },
     {
       "type": "h2",
-      "text": "Giá xe giường nằm đi Vũng Tàu, Phan Thiết, Đà Lạt, Nha Trang"
+      "text": "Bảng giá thuê xe giường nằm theo tuyến"
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th scope=\"col\">Tuyến (đón khu vực Biên Hòa)</th><th scope=\"col\">Thời gian</th><th scope=\"col\">Giá nguyên xe</th></tr></thead><tbody><tr><td>Vũng Tàu</td><td>1 ngày</td><td>từ 6 triệu</td></tr><tr><td>Phan Thiết – Mũi Né</td><td>2 ngày 1 đêm</td><td>từ 12 triệu</td></tr><tr><td>Đà Lạt</td><td>3 ngày 2 đêm</td><td>từ 18,5 triệu</td></tr><tr><td>Nha Trang / Cam Ranh</td><td>3 ngày 2 đêm</td><td>từ 22 triệu</td></tr></tbody></table>"
+      "html": "<table><thead><tr><th scope=\"col\">Tuyến (đón khu vực Biên Hòa, khứ hồi)</th><th scope=\"col\">Thời gian</th><th scope=\"col\">Giá nguyên xe 40–44 giường</th></tr></thead><tbody><tr><td>Nội tỉnh Đồng Nai (Long Thành, Nhơn Trạch, Giang Điền)</td><td>1 ngày</td><td>4,5 – 5 triệu</td></tr><tr><td>TP.HCM</td><td>1 ngày</td><td>4,5 – 5,5 triệu</td></tr><tr><td>Vũng Tàu</td><td>1 ngày</td><td>6 – 7 triệu</td></tr><tr><td>Hồ Tràm / Bình Châu</td><td>1 ngày</td><td>7 – 7,5 triệu</td></tr><tr><td>Tây Ninh – Núi Bà Đen</td><td>1 ngày</td><td>6,5 – 7,5 triệu</td></tr><tr><td>Phan Thiết – Mũi Né</td><td>2 ngày 1 đêm</td><td>12 – 13 triệu</td></tr><tr><td>Cần Thơ</td><td>2 ngày 1 đêm</td><td>12,5 – 14 triệu</td></tr><tr><td>Đà Lạt</td><td>3 ngày 2 đêm</td><td>18,5 – 20,5 triệu</td></tr><tr><td>Châu Đốc – Cần Thơ</td><td>3 ngày 2 đêm</td><td>18,5 – 20,5 triệu</td></tr><tr><td>Nha Trang / Cam Ranh</td><td>3 ngày 2 đêm</td><td>22 – 24,5 triệu</td></tr><tr><td>Cà Mau – Đất Mũi</td><td>4 ngày 3 đêm</td><td>25,5 – 28,5 triệu</td></tr><tr><td>Quy Nhơn</td><td>4 ngày 3 đêm</td><td>35,5 – 39,5 triệu</td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "Giá nguyên xe lấy mức thấp trong <a href=\"/vi/cho-thue-xe/\">bảng giá thuê xe TodayTourist</a>; cuối tuần, lễ Tết, mùa cao điểm áp dụng mức cao hơn. Giá chưa gồm VAT. Đoàn đón tại TP.HCM hoặc đi tuyến khác: báo giá qua <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a>."
+      "text": "Giá lấy từ <a href=\"/vi/cho-thue-xe/\">bảng giá thuê xe TodayTourist</a>: mức thấp cho ngày thường, cuối tuần, lễ Tết, mùa cao điểm áp dụng mức cao hơn. Giá trọn gói xe, nhiên liệu, tài xế, cầu đường; chưa gồm VAT, ăn nghỉ tài xế và bến bãi. Sân bay Tân Sơn Nhất, đoàn đón tại TP.HCM đi tỉnh hoặc tuyến khác: báo giá qua <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a>."
     },
     {
       "type": "list",
@@ -44,6 +44,32 @@
     {
       "type": "p",
       "text": "Loại xe khác: <a href=\"/vi/tin-tuc/thue-xe-45-cho-bien-hoa-dong-nai-tphcm/\">Thuê xe 45 chỗ</a> · <a href=\"/vi/tin-tuc/thue-xe-29-cho-co-tai-xe-theo-lich-trinh-rieng/\">Thuê xe 29 chỗ</a> · <a href=\"/vi/tin-tuc/thue-xe-16-cho-co-tai-xe-cho-doan-nho/\">Thuê xe 16 chỗ</a> · <a href=\"/vi/cho-thue-xe/\">thuê xe du lịch Đồng Nai</a>."
+    },
+    {
+      "type": "h2",
+      "text": "Xe 40–44 giường hay limousine giường phòng?"
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th scope=\"col\">Loại xe</th><th scope=\"col\">Chỗ nằm</th><th scope=\"col\">Hợp với</th></tr></thead><tbody><tr><td>Xe giường nằm 40–44 giường (Hyundai Universe, Thaco Mobihome, Kim Long…)</td><td>40–44 giường, 2 tầng</td><td>Đoàn 30–44 người đi đêm hoặc đường dài, muốn chi phí mỗi khách thấp</td></tr><tr><td>Limousine giường phòng riêng</td><td>22–24 phòng tùy tuyến</td><td>Đoàn nhỏ, khách lớn tuổi hoặc khách VIP cần riêng tư; báo giá theo tuyến qua Zalo</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Tiện nghi như nhà vệ sinh, wifi, cổng sạc, chăn gối khác nhau theo từng xe. Báo giá của TodayTourist ghi rõ loại xe, số giường và tiện nghi của chiếc xe được bố trí; đoàn cần tiện nghi nào thì ghi ngay khi hỏi giá."
+    },
+    {
+      "type": "h2",
+      "text": "Kinh nghiệm đi xe giường nằm cho đoàn"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Xếp danh sách giường trước khi đi: người lớn tuổi, trẻ nhỏ và người hay say xe nằm tầng dưới, dãy giữa",
+        "Vali lớn để khoang hành lý dưới gầm xe; mang theo túi nhỏ đựng giấy tờ, thuốc, sạc, áo khoác",
+        "Bỏ giày dép vào túi trước khi lên giường để giữ xe sạch",
+        "Đi đêm: ăn tối trước giờ lên xe, thống nhất với tài xế các điểm dừng nghỉ",
+        "Mang áo khoác mỏng vì máy lạnh trên xe chạy suốt đêm"
+      ]
     },
     {
       "type": "h2",
@@ -150,6 +176,30 @@
       "text": "Có. Xe đón theo địa chỉ đoàn gửi tại TP.HCM; giá tính theo lịch trình, báo giá qua <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a>."
     },
     {
+      "type": "h3",
+      "text": "Xe giường nằm có nhà vệ sinh, wifi, chăn gối không?"
+    },
+    {
+      "type": "p",
+      "text": "Tùy từng xe. Khi báo giá, TodayTourist ghi rõ loại xe, số giường và tiện nghi của chiếc xe được bố trí; đoàn cần nhà vệ sinh, wifi hay chăn gối thì ghi yêu cầu ngay khi hỏi giá."
+    },
+    {
+      "type": "h3",
+      "text": "Thuê xe giường nằm đi Vũng Tàu, Cần Thơ giá bao nhiêu?"
+    },
+    {
+      "type": "p",
+      "text": "Theo bảng giá thuê xe TodayTourist, xe giường nằm đi Vũng Tàu 1 ngày 6–7 triệu, Cần Thơ 2N1Đ 12,5–14 triệu đồng/nguyên xe, khứ hồi từ khu vực Biên Hòa, chưa gồm VAT."
+    },
+    {
+      "type": "h3",
+      "text": "Người say xe nên nằm giường nào?"
+    },
+    {
+      "type": "p",
+      "text": "Nên nằm tầng dưới, dãy giữa, gần phía đầu xe để ít lắc; ăn nhẹ trước khi đi và báo hướng dẫn viên hoặc tài xế khi cần dừng nghỉ."
+    },
+    {
       "type": "h2",
       "text": "Kiểm tra xe theo ngày đi"
     },
@@ -163,7 +213,7 @@
     },
     {
       "type": "p",
-      "text": "Đọc thêm: <a href=\"/vi/tin-tuc/thue-nguyen-xe-giuong-nam-cho-khach-doan/\">Cẩm nang thuê nguyên xe giường nằm cho đoàn</a> · <a href=\"/vi/tin-tuc/thue-xe-giuong-nam-di-nha-trang-tu-dong-nai-tphcm/\">Thuê xe giường nằm đi Nha Trang</a> · <a href=\"/vi/tin-tuc/di-da-lat-bang-xe-ghe-ngoi-hay-xe-giuong-nam/\">Chọn xe ghế ngồi hay giường nằm khi đi Đà Lạt</a>."
+      "text": "Đọc thêm: <a href=\"/vi/tin-tuc/thue-nguyen-xe-giuong-nam-cho-khach-doan/\">Cẩm nang thuê nguyên xe giường nằm cho đoàn</a> · <a href=\"/vi/tin-tuc/thue-xe-giuong-nam-di-nha-trang-tu-dong-nai-tphcm/\">Thuê xe giường nằm đi Nha Trang</a> · <a href=\"/vi/tin-tuc/di-da-lat-bang-xe-ghe-ngoi-hay-xe-giuong-nam/\">Chọn xe ghế ngồi hay giường nằm khi đi Đà Lạt</a> · <a href=\"/vi/tin-tuc/xe-ghe-ngoi-hay-giuong-nam-di-duong-dai-nen-chon/\">Xe ghế ngồi hay giường nằm khi đi đường dài</a> · <a href=\"/vi/tin-tuc/di-quy-nhon-phu-yen-bang-xe-giuong-nam-hay-xe-45-cho/\">Đi Quy Nhơn – Phú Yên bằng xe giường nằm hay xe 45 chỗ</a>."
     }
   ]
 }

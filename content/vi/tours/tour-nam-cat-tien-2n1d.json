@@ -28,7 +28,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>3.090.000đ</div></td><td><div>Khám phá rừng Nam Cát Tiên</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>3.260.000đ</div></td><td><div>Ngắm thú rừng ban đêm</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>3.430.000đ</div></td><td><div>Đạp xe giữa đại ngàn</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 3.540.000 – 3.720.000đ/khách<br>Xe 29 chỗ: 3.330.000 – 3.510.000đ/khách<br>Xe 45 chỗ: 3.260.000 – 3.440.000đ/khách<br><em>Có xe 16–47 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Gói</div></th><th><div>Giá/khách</div></th><th><div>Điểm khác</div></th></tr></thead><tbody><tr><td><div><strong>Tiết kiệm</strong></div></td><td><div>3.090.000đ</div></td><td><div>Khám phá rừng Nam Cát Tiên</div></td></tr><tr><td><div><strong>Tiêu chuẩn</strong></div></td><td><div>3.260.000đ</div></td><td><div>Ngắm thú rừng ban đêm</div></td></tr><tr><td><div><strong>Cao cấp</strong></div></td><td><div>3.430.000đ</div></td><td><div>Đạp xe giữa đại ngàn</div></td></tr><tr><td><div><strong>Xe riêng</strong></div></td><td colspan=\"2\"><div>Xe 16 chỗ: 3.540.000 – 3.720.000đ/khách<br>Xe 29 chỗ: 3.330.000 – 3.510.000đ/khách<br>Xe 45 chỗ: 3.260.000 – 3.440.000đ/khách<br><em>Có xe 16–45 chỗ và xe giường nằm, đoàn càng đông giá/khách càng tốt.</em></div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -52,7 +52,7 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Lịch trình</div></th><th><div>Giá niêm yết</div></th></tr></thead><tbody><tr><th><div>Nam Cát Tiên nghỉ dưỡng</div></th><td><div>Làng bè La Ngà, vườn quốc gia, nghỉ resort</div></td><td><div>2.590.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-trekking-nam-cat-tien-lua-trai-2n1d/\">Nam Cát Tiên trekking</a></div></th><td><div>Tuyến Bàu Sấu và lửa trại theo chương trình</div></td><td><div>1.990.000đ/khách</div></td></tr></tbody></table>"
+      "html": "<table><thead><tr><th><div>Chương trình</div></th><th><div>Lịch trình</div></th><th><div>Giá niêm yết</div></th></tr></thead><tbody><tr><th><div>Nam Cát Tiên nghỉ dưỡng (tour này)</div></th><td><div>Làng bè La Ngà, vườn quốc gia, nghỉ resort</div></td><td><div>từ 3.090.000đ/khách</div></td></tr><tr><th><div><a href=\"/vi/tours/tour-trekking-nam-cat-tien-lua-trai-2n1d/\">Nam Cát Tiên trekking</a></div></th><td><div>Tuyến Bàu Sấu và lửa trại theo chương trình</div></td><td><div>từ 1.990.000đ/khách</div></td></tr></tbody></table>"
     },
     {
       "type": "p",
@@ -180,6 +180,32 @@
       "text": "🚐 <strong>Buổi chiều:</strong> Xe đưa đoàn về TP. Đồng Nai / TP.HCM, kết thúc chương trình (giờ về dự kiến theo giao thông thực tế)."
     },
     {
+      "type": "h2",
+      "text": "Nam Cát Tiên ở đâu, nên đi tour 2 ngày 1 đêm mùa nào?"
+    },
+    {
+      "type": "p",
+      "text": "Vườn quốc gia Nam Cát Tiên nằm ở phía bắc TP. Đồng Nai, cách TP.HCM khoảng 150–160 km; từ khu vực Biên Hòa đoàn đi theo Quốc lộ 20 qua La Ngà, Định Quán nên ghé được làng bè và đá Ba Chồng trên đường. Vườn được UNESCO công nhận là Khu dự trữ sinh quyển thế giới năm 2001; vùng đất ngập nước Bàu Sấu là khu Ramsar thứ hai của Việt Nam năm 2005."
+    },
+    {
+      "type": "p",
+      "text": "Theo <a href=\"https://vietmaptravel.vn/vuon-quoc-gia-cat-tien.html\">cẩm nang Vườn quốc gia Cát Tiên của Vietmap Travel</a> (đăng 26/12/2026): mùa khô khoảng tháng 12 đến tháng 4 đường rừng khô, đêm trời trong, dễ xem thú; mùa mưa khoảng tháng 5 đến tháng 11 rừng xanh nhưng đường lầy, có vắt và một số lối đi có thể bị hạn chế. Tour vẫn chạy quanh năm, hoạt động trong rừng điều chỉnh theo thời tiết và quy định của vườn."
+    },
+    {
+      "type": "h3",
+      "text": "Mang theo gì khi đi Nam Cát Tiên?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "CCCD bản gốc (trẻ em mang giấy khai sinh) để nhận phòng và vào vườn quốc gia",
+        "Giày thể thao đế bám tốt, quần dài, áo dài tay mỏng màu trơn",
+        "Thuốc xịt chống muỗi, chống vắt; áo mưa mỏng vào mùa mưa",
+        "Đồ bơi nếu muốn dùng hồ bơi resort ngày 2",
+        "Thuốc cá nhân, pin dự phòng, túi đựng rác mang ra khỏi rừng"
+      ]
+    },
+    {
       "type": "h3",
       "text": "📌 Điều khoản & lưu ý"
     },
@@ -278,6 +304,34 @@
     },
     {
       "type": "p",
+      "text": "<strong>Tour Nam Cát Tiên 2 ngày 1 đêm có đi Bàu Sấu không?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Chương trình nghỉ dưỡng này không gồm tuyến Bàu Sấu. Muốn đi bộ vào Bàu Sấu và đốt lửa trại, xem <a href=\"/vi/tours/tour-trekking-nam-cat-tien-lua-trai-2n1d/\">tour trekking Nam Cát Tiên 2 ngày 1 đêm</a> (từ 1.990.000đ/khách) hoặc đọc bài <a href=\"/vi/tin-tuc/trekking-bau-sau-nam-cat-tien-biet-phan-di-bo-truoc-khi-dat/\">trekking Bàu Sấu: biết phần đi bộ trước khi đặt</a>."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Tour Nam Cát Tiên có xem thú đêm không?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Gói Tiêu chuẩn (3.260.000đ/khách) có chương trình xem thú đêm. Gói Tiết kiệm có thể đăng ký xem thú đêm tự túc theo bảng giá của vườn, cần đặt trước. Không bảo đảm gặp thú hoang dã; xem thêm <a href=\"/vi/tin-tuc/xem-thu-dem-nam-cat-tien-dat-dich-vu-va-hieu-ky-vong/\">kinh nghiệm xem thú đêm Nam Cát Tiên</a>."
+    },
+    {
+      "type": "p",
+      "text": "<strong>Nên đi tour Nam Cát Tiên 2 ngày 1 đêm vào tháng nào?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Mùa khô khoảng tháng 12 đến tháng 4 đường rừng khô, dễ đi bộ và xem thú đêm. Mùa mưa khoảng tháng 5 đến tháng 11 rừng xanh hơn nhưng đường lầy, có vắt, nên mang giày bám tốt và đồ chống vắt."
+    },
+    {
+      "type": "p",
+      "text": "Đọc thêm: <a href=\"/vi/tin-tuc/nam-cat-tien-co-gi-choi-cay-co-thu-di-bo-va-dap-xe/\">Nam Cát Tiên có gì chơi</a> · <a href=\"/vi/tin-tuc/khach-san-resort-nam-cat-tien-bao-loc-chon-noi-o-cho-doan/\">Chọn resort ở Nam Cát Tiên cho đoàn</a> · <a href=\"/vi/tin-tuc/thue-xe-di-nam-cat-tien/\">Thuê xe đi Nam Cát Tiên</a>."
+    },
+    {
+      "type": "p",
       "text": "Nhà trường có thể tham khảo <a href=\"/vi/tour-hoc-sinh/\"><strong><u>tour học sinh Đồng Nai</u></strong></a>; doanh nghiệp xem <a href=\"/vi/to-chuc-team-building/\"><strong><u>dịch vụ team building</u></strong></a> để bổ sung hoạt động phù hợp địa điểm."
     },
     {
@@ -310,7 +364,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 3.540.000 – 3.720.000đ/khách · Xe 29 chỗ: 3.330.000 – 3.510.000đ/khách · Xe 45 chỗ: 3.260.000 – 3.440.000đ/khách. Công ty có xe 16–47 chỗ và xe giường nằm; báo giá chính xác theo số khách và ngày đi."
+      "text": "<strong>Xe riêng (giá tham khảo/khách):</strong> Xe 16 chỗ: 3.540.000 – 3.720.000đ/khách · Xe 29 chỗ: 3.330.000 – 3.510.000đ/khách · Xe 45 chỗ: 3.260.000 – 3.440.000đ/khách. Công ty có xe 16–45 chỗ và <a href=\"/vi/thue-xe-giuong-nam/\">xe giường nằm</a>; báo giá chính xác theo số khách và ngày đi."
     },
     {
       "type": "p",
@@ -332,8 +386,17 @@
   "hidden": false,
   "seo_title": "Tour Nam Cát Tiên 2N1Đ từ TP. Đồng Nai | Lịch trình và giá",
   "quick_answer": {
-    "summary": "",
-    "links": [],
+    "summary": "Tour Nam Cát Tiên 2 ngày 1 đêm từ TP. Đồng Nai: giá từ 3.090.000đ/khách (gói Tiết kiệm, người lớn, ngày thường, chưa VAT), ghép từ 20 khách, đi thứ Bảy về Chủ nhật. Giá gồm xe, resort 1 đêm, 2 bữa sáng, 3 bữa chính, vé vườn quốc gia và phà, hướng dẫn viên, bảo hiểm. Lịch trình ghé làng bè La Ngà, đá Ba Chồng, đi rừng xem cây Tùng 400 năm và cây Gõ Bác Đồng; gói Tiêu chuẩn có xem thú đêm. Đón tại khu vực Biên Hòa và TP.HCM (Hàng Xanh, Suối Tiên).",
+    "links": [
+      {
+        "href": "/vi/tours/tour-trekking-nam-cat-tien-lua-trai-2n1d/",
+        "label": "Thích đi bộ Bàu Sấu? Xem tour trekking"
+      },
+      {
+        "href": "/vi/tin-tuc/tour-nam-cat-tien-2-ngay-1-dem-chon-nghi-duong-hay-trekking/",
+        "label": "Chọn nghỉ dưỡng hay trekking"
+      }
+    ],
     "facts": [
       {
         "label": "Ngày đi",
