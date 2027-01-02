@@ -40,7 +40,7 @@
     },
     {
       "type": "p",
-      "text": "Hai ngày để sống chậm lại giữa miền sông nước: ngồi xuồng len lỏi rạch dừa, nhấp ly trà mật ong nghe đờn ca tài tử, ăn tối trên du thuyền sông Hậu và dậy sớm xem chợ nổi Cái Răng tấp nập ghó thuyền. Một hành trình nhẹ nhàng, hợp với cả gia đình có ông bà và trẻ nhỏ."
+      "text": "Hai ngày để sống chậm lại giữa miền sông nước: ngồi xuồng len lỏi rạch dừa, nhấp ly trà mật ong nghe đờn ca tài tử, ăn tối trên du thuyền sông Hậu và dậy sớm xem chợ nổi Cái Răng tấp nập ghe thuyền. Một hành trình nhẹ nhàng, hợp với cả gia đình có ông bà và trẻ nhỏ."
     },
     {
       "type": "p",
@@ -351,28 +351,5 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false,
-  "quick_answer": {
-    "summary": "Tour Tiền Giang – Cần Thơ 2 ngày 1 đêm từ TP. Đồng Nai và TP.HCM: ngày 1 đi thuyền cù lao Thới Sơn (Tiền Giang), tối ăn trên du thuyền sông Hậu, nghỉ khách sạn 3 sao tại Cần Thơ; ngày 2 dậy sớm xem chợ nổi Cái Răng, khu du lịch Mỹ Khánh rồi về. Ba gói: Tiết kiệm 1.890.000đ · Tiêu chuẩn 2.090.000đ (nâng 2 bữa chính lên 200.000đ/suất) · Cao cấp 2.390.000đ (nâng 3 bữa chính lên 250.000đ/suất, thêm đặc sản). Giá người lớn, chưa VAT, đoàn từ 20 khách, không áp dụng lễ Tết.",
-    "links": [
-      {
-        "href": "/vi/tin-tuc/tour-mien-tay-tu-bien-hoa/",
-        "label": "Tư vấn tour Miền Tây từ Biên Hòa"
-      },
-      {
-        "href": "/vi/tin-tuc/khach-san-can-tho-cho-doan/",
-        "label": "Khách sạn Cần Thơ cho đoàn"
-      }
-    ],
-    "facts": [
-      {
-        "label": "Ngày đi",
-        "text": "Tour ghép đi thứ Bảy, về Chủ nhật, ghép từ 20 khách. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
-      }
-    ],
-    "lead": [
-      "Giá từ 1.890.000đ/khách (người lớn, ngày thường, đoàn từ 20 khách, chưa VAT). Tour ghép đi thứ Bảy, về Chủ nhật; đoàn riêng khởi hành ngày bất kỳ.",
-      "Điểm đón: tận nơi trong nội ô trung tâm Biên Hòa, tập kết tại 80 Đặng Nguyên (P. Long Bình) khoảng 05h00; khách dọc tuyến được đón trên đường; có điểm đón tại TP.HCM."
-    ]
-  }
+  "hidden": false
 }
