@@ -232,6 +232,52 @@
     "end_cta_title": "Nhận báo giá riêng cho đoàn",
     "zalo_phone": "0902 898 726",
     "price_short": true,
+    "route_filter": {
+      "label": "Lọc bảng giá theo tuyến",
+      "all_label": "Tất cả tuyến",
+      "quote_col": "Báo giá",
+      "quote_label": "Báo giá tuyến này",
+      "count_text": "Đang xem {n}/{total} tuyến",
+      "groups": [
+        {
+          "id": "gan",
+          "label": "Đồng Nai – TP.HCM – sân bay",
+          "match": [
+            "Nội tỉnh",
+            "TP.HCM 1 ngày",
+            "Sân bay"
+          ]
+        },
+        {
+          "id": "bien",
+          "label": "Đi biển",
+          "match": [
+            "Vũng Tàu",
+            "Hồ Tràm",
+            "Phan Thiết",
+            "Nha Trang",
+            "Quy Nhơn"
+          ]
+        },
+        {
+          "id": "mien-tay",
+          "label": "Miền Tây",
+          "match": [
+            "Cần Thơ",
+            "Châu Đốc",
+            "Cà Mau"
+          ]
+        },
+        {
+          "id": "tay-ninh-da-lat",
+          "label": "Tây Ninh – Đà Lạt",
+          "match": [
+            "Tây Ninh",
+            "Đà Lạt"
+          ]
+        }
+      ]
+    },
     "picker": {
       "title": "Chọn nhanh loại xe theo số khách",
       "people_label": "Số khách của đoàn",
@@ -459,6 +505,10 @@
       "text": "<strong>Cách đọc bảng giá:</strong> mức thấp áp dụng ngày thường, mùa thấp điểm; mức cao áp dụng cuối tuần, lễ Tết, mùa cao điểm. Giá trọn gói đã gồm xe, nhiên liệu, lương lái xe và phí cầu đường; chưa gồm VAT. Ăn nghỉ của lái xe theo đoàn, phí đỗ xe, bến bãi và vé tham quan do đoàn tự chi. Giá thay đổi theo giá nhiên liệu và thời điểm, vì vậy bảng này để tham khảo; giá chính thức theo báo giá bằng văn bản."
     },
     {
+      "type": "p",
+      "text": "<strong>Kinh nghiệm thuê xe theo tuyến:</strong> <a href=\"/vi/tin-tuc/thue-xe-di-tay-ninh-nui-ba-den-toa-thanh-va-lich-trinh-rieng/\">Thuê xe đi Tây Ninh – Núi Bà Đen, Tòa Thánh</a> · <a href=\"/vi/tin-tuc/thue-xe-di-cha-diep-nha-tho-tac-say/\">Thuê xe đi Cha Diệp – nhà thờ Tắc Sậy</a>."
+    },
+    {
       "type": "h2",
       "text": "Đưa đón công nhân, chuyên gia khu công nghiệp Đồng Nai"
     },
@@ -592,6 +642,7 @@
         "<a href=\"/vi/tin-tuc/thue-xe-di-pleiku-gia-lai/\">Thuê xe đi Pleiku – Gia Lai</a>",
         "<a href=\"/vi/tin-tuc/thue-xe-hanh-huong-duc-me-mang-den/\">Thuê xe hành hương Đức Mẹ Măng Đen</a>",
         "<a href=\"/vi/tin-tuc/thue-xe-hanh-huong-nhieu-ngay-nhieu-diem/\">Thuê xe hành hương nhiều ngày, nhiều điểm</a>",
+        "<a href=\"/vi/tin-tuc/thue-xe-di-cha-diep-nha-tho-tac-say/\">Thuê xe đi Cha Diệp – nhà thờ Tắc Sậy</a>",
         "<a href=\"/vi/tin-tuc/thue-xe-vieng-chua-thap-tu-vung-tau-long-hai/\">Thuê xe viếng chùa Vũng Tàu – Long Hải</a>",
         "<a href=\"/vi/tin-tuc/thue-xe-di-dinh-thay-thim-va-ta-cu-theo-yeu-cau/\">Thuê xe đi Dinh Thầy Thím, Tà Cú</a>",
         "<a href=\"/vi/tin-tuc/thue-xe-di-tra-vinh/\">Thuê xe đi Trà Vinh</a>",

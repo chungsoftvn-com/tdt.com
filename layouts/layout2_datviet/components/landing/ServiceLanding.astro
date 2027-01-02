@@ -84,6 +84,45 @@ const pickerData = picker ? JSON.stringify({
   cols: shortPriceCols.map((c, i) => ({ ...c, name: c.id === 'giuong-nam' ? 'xe giường nằm (40–44 giường)' : `xe ${c.label}`, prices: shortPriceRows.map(([route, p]) => [route, p[i]]) })),
   text: picker,
 }) : '';
+// V350: bộ lọc tuyến + nút báo giá từng tuyến cho bảng giá đang có trong content (`landing.route_filter`).
+// Chỉ thêm class và cột nút khi hiển thị; giá, thứ tự dòng và nội dung JSON của bảng giữ nguyên.
+const RF = L.route_filter && Array.isArray(L.route_filter.groups) ? L.route_filter : null;
+const escAttr = (v = '') => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+let rtCss = '';
+function enhanceRouteTable(html: string): string | null {
+  if (!RF || !/<table[\s>]/i.test(html) || !/<tbody[\s>]/i.test(html) || /rt-table/.test(html)) return null;
+  const head = html.match(/<thead[\s\S]*?<\/thead>/i);
+  const heads = head ? [...head[0].matchAll(/<th\b([^>]*)>([\s\S]*?)<\/th>/gi)] : [];
+  if (heads.length < 2) return null;
+  const labels = heads.map((m) => plain(m[2]));
+  const thStyle = (heads[heads.length - 1][1].match(/\sstyle="[^"]*"/i) || [''])[0];
+  let out = html.replace(/<table\b/i, '<table class="rt-table"');
+  out = out.replace(/<\/tr>(\s*<\/thead>)/i, `<th scope="col" class="rt-cta-h"${thStyle}>${escAttr(RF.quote_col || 'Báo giá')}</th></tr>$1`);
+  let rows = 0;
+  out = out.replace(/(<tbody\b[^>]*>)([\s\S]*?)(<\/tbody>)/i, (_all, open, body, close) => open + body.replace(/<tr\b([^>]*)>([\s\S]*?)<\/tr>/gi, (row, attrs, inner) => {
+    if (/class\s*=/i.test(attrs)) return row;
+    const first = inner.match(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/i);
+    const route = first ? plain(first[1]).toLowerCase() : '';
+    if (!route) return row;
+    rows++;
+    const groups = RF.groups
+      .filter((g) => g && g.id && (g.match || []).some((m: string) => route.includes(String(m).toLowerCase())))
+      .map((g) => ` rt-g-${String(g.id).replace(/[^a-z0-9-]/gi, '')}`).join('');
+    return `<tr class="rt-row${groups}"${attrs}>${inner}<td class="rt-cta"><a href="#bao-gia" data-cta="route_quote" class="rt-quote">${escAttr(RF.quote_label || 'Báo giá tuyến này')}</a></td></tr>`;
+  }) + close);
+  if (!rows) return null;
+  // Nhãn cột hiện trong thẻ tuyến trên điện thoại (lấy từ tiêu đề bảng, không lặp chữ trong HTML).
+  const css = (v: string) => v.replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/</g, '\\3c ');
+  rtCss = '@media (max-width: 40rem){' + labels.slice(1).map((lab, i) => `.rt-table tr.rt-row > td:nth-child(${i + 2})::before{content:"${css(lab)}"}`).join('') + '}';
+  return out;
+}
+const pricingView = RF
+  ? pricing.map((b) => {
+      if (rtCss || b?.type !== 'html') return b;
+      const html = enhanceRouteTable(String(b.html || ''));
+      return html ? { ...b, html } : b;
+    })
+  : pricing;
 const pickButton = 'inline-flex min-h-12 items-center justify-center rounded-full px-5 py-2.5 text-sm font-bold text-white transition hover:brightness-110';
 ---
 
@@ -140,7 +179,18 @@ const pickButton = 'inline-flex min-h-12 items-center justify-center rounded-ful
     {pricing.length > 0 && (
       <section id="bang-gia" class="scroll-mt-36 sm:scroll-mt-40 bg-sand px-5 py-12 sm:py-16">
         <div class="mx-auto max-w-3xl">
-          <RichContent content={pricing} idPrefix="bang-gia-muc" />
+          {RF && rtCss && (
+            <div data-route-filter hidden class="rt-filter" role="group" aria-label={RF.label || 'Lọc theo tuyến'}>
+              {RF.label && <p class="rt-filter-label">{RF.label}</p>}
+              <div class="rt-chips">
+                <button type="button" class="rt-chip" data-rt-group="" aria-pressed="true">{RF.all_label || 'Tất cả'}</button>
+                {RF.groups.map((g) => <button type="button" class="rt-chip" data-rt-group={String(g.id).replace(/[^a-z0-9-]/gi, '')} aria-pressed="false">{g.label}</button>)}
+              </div>
+              <p class="rt-count" data-rt-count data-text={RF.count_text || ''} aria-live="polite"></p>
+            </div>
+          )}
+          <RichContent content={pricingView} idPrefix="bang-gia-muc" />
+          {rtCss && <Fragment set:html={`<style>${rtCss}</style>`} />}
           <div class="mt-6 rounded-2xl bg-paper p-5 text-center shadow-[var(--shadow-lift-1)]">
             <p class="font-semibold text-ink">{L.mid_cta_text || 'Mỗi chuyến có giá riêng theo tuyến, ngày và số khách.'}</p>
             <div class="mt-4 flex flex-wrap justify-center gap-3">
@@ -422,6 +472,46 @@ const pickButton = 'inline-flex min-h-12 items-center justify-center rounded-ful
 </script>
 
 <script>
+  // V350: lọc bảng giá theo nhóm tuyến và nút "Báo giá tuyến này" điền sẵn tuyến vào form.
+  document.querySelectorAll<HTMLElement>('[data-route-filter]').forEach((box) => {
+    const table = document.querySelector<HTMLTableElement>('#bang-gia table.rt-table');
+    if (!table) return;
+    (table.closest('.rich-html') || table).before(box);
+    const rows = Array.from(table.querySelectorAll<HTMLTableRowElement>('tr.rt-row'));
+    const chips = Array.from(box.querySelectorAll<HTMLButtonElement>('[data-rt-group]'));
+    chips.forEach((c) => { const id = c.dataset.rtGroup; if (id && !rows.some((r) => r.classList.contains(`rt-g-${id}`))) c.remove(); });
+    const count = box.querySelector<HTMLElement>('[data-rt-count]');
+    const apply = (id: string) => {
+      let n = 0;
+      rows.forEach((r) => { const show = !id || r.classList.contains(`rt-g-${id}`); r.classList.toggle('rt-hide', !show); if (show) n++; });
+      box.querySelectorAll<HTMLButtonElement>('[data-rt-group]').forEach((c) => c.setAttribute('aria-pressed', String((c.dataset.rtGroup || '') === id)));
+      if (count) count.textContent = (count.dataset.text || '{n}/{total}').replace('{n}', String(n)).replace('{total}', String(rows.length));
+    };
+    box.addEventListener('click', (e) => {
+      const c = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-rt-group]');
+      if (c) apply(c.dataset.rtGroup || '');
+    });
+    box.hidden = false;
+    apply('');
+  });
+  document.querySelectorAll<HTMLAnchorElement>('#bang-gia a.rt-quote').forEach((a) => {
+    a.addEventListener('click', () => {
+      const cell = a.closest('tr')?.querySelector('td, th');
+      const route = (cell?.textContent || '').replace(/\s+/g, ' ').trim();
+      const input = document.querySelector<HTMLInputElement>('form.lead-form [name="route"]');
+      if (!input || !route) return;
+      if (!input.value.trim() || input.dataset.rtAuto === '1') {
+        input.value = route;
+        input.dataset.rtAuto = '1';
+      }
+    });
+  });
+  document.querySelector<HTMLInputElement>('form.lead-form [name="route"]')?.addEventListener('input', (e) => {
+    if (e.isTrusted) delete (e.target as HTMLInputElement).dataset.rtAuto;
+  });
+</script>
+
+<script>
   // D-0101-G: ô chọn nhanh loại xe theo số khách, chỉ dùng giá tham khảo đang có trong bảng.
   document.querySelectorAll<HTMLElement>('[data-vehicle-picker]').forEach((box) => {
     const data = JSON.parse(box.dataset.picker || '{}');
@@ -469,6 +559,33 @@ const pickButton = 'inline-flex min-h-12 items-center justify-center rounded-ful
 <style>
   .service-landing [data-placeholder] { background-image: repeating-linear-gradient(45deg, transparent 0 10px, rgba(0,0,0,0.025) 10px 20px); }
   .min-h-13 { min-height: 3.25rem; }
+  /* V350: bộ lọc tuyến và bảng giá dạng thẻ trên điện thoại. */
+  .rt-filter { margin: 1rem 0 0.75rem; }
+  .rt-filter-label { margin-bottom: 0.5rem; font-size: 0.9rem; font-weight: 700; color: var(--color-ink); }
+  .rt-chips { display: flex; gap: 0.5rem; overflow-x: auto; padding-bottom: 0.25rem; scrollbar-width: none; }
+  .rt-chips::-webkit-scrollbar { display: none; }
+  .rt-chip { flex: none; min-height: 2.75rem; border: 1px solid color-mix(in srgb, var(--color-sea-deep) 45%, transparent); border-radius: 9999px; background: var(--color-paper); padding: 0.5rem 1rem; font-size: 0.9rem; font-weight: 600; color: var(--color-sea-deep); white-space: nowrap; cursor: pointer; }
+  .rt-chip[aria-pressed='true'] { background: var(--color-sea-deep); border-color: var(--color-sea-deep); color: #fff; }
+  .rt-count { margin-top: 0.4rem; font-size: 0.85rem; color: var(--color-ink-soft); }
+  :global(.rt-table tr.rt-hide) { display: none !important; }
+  :global(.rt-table td.rt-cta) { text-align: center; vertical-align: middle; }
+  :global(.rt-table a.rt-quote) { display: inline-flex; min-height: 2.5rem; align-items: center; justify-content: center; border-radius: 9999px; background: var(--color-accent); padding: 0.4rem 0.9rem; font-size: 0.8rem; font-weight: 700; line-height: 1.2; color: #fff; text-decoration: none; white-space: nowrap; box-shadow: var(--shadow-lift-1); }
+  :global(.rt-table a.rt-quote:hover) { filter: brightness(1.1); }
+  @media (max-width: 40rem) {
+    :global(.rich-html:has(> .rt-table)) { overflow-x: visible; }
+    :global(.rt-table), :global(.rt-table tbody) { display: block; width: 100% !important; min-width: 0 !important; }
+    :global(.rt-table caption) { display: block; margin-bottom: 0.75rem; }
+    :global(.rt-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    :global(.rt-table tr.rt-row) { display: grid; grid-template-columns: 1fr 1fr; margin: 0 0 0.85rem; overflow: hidden; border: 1px solid color-mix(in srgb, var(--color-ink) 15%, transparent); border-radius: 1rem; background: var(--color-paper); box-shadow: var(--shadow-lift-1); }
+    :global(.rt-table tr.rt-row > td) { display: flex; flex-direction: column; gap: 0.1rem; border: 0 !important; padding: 0.45rem 0.85rem !important; font-size: 1rem !important; text-align: left !important; font-weight: 700; color: var(--color-ink); }
+    :global(.rt-table tr.rt-row > td::before) { font-size: 0.75rem; font-weight: 600; color: var(--color-ink-soft); }
+    :global(.rt-table tr.rt-row > td:first-child) { grid-column: 1 / -1; padding: 0.7rem 0.85rem !important; background: var(--color-sea-pale); color: var(--color-sea-deep); }
+    :global(.rt-table tr.rt-row > td:nth-child(2)) { grid-column: 1 / -1; flex-direction: row; align-items: baseline; gap: 0.4rem; padding-top: 0.6rem !important; font-weight: 600; }
+    :global(.rt-table tr.rt-row > td:nth-child(2)::before) { font-size: 0.85rem; }
+    :global(.rt-table tr.rt-row > td.rt-cta) { grid-column: 1 / -1; padding: 0.5rem 0.85rem 0.85rem !important; }
+    :global(.rt-table tr.rt-row > td.rt-cta::before) { content: none; }
+    :global(.rt-table a.rt-quote) { width: 100%; min-height: 3rem; font-size: 0.95rem; }
+  }
   .lp-sticky { transition: opacity 0.15s ease, visibility 0.15s ease; }
   .lp-sticky.lp-sticky-off { opacity: 0; visibility: hidden; pointer-events: none; }
   /* Trên điện thoại: thanh liên hệ của landing thay cho cụm nút nổi chung, tránh che nội dung. */
