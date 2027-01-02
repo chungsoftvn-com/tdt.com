@@ -72,6 +72,9 @@ function collectPaths() {
   const newsSlugs = getNews('vi').map((n: { slug: string }) => n.slug);
   const testimonialSlugs = getTestimonials('vi').map((x: { slug: string }) => x.slug);
 
+  // Trang tiếng Anh tĩnh trong site/public/en/ (khách tàu biển).
+  paths.add('/en/phuoc-an-phu-my-shore-excursion/');
+
   for (const lang of LANGS) {
     paths.add(`/${lang}/`);
     for (const page of [...PAGE_SLUGS, ...LEGAL_PAGES]) paths.add(`/${lang}/${page}/`);
