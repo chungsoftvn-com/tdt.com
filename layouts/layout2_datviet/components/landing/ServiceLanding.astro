@@ -87,6 +87,7 @@ const pickerData = picker ? JSON.stringify({
 // V350: bộ lọc tuyến + nút báo giá từng tuyến cho bảng giá đang có trong content (`landing.route_filter`).
 // Chỉ thêm class và cột nút khi hiển thị; giá, thứ tự dòng và nội dung JSON của bảng giữ nguyên.
 const RF = L.route_filter && Array.isArray(L.route_filter.groups) ? L.route_filter : null;
+const rfMatch = (g: any): string[] => (Array.isArray(g?.match) ? g.match.filter((m: unknown) => typeof m === 'string' && m.trim()) : []);
 const escAttr = (v = '') => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 let rtCss = '';
 function enhanceRouteTable(html: string): string | null {
@@ -106,14 +107,14 @@ function enhanceRouteTable(html: string): string | null {
     if (!route) return row;
     rows++;
     const groups = RF.groups
-      .filter((g) => g && g.id && (g.match || []).some((m: string) => route.includes(String(m).toLowerCase())))
+      .filter((g) => g && g.id && rfMatch(g).some((m) => route.includes(m.toLowerCase())))
       .map((g) => ` rt-g-${String(g.id).replace(/[^a-z0-9-]/gi, '')}`).join('');
     return `<tr class="rt-row${groups}"${attrs}>${inner}<td class="rt-cta"><a href="#bao-gia" data-cta="route_quote" class="rt-quote">${escAttr(RF.quote_label || 'Báo giá tuyến này')}</a></td></tr>`;
   }) + close);
   if (!rows) return null;
   // Nhãn cột hiện trong thẻ tuyến trên điện thoại (lấy từ tiêu đề bảng, không lặp chữ trong HTML).
   const css = (v: string) => v.replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/</g, '\\3c ');
-  rtCss = '@media (max-width: 40rem){' + labels.slice(1).map((lab, i) => `.rt-table tr.rt-row > td:nth-child(${i + 2})::before{content:"${css(lab)}"}`).join('') + '}';
+  rtCss = '@media (max-width: 40rem){' + labels.slice(1).map((lab, i) => `.rt-table tr.rt-row > :nth-child(${i + 2})::before{content:"${css(lab)}"}`).join('') + '}';
   return out;
 }
 const pricingView = RF
@@ -500,6 +501,9 @@ const pickButton = 'inline-flex min-h-12 items-center justify-center rounded-ful
       const route = (cell?.textContent || '').replace(/\s+/g, ' ').trim();
       const input = document.querySelector<HTMLInputElement>('form.lead-form [name="route"]');
       if (!input || !route) return;
+      // Form đang gửi (nút khóa) thì không đổi ô tuyến, tránh lệch giữa dữ liệu gửi và mã chống trùng.
+      const sending = input.form?.querySelector<HTMLButtonElement>('button[type="submit"]');
+      if (sending?.disabled) return;
       if (!input.value.trim() || input.dataset.rtAuto === '1') {
         input.value = route;
         input.dataset.rtAuto = '1';
@@ -577,11 +581,11 @@ const pickButton = 'inline-flex min-h-12 items-center justify-center rounded-ful
     :global(.rt-table caption) { display: block; margin-bottom: 0.75rem; }
     :global(.rt-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     :global(.rt-table tr.rt-row) { display: grid; grid-template-columns: 1fr 1fr; margin: 0 0 0.85rem; overflow: hidden; border: 1px solid color-mix(in srgb, var(--color-ink) 15%, transparent); border-radius: 1rem; background: var(--color-paper); box-shadow: var(--shadow-lift-1); }
-    :global(.rt-table tr.rt-row > td) { display: flex; flex-direction: column; gap: 0.1rem; border: 0 !important; padding: 0.45rem 0.85rem !important; font-size: 1rem !important; text-align: left !important; font-weight: 700; color: var(--color-ink); }
-    :global(.rt-table tr.rt-row > td::before) { font-size: 0.75rem; font-weight: 600; color: var(--color-ink-soft); }
-    :global(.rt-table tr.rt-row > td:first-child) { grid-column: 1 / -1; padding: 0.7rem 0.85rem !important; background: var(--color-sea-pale); color: var(--color-sea-deep); }
-    :global(.rt-table tr.rt-row > td:nth-child(2)) { grid-column: 1 / -1; flex-direction: row; align-items: baseline; gap: 0.4rem; padding-top: 0.6rem !important; font-weight: 600; }
-    :global(.rt-table tr.rt-row > td:nth-child(2)::before) { font-size: 0.85rem; }
+    :global(.rt-table tr.rt-row > :is(td, th)) { display: flex; flex-direction: column; gap: 0.1rem; border: 0 !important; padding: 0.45rem 0.85rem !important; font-size: 1rem !important; text-align: left !important; font-weight: 700; color: var(--color-ink); }
+    :global(.rt-table tr.rt-row > :is(td, th)::before) { font-size: 0.75rem; font-weight: 600; color: var(--color-ink-soft); }
+    :global(.rt-table tr.rt-row > :first-child) { grid-column: 1 / -1; padding: 0.7rem 0.85rem !important; background: var(--color-sea-pale); color: var(--color-sea-deep); }
+    :global(.rt-table tr.rt-row > :nth-child(2)) { grid-column: 1 / -1; flex-direction: row; align-items: baseline; gap: 0.4rem; padding-top: 0.6rem !important; font-weight: 600; }
+    :global(.rt-table tr.rt-row > :nth-child(2)::before) { font-size: 0.85rem; }
     :global(.rt-table tr.rt-row > td.rt-cta) { grid-column: 1 / -1; padding: 0.5rem 0.85rem 0.85rem !important; }
     :global(.rt-table tr.rt-row > td.rt-cta::before) { content: none; }
     :global(.rt-table a.rt-quote) { width: 100%; min-height: 3rem; font-size: 0.95rem; }
