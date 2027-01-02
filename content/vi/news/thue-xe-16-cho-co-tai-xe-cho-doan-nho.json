@@ -29,7 +29,7 @@
     },
     {
       "type": "p",
-      "text": "Giá từ <a href=\"/vi/cho-thue-xe/\">bảng giá thuê xe TodayTourist</a>. Mức thấp áp dụng ngày thường, mùa thấp điểm. Mức cao áp dụng cuối tuần, lễ Tết, mùa cao điểm. Giá đã gồm xe, nhiên liệu, lương tài xế và phí cầu đường, chưa gồm VAT. Giá chính thức theo báo giá bằng văn bản."
+      "text": "Giá nguyên xe khứ hồi (riêng sân bay Tân Sơn Nhất là 1 chiều), lấy từ <a href=\"/vi/cho-thue-xe/\">bảng giá thuê xe TodayTourist</a>. Mức thấp áp dụng ngày thường, mùa thấp điểm. Mức cao áp dụng cuối tuần, lễ Tết, mùa cao điểm. Giá đã gồm xe, nhiên liệu, lương tài xế và phí cầu đường, chưa gồm VAT. Giá chính thức theo báo giá bằng văn bản."
     },
     {
       "type": "h2",
@@ -81,7 +81,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Xe 16 chỗ phù hợp nhóm 8–14 người: gia đình nhiều thế hệ, nhóm bạn, đoàn khách nhỏ hoặc người đi công tác. So với xe lớn, xe 16 chỗ dễ đi vào đường nhỏ, chi phí nhiên liệu thấp hơn và giờ giấc linh hoạt hơn. Nếu số người dưới 8, xe 7 chỗ cũng là lựa chọn nên cân nhắc.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Xe 16 chỗ phù hợp nhóm khoảng 7–13 người: gia đình nhiều thế hệ, nhóm bạn, đoàn khách nhỏ hoặc người đi công tác. So với xe lớn, xe 16 chỗ dễ đi vào đường nhỏ, chi phí nhiên liệu thấp hơn và giờ giấc linh hoạt hơn.</span>"
     },
     {
       "type": "h2",
@@ -131,6 +131,20 @@
     },
     {
       "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Điểm đón xe 16 chỗ tại TP. Đồng Nai và TP.HCM</span></strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Biên Hòa (Long Bình, Trấn Biên, Tam Hiệp, Trảng Dài):</strong> đón theo địa chỉ đoàn gửi; văn phòng TodayTourist ở 80 Đặng Nguyên, P. Long Bình, TP. Đồng Nai.",
+        "<strong>Khu công nghiệp Amata, Tam Phước, Long Đức, Giang Điền, Sông Mây:</strong> đón tại cổng nhà máy theo định vị doanh nghiệp gửi. Đưa đón theo ca xem bài <a href=\"/vi/tin-tuc/thue-xe-45-cho-dua-don-cong-nhan-kcn-amata/\"><strong><u><span style=\"color:#00695c\">đưa đón công nhân KCN Amata</span></u></strong></a>.",
+        "<strong>Long Thành, Nhơn Trạch, Trảng Bom:</strong> đón theo địa chỉ hoặc định vị đoàn gửi; xe 16 chỗ gọn, vào được nhiều đường nhỏ; vẫn nên gửi định vị để tài xế tính giờ đón.",
+        "<strong>Long Khánh:</strong> đón tại nhà, công ty hoặc điểm tập trung theo địa chỉ đoàn gửi; giá tính theo điểm đón thực tế, xem bài <a href=\"/vi/tin-tuc/thue-xe-long-khanh/\"><strong><u><span style=\"color:#00695c\">thuê xe Long Khánh</span></u></strong></a>.",
+        "<strong>TP.HCM:</strong> đón theo địa chỉ trong thành phố; xe từ Biên Hòa đi TP.HCM 1 ngày theo bảng giá trên, đoàn đón tại TP.HCM đi các tỉnh báo giá qua Zalo."
+      ]
+    },
+    {
+      "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi nên hỏi nhà xe 16 chỗ trước khi chốt</span></strong>"
     },
     {
@@ -155,7 +169,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Hạn chế hơn xe lớn; nên báo trước.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Khoang hành lý xe 16 chỗ nhỏ hơn xe lớn. Đoàn đi sân bay, về quê hoặc đi nhiều ngày nên báo trước số vali; nếu nhiều đồ, TodayTourist tư vấn bớt người trên xe hoặc chuyển sang xe 29 chỗ.</span>"
     },
     {
       "type": "h3",
@@ -163,7 +177,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Có, thuê theo lịch trình hoặc theo ngày tùy thỏa thuận.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Có. Xe chạy riêng theo lịch đoàn, tính theo tuyến và số ngày. Ví dụ nội tỉnh Đồng Nai 1 ngày 2 – 2,5 triệu, Vũng Tàu 1 ngày 2,5 – 3 triệu đồng/xe, chưa gồm VAT.</span>"
     },
     {
       "type": "h3",
@@ -171,7 +185,31 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Có, báo giờ bay để xếp xe.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Có, từ 1,4 triệu đồng/xe 1 chiều từ khu vực Biên Hòa, chưa gồm VAT. Gửi mã chuyến bay, giờ hạ cánh và số vali để xếp giờ đón.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 16 chỗ Biên Hòa đi Phan Thiết – Mũi Né 2 ngày 1 đêm giá bao nhiêu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo 5,5 – 6 triệu đồng/nguyên xe, khứ hồi từ khu vực Biên Hòa, chưa gồm VAT. Đã gồm xe, nhiên liệu, tài xế và phí cầu đường; ăn nghỉ tài xế, bến bãi do đoàn lo hoặc tính theo báo giá.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 16 chỗ Biên Hòa đi Đà Lạt 3 ngày 2 đêm giá bao nhiêu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo 8 – 9 triệu đồng/nguyên xe, khứ hồi từ khu vực Biên Hòa, chưa gồm VAT. Mức thấp áp dụng ngày thường, mức cao áp dụng cuối tuần, lễ Tết.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 16 chỗ có đón ở Long Khánh, Trảng Bom, KCN Amata không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Có. Xe đón theo địa chỉ hoặc định vị đoàn gửi tại Biên Hòa, các khu công nghiệp, Long Thành, Nhơn Trạch, Trảng Bom, Long Khánh và TP.HCM. Bảng giá tính từ khu vực Biên Hòa; đón ở Long Khánh hoặc nhiều điểm thì TodayTourist báo giá theo điểm đón thực tế.</span>"
     },
     {
       "type": "p",

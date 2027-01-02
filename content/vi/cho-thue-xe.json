@@ -269,6 +269,12 @@
         {
           "name": "Nhơn Trạch",
           "text": "đón theo địa chỉ hoặc định vị đoàn gửi, kiểm tra trước đường vào cho xe lớn."
+        },
+        {
+          "name": "Long Khánh",
+          "text": "đón tại nhà, công ty hoặc điểm tập trung theo địa chỉ đoàn gửi; giá tính theo điểm đón thực tế.",
+          "href": "/vi/tin-tuc/thue-xe-long-khanh/",
+          "link_label": "Thuê xe Long Khánh"
         }
       ],
       "routes_label": "Tuyến thuê xe từ Biên Hòa",
@@ -571,6 +577,27 @@
         "<a href=\"/vi/tours/tour-phan-thiet-2n1d/\">Tour Phan Thiết – Mũi Né 2 ngày 1 đêm</a>",
         "<a href=\"/vi/tours/tour-vung-tau-1-ngay/\">Tour Vũng Tàu 1 ngày</a>",
         "<a href=\"/vi/tin-tuc/family-day-ngay-hoi-gia-dinh-danh-cho-doanh-nghiep/\">Family Day cho doanh nghiệp</a>"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Thuê xe đi Tây Nguyên, miền Tây, miền Bắc và hành hương"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<a href=\"/vi/tin-tuc/thue-xe-di-kon-tum-mang-den/\">Thuê xe đi Kon Tum – Măng Đen</a>",
+        "<a href=\"/vi/tin-tuc/thue-xe-di-pleiku-gia-lai/\">Thuê xe đi Pleiku – Gia Lai</a>",
+        "<a href=\"/vi/tin-tuc/thue-xe-hanh-huong-duc-me-mang-den/\">Thuê xe hành hương Đức Mẹ Măng Đen</a>",
+        "<a href=\"/vi/tin-tuc/thue-xe-hanh-huong-nhieu-ngay-nhieu-diem/\">Thuê xe hành hương nhiều ngày, nhiều điểm</a>",
+        "<a href=\"/vi/tin-tuc/thue-xe-vieng-chua-thap-tu-vung-tau-long-hai/\">Thuê xe viếng chùa Vũng Tàu – Long Hải</a>",
+        "<a href=\"/vi/tin-tuc/thue-xe-di-dinh-thay-thim-va-ta-cu-theo-yeu-cau/\">Thuê xe đi Dinh Thầy Thím, Tà Cú</a>",
+        "<a href=\"/vi/tin-tuc/thue-xe-di-tra-vinh/\">Thuê xe đi Trà Vinh</a>",
+        "<a href=\"/vi/tin-tuc/thue-xe-di-soc-trang/\">Thuê xe đi Sóc Trăng</a>",
+        "<a href=\"/vi/tin-tuc/thue-xe-di-rach-gia/\">Thuê xe đi Rạch Giá</a>",
+        "<a href=\"/vi/tin-tuc/thue-xe-di-mien-bac-tu-dong-nai-tp-hcm/\">Thuê xe đi miền Bắc từ Đồng Nai, TP.HCM</a>",
+        "<a href=\"/vi/tin-tuc/nen-chon-xe-16-29-hay-45-cho-cho-doan/\">Nên chọn xe 16, 29 hay 45 chỗ cho đoàn</a>",
+        "<a href=\"/vi/tin-tuc/xe-ghe-ngoi-hay-giuong-nam-di-duong-dai-nen-chon/\">Xe ghế ngồi hay giường nằm khi đi đường dài</a>"
       ]
     },
     {

@@ -33,7 +33,7 @@
     },
     {
       "type": "p",
-      "text": "Giá từ <a href=\"/vi/cho-thue-xe/\">bảng giá thuê xe TodayTourist</a>. Mức thấp áp dụng ngày thường, mùa thấp điểm. Mức cao áp dụng cuối tuần, lễ Tết, mùa cao điểm. Giá đã gồm xe, nhiên liệu, lương tài xế và phí cầu đường, chưa gồm VAT. Giá chính thức theo báo giá bằng văn bản."
+      "text": "Giá nguyên xe khứ hồi (riêng sân bay Tân Sơn Nhất là 1 chiều), lấy từ <a href=\"/vi/cho-thue-xe/\">bảng giá thuê xe TodayTourist</a>. Mức thấp áp dụng ngày thường, mùa thấp điểm. Mức cao áp dụng cuối tuần, lễ Tết, mùa cao điểm. Giá đã gồm xe, nhiên liệu, lương tài xế và phí cầu đường, chưa gồm VAT. Giá chính thức theo báo giá bằng văn bản."
     },
     {
       "type": "h2",
@@ -175,11 +175,21 @@
     },
     {
       "type": "h2",
-      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Khu vực đón khách tại TP. Đồng Nai</span></strong>"
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Điểm đón xe 45 chỗ tại TP. Đồng Nai và TP.HCM</span></strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Biên Hòa (Long Bình, Trấn Biên, Tam Hiệp, Trảng Dài):</strong> đón theo địa chỉ đoàn gửi; văn phòng TodayTourist ở 80 Đặng Nguyên, P. Long Bình, TP. Đồng Nai.",
+        "<strong>Khu công nghiệp Amata, Tam Phước, Long Đức, Giang Điền, Sông Mây:</strong> đón tại cổng nhà máy theo định vị doanh nghiệp gửi. Đưa đón theo ca xem bài <a href=\"/vi/tin-tuc/thue-xe-45-cho-dua-don-cong-nhan-kcn-amata/\"><strong><u><span style=\"color:#00695c\">đưa đón công nhân KCN Amata</span></u></strong></a>.",
+        "<strong>Long Thành, Nhơn Trạch, Trảng Bom:</strong> đón theo địa chỉ hoặc định vị đoàn gửi; kiểm tra trước đường vào và chỗ dừng cho xe lớn.",
+        "<strong>Long Khánh:</strong> đón tại nhà, công ty hoặc điểm tập trung theo địa chỉ đoàn gửi; giá tính theo điểm đón thực tế, xem bài <a href=\"/vi/tin-tuc/thue-xe-long-khanh/\"><strong><u><span style=\"color:#00695c\">thuê xe Long Khánh</span></u></strong></a>.",
+        "<strong>TP.HCM:</strong> đón theo địa chỉ trong thành phố; xe từ Biên Hòa đi TP.HCM 1 ngày theo bảng giá trên, đoàn đón tại TP.HCM đi các tỉnh báo giá qua Zalo."
+      ]
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Long Bình, Trấn Biên, Tam Hiệp, Trảng Dài, Long Thành, Nhơn Trạch, Trảng Bom, Long Khánh, Định Quán; các khu công nghiệp Amata, Tam Phước, Long Đức, Giang Điền, Sông Mây. Xe lớn cần đường vào và chỗ dừng đủ rộng, nên gửi định vị trước.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Xe 45 chỗ cần đường vào và chỗ dừng đủ rộng: gửi định vị điểm đón trước để tài xế kiểm tra, nhất là hẻm, khu dân cư và cổng nhà máy.</span>"
     },
     {
       "type": "h2",
@@ -239,7 +249,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Tùy dòng xe, nên hỏi nhà xe dung tích khoang khi đặt.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Xe 45 chỗ TodayTourist có hầm hành lý lớn dưới sàn. Đoàn đi nhiều ngày hoặc mang thiết bị sự kiện nên báo trước số vali, thùng hàng để xếp đủ chỗ.</span>"
     },
     {
       "type": "h3",
@@ -255,7 +265,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Nhiều xe có, nên yêu cầu rõ khi đặt xe.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Có. Xe 45 chỗ TodayTourist có micro và màn hình giải trí phục vụ sinh hoạt đoàn trên xe. Đoàn cần hoạt náo, chiếu video thì báo khi đặt để kiểm tra theo xe bố trí.</span>"
     },
     {
       "type": "h3",
@@ -263,7 +273,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Dịp lễ, Tết nên đặt sớm; ngày thường có thể linh hoạt hơn.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Nên đặt ngay khi có kế hoạch, thông thường trước ít nhất 3 ngày. Mùa cao điểm, lễ Tết nên đặt trước khoảng 1 tuần hoặc sớm hơn vì xe 45 chỗ ít hơn xe nhỏ.</span>"
     },
     {
       "type": "h3",
@@ -296,6 +306,38 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Theo quy trình trên trang, sau khi thống nhất báo giá, ký hợp đồng và đặt cọc, đoàn sẽ nhận thông tin xe, tài xế và giờ đón trước ngày đi.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 45 chỗ Biên Hòa đi Phan Thiết – Mũi Né 2 ngày 1 đêm giá bao nhiêu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo 10 – 11,5 triệu đồng/nguyên xe, khứ hồi từ khu vực Biên Hòa, chưa gồm VAT. Đã gồm xe, nhiên liệu, tài xế và phí cầu đường; ăn nghỉ tài xế, bến bãi do đoàn lo hoặc tính theo báo giá.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 45 chỗ Biên Hòa đi Đà Lạt 3 ngày 2 đêm giá bao nhiêu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo 16 – 16,5 triệu đồng/nguyên xe, khứ hồi từ khu vực Biên Hòa, chưa gồm VAT. Mức thấp áp dụng ngày thường, mức cao áp dụng cuối tuần, lễ Tết.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 45 chỗ đưa đón sân bay Tân Sơn Nhất giá bao nhiêu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Từ 3,0 triệu đồng/xe cho 1 chiều từ khu vực Biên Hòa, chưa gồm VAT. Gửi mã chuyến bay, giờ hạ cánh, số người và số vali để TodayTourist xếp giờ đón.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 45 chỗ có đón ở Long Khánh, Trảng Bom, KCN Amata không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Có. Xe đón theo địa chỉ hoặc định vị đoàn gửi tại Biên Hòa, các khu công nghiệp, Long Thành, Nhơn Trạch, Trảng Bom, Long Khánh và TP.HCM. Bảng giá tính từ khu vực Biên Hòa; đón ở Long Khánh hoặc nhiều điểm thì TodayTourist báo giá theo điểm đón thực tế.</span>"
     },
     {
       "type": "p",

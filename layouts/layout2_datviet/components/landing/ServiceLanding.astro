@@ -207,7 +207,7 @@ const pickButton = 'inline-flex min-h-12 items-center justify-center rounded-ful
             <div>
               <h3 class="font-display text-lg text-ink">{L.pickup.areas_label}</h3>
               <ul class="mt-3 space-y-2 text-sm leading-relaxed text-ink-soft">
-                {(L.pickup.areas || []).map((x) => <li><strong class="text-ink">{x.name}:</strong> {x.text}</li>)}
+                {(L.pickup.areas || []).map((x) => <li><strong class="text-ink">{x.name}:</strong> {x.text}{x.href && <> <a href={x.href} class="font-semibold text-sea-deep underline">{x.link_label || x.name}</a></>}</li>)}
               </ul>
             </div>
             <div>
