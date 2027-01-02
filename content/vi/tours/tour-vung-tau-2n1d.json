@@ -140,6 +140,17 @@
       "text": "🏠 <strong>Buổi chiều:</strong> Về đến điểm tập kết. HDV chia tay đoàn, kết thúc chương trình."
     },
     {
+      "type": "p",
+      "text": "<strong>➕ Hạng mục thêm theo gói (HDV sắp xếp giờ theo lịch thực tế):</strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Gói Tiêu chuẩn: thêm vé cáp treo khứ hồi và tham quan Royal Garden.",
+        "Gói Cao cấp: nâng vé Royal Garden lên vé vui chơi trọn gói Hồ Mây Park."
+      ]
+    },
+    {
       "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
@@ -380,28 +391,5 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false,
-  "quick_answer": {
-    "summary": "Muốn đi Vũng Tàu từ Đồng Nai và ngủ lại một đêm? TodayTourist có tour 2 ngày 1 đêm, chiều tắm biển Bãi Sau, tối tự do dạo phố. Có cả tour ghép và chương trình riêng cho đoàn. Ngày khởi hành và chỗ còn trống cần xác nhận trước khi đặt.",
-    "links": [
-      {
-        "href": "/vi/tour-vung-tau/",
-        "label": "Xem tất cả tour Vũng Tàu – Long Hải – Hồ Tràm"
-      },
-      {
-        "href": "/vi/tours/tour-vung-tau-1-ngay/",
-        "label": "Tour Vũng Tàu 1 ngày"
-      },
-      {
-        "href": "/vi/tours/tour-ho-coc-ho-tram-2n1d/",
-        "label": "Tour Hồ Cốc – Hồ Tràm 2 ngày 1 đêm"
-      }
-    ],
-    "facts": [
-      {
-        "label": "Ngày đi",
-        "text": "Tour ghép đi thứ Bảy, về Chủ nhật. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
-      }
-    ]
-  }
+  "hidden": false
 }
