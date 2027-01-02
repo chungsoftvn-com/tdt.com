@@ -52,8 +52,8 @@
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Câu hỏi thường gặp</span></strong>"
     },
     {
-      "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">### Team Building có sẵn trong tour cơ bản không?</span>"
+      "type": "h3",
+      "text": "Team Building có sẵn trong tour cơ bản không?"
     },
     {
       "type": "p",
