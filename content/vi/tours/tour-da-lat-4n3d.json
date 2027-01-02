@@ -213,6 +213,17 @@
       "text": "🏠 <strong>Buổi chiều:</strong> Xe đưa đoàn tiếp tục khởi hành về lại TP. Đồng Nai / TP.HCM, dừng chân vệ sinh, nghỉ ngơi tại các trạm dừng chân. <strong>Dự kiến 18h30</strong> về đến điểm tập kết, HDV chia tay đoàn, kết thúc chương trình."
     },
     {
+      "type": "p",
+      "text": "<strong>➕ Hạng mục thêm theo gói (HDV sắp xếp giờ theo lịch thực tế):</strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Gói Tiêu chuẩn: thêm vé Thung Lũng Tình Yêu.",
+        "Gói Cao cấp: nâng combo cầu kính và buffet."
+      ]
+    },
+    {
       "type": "h3",
       "text": "📌 ĐIỀU KHOẢN & LƯU Ý"
     },
