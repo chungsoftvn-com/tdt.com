@@ -13,7 +13,7 @@
     "Dùng bữa trưa hải sản ngay khu vực Bãi Dài",
     "Tham quan Tháp Bà Ponagar, cụm tháp Chăm cổ từng thế kỷ 8",
     "Chiêm bái Chùa Long Sơn với tượng Phật trắng trên đồi cao nhìn ra thành phố biển",
-    "Chiều ngày 2 tự do tắm biển Nha Trang hoặc chơi VinWonders (tự túc)",
+    "Chiều ngày 2 tự do tắm biển Nha Trang hoặc chơi VinWonders (gói Tiết kiệm tự túc)",
     "Đi xe ban ngày, nghỉ 2 đêm khách sạn 3 sao tại Nha Trang"
   ],
   "itinerary": [],
@@ -150,7 +150,7 @@
     },
     {
       "type": "p",
-      "text": "🌊 <strong>Buổi chiều:</strong> Quý khách tự do tắm biển Nha Trang, nghỉ ngơi hoặc tự túc tham quan VinWonders Nha Trang (vé và chi phí trò chơi không nằm trong giá tour; HDV hỗ trợ hướng dẫn cách di chuyển)."
+      "text": "🌊 <strong>Buổi chiều:</strong> Quý khách tự do tắm biển Nha Trang, nghỉ ngơi hoặc tham quan VinWonders Nha Trang (gói Tiết kiệm tự mua vé; gói Tiêu chuẩn và Cao cấp gồm vé theo bảng giá; HDV hỗ trợ hướng dẫn cách di chuyển)."
     },
     {
       "type": "p",
@@ -198,7 +198,7 @@
     },
     {
       "type": "p",
-      "text": "📌 Buổi chiều ngày 2 là thời gian tự do; khách chơi VinWonders tự mua vé và tự quản thời gian, có mặt tại điểm hẹn đúng giờ để xe đón về khách sạn"
+      "text": "📌 Buổi chiều ngày 2 là thời gian tự do; khách gói Tiết kiệm chơi VinWonders tự mua vé và tự quản thời gian, có mặt tại điểm hẹn đúng giờ để xe đón về khách sạn"
     },
     {
       "type": "p",
@@ -258,11 +258,11 @@
     },
     {
       "type": "p",
-      "text": "<strong>Tour có đi VinWonders không?</strong> Không nằm trong chương trình. Chiều ngày 2 quý khách tự do, có thể tự túc mua vé vào VinWonders. Nếu muốn đi VinWonders trọn gói có cáp treo và buffet, quý khách chọn tour Nha Trang – VinWonders 3 ngày 2 đêm."
+      "text": "<strong>Tour có đi VinWonders không?</strong> Tùy gói. Gói Tiết kiệm chưa gồm vé (khách tự mua); gói Tiêu chuẩn có vé VinWonders 1 ngày, gói Cao cấp 2 ngày. Nếu muốn đi VinWonders trọn gói có cáp treo và buffet, quý khách chọn tour Nha Trang – VinWonders 3 ngày 2 đêm."
     },
     {
       "type": "p",
-      "text": "<strong>Tour khác gì các tour Nha Trang khác?</strong> Tour này có bãi biển Bãi Dài hoang sơ và buổi chiều tự do, giá dễ chịu nhất; không có ca nô đảo."
+      "text": "<strong>Tour khác gì các tour Nha Trang khác?</strong> Tour này có bãi biển Bãi Dài hoang sơ và buổi chiều tự do; không có ca nô đảo."
     },
     {
       "type": "p",
@@ -341,15 +341,5 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false,
-  "quick_answer": {
-    "summary": "",
-    "links": [],
-    "facts": [
-      {
-        "label": "Ngày đi",
-        "text": "Tour ghép đi thứ Sáu, về Chủ nhật, ghép từ 20 khách. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
-      }
-    ]
-  }
+  "hidden": false
 }
