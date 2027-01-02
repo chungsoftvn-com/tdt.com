@@ -73,6 +73,44 @@
     },
     {
       "type": "h2",
+      "text": "Hạng mục vinh danh và tiêu chí xét chọn"
+    },
+    {
+      "type": "html",
+      "html": "<table><caption>Hạng mục vinh danh và tiêu chí gợi ý</caption><thead><tr><th scope=\"col\">Hạng mục</th><th scope=\"col\">Tiêu chí gợi ý</th></tr></thead><tbody><tr><td>Nhân viên xuất sắc</td><td>Kết quả công việc, chất lượng, tinh thần trách nhiệm</td></tr><tr><td>Công nhân tiêu biểu</td><td>Tay nghề, chất lượng sản phẩm, tuân thủ quy trình</td></tr><tr><td>Tập thể xuất sắc</td><td>Hiệu quả hoạt động, khả năng phối hợp</td></tr><tr><td>Sáng kiến cải tiến</td><td>Giải pháp tăng năng suất, chất lượng hoặc giảm lãng phí, có minh chứng</td></tr><tr><td>Gương sáng an toàn lao động</td><td>Tuân thủ quy trình, chủ động nhận diện và báo nguy cơ</td></tr><tr><td>Cống hiến lâu năm</td><td>Thâm niên và đóng góp được doanh nghiệp ghi nhận</td></tr><tr><td>Tinh thần đồng đội</td><td>Hỗ trợ đồng nghiệp, phối hợp giữa các bộ phận</td></tr><tr><td>Quản lý tiêu biểu</td><td>Điều hành, phát triển đội ngũ, kết quả công việc</td></tr></tbody></table>"
+    },
+    {
+      "type": "html",
+      "html": "<table><caption>Hình thức trao theo quy mô đoàn</caption><thead><tr><th scope=\"col\">Quy mô</th><th scope=\"col\">Hình thức trao</th><th scope=\"col\">Cách tổ chức</th></tr></thead><tbody><tr><td>Đoàn nhỏ</td><td>Vinh danh từng cá nhân</td><td>Giới thiệu câu chuyện và thành tích của từng người</td></tr><tr><td>Đoàn vừa</td><td>Trao theo hạng mục</td><td>Chia lượt theo phòng ban, tổ sản xuất hoặc nhóm thành tích</td></tr><tr><td>Đoàn lớn</td><td>Kết hợp cá nhân và tập thể</td><td>Chia cụm trao giải, bố trí khu vực tập trung, người điều phối</td></tr></tbody></table>"
+    },
+    {
+      "type": "h2",
+      "text": "Kịch bản trao giải 5 nhịp"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Dẫn cảm xúc:</strong> MC nói về ý nghĩa giải thưởng và đóng góp được ghi nhận.",
+        "<strong>Công bố thành tích:</strong> trình chiếu, lời dẫn ngắn gọn.",
+        "<strong>Xướng danh:</strong> MC mời cá nhân, tập thể lên sân khấu, phối hợp nhạc và ánh sáng.",
+        "<strong>Trao thưởng:</strong> lãnh đạo trao hoa, cúp, giấy chứng nhận hoặc phần thưởng.",
+        "<strong>Lưu khoảnh khắc:</strong> chụp ảnh, chúc mừng, chuyển sang hạng mục kế tiếp."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bảng điều phối chương trình (khung giờ tham khảo)"
+    },
+    {
+      "type": "html",
+      "html": "<table><caption>Khung giờ tham khảo</caption><thead><tr><th scope=\"col\">Giờ</th><th scope=\"col\">Hoạt động</th><th scope=\"col\">Phụ trách</th><th scope=\"col\">Tín hiệu kỹ thuật</th><th scope=\"col\">Lưu ý</th></tr></thead><tbody><tr><td>17:30–18:00</td><td>Đón khách, ổn định chỗ ngồi</td><td>Lễ tân, điều phối</td><td>Nhạc nền, màn hình chào mừng</td><td>Kiểm tra người nhận giải có mặt</td></tr><tr><td>18:00–18:10</td><td>Khai mạc</td><td>MC</td><td>Nhạc mở màn, đèn sân khấu</td><td>Kiểm tra micro</td></tr><tr><td>18:10–18:20</td><td>Phát biểu, tổng kết</td><td>Ban lãnh đạo</td><td>Micro, slide hoặc video</td><td>Kiểm soát thời lượng</td></tr><tr><td>18:20–18:50</td><td>Vinh danh, trao giải</td><td>MC, nhân sự, hậu đài</td><td>Nhạc trao giải, slide thành tích</td><td>Xếp quà theo thứ tự, tạm ngưng lên món</td></tr><tr><td>18:50–19:00</td><td>Nghi thức khai tiệc</td><td>MC, ban lãnh đạo</td><td>Nhạc khai tiệc, ánh sáng</td><td>Phối hợp nhà hàng</td></tr><tr><td>19:00–20:00</td><td>Dùng tiệc, văn nghệ, giao lưu</td><td>MC, nhà hàng</td><td>Nhạc nền, micro</td><td>Điều chỉnh theo tiến độ phục vụ</td></tr><tr><td>20:00–20:20</td><td>Bốc thăm may mắn (nếu có)</td><td>MC, ban tổ chức</td><td>Nhạc hiệu, màn hình</td><td>Tách với giải thưởng thành tích</td></tr><tr><td>20:20–20:30</td><td>Tổng kết, bế mạc</td><td>MC, điều phối</td><td>Nhạc kết thúc</td><td>Hướng dẫn khách ra xe nếu có</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Doanh nghiệp nhiều ca sản xuất cần chốt trước phương án tham dự, người nhận thưởng và dự phòng khi đổi thời lượng."
+    },
+    {
+      "type": "h2",
       "text": "Cách lên kế hoạch gala dinner"
     },
     {
