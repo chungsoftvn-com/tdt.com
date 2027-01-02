@@ -149,7 +149,7 @@
     },
     {
       "type": "p",
-      "text": "Quý khách tự do tham gia các trò chơi giải trí tại đây (chi phí tự túc)."
+      "text": "Quý khách tự do tham gia các trò chơi giải trí tại đây (gói Tiết kiệm tự túc; gói Tiêu chuẩn đã gồm vé trọn gói cáp treo và trò chơi)."
     },
     {
       "type": "p",
@@ -253,7 +253,7 @@
     },
     {
       "type": "p",
-      "text": "Đã gồm vé cáp treo. Các trò chơi giải trí bên trong khu du lịch là chi phí tự túc."
+      "text": "Đã gồm vé cáp treo. Trò chơi trong khu du lịch: gói Tiết kiệm tự túc; gói Tiêu chuẩn đã gồm vé trọn gói cáp treo và trò chơi."
     },
     {
       "type": "p",
@@ -348,22 +348,5 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false,
-  "quick_answer": {
-    "summary": "Tour Vũng Tàu – Hồ Mây – Đảo Long Sơn 1 ngày: cáp treo Hồ Mây, làng bè hải sản Long Sơn; đi sáng, về tối cùng ngày. Giá từ 1.190.000đ/khách (Tiết kiệm 1.190.000đ · Tiêu chuẩn 1.600.000đ · Cao cấp 1.820.000đ), người lớn, ngày thường, đoàn từ 20 khách, chưa VAT. Đón tại TP. Đồng Nai và TP.HCM, điểm đón cụ thể xác nhận khi đặt.",
-    "links": [
-      {
-        "href": "/vi/tour-vung-tau/",
-        "label": "Xem tất cả tour Vũng Tàu – Long Hải – Hồ Tràm"
-      },
-      {
-        "href": "/vi/tours/tour-vung-tau-1-ngay/",
-        "label": "Tour Vũng Tàu 1 ngày"
-      },
-      {
-        "href": "/vi/tours/tour-vung-tau-2n1d/",
-        "label": "Tour Vũng Tàu 2 ngày 1 đêm"
-      }
-    ]
-  }
+  "hidden": false
 }
