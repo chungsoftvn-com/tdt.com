@@ -24,7 +24,7 @@
     },
     {
       "type": "p",
-      "text": "Giá từ <strong>3.990.000đ/khách</strong>. Gói nào cũng có: Xe du lịch khứ hồi; 02 đêm khách sạn tiêu chuẩn 3 sao, 2–4 khách/phòng; bữa sáng và các bữa chính theo chương trình, định mức set menu 150.000đ/bữa; vé VinWonders và cáp treo theo chương trình; tàu tham quan biển đảo; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
+      "text": "Giá từ <strong>3.990.000đ/khách</strong>. Gói nào cũng có: Xe đưa đón Biên Hòa – Tân Sơn Nhất và xe tham quan tại Nha Trang; 02 đêm khách sạn tiêu chuẩn 3 sao, 2–4 khách/phòng; bữa sáng và các bữa chính theo chương trình, định mức set menu 150.000đ/bữa; vé VinWonders và cáp treo theo chương trình; tàu tham quan biển đảo; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
     },
     {
       "type": "html",
@@ -32,7 +32,7 @@
     },
     {
       "type": "p",
-      "text": "<a href=\"https://zalo.me/0902898726\" data-cta=\"price_table\">Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647</a>"
+      "text": "<a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\">Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647</a>"
     },
     {
       "type": "p",
@@ -70,16 +70,26 @@
       ]
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1798859217315-0.jpg",
+      "alt": "Tháp Bà Ponagar, Nha Trang"
+    },
+    {
       "type": "p",
-      "text": "🖼️ [CHÈN ẢNH E1 – Tháp Bà Ponagar – file thap-ba-ponagar-nha-trang-todaytourist.jpg]"
+      "text": "<em>Tháp Bà Ponagar, Nha Trang. Ảnh: wileypics / <a href=\"https://commons.wikimedia.org/wiki/File:PonNagarChamTowers.jpg\" target=\"_blank\" rel=\"noopener nofollow\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener nofollow\">CC BY 2.0</a>; đã cắt cỡ, thêm logo TodayTourist.</em>"
     },
     {
       "type": "p",
       "text": "💡 Bạn có biết: Tháp Bà Ponagar vẫn là nơi người Việt và người Chăm đến cúng bái mỗi dịp lễ hội Tháp Bà."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1798859217315-1.jpg",
+      "alt": "Tượng Phật chùa Long Sơn, Nha Trang"
+    },
+    {
       "type": "p",
-      "text": "🖼️ [CHÈN ẢNH E2 – Chùa Long Sơn – file chua-long-son-nha-trang-todaytourist.jpg]"
+      "text": "<em>Tượng Phật chùa Long Sơn, Nha Trang. Ảnh: Petr Ruzicka / <a href=\"https://commons.wikimedia.org/wiki/File:Buddha_statue,_Nha_Trang.jpg\" target=\"_blank\" rel=\"noopener nofollow\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener nofollow\">CC BY 2.0</a>; đã cắt cỡ, thêm logo TodayTourist.</em>"
     },
     {
       "type": "p",
@@ -94,8 +104,13 @@
       "text": "🍳 <strong>Buổi sáng:</strong> Ăn sáng tại khách sạn, đoàn ra cảng lên tàu tham quan vịnh Nha Trang. Trên đường đến các điểm dừng, quý khách ngắm biển, có thời gian tắm biển, chèo thuyền hoặc lặn ngắm san hô (chi phí tự túc)."
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1798859217315-2.jpg",
+      "alt": "Tàu tham quan vịnh Nha Trang"
+    },
+    {
       "type": "p",
-      "text": "🖼️ [CHÈN ẢNH E3 – Tàu tham quan vịnh Nha Trang – file tau-tham-quan-vinh-nha-trang-todaytourist.jpg]"
+      "text": "<em>Tàu tham quan vịnh Nha Trang. Ảnh: The Erica Chang / <a href=\"https://commons.wikimedia.org/wiki/File:Tourist_Boats_in_Nha_Trang_-_panoramio.jpg\" target=\"_blank\" rel=\"noopener nofollow\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener nofollow\">CC BY 3.0</a>; đã cắt cỡ, thêm logo TodayTourist.</em>"
     },
     {
       "type": "p",
@@ -125,8 +140,13 @@
       ]
     },
     {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1798859217315-3.jpg",
+      "alt": "Nhà thờ Đá Nha Trang"
+    },
+    {
       "type": "p",
-      "text": "🖼️ [CHÈN ẢNH E4 – Nhà thờ Đá Nha Trang – file nha-tho-da-nha-trang-todaytourist.jpg]"
+      "text": "<em>Nhà thờ Đá Nha Trang. Ảnh: Vinhtantran / <a href=\"https://commons.wikimedia.org/wiki/File:Christ_the_King_Cathedral_Nha_Trang.JPG\" target=\"_blank\" rel=\"noopener nofollow\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener nofollow\">CC BY-SA 3.0</a>; đã cắt cỡ, thêm logo TodayTourist.</em>"
     },
     {
       "type": "p",
@@ -157,13 +177,13 @@
     },
     {
       "type": "p",
-      "text": "TodayTourist thiết kế riêng chương trình Đà Lạt theo mục tiêu và ngân sách của từng đơn vị:"
+      "text": "TodayTourist thiết kế riêng chương trình Nha Trang theo mục tiêu và ngân sách của từng đơn vị:"
     },
     {
       "type": "list",
       "items": [
         "Teambuilding, gala dinner: chương trình theo chủ đề doanh nghiệp, MC, âm thanh, ánh sáng, hoạt náo viên",
-        "Đốt lửa trại, giao lưu cồng chiêng tại Đà Lạt: gắn kết tập thể",
+        "Đêm giao lưu, sinh hoạt tập thể: gắn kết tập thể",
         "Tham quan học tập cho đoàn học sinh – sinh viên",
         "Tùy chọn loại xe, tiêu chuẩn khách sạn, thực đơn"
       ]
@@ -258,7 +278,7 @@
     },
     {
       "type": "p",
-      "text": "<strong>Gói nào cũng có:</strong> Xe du lịch khứ hồi; 02 đêm khách sạn tiêu chuẩn 3 sao, 2–4 khách/phòng; bữa sáng và các bữa chính theo chương trình, định mức set menu 150.000đ/bữa; vé VinWonders và cáp treo theo chương trình; tàu tham quan biển đảo; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
+      "text": "<strong>Gói nào cũng có:</strong> Xe đưa đón Biên Hòa – Tân Sơn Nhất và xe tham quan tại Nha Trang; 02 đêm khách sạn tiêu chuẩn 3 sao, 2–4 khách/phòng; bữa sáng và các bữa chính theo chương trình, định mức set menu 150.000đ/bữa; vé VinWonders và cáp treo theo chương trình; tàu tham quan biển đảo; HDV; bảo hiểm; nón, khăn lạnh, nước suối.."
     },
     {
       "type": "p",
@@ -281,20 +301,5 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Nhắn Zalo TodayTourist: 0902 898 726 | Hotline: 0913 787 647."
     }
   ],
-  "hidden": false,
-  "seo_title": "Tour Nha Trang 3N2Đ đường bay, chưa gồm vé máy bay | Từ 3.990.000đ",
-  "offer_terms": "Giá tour chưa bao gồm vé máy bay. Giá theo báo giá đã xác nhận, chưa VAT.",
-  "quick_answer": {
-    "summary": "Tour Nha Trang 3 ngày 2 đêm đường bay: Tháp Bà Ponagar, Chùa Long Sơn, tàu tham quan vịnh, 2 đêm khách sạn 3 sao. Giá từ 3.990.000đ/khách (Tiết kiệm 3.990.000đ · Tiêu chuẩn 4.600.000đ · Cao cấp 4.960.000đ), CHƯA BAO GỒM vé máy bay khứ hồi, chưa VAT. Xe công ty đón khách từ TP. Đồng Nai ra sân bay Tân Sơn Nhất và đưa về sau chuyến bay; khách ở TP.HCM tự đến sân bay theo giờ hẹn.",
-    "links": [
-      {
-        "href": "/vi/tours/tour-nha-trang-tau-hoa-4n3d-p2/",
-        "label": "Tour Nha Trang tàu hỏa 3 ngày 3 đêm từ ga Biên Hòa"
-      },
-      {
-        "href": "/vi/tin-tuc/di-nha-trang-bang-xe-tau-hoa-hay-may-bay/",
-        "label": "So sánh đi Nha Trang bằng xe, tàu hỏa hay máy bay"
-      }
-    ]
-  }
+  "hidden": false
 }
