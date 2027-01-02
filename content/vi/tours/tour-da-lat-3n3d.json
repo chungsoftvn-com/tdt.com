@@ -142,18 +142,16 @@
       "text": "💡 Bạn có biết: Cầu Đất nằm cao hơn trung tâm thành phố nên sáng sớm lạnh hơn rõ rệt, nhờ vậy mây dễ đọng thành biển mây cho quý khách săn ảnh."
     },
     {
-      "type": "img",
-      "src": "/content/vi/images/pasted-1798858854573-0.jpg",
-      "alt": "Đồi chè Cầu Đất, Đà Lạt"
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/pasted-1798858854573-0.jpg\" alt=\"Đồi chè Cầu Đất, Đà Lạt\"></figure>"
     },
     {
       "type": "p",
       "text": "<em>Đồi chè Cầu Đất, Đà Lạt. Ảnh: Hmoong / <a href=\"https://commons.wikimedia.org/wiki/File:Doi_che_Cau_Dat.jpg\" target=\"_blank\" rel=\"noopener nofollow\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener nofollow\">CC BY 2.0</a>; đã cắt cỡ, thêm logo TodayTourist.</em>"
     },
     {
-      "type": "img",
-      "src": "/content/vi/images/pasted-1798858854573-1.jpg",
-      "alt": "Ga Trại Mát, Đà Lạt"
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/pasted-1798858854573-1.jpg\" alt=\"Ga Trại Mát, Đà Lạt\"></figure>"
     },
     {
       "type": "p",
@@ -196,9 +194,8 @@
       ]
     },
     {
-      "type": "img",
-      "src": "/content/vi/images/pasted-1798858854573-2.jpg",
-      "alt": "Thác Datanla, Đà Lạt"
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/pasted-1798858854573-2.jpg\" alt=\"Thác Datanla, Đà Lạt\"></figure>"
     },
     {
       "type": "p",
@@ -223,9 +220,8 @@
       "text": "💡 Bạn có biết: Thiền viện Trúc Lâm Đà Lạt được xây dựng năm 1993, là điểm đến yên tĩnh được nhiều du khách chọn để cân bằng sau những giờ check-in náo nhiệt."
     },
     {
-      "type": "img",
-      "src": "/content/vi/images/pasted-1798858854573-3.jpg",
-      "alt": "Thiền viện Trúc Lâm Đà Lạt"
+      "type": "html",
+      "html": "<figure><img src=\"/content/vi/images/pasted-1798858854573-3.jpg\" alt=\"Thiền viện Trúc Lâm Đà Lạt\"></figure>"
     },
     {
       "type": "p",
@@ -248,6 +244,15 @@
       "items": [
         "Mê Linh Coffee Garden – vườn cà phê trên đồi với tầm nhìn hướng về núi Langbiang, vào cổng miễn phí (đồ uống tự túc)"
       ]
+    },
+    {
+      "type": "img",
+      "src": "/content/vi/images/pasted-1798861099405-0.jpg",
+      "alt": "Mê Linh Coffee Garden, Đà Lạt"
+    },
+    {
+      "type": "p",
+      "text": "<em>Mê Linh Coffee Garden, Đà Lạt. Ảnh: <a href=\"https://foto.wuestenigel.com/carriage-and-swing-in-a-flower-garden-with-colored-stairs-in-the-background-at-me-linh-coffee-garden-in-da-lat-vietnam/\" target=\"_blank\" rel=\"noopener nofollow\">Marco Verch</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener nofollow\">CC BY 2.0</a>; đã cắt cỡ, thêm logo TodayTourist.</em>"
     },
     {
       "type": "p",
