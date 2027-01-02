@@ -182,6 +182,36 @@
       "text": "Ngoài tour ghép, TodayTourist tổ chức tour Đà Lạt riêng cho doanh nghiệp, cơ quan, trường học và đoàn thể: chọn ngày đi, khách sạn, thực đơn và thêm <a href=\"/vi/to-chuc-team-building/\">Team Building</a>, <a href=\"/vi/to-chuc-gala-dinner/\">Gala Dinner</a> hoặc lửa trại theo yêu cầu. Đoàn cần xe riêng có thể xem dịch vụ <a href=\"/vi/cho-thue-xe/\">thuê xe 16, 29, 45 chỗ và xe giường nằm</a>."
     },
     {
+      "type": "h3",
+      "text": "Company Trip Đà Lạt 3 ngày 2 đêm: lịch tham khảo"
+    },
+    {
+      "type": "html",
+      "html": "<table><caption>Lịch trình tham khảo, điều chỉnh theo từng đoàn</caption><thead><tr><th scope=\"col\">Ngày</th><th scope=\"col\">Sáng</th><th scope=\"col\">Chiều</th><th scope=\"col\">Tối</th></tr></thead><tbody><tr><td>1</td><td>Đón đoàn tại công ty, đi Đà Lạt</td><td>Nhận phòng, tham quan hồ Xuân Hương, quảng trường Lâm Viên</td><td>Ăn tối, tự do khám phá</td></tr><tr><td>2</td><td>Đồi chè Cầu Đất hoặc điểm phù hợp với đoàn</td><td>Team Building</td><td>Gala Dinner, vinh danh, giao lưu</td></tr><tr><td>3</td><td>Ăn sáng, trả phòng, mua đặc sản</td><td>Khởi hành về</td><td>Đến điểm trả đã thống nhất</td></tr></tbody></table>"
+    },
+    {
+      "type": "h3",
+      "text": "Khách sạn hay villa cho đoàn công ty?"
+    },
+    {
+      "type": "html",
+      "html": "<table><caption>So sánh nơi lưu trú</caption><thead><tr><th scope=\"col\">Tiêu chí</th><th scope=\"col\">Khách sạn</th><th scope=\"col\">Villa</th></tr></thead><tbody><tr><td>Phù hợp</td><td>Đoàn đông, cần nhiều phòng</td><td>Nhóm nhỏ muốn không gian riêng</td></tr><tr><td>Ăn uống, điều phối</td><td>Tập trung một nơi, dễ quản lý</td><td>Cần sắp xếp thêm nếu chia nhiều căn</td></tr><tr><td>Tổ chức Gala</td><td>Sảnh khách sạn hoặc nhà hàng</td><td>Sân vườn, cần kiểm tra quy định âm thanh</td></tr></tbody></table>"
+    },
+    {
+      "type": "h3",
+      "text": "Kiểm tra địa điểm Gala trước khi chốt"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sức chứa theo cách xếp bàn thực tế.",
+        "Kích thước sân khấu và chiều cao trần.",
+        "Nguồn điện, âm thanh, màn hình.",
+        "Giờ được vào setup và giờ phải kết thúc.",
+        "Phương án khi trời mưa nếu tổ chức ngoài trời."
+      ]
+    },
+    {
       "type": "h2",
       "text": "Câu hỏi thường gặp về tour Đà Lạt"
     },
@@ -224,6 +254,22 @@
     {
       "type": "p",
       "text": "Có. Tour ghép đi xe khởi hành theo lịch 2N2Đ đi tối thứ Sáu, về Chủ nhật; 3N2Đ đi thứ Sáu, về Chủ nhật; 3N3Đ đi tối thứ Năm, về Chủ nhật, khi đủ từ 20 khách; tour tàu hỏa chạy theo lịch tàu, còn tour Tết và tour đoàn có ngày khởi hành riêng ghi trong từng tour. Nhóm ít khách hơn được tư vấn tổ chức riêng theo số người."
+    },
+    {
+      "type": "h3",
+      "text": "Công ty cần đặt tour Đà Lạt trước bao lâu?"
+    },
+    {
+      "type": "p",
+      "text": "Doanh nghiệp nên liên hệ ngay khi có ngày đi, số người và ngân sách dự kiến, để kịp kiểm tra phòng, xe và địa điểm tổ chức Gala."
+    },
+    {
+      "type": "h3",
+      "text": "Đặt cọc, đổi số người hoặc hủy tour đoàn thế nào?"
+    },
+    {
+      "type": "p",
+      "text": "Số tiền cọc và hạn thanh toán ghi trong báo giá hoặc hợp đồng. Thay đổi có hiệu lực khi được xác nhận bằng văn bản. Xem <a href=\"/vi/chinh-sach-dat-coc-doi-huy-hoan-tien/\">chính sách đặt cọc, đổi, hủy và hoàn tiền</a>."
     },
     {
       "type": "h3",

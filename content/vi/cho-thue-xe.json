@@ -535,6 +535,21 @@
       "text": "Với nhu cầu thuê xe từ TP.HCM đi Đồng Nai cho chuyên gia hoặc nhóm công tác, doanh nghiệp cung cấp địa chỉ đón cụ thể và giờ cần có mặt tại nơi làm việc. Lịch chạy, phạm vi phục vụ và chi phí được thống nhất trong hợp đồng; mọi thay đổi được xác nhận bằng văn bản hoặc email."
     },
     {
+      "type": "h3",
+      "text": "Quy trình đưa đón công nhân theo hợp đồng tháng"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tiếp nhận nhu cầu: số công nhân, địa chỉ nhà máy, giờ vào ca và tan ca.",
+        "Khảo sát tuyến: điểm đón trả, đường xe đi và điều kiện ra vào nhà máy.",
+        "Bố trí xe 16, 29 hoặc 45 chỗ theo số người thực tế trên từng tuyến.",
+        "Thống nhất hợp đồng: lịch chạy, ngày phục vụ, tăng ca và điều kiện thay đổi.",
+        "Triển khai: chốt danh sách hành khách, đầu mối điều phối và cách báo khi đổi ca.",
+        "Đối soát định kỳ: chuyến đã chạy, phát sinh, nghiệm thu và thanh toán theo hợp đồng."
+      ]
+    },
+    {
       "type": "h2",
       "text": "Tuyến phổ biến từ Biên Hòa và TP.HCM"
     },
@@ -553,6 +568,18 @@
         "<strong>Nam Cát Tiên:</strong> cung cấp điểm lưu trú, điểm tập trung và giờ dự kiến đến để sắp xếp hành trình.",
         "<strong>Miền Tây:</strong> ghi rõ các tỉnh, điểm tham quan và nơi lưu trú vì mỗi hành trình có quãng đường khác nhau."
       ]
+    },
+    {
+      "type": "h3",
+      "text": "Ghép xe cho đoàn trên 45 khách"
+    },
+    {
+      "type": "html",
+      "html": "<table><caption>Phương án ghép xe tham khảo</caption><thead><tr><th scope=\"col\">Số người</th><th scope=\"col\">Phương án xe</th></tr></thead><tbody><tr><td>50</td><td>1 xe 45 chỗ + 1 xe 16 chỗ</td></tr><tr><td>70</td><td>1 xe 45 chỗ + 1 xe 29 chỗ</td></tr><tr><td>85</td><td>2 xe 45 chỗ</td></tr><tr><td>100</td><td>2 xe 45 chỗ + 1 xe 16 chỗ</td></tr><tr><td>120</td><td>3 xe 45 chỗ</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "Số ghế cần tính cả hướng dẫn viên, người đi cùng và hành lý. Phương án xe được xác nhận theo ngày khởi hành."
     },
     {
       "type": "h2",
@@ -776,6 +803,22 @@
     {
       "type": "p",
       "text": "Theo bảng giá tham khảo, khứ hồi từ Biên Hòa: xe 45 chỗ 16–16,5 triệu, xe giường nằm 18,5–20,5 triệu, xe 29 chỗ 11–12,5 triệu, xe 16 chỗ 8–9 triệu đồng/xe, chưa gồm VAT. Giá theo ngày đi báo qua <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a>."
+    },
+    {
+      "type": "h3",
+      "text": "Xe đưa đón công nhân có vào được bên trong nhà máy không?"
+    },
+    {
+      "type": "p",
+      "text": "Tùy quy định kiểm soát xe của doanh nghiệp, giấy phép ra vào, đường nội bộ và vị trí đón trả được phép dùng. Doanh nghiệp thống nhất trước với bộ phận quản lý hoặc bảo vệ nhà máy."
+    },
+    {
+      "type": "h3",
+      "text": "Thuê xe đường dài có bố trí hai tài xế không?"
+    },
+    {
+      "type": "p",
+      "text": "Với hành trình đường dài hoặc chạy đêm, doanh nghiệp có thể đề nghị hai tài xế. Số tài xế, lịch đổi lái và chi phí liên quan được xác nhận trong báo giá trước khi ký hợp đồng."
     },
     {
       "type": "h2",
