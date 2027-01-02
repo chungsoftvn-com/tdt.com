@@ -11,7 +11,7 @@
   "highlights": [
     "Dạo Quảng trường 2/4, check-in Tháp Trầm Hương về đêm",
     "Ngồi cáp treo vượt biển ra đảo Hòn Tre",
-    "Vui chơi trọn ngày tại VinWonders Nha Trang (đã gồm vé)",
+    "Vui chơi trọn ngày tại VinWonders Nha Trang (vé gồm trong gói Cao cấp)",
     "Du ngoạn Hòn Sỏi, tắm biển, ngắm san hô",
     "Ăn trưa tại Vịnh San Hô",
     "Mua đặc sản yến sào, nem nướng, mực rim"
@@ -134,7 +134,7 @@
     {
       "type": "list",
       "items": [
-        "Vui chơi trọn ngày tại VinWonders Nha Trang (đã gồm vé) – công viên nước với hàng chục trò chơi, thủy cung, khu trò chơi cảm giác mạnh và các chương trình biểu diễn theo lịch trong ngày"
+        "Vui chơi trọn ngày tại VinWonders Nha Trang (vé gồm trong gói Cao cấp; gói Tiết kiệm và Tiêu chuẩn chưa gồm vé) – công viên nước với hàng chục trò chơi, thủy cung, khu trò chơi cảm giác mạnh và các chương trình biểu diễn theo lịch trong ngày"
       ]
     },
     {
@@ -143,7 +143,7 @@
     },
     {
       "type": "p",
-      "text": "🍽️ <strong>Buổi trưa:</strong> Dùng buffet trưa tại VinWonders (đã bao gồm)."
+      "text": "🍽️ Buổi trưa: Dùng bữa trưa (buffet tại VinWonders áp dụng cho gói đã gồm vé)."
     },
     {
       "type": "p",
@@ -280,7 +280,7 @@
     },
     {
       "type": "p",
-      "text": "Đã bao gồm vé VinWonders (cáp treo, công viên nước, khu trò chơi) và buffet trưa tại đảo."
+      "text": "Vé VinWonders (cáp treo, công viên nước, khu trò chơi) và buffet trưa gồm trong gói Cao cấp 4.490.000đ. Gói Tiết kiệm 2.990.000đ và Tiêu chuẩn 3.290.000đ chưa gồm vé, quý khách nhắn Zalo 0902 898 726 để được báo giá vé."
     },
     {
       "type": "p",
@@ -339,7 +339,7 @@
       "items": [
         "Tiết kiệm – 2.990.000đ/khách: Đầy đủ dịch vụ chung, chưa gồm VinWonders",
         "Tiêu chuẩn – 3.290.000đ/khách: Nâng 3 bữa chính lên 200k, thêm đặc sản",
-        "Cao cấp – 4.490.000đ/khách: Vé VinWonders 1.050k, cộng 10% lãi và nâng ẩm thực"
+        "Cao cấp – 4.490.000đ/khách: Đã gồm vé VinWonders, nâng ẩm thực"
       ]
     },
     {
@@ -367,15 +367,5 @@
       "text": "Giá người lớn, ngày thường trước Tết, chưa gồm VAT. Tư vấn chọn gói: Zalo TodayTourist <strong>0902 898 726</strong> · Hotline <strong>0913 787 647</strong>."
     }
   ],
-  "hidden": false,
-  "quick_answer": {
-    "summary": "",
-    "links": [],
-    "facts": [
-      {
-        "label": "Ngày đi",
-        "text": "Tour ghép đi thứ Sáu, về Chủ nhật, ghép từ 20 khách. Đoàn doanh nghiệp, gia đình đi riêng khởi hành ngày bất kỳ theo yêu cầu."
-      }
-    ]
-  }
+  "hidden": false
 }
