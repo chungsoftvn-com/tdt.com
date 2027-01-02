@@ -12,8 +12,36 @@
       "html": "<blockquote><p><span style=\"font-size:16px;color:#374151\"><strong>Vũng Tàu cách Biên Hòa khoảng 100 km, đi trong ngày được, nhưng cuối tuần và dịp lễ đoạn về thường đông xe nên cần chọn giờ cho khéo.</strong></span></p></blockquote>"
     },
     {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Thuê xe đi Vũng Tàu trong ngày</span></strong>"
+    },
+    {
       "type": "html",
       "html": "<div style=\"background-color:#f1f8e9;border-left-style:solid;border-left-width:4px;border-left-color:#1b5e20;padding:14px 16px;border-radius:8px;margin:16px 0\"><p style=\"margin:0 0 6px 0;font-size:16px;color:#1b5e20;font-weight:700\">Giá thuê nguyên xe Biên Hòa – Vũng Tàu 1 ngày, khứ hồi, chưa gồm VAT (triệu đồng/xe):</p><p style=\"margin:0 0 6px 0;font-size:16px;color:#374151\">Xe 16 chỗ 2,5–3 · xe 29 chỗ 3,5–4 · xe 45 chỗ 5,5–6 · xe giường nằm 40–44 giường 6–7.</p><p style=\"margin:0 0 12px 0;font-size:16px;color:#374151\">Mức thấp áp dụng ngày thường, mùa thấp điểm; mức cao áp dụng cuối tuần, lễ Tết, mùa cao điểm. Giá trọn gói xe, nhiên liệu, tài xế, cầu đường; chưa gồm ăn nghỉ tài xế và bến bãi. Chi tiết ở <a href=\"/vi/cho-thue-xe/\"><strong><u><span style=\"color:#00695c\">bảng giá thuê xe du lịch TodayTourist</span></u></strong></a>.</p><a href=\"https://zalo.me/0902898726\" data-cta=\"route_price_vung-tau\" style=\"display:inline-block;color:#ffffff;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none;margin:0 8px 8px 0;background-color:#0054cc\">Nhắn Zalo 0902 898 726</a></div>"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Giá đã gồm và chưa gồm</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\"><strong>Giá đã gồm:</strong> xe, nhiên liệu, lương lái xe và phí cầu đường.</span>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\"><strong>Giá chưa gồm</strong>, các khoản khách tự chi gồm:</span>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Chi phí ăn, nghỉ của lái xe theo đoàn.",
+        "Phí đỗ xe, bến bãi, kể cả tại khách sạn và resort.",
+        "Vé vào điểm tham quan."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\"><strong>Giá chưa gồm VAT.</strong> Khách cần hóa đơn được tính thêm VAT theo thuế suất hiện hành; TodayTourist xuất hóa đơn điện tử trong 07 ngày làm việc sau khi nhận đủ thanh toán.</span>"
     },
     {
       "type": "p",
