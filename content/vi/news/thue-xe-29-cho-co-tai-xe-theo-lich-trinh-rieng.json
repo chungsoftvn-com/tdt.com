@@ -49,7 +49,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Xe 29 chỗ hợp nhóm 20–27 người: đủ chỗ cho hành lý, lòng đường nhỏ nên vào được nhiều điểm hơn xe 45 chỗ, nhưng ghế thường khít hơn xe lớn. Nếu đoàn có người lớn tuổi hoặc đi đường dài nhiều ngày, nên hỏi ghế có ngả được không và khoang hành lý có đủ không. Đoàn dư vài ghế vẫn có thể thoải mái hơn so với nhồi 29 người.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Xe 29 chỗ hợp nhóm khoảng 18–27 người: đủ chỗ cho hành lý, lòng đường nhỏ nên vào được nhiều điểm hơn xe 45 chỗ, nhưng ghế thường khít hơn xe lớn. Nếu đoàn có người lớn tuổi hoặc đi đường dài nhiều ngày, nên hỏi ghế có ngả được không và khoang hành lý có đủ không. Đoàn dư vài ghế vẫn có thể thoải mái hơn so với nhồi 29 người.</span>"
     },
     {
       "type": "h2",
@@ -77,11 +77,11 @@
     },
     {
       "type": "html",
-      "html": "<table><thead><tr><th scope=\"col\">Tuyến (đón khu vực Biên Hòa)</th><th scope=\"col\">Thời gian</th><th scope=\"col\">Giá nguyên xe</th></tr></thead><tbody><tr><td>Nội tỉnh Đồng Nai (Long Thành, Nhơn Trạch, Giang Điền)</td><td>1 ngày</td><td>từ 3 triệu</td></tr><tr><td>TP.HCM</td><td>1 ngày</td><td>từ 3 triệu</td></tr><tr><td>Sân bay Tân Sơn Nhất</td><td>1 chiều</td><td>từ 2,2 triệu</td></tr><tr><td>Vũng Tàu</td><td>1 ngày</td><td>từ 3,5 triệu</td></tr><tr><td>Phan Thiết – Mũi Né</td><td>2 ngày 1 đêm</td><td>từ 7 triệu</td></tr><tr><td>Đà Lạt</td><td>3 ngày 2 đêm</td><td>từ 11 triệu</td></tr><tr><td>Nha Trang / Cam Ranh</td><td>3 ngày 2 đêm</td><td>từ 13 triệu</td></tr></tbody></table>"
+      "html": "<table><thead><tr><th scope=\"col\">Tuyến từ khu vực Biên Hòa</th><th scope=\"col\">Thời gian</th><th scope=\"col\">Giá nguyên xe (triệu đồng)</th></tr></thead><tbody><tr><td>Nội tỉnh Đồng Nai (Long Thành, Nhơn Trạch, Giang Điền)</td><td>1 ngày</td><td>3 – 3,5</td></tr><tr><td>TP.HCM</td><td>1 ngày</td><td>3 – 3,5</td></tr><tr><td>Sân bay Tân Sơn Nhất</td><td>1 chiều</td><td>từ 2,2</td></tr><tr><td>Vũng Tàu</td><td>1 ngày</td><td>3,5 – 4</td></tr><tr><td>Hồ Tràm / Bình Châu</td><td>1 ngày</td><td>4 – 4,5</td></tr><tr><td>Tây Ninh – Núi Bà Đen</td><td>1 ngày</td><td>5 – 5,5</td></tr><tr><td>Phan Thiết – Mũi Né</td><td>2 ngày</td><td>7 – 8</td></tr><tr><td>Cần Thơ</td><td>2 ngày</td><td>8 – 8,5</td></tr><tr><td>Đà Lạt</td><td>3 ngày</td><td>11 – 12,5</td></tr><tr><td>Nha Trang / Cam Ranh</td><td>3 ngày</td><td>13 – 14</td></tr><tr><td>Châu Đốc – Cần Thơ</td><td>3 ngày</td><td>11 – 12,5</td></tr><tr><td>Cà Mau – Đất Mũi</td><td>4 ngày</td><td>15,5 – 17,5</td></tr><tr><td>Quy Nhơn</td><td>4 ngày</td><td>23 – 25,5</td></tr></tbody></table>"
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Giá xe 29 chỗ lấy mức thấp trong <a href=\"/vi/cho-thue-xe/\"><strong><u><span style=\"color:#00695c\">bảng giá thuê xe TodayTourist</span></u></strong></a>; cuối tuần, lễ Tết, mùa cao điểm áp dụng mức cao hơn. Giá đã gồm xe, nhiên liệu, tài xế và phí cầu đường, <strong>chưa gồm VAT</strong>. Đoàn đón tại TP.HCM hoặc đi tuyến khác: báo giá qua <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Zalo TodayTourist 0902 898 726</span></u></strong></a>.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá nguyên xe khứ hồi (riêng sân bay Tân Sơn Nhất là 1 chiều), lấy từ <a href=\"/vi/cho-thue-xe/\"><strong><u><span style=\"color:#00695c\">bảng giá thuê xe TodayTourist</span></u></strong></a>. Mức thấp áp dụng ngày thường, mùa thấp điểm; mức cao áp dụng cuối tuần, lễ Tết, mùa cao điểm. Giá đã gồm xe, nhiên liệu, tài xế và phí cầu đường, <strong>chưa gồm VAT</strong>. Đoàn đón tại TP.HCM đi tỉnh hoặc đi tuyến khác: báo giá qua <a href=\"https://zalo.me/0902898726\" target=\"_blank\" rel=\"noopener nofollow\"><strong><u><span style=\"color:#00695c\">Zalo TodayTourist 0902 898 726</span></u></strong></a>.</span>"
     },
     {
       "type": "h2",
@@ -103,6 +103,20 @@
     {
       "type": "p",
       "text": "<span style=\"font-size:16px;color:#374151\">Loại xe khác: <a href=\"/vi/tin-tuc/thue-xe-45-cho-bien-hoa-dong-nai-tphcm/\"><strong><u><span style=\"color:#00695c\">Thuê xe 45 chỗ</span></u></strong></a> · <a href=\"/vi/thue-xe-giuong-nam/\"><strong><u><span style=\"color:#00695c\">Thuê xe giường nằm</span></u></strong></a> · <a href=\"/vi/tin-tuc/thue-xe-16-cho-co-tai-xe-cho-doan-nho/\"><strong><u><span style=\"color:#00695c\">Thuê xe 16 chỗ</span></u></strong></a> · <a href=\"/vi/cho-thue-xe/\"><strong><u><span style=\"color:#00695c\">thuê xe du lịch Đồng Nai</span></u></strong></a>.</span>"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Điểm đón xe 29 chỗ tại TP. Đồng Nai và TP.HCM</span></strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Biên Hòa (Long Bình, Trấn Biên, Tam Hiệp, Trảng Dài):</strong> đón theo địa chỉ đoàn gửi; văn phòng TodayTourist ở 80 Đặng Nguyên, P. Long Bình, TP. Đồng Nai.",
+        "<strong>Khu công nghiệp Amata, Tam Phước, Long Đức, Giang Điền, Sông Mây:</strong> đón tại cổng nhà máy theo định vị doanh nghiệp gửi. Đưa đón theo ca xem bài <a href=\"/vi/tin-tuc/thue-xe-45-cho-dua-don-cong-nhan-kcn-amata/\"><strong><u><span style=\"color:#00695c\">đưa đón công nhân KCN Amata</span></u></strong></a>.",
+        "<strong>Long Thành, Nhơn Trạch, Trảng Bom:</strong> đón theo địa chỉ hoặc định vị đoàn gửi; kiểm tra trước đường vào và chỗ dừng cho xe lớn.",
+        "<strong>Long Khánh:</strong> đón tại nhà, công ty hoặc điểm tập trung theo địa chỉ đoàn gửi; giá tính theo điểm đón thực tế, xem bài <a href=\"/vi/tin-tuc/thue-xe-long-khanh/\"><strong><u><span style=\"color:#00695c\">thuê xe Long Khánh</span></u></strong></a>.",
+        "<strong>TP.HCM:</strong> đón theo địa chỉ trong thành phố; xe từ Biên Hòa đi TP.HCM 1 ngày theo bảng giá trên, đoàn đón tại TP.HCM đi các tỉnh báo giá qua Zalo."
+      ]
     },
     {
       "type": "h2",
@@ -130,7 +144,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Có, nhưng cần tài xế quen tuyến.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Có. Xe 29 chỗ chạy tốt các tuyến đèo như Đà Lạt, Bảo Lộc, Tây Nguyên; TodayTourist bố trí tài xế quen tuyến và báo trước các điểm tham quan có dốc hẹp.</span>"
     },
     {
       "type": "h3",
@@ -138,7 +152,7 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Được, nên chọn ghế ngả và có tài xế phụ khi đi xa.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Được. Giá tham khảo khứ hồi từ khu vực Biên Hòa: Đà Lạt 3 ngày 11 – 12,5 triệu, Nha Trang / Cam Ranh 3 ngày 13 – 14 triệu đồng/xe, chưa gồm VAT. Chặng dài nên xếp điểm dừng nghỉ giữa đường.</span>"
     },
     {
       "type": "h3",
@@ -146,7 +160,39 @@
     },
     {
       "type": "p",
-      "text": "<span style=\"font-size:16px;color:#374151\">Nhiều xe có, nên yêu cầu khi đặt.</span>"
+      "text": "<span style=\"font-size:16px;color:#374151\">Xe 29 chỗ thường có micro cho trưởng đoàn hoặc hướng dẫn viên. Đoàn cần màn hình, âm thanh cho hoạt náo thì báo khi đặt để kiểm tra theo xe bố trí.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 29 chỗ Biên Hòa đi Vũng Tàu 1 ngày giá bao nhiêu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo 3,5 – 4 triệu đồng/nguyên xe, khứ hồi từ khu vực Biên Hòa, chưa gồm VAT. Đã gồm xe, nhiên liệu, tài xế và phí cầu đường.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 29 chỗ Biên Hòa đi Phan Thiết – Mũi Né 2 ngày 1 đêm giá bao nhiêu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Giá tham khảo 7 – 8 triệu đồng/nguyên xe, khứ hồi từ khu vực Biên Hòa, chưa gồm VAT. Đã gồm xe, nhiên liệu, tài xế và phí cầu đường; ăn nghỉ tài xế, bến bãi do đoàn lo hoặc tính theo báo giá.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 29 chỗ đưa đón sân bay Tân Sơn Nhất giá bao nhiêu?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Từ 2,2 triệu đồng/xe cho 1 chiều từ khu vực Biên Hòa, chưa gồm VAT. Gửi mã chuyến bay, giờ hạ cánh, số người và số vali để TodayTourist xếp giờ đón.</span>"
+    },
+    {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Thuê xe 29 chỗ có đón ở Long Khánh, Trảng Bom, KCN Amata không?</span></strong>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Có. Xe đón theo địa chỉ hoặc định vị đoàn gửi tại Biên Hòa, các khu công nghiệp, Long Thành, Nhơn Trạch, Trảng Bom, Long Khánh và TP.HCM. Bảng giá tính từ khu vực Biên Hòa; đón ở Long Khánh hoặc nhiều điểm thì TodayTourist báo giá theo điểm đón thực tế.</span>"
     },
     {
       "type": "p",

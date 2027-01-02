@@ -115,6 +115,35 @@
       "text": "Các chi phí đỗ xe, bến bãi và vé tham quan nếu phát sinh được tính riêng theo thực tế. Mức giá chính thức phải căn cứ vào báo giá bằng văn bản."
     },
     {
+      "type": "h3",
+      "text": "<strong><span style=\"color:#263238;font-size:20px\">Bảng giá thuê nguyên xe theo ngày (tham khảo)</span></strong>"
+    },
+    {
+      "type": "html",
+      "html": "<table><thead><tr><th scope=\"col\">Tuyến từ khu vực Biên Hòa</th><th scope=\"col\">Thời gian</th><th scope=\"col\">Xe 16 chỗ</th><th scope=\"col\">Xe 29 chỗ</th><th scope=\"col\">Xe 45 chỗ</th></tr></thead><tbody><tr><td>Nội tỉnh Đồng Nai (Long Thành, Nhơn Trạch, Giang Điền)</td><td>1 ngày</td><td>2 – 2,5</td><td>3 – 3,5</td><td>3,5 – 4</td></tr><tr><td>TP.HCM</td><td>1 ngày</td><td>2 – 2,5</td><td>3 – 3,5</td><td>4 – 4,5</td></tr><tr><td>Sân bay Tân Sơn Nhất</td><td>1 chiều</td><td>từ 1,4</td><td>từ 2,2</td><td>từ 3,0</td></tr></tbody></table>"
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Đơn vị: triệu đồng/xe, chưa gồm VAT, lấy từ <a href=\"/vi/cho-thue-xe/\"><strong><u><span style=\"color:#00695c\">bảng giá thuê xe du lịch Đồng Nai</span></u></strong></a>. Đây là giá thuê nguyên xe theo ngày cho đoàn công ty đi công tác, tham quan, hội nghị; hợp đồng đưa đón theo ca, theo tháng tính riêng theo số lượt, quãng đường và giờ chờ.</span>"
+    },
+    {
+      "type": "h2",
+      "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">Điểm đón công nhân, chuyên gia đi KCN Amata</span></strong>"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Cổng nhà máy trong KCN Amata:</strong> xe đón trả theo định vị cổng doanh nghiệp gửi; báo trước quy định ra vào cổng và chỗ dừng.",
+        "<strong>Khu dân cư, nhà trọ ở Biên Hòa (Long Bình, Trấn Biên, Tam Hiệp, Trảng Dài):</strong> gom thành vài điểm tập trung trên trục đường xe lớn dừng được, tránh dừng dọc từng hẻm.",
+        "<strong>Long Thành, Nhơn Trạch, Trảng Bom:</strong> đón theo địa chỉ hoặc định vị doanh nghiệp gửi; tuyến dài nên tính lại giờ xuất phát để vào ca đúng giờ.",
+        "<strong>Chuyên gia ở TP.HCM:</strong> đón theo địa chỉ cụ thể và giờ cần có mặt ở nhà máy; đưa đón sân bay Tân Sơn Nhất xem bài <a href=\"/vi/tin-tuc/thue-xe-dua-don-doan-tai-san-bay-tan-son-nhat/\"><strong><u><span style=\"color:#00695c\">thuê xe đưa đón sân bay Tân Sơn Nhất</span></u></strong></a>."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "<span style=\"font-size:16px;color:#374151\">Xe 45 chỗ cần đường vào và chỗ dừng đủ rộng. Doanh nghiệp gửi danh sách điểm đón kèm định vị để TodayTourist khảo sát tuyến trước khi chạy.</span>"
+    },
+    {
       "type": "h2",
       "text": "<strong><span style=\"color:#1b5e20;font-size:24px\">4. Cách xây dựng tuyến đưa đón phù hợp</span></strong>"
     },
@@ -164,7 +193,7 @@
     },
     {
       "type": "p",
-      "text": "Đoàn đang so sánh loại xe và điểm đón? Xem thêm trang <a href=\"/vi/cho-thue-xe/\">thuê xe 45 chỗ</a> của TodayTourist: xe 16, 29, 45 chỗ và xe giường nằm, báo giá theo lịch trình, số khách và điểm đón của đoàn."
+      "text": "Đoàn đang so sánh loại xe? Xem <a href=\"/vi/tin-tuc/thue-xe-45-cho-bien-hoa-dong-nai-tphcm/\"><strong><u><span style=\"color:#00695c\">thuê xe 45 chỗ Biên Hòa</span></u></strong></a>, <a href=\"/vi/tin-tuc/thue-xe-29-cho-co-tai-xe-theo-lich-trinh-rieng/\"><strong><u><span style=\"color:#00695c\">xe 29 chỗ</span></u></strong></a>, <a href=\"/vi/tin-tuc/thue-xe-16-cho-co-tai-xe-cho-doan-nho/\"><strong><u><span style=\"color:#00695c\">xe 16 chỗ</span></u></strong></a> hoặc trang <a href=\"/vi/cho-thue-xe/\"><strong><u><span style=\"color:#00695c\">thuê xe du lịch Đồng Nai</span></u></strong></a> của TodayTourist: báo giá theo lịch trình, số khách và điểm đón."
     },
     {
       "type": "h2",
@@ -208,7 +237,23 @@
     },
     {
       "type": "p",
-      "text": "TodayTourist giới thiệu dịch vụ thuê xe 16, 29, 45 chỗ và xe giường nằm. Phương tiện được tư vấn theo nhu cầu thực tế."
+      "text": "Có. Giá thuê nguyên xe nội tỉnh Đồng Nai 1 ngày: xe 16 chỗ 2 – 2,5 triệu, xe 29 chỗ 3 – 3,5 triệu, xe 45 chỗ 3,5 – 4 triệu đồng/xe, chưa gồm VAT. Tuyến ít người nên chọn xe nhỏ để tiết kiệm."
+    },
+    {
+      "type": "h3",
+      "text": "6. Có xuất hóa đơn VAT cho doanh nghiệp không?"
+    },
+    {
+      "type": "p",
+      "text": "Có. Giá thuê xe chưa gồm VAT; TodayTourist xuất hóa đơn điện tử trong 07 ngày làm việc sau khi nhận đủ thanh toán."
+    },
+    {
+      "type": "h3",
+      "text": "7. Có đón chuyên gia từ TP.HCM đến KCN Amata không?"
+    },
+    {
+      "type": "p",
+      "text": "Có. Doanh nghiệp gửi địa chỉ đón cụ thể và giờ cần có mặt tại nhà máy; lịch chạy, phạm vi phục vụ và chi phí được thống nhất trong hợp đồng, mọi thay đổi xác nhận bằng văn bản hoặc email."
     },
     {
       "type": "h3",
@@ -217,9 +262,10 @@
     {
       "type": "list",
       "items": [
-        "Dịch vụ thuê xe du lịch TodayTourist",
-        "Các chương trình tour Đà Lạt từ Đồng Nai",
-        "Danh mục tour du lịch trong nước và quốc tế"
+        "<a href=\"/vi/tin-tuc/thue-xe-hop-dong-doanh-nghiep-dua-don-theo-ca-va-thue-dai-han/\"><strong><u><span style=\"color:#00695c\">Thuê xe hợp đồng doanh nghiệp: đưa đón theo ca và thuê dài hạn</span></u></strong></a>",
+        "<a href=\"/vi/tin-tuc/thue-nguyen-xe-dua-cong-nhan-ve-que-va-don-lai-dip-tet/\"><strong><u><span style=\"color:#00695c\">Thuê xe đưa công nhân về quê dịp Tết</span></u></strong></a>",
+        "<a href=\"/vi/tin-tuc/team-building-cho-cong-nhan-xi-nghiep-bo-tri-theo-ca-va-diem-don/\"><strong><u><span style=\"color:#00695c\">Team Building cho công nhân, xí nghiệp</span></u></strong></a>",
+        "<a href=\"/vi/cho-thue-xe/\"><strong><u><span style=\"color:#00695c\">Dịch vụ thuê xe du lịch TodayTourist</span></u></strong></a>"
       ]
     },
     {
@@ -232,7 +278,7 @@
     },
     {
       "type": "p",
-      "text": "<strong><strong>Nhắn Zalo TodayTourist: 0902 898 726 · Hotline: 0913 787 647</strong>"
+      "text": "<strong>Nhắn <a href=\"https://zalo.me/0902898726\">Zalo TodayTourist 0902 898 726</a> · <a href=\"tel:0913787647\">Hotline: 0913 787 647</a></strong>"
     },
     {
       "type": "p",
@@ -244,13 +290,14 @@
     },
     {
       "type": "p",
-      "text": "Cập nhật ngày 10/12/2026."
+      "text": "Cập nhật ngày 02/01/2027 (bảng giá theo trang thuê xe cùng ngày)."
     },
     {
       "type": "list",
       "items": [
         "Bảng giá thuê xe: câu công bố “xe 45 chỗ từ 3,5 triệu đồng ... cho tuyến nội tỉnh Đồng Nai 1 ngày”.",
-        "Chính sách tài xế: câu công bố “đoàn lo ăn uống và chỗ nghỉ ... hoặc ... 500.000đ/ngày”."
+        "Chính sách tài xế: câu công bố “đoàn lo ăn uống và chỗ nghỉ ... hoặc ... 500.000đ/ngày”.",
+        "Bảng giá thuê xe 16, 29, 45 chỗ theo tuyến: trang thuê xe du lịch Đồng Nai, đối chiếu 02/01/2027."
       ]
     }
   ],
